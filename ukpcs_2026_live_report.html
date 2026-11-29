@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UKPSC Upper (29 November 2026) — Question Bank Match Report</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --primary: #1e40af;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --high: #16a34a;
+      --med: #d97706;
+      --rel: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 16px 40px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    .stat-card .num {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .stat-card .label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    .controls input {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .btn {
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .q-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .q-num {
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .badge {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge.High { background: var(--high); }
+    .badge.Medium { background: var(--med); }
+    .badge.Related { background: var(--rel); }
+    .q-box {
+      background: #f9fafb;
+      border-left: 4px solid var(--primary);
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+    .bank-box {
+      background: #f0fdf4;
+      border-left: 4px solid var(--high);
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+    .source-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      background: #e0e7ff;
+      color: #1e40af;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="page-title">UKPSC Upper (29 Nov 2026) — Question Bank Match</h1>
+    <p id="page-sub">लोड हो रहा है...</p>
+  </header>
+
+  <div class="container">
+    <div class="stats" id="stats"></div>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="प्रश्न या विषय खोजें (जैसे: राष्ट्रीय उद्यान, अनुच्छेद, जनगणना)..." />
+      <button class="btn active" data-filter="All">सभी (All)</button>
+      <button class="btn" data-filter="High">High / Direct</button>
+      <button class="btn" data-filter="Medium">Medium</button>
+      <button class="btn" data-filter="Related">Related</button>
+    </div>
+
+    <div id="list"></div>
+  </div>
+
+  <script>
+    let allQuestions = [];
+    let currentFilter = 'All';
+
+    async function init() {
+      const res = await fetch('./ukpcs_2026_matched_questions.json');
+      const data = await res.json();
+      document.getElementById('page-title').textContent = data.title;
+      document.getElementById('page-sub').textContent =
+        `दिनांक: ${data.date} | कुल पेपर प्रश्न: ${data.total_paper_questions} | Question Bank: ${data.total_bank_questions} प्रश्न`;
+
+      allQuestions = data.questions;
+      const high = allQuestions.filter(q => q.match_level === 'High').length;
+      const med = allQuestions.filter(q => q.match_level === 'Medium').length;
+      const rel = allQuestions.filter(q => q.match_level === 'Related').length;
+
+      document.getElementById('stats').innerHTML = `
+        <div class="stat-card"><div class="num">${data.total_paper_questions}</div><div class="label">कुल पेपर प्रश्न</div></div>
+        <div class="stat-card"><div class="num">${data.total_matched}</div><div class="label">कुल मिले / मिलते-जुलते</div></div>
+        <div class="stat-card"><div class="num" style="color:var(--high)">${high}</div><div class="label">High / Direct Match</div></div>
+        <div class="stat-card"><div class="num" style="color:var(--med)">${med}</div><div class="label">Medium Match</div></div>
+        <div class="stat-card"><div class="num" style="color:var(--rel)">${rel}</div><div class="label">Related (मिलते-जुलते)</div></div>
+      `;
+
+      render();
+    }
+
+    function render() {
+      const query = document.getElementById('search').value.trim().toLowerCase();
+      const filtered = allQuestions.filter(q => {
+        const matchFilter = currentFilter === 'All' || q.match_level === currentFilter;
+        const matchSearch = !query ||
+          q.question.toLowerCase().includes(query) ||
+          q.bank_question.toLowerCase().includes(query) ||
+          q.bank_source.toLowerCase().includes(query);
+        return matchFilter && matchSearch;
+      });
+
+      const list = document.getElementById('list');
+      if (filtered.length === 0) {
+        list.innerHTML = '<p style="text-align:center;color:var(--muted)">कोई प्रश्न नहीं मिला।</p>';
+        return;
+      }
+
+      list.innerHTML = filtered.map(q => `
+        <div class="q-card">
+          <div class="q-header">
+            <span class="q-num">पेपर प्रश्न #${q.paper_q_no} ${q.paper_answer ? `(उत्तर: ${q.paper_answer})` : ''}</span>
+            <span class="badge ${q.match_level}">${q.match_level} (${Math.round(q.similarity * 100)}%)</span>
+          </div>
+          <div class="q-box">
+            <strong>पेपर का प्रश्न:</strong> ${q.question}
+          </div>
+          <div class="bank-box">
+            <div class="source-tag">${q.bank_source}</div><br/>
+            <strong>हमारा Question Bank:</strong> ${q.bank_question}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.getElementById('search').addEventListener('input', render);
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    init();
+  </script>
+</body>
+</html>
