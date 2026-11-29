@@ -112,6 +112,12 @@
   },
   "flash_news": [
     {
+      "id": "flash_ukpsc_2026_match_mock",
+      "enabled": true,
+      "title": "UKPSC Upper (29 Nov 2026) — Question Bank Match",
+      "message": "आज के UKPSC Upper पेपर में हमारे Question Bank से आए 64 प्रश्नों का स्पेशल मॉक लाइव है!"
+    },
+    {
       "id": "news_ca_mock_upper_pcs_2026_live",
       "enabled": true,
       "title": "UKPSC अपर PCS 2026: 100 करेंट अफेयर्स मॉक लाइव",
@@ -530,6 +536,18 @@
       "questions": 100,
       "duration": 120,
       "max_video_unlock_mock": 4
+    },
+    "ukpsc_upper_2026_match_mock": {
+      "exam_id": "ukpsc_upper_2026_match_mock",
+      "title_hindi": "UKPSC Upper (29 Nov 2026) — Question Bank Match",
+      "title_english": "UKPSC Upper (29 Nov 2026) — Question Bank Match",
+      "enabled": true,
+      "total_mocks": 1,
+      "free_mocks": 1,
+      "questions": 64,
+      "duration": 60,
+      "max_video_unlock_mock": 1,
+      "file_name": "ukpsc_2026_match_mock.json"
     }
   },
   "min_app_version": "1.0.0",
