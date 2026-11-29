@@ -1,6 +1,6 @@
 {
-  "version": "4.4.1",
-  "last_updated": "2026-11-23T00:00:00.000Z",
+  "version": "4.4.2",
+  "last_updated": "2026-11-29T09:20:00.000Z",
   "total_papers": 95,
   "total_questions": 11600,
   "blueprint": {
@@ -209304,15 +209304,15 @@
           }
         },
         {
-          "question": "सुंदर के पहले तथा अंतिम अक्षर आपस में बदल दिए जाएँ, तो कौन-सा शब्द बनेगा?",
+          "question": "यदि शब्द 'SUNDAR' के पहले तथा अंतिम अक्षर आपस में बदल दिए जाएँ, तो कौन-सा अक्षर-समूह बनेगा?",
           "options": [
-            "सुदंर",
-            "रुंदस",
-            "रंदुस",
-            "सुंदर"
+            "SUDANR",
+            "RUNDAS",
+            "RANDUS",
+            "SUNDAR"
           ],
           "correctIndex": 1,
-          "explanation": "सुंदर का पहला अक्षर स और अंतिम र है; दोनों बदलने पर शब्द रुंदस बनता है, बीच के अक्षर यथावत रहते हैं।",
+          "explanation": "शब्द 'SUNDAR' का पहला अक्षर 'S' और अंतिम अक्षर 'R' है। दोनों को आपस में बदलने पर तथा बीच के अक्षरों ('UNDA') को यथावत रखने पर 'RUNDAS' बनता है।",
           "subCategory": "कोडिंग-डिकोडिंग",
           "questionType": "mcq",
           "uuid": "327ac260-7a0b-582c-a301-ff712b74fbc0",
@@ -209325,14 +209325,14 @@
           "paperSection": "तर्कशक्ति",
           "questionNo": 96,
           "extra_data": {
-            "question_en": "If the first and last letters of 'sundar' are interchanged, which word is formed?",
+            "question_en": "If the first and last letters of the word 'SUNDAR' are interchanged, which letter-cluster will be formed?",
             "options_en": [
-              "Sudanr",
-              "Rundas",
-              "Randus",
-              "Sundar"
+              "SUDANR",
+              "RUNDAS",
+              "RANDUS",
+              "SUNDAR"
             ],
-            "explanation_en": "The first letter of 'sundar' is 's' and the last is 'r'; interchanging them gives the word 'rundas', with the middle letters unchanged."
+            "explanation_en": "The first letter of 'SUNDAR' is 'S' and the last letter is 'R'. Interchanging them while keeping the middle letters ('UNDA') unchanged forms 'RUNDAS'."
           }
         },
         {
