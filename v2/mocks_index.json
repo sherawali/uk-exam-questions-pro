@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T01:01:32.785135Z",
-  "total_mocks": 96,
+  "generated_at": "2026-11-30T02:22:53.729203Z",
+  "total_mocks": 97,
   "mocks": [
     {
       "id": "uksssc_hc_steno_mock_01",
@@ -942,6 +942,26 @@
       "is_archived": false,
       "file_path": "v2/mocks/ukpsc_ro_aro/ukpsc_ro_aro_mock_01.json",
       "sha256": "b6884aaec562d499bb4198cae37301f307a672f85ceaec7c6ffd8f06fad763b3"
+    },
+    {
+      "id": "ukpsc_ro_aro_mock_02",
+      "exam_id": "ukpsc_ro_aro",
+      "post_id": "ukpsc_ro_aro",
+      "paper_number": 2,
+      "title_hi": "UKPSC समीक्षा अधिकारी/सहायक समीक्षा अधिकारी — मॉक 02",
+      "title_en": "UKPSC Review Officer / Assistant Review Officer - Mock 02",
+      "subtitle": "150 प्रश्न • सामान्य अध्ययन (100) + सामान्य बुद्धि (50) • 120 मिनट • पूर्णांक: 150",
+      "year_badge": "नवीनतम पैटर्न 2026",
+      "total_questions": 150,
+      "duration_minutes": 120,
+      "negative_marking": 0.25,
+      "is_pro_only": false,
+      "is_booklet_only": false,
+      "access_tier": "free",
+      "commission": "ukpsc",
+      "is_archived": false,
+      "file_path": "v2/mocks/ukpsc_ro_aro/ukpsc_ro_aro_mock_02.json",
+      "sha256": "255ca3b0379f04dad54be8ef3d885eb82f67797edf4e678e2525b69a6f6b5af1"
     },
     {
       "id": "uksssc_graduate_level_mock_01",
