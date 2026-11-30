@@ -129,6 +129,7 @@ def validate_and_build_mocks():
             "is_pro_only": paper.get("is_pro_only", True),
             "is_booklet_only": paper.get("is_booklet_only", False),
             "access_tier": paper.get("access_tier") or ("pro" if paper.get("is_pro_only", True) else "free"),
+            "is_new": bool(paper.get("is_new", False)),
             "commission": paper.get("commission") or ("ukpsc" if "ukpsc" in mid else "uksssc"),
             "is_archived": is_archived,
             "file_path": rel_path,
