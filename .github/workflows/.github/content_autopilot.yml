@@ -1,0 +1,44 @@
+name: Content Auto-Pilot (QA + v2 Index + Legacy Bridge + CDN Purge)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'v2/mocks/**'
+      - 'v2/subjects/**'
+      - 'scripts/autopilot_build.py'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Auto-Pilot QA & Build v2 Indexes + Legacy Bridge
+        run: python scripts/autopilot_build.py
+
+      - name: Commit updated indexes if changed
+        run: |
+          git config user.name "Devbhoomi Auto-Pilot"
+          git config user.email "autopilot@devbhoomiguru.local"
+          git add v2/mocks_index.json v2/bank_manifest.json ukpsc_real_pyq_papers.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(autopilot): rebuild v2 indexes and legacy bridge [skip ci]"
+            git push
+          fi
+
+      - name: Purge jsDelivr CDN cache
+        run: |
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/v2/mocks_index.json"
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/v2/bank_manifest.json"
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/ukpsc_real_pyq_papers.json"
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/content_manifest.json"
