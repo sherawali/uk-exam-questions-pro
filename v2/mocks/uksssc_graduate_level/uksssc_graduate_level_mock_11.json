@@ -1,0 +1,3994 @@
+{
+  "id": "uksssc_graduate_level_mock_11",
+  "paper_number": 237,
+  "year_badge": "2026",
+  "title_hi": "UKSSSC स्नातक स्तरीय रिवीजन मॉक #11",
+  "title_en": "UKSSSC Graduate Level Revision Mock #11",
+  "title": "UKSSSC स्नातक स्तरीय (Group C) — रिवीजन मॉक 11",
+  "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + GS (40) + उत्तराखण्ड GK (40)",
+  "years_covered": "2026",
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0.25,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "range": "21-60",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "61-100",
+      "questionsCount": 40
+    }
+  ],
+  "questions": [
+    {
+      "subject_id": "general_hindi",
+      "question": "'कपोत' का तद्भव रूप कौन-सा है?",
+      "options": [
+        "कपूत",
+        "कबूतर",
+        "कपोता",
+        "कबूतरी"
+      ],
+      "correctIndex": 1,
+      "explanation": "संस्कृत 'कपोत' का हिंदी तद्भव रूप 'कबूतर' है।",
+      "subCategory": "तत्सम-तद्भव",
+      "questionType": "mcq",
+      "uuid": "hindx-0028",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "What is the tadbhava form of 'Kapota'?",
+        "options_en": [
+          "Kapoot",
+          "Kabootar",
+          "Kapota",
+          "Kabootari"
+        ],
+        "explanation_en": "The Hindi tadbhava form of Sanskrit 'kapota' is 'kabootar'."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 1,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘निर्धन’ का विलोम शब्द है:",
+      "options": [
+        "अभावग्रस्त",
+        "दरिद्र",
+        "गरीब",
+        "धनवान"
+      ],
+      "correctIndex": 3,
+      "explanation": "निर्धन का विलोम धनवान है; शेष विकल्प समानार्थी हैं।",
+      "subCategory": "विलोम",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0178",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Antonym of 'Nirdhan':",
+        "options_en": [
+          "Abhavagrast",
+          "Daridra",
+          "Garib",
+          "Dhanwan"
+        ],
+        "explanation_en": "Dhanwan is the antonym of Nirdhan."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 2,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘समुद्र’ का पर्यायवाची नहीं है:",
+      "options": [
+        "गगन",
+        "सागर",
+        "जलधि",
+        "रत्नाकर"
+      ],
+      "correctIndex": 0,
+      "explanation": "सागर, जलधि व रत्नाकर समुद्र के पर्यायवाची हैं, गगन आकाश का।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0169",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which is not a synonym of 'Samudra'?",
+        "options_en": [
+          "Gagan",
+          "Sagar",
+          "Jaldhi",
+          "Ratnakar"
+        ],
+        "explanation_en": "Gagan means sky, not ocean."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 3,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘अतिरिक्त’ शब्द में कौन-सा उपसर्ग है?",
+      "options": [
+        "अत्",
+        "अ",
+        "अत्या",
+        "अति"
+      ],
+      "correctIndex": 3,
+      "explanation": "अतिरिक्त = अति + रिक्त, जिसमें ‘अति’ उपसर्ग है और इसका अर्थ है- अधिक, बहुत (जैसे अतिवृष्टि, अतिशय)। ‘अ’ अभावसूचक उपसर्ग है, जो यहाँ नहीं है।",
+      "subCategory": "उपसर्ग-प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0046",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which prefix is used in the word 'atirikt'?",
+        "options_en": [
+          "At",
+          "A",
+          "Atya",
+          "Ati"
+        ],
+        "explanation_en": "Atirikt = Ati + rikt, with the prefix 'ati' meaning excess or very much."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 4,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'दुर्गम' शब्द में कौन-सा उपसर्ग है?",
+      "options": [
+        "गम",
+        "दुर्",
+        "दुः",
+        "दु"
+      ],
+      "correctIndex": 1,
+      "explanation": "दुर् + गम = दुर्गम, जिसमें 'दुर्' उपसर्ग है।",
+      "subCategory": "उपसर्ग-प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hindx-0020",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which prefix is used in the word 'Durgam'?",
+        "options_en": [
+          "Gam",
+          "Dur",
+          "Duh",
+          "Du"
+        ],
+        "explanation_en": "Dur + gama = durgama, where 'dur' is the prefix."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 5,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "निम्नलिखित में अशुद्ध लिखा गया शब्द है:",
+      "options": [
+        "उत्कर्ष",
+        "उधम",
+        "प्रशंसा",
+        "शाश्वत"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘उधम’ अशुद्ध है, इसका शुद्ध रूप ‘ऊधम’ (उत्पात/हुल्लड़) है। शाश्वत, उत्कर्ष तथा प्रशंसा शब्द शुद्ध हैं।",
+      "subCategory": "वर्तनी व शुद्ध-अशुद्ध",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0075",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following words is spelt incorrectly?",
+        "options_en": [
+          "Utkarsh",
+          "Udham",
+          "Prashansa",
+          "Shashwat"
+        ],
+        "explanation_en": "Udham is misspelt; the correct form is 'Oodham'. The other three words are correctly spelt."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 6,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘फूल’ का तत्सम शब्द है:",
+      "options": [
+        "पर्ण",
+        "पुष्प",
+        "सर",
+        "पुष्क"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘फूल’ तद्भव शब्द है, जिसका संस्कृत (तत्सम) रूप ‘पुष्प’ है। इसी प्रकार फल-फलम्, दूध-दुग्ध, आँख-अक्षि जैसे तद्भव-तत्सम युग्म हैं।",
+      "subCategory": "तत्सम-तद्भव व शब्द भंडार",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0039",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The tatsam form of 'phool' (flower) is:",
+        "options_en": [
+          "Parna",
+          "Pushpa",
+          "Sar",
+          "Pushk"
+        ],
+        "explanation_en": "Phool is a tadbhava form whose Sanskrit (tatsama) form is Pushpa."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 7,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘दयानन्द’ शब्द में संधि है:",
+      "options": [
+        "यण् स्वर संधि",
+        "दीर्घ स्वर संधि",
+        "गुण स्वर संधि",
+        "व्यंजन संधि"
+      ],
+      "correctIndex": 1,
+      "explanation": "दयानन्द = दया + आनन्द। यहाँ आ + आ = आ (दीर्घ संधि) हुई है, क्योंकि समान स्वरों के मेल से दीर्घ स्वर बनता है।",
+      "subCategory": "संधि",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0023",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which sandhi is used in 'dayanand'?",
+        "options_en": [
+          "Yana vowel sandhi",
+          "Dirgha vowel sandhi",
+          "Guna vowel sandhi",
+          "Consonant sandhi"
+        ],
+        "explanation_en": "Daya + anand = dayanand; aa + a becomes aa, hence dirgha sandhi."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 8,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'महात्मा' में कौन-सा समास है?",
+      "options": [
+        "बहुव्रीहि",
+        "द्वंद्व",
+        "अव्ययीभाव",
+        "द्विगु"
+      ],
+      "correctIndex": 0,
+      "explanation": "महान आत्मा वाला; इसलिए बहुव्रीहि समास है।",
+      "subCategory": "समास",
+      "questionType": "mcq",
+      "uuid": "hindx-0018",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which samasa is used in 'Mahatma'?",
+        "options_en": [
+          "Bahuvrihi",
+          "Dvandva",
+          "Avyayibhava",
+          "Dvigu"
+        ],
+        "explanation_en": "It means one of great soul, hence bahuvrihi."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 9,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘अनेक’ का विलोम शब्द क्या है?",
+      "options": [
+        "बहुत",
+        "कई",
+        "एक",
+        "अधिक"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनेक का विलोम ‘एक’ है; बहुत, कई आदि अनेक के समानार्थी हैं।",
+      "subCategory": "विलोम",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0159",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Antonym of 'Anek':",
+        "options_en": [
+          "Bahut",
+          "Kai",
+          "Ek",
+          "Adhik"
+        ],
+        "explanation_en": "Ek is the antonym of Anek."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 10,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'सिर पर पैर रखकर भागना' मुहावरे का अर्थ क्या है?",
+      "options": [
+        "चिंता करना",
+        "अत्यंत तेजी से भागना",
+        "गिर पड़ना",
+        "सोचना"
+      ],
+      "correctIndex": 1,
+      "explanation": "सिर पर पैर रखकर भागने का अर्थ बहुत तेज भागना है।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "hindx-0047",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "What does the idiom 'sir par pair rakhkar bhagna' mean?",
+        "options_en": [
+          "To worry",
+          "To run away very fast",
+          "To fall down",
+          "To think"
+        ],
+        "explanation_en": "It means to run away very fast."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 11,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘राजपुत्र’ में कौन-सा समास है?",
+      "options": [
+        "तत्पुरुष",
+        "बहुव्रीहि",
+        "द्वंद्व",
+        "अव्ययीभाव"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘राजपुत्र’ का विग्रह है- ‘राजा का पुत्र’; इसमें उत्तरपद प्रधान है तथा संबंध कारक लुप्त है, अतः यह तत्पुरुष समास है।",
+      "subCategory": "समास",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0082",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which compound (samasa) is used in 'rajputra'?",
+        "options_en": [
+          "Tatpurush",
+          "Bahuvrihi",
+          "Dwandwa",
+          "Avyayibhav"
+        ],
+        "explanation_en": "'Rajputra' means 'son of the king', so it is a Tatpurush samas."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 12,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'नीरोग' शब्द में कौन-सा उपसर्ग है?",
+      "options": [
+        "नी",
+        "रोग",
+        "नि",
+        "निर्"
+      ],
+      "correctIndex": 3,
+      "explanation": "निर् + रोग = नीरोग, जिसमें 'निर्' उपसर्ग है।",
+      "subCategory": "उपसर्ग-प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hindx-0079",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which prefix is used in the word 'Nirog'?",
+        "options_en": [
+          "Ni (long)",
+          "Rog",
+          "Ni",
+          "Nir"
+        ],
+        "explanation_en": "Nir + roga = niroga, where 'nir' is the prefix."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 13,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘जो’ शब्द किस प्रकार का सर्वनाम है?",
+      "options": [
+        "प्रश्नवाचक",
+        "निजवाचक",
+        "अनिश्चयवाचक",
+        "संबंधवाचक"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘जो, जिसने, जिसका’ आदि संबंधवाचक सर्वनाम हैं, क्योंकि ये दो वाक्यों या उपवाक्यों में संबंध स्थापित करते हैं। ‘अपना’ निजवाचक तथा ‘कुछ/कोई’ अनिश्चयवाचक सर्वनाम हैं।",
+      "subCategory": "सर्वनाम",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0107",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "'Jo' is which type of pronoun?",
+        "options_en": [
+          "Prashnavachak",
+          "Nijvachak",
+          "Anishchayvachak",
+          "Sambandhvachak"
+        ],
+        "explanation_en": "'Jo' is a relative (sambandhvachak) pronoun."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 14,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘नौ दो ग्यारह होना’ का अर्थ है:",
+      "options": [
+        "गिनना",
+        "साहस दिखाना",
+        "भाग जाना",
+        "लड़ना"
+      ],
+      "correctIndex": 2,
+      "explanation": "यह मुहावरा भाग जाने अथवा चुपचाप खिसक जाने के अर्थ में प्रयुक्त होता है।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0129",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "'Nau do gyarah hona' means:",
+        "options_en": [
+          "To count",
+          "To show courage",
+          "To run away",
+          "To fight"
+        ],
+        "explanation_en": "It means to slip away."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 15,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘जो सब कुछ जानता है’ के लिए उपयुक्त एक शब्द है:",
+      "options": [
+        "अल्पज्ञ",
+        "विज्ञ",
+        "अज्ञ",
+        "सर्वज्ञ"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘जो सब कुछ जानता है’ उसके लिए ‘सर्वज्ञ’ शब्द का प्रयोग होता है; ‘विज्ञ’ का अर्थ विशेष ज्ञान रखने वाला तथा ‘अल्पज्ञ’ का अर्थ थोड़ा जानने वाला है।",
+      "subCategory": "वाक्यांश के लिए एक शब्द",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0095",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The apt one-word term for 'one who knows everything' is:",
+        "options_en": [
+          "Alpagya",
+          "Vigya",
+          "Agya",
+          "Sarvagya"
+        ],
+        "explanation_en": "'Sarvagya' means one who knows everything."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 16,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "निम्नलिखित में से कौन नामधातु क्रिया का उदाहरण है?",
+      "options": [
+        "दौड़ना",
+        "चल देना",
+        "हथियाना",
+        "देना"
+      ],
+      "correctIndex": 2,
+      "explanation": "जो क्रियाएँ संज्ञा, सर्वनाम या विशेषण से बनती हैं, वे नामधातु क्रियाएँ कहलाती हैं; ‘हथियाना’ संज्ञा ‘हथी’ (हाथ) से बना है। ‘चल देना’ यौगिक क्रिया तथा ‘दौड़ना’, ‘देना’ मूल क्रियाएँ हैं।",
+      "subCategory": "वाक्य भेद, कारक व वाच्य",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0056",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following is an example of a denominative verb (namdhatu kriya)?",
+        "options_en": [
+          "Daudna",
+          "Chal dena",
+          "Hathiyana",
+          "Dena"
+        ],
+        "explanation_en": "Nama-dhatu verbs are formed from nouns, pronouns or adjectives; 'hathiyana' comes from the noun 'hath'."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 17,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "अलंकार के मुख्यतः कितने भेद हैं?",
+      "options": [
+        "चार",
+        "पाँच",
+        "तीन",
+        "दो"
+      ],
+      "correctIndex": 3,
+      "explanation": "अलंकार के दो मुख्य भेद हैं शब्दालंकार और अर्थालंकार।",
+      "subCategory": "अलंकार",
+      "questionType": "mcq",
+      "uuid": "hindx-0082",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "How many main types of alankara are there?",
+        "options_en": [
+          "Four",
+          "Five",
+          "Three",
+          "Two"
+        ],
+        "explanation_en": "The two main types are shabdalankara and arthalankara."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 18,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘पीताम्बर’ शब्द में कौन सा समास है?",
+      "options": [
+        "बहुब्रीहि",
+        "द्विगु",
+        "द्वंद्व",
+        "अव्ययीभाव"
+      ],
+      "correctIndex": 0,
+      "explanation": "पीताम्बर = पीत (पीले) हैं अम्बर (वस्त्र) जिसके, अर्थात् श्रीकृष्ण। यहाँ समस्त पद किसी अन्य व्यक्ति/वस्तु का बोध कराता है, अतः बहुब्रीहि समास है।",
+      "subCategory": "समास",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0019",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which samasa is used in 'pitambar'?",
+        "options_en": [
+          "Bahuvrihi",
+          "Dvigu",
+          "Dvandva",
+          "Avyayibhava"
+        ],
+        "explanation_en": "Yellow garment wearer means Vishnu, hence bahuvrihi."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 19,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘दुग्ध’ का तद्भव रूप क्या है?",
+      "options": [
+        "दोग्ध",
+        "दुध",
+        "दूध",
+        "दुग्धा"
+      ],
+      "correctIndex": 2,
+      "explanation": "दुग्ध का तद्भव रूप दूध है।",
+      "subCategory": "तत्सम-तद्भव",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0148",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Tadbhav of 'Dugdha':",
+        "options_en": [
+          "Dogdh",
+          "Dudh",
+          "Doodh",
+          "Dugdha"
+        ],
+        "explanation_en": "Doodh is the tadbhav form."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 20,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "द्वितीय पीढ़ी के कंप्यूटरों में किसका प्रयोग हुआ?",
+      "options": [
+        "ट्रांजिस्टर",
+        "ऑप्टिकल फाइबर",
+        "माइक्रोचिप",
+        "वैक्यूम ट्यूब"
+      ],
+      "correctIndex": 0,
+      "explanation": "द्वितीय पीढ़ी (1956-1963) में ट्रांजिस्टर का प्रयोग हुआ।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0014",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "What was used in second generation computers?",
+        "options_en": [
+          "Transistors",
+          "Optical fibre",
+          "Microchips",
+          "Vacuum tubes"
+        ],
+        "explanation_en": "Second generation computers used transistors."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 21,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "राउटर का मुख्य कार्य क्या है?",
+      "options": [
+        "भिन्न नेटवर्कों के बीच डेटा पैकेट भेजना",
+        "वीडियो रिकॉर्ड करना",
+        "डेटा को छापना",
+        "कंप्यूटर की गति बढ़ाना"
+      ],
+      "correctIndex": 0,
+      "explanation": "राउटर दो या अधिक नेटवर्कों के बीच डेटा पैकेट का मार्ग निर्धारण करता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0051",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "What is the main function of a router?",
+        "options_en": [
+          "To forward data packets between different networks",
+          "To record video",
+          "To print data",
+          "To increase computer speed"
+        ],
+        "explanation_en": "A router forwards data packets between two or more networks."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 22,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "IPv6 पते में कितने बिट होते हैं?",
+      "options": [
+        "32",
+        "64",
+        "256",
+        "128"
+      ],
+      "correctIndex": 3,
+      "explanation": "IPv6 पता 128 बिट का होता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0049",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "How many bits are there in an IPv6 address?",
+        "options_en": [
+          "32",
+          "64",
+          "256",
+          "128"
+        ],
+        "explanation_en": "An IPv6 address is 128 bits long."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 23,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "कंप्यूटर का 'मस्तिष्क' किसे कहा जाता है?",
+      "options": [
+        "कीबोर्ड",
+        "हार्ड डिस्क",
+        "मॉनिटर",
+        "CPU"
+      ],
+      "correctIndex": 3,
+      "explanation": "CPU सभी गणनाओं और निर्देशों का निष्पादन करता है, इसलिए इसे कंप्यूटर का मस्तिष्क कहते हैं।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0002",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "Which part is called the 'brain' of a computer?",
+        "options_en": [
+          "Keyboard",
+          "Hard disk",
+          "Monitor",
+          "CPU"
+        ],
+        "explanation_en": "The CPU performs all calculations and instructions, so it is called the brain of the computer."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 24,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "Windows में किसी चयनित वस्तु को कॉपी करने की शॉर्टकट कुंजी क्या है?",
+      "options": [
+        "Ctrl + V",
+        "Ctrl + Z",
+        "Ctrl + X",
+        "Ctrl + C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ctrl + C से कॉपी, Ctrl + X से कट और Ctrl + V से पेस्ट होता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0024",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "Which shortcut key copies a selected item in Windows?",
+        "options_en": [
+          "Ctrl + V",
+          "Ctrl + Z",
+          "Ctrl + X",
+          "Ctrl + C"
+        ],
+        "explanation_en": "Ctrl + C copies, Ctrl + X cuts and Ctrl + V pastes."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 25,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "यदि सभी पक्षी उड़ सकते हैं, यह कथन असत्य है, तो निम्न में से क्या सत्य हो सकता है?",
+      "options": [
+        "कोई भी पक्षी नहीं उड़ सकता",
+        "कुछ पक्षी नहीं उड़ सकते",
+        "सभी पक्षी चल सकते हैं",
+        "पंख कीड़े हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "सभी पक्षी उड़ सकते हैं, इस कथन के असत्य होने का अर्थ है कि कम से कम एक पक्षी ऐसा है जो उड़ नहीं सकता। अतः कुछ पक्षी नहीं उड़ सकते, यह सत्य होगा। शेष विकल्प इस कथन के खंडन से सीधे नहीं निकलते।",
+      "subCategory": "कथन व निष्कर्ष",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0012",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "If the statement all birds can fly is false, which of the following can be true?",
+        "options_en": [
+          "No bird can fly",
+          "Some birds cannot fly",
+          "All birds can walk",
+          "Winged creatures are insects"
+        ],
+        "explanation_en": "If all birds can fly is false, at least one bird cannot fly, so some birds cannot fly is true."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "questionNo": 26,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "(1101)₂ + (11101)₂ बराबर है:",
+      "options": [
+        "(1010101)₂",
+        "(1101001)₂",
+        "(110101)₂",
+        "(101010)₂"
+      ],
+      "correctIndex": 3,
+      "explanation": "(1101)₂ = 13 तथा (11101)₂ = 29, योग = 42। 42 को द्विआधारी में लिखने पर 101010 प्राप्त होता है (32 + 8 + 2 = 42), अतः उत्तर (101010)₂ है।",
+      "subCategory": "श्रृंखला व सादृश्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0056",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "(1101)2 + (11101)2 equals:",
+        "options_en": [
+          "(110101)2",
+          "(1101001)2",
+          "(101010)2",
+          "(1010101)2"
+        ],
+        "explanation_en": "(1101)2 = 13 and (11101)2 = 29, whose sum is 42; 42 in binary is (101010)2."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 27,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "एक व्यक्ति अपने घर से 4 किमी पूर्व की ओर चलता है, फिर बाएँ मुड़कर 3 किमी चलता है। उसकी घर से दूरी कितनी है?",
+      "options": [
+        "3 किमी",
+        "4 किमी",
+        "5 किमी",
+        "7 किमी"
+      ],
+      "correctIndex": 2,
+      "explanation": "पूर्व में 4 किमी तथा उत्तर (बाएँ मुड़ने पर) 3 किमी, अतः समकोण त्रिभुज बनता है; दूरी = √(4² + 3²) = √25 = 5 किमी।",
+      "subCategory": "दिशा ज्ञान",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0089",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "A man walks 4 km east from his house, then turns left and walks 3 km. How far is he from his house?",
+        "options_en": [
+          "7 km",
+          "5 km",
+          "3 km",
+          "4 km"
+        ],
+        "explanation_en": "He walks 4 km east and then 3 km north (on turning left), so the distance is sqrt(16 + 9) = 5 km."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "questionNo": 28,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "दी गई श्रंखला में अगली संख्या क्या होगी? 2, 6, 12, 20, 30, ?",
+      "options": [
+        "42",
+        "40",
+        "36",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह श्रंखला n(n+1) के रूप में है: 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30; अतः अगली संख्या 6×7 = 42 होगी।",
+      "subCategory": "संख्या श्रंखला",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0065",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "What will be the next number in the given series? 2, 6, 12, 20, 30, ?",
+        "options_en": [
+          "36",
+          "45",
+          "42",
+          "40"
+        ],
+        "explanation_en": "The series is of the form n(n+1): 1x2, 2x3, 3x4, 4x5, 5x6, so the next number is 6x7 = 42."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 29,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "एक व्यक्ति 3 किमी पूर्व की ओर चलता है, फिर बाएँ मुड़कर 4 किमी चलता है। वह प्रारंभिक स्थान से कितनी दूरी पर है?",
+      "options": [
+        "6 किमी",
+        "7 किमी",
+        "5 किमी",
+        "1 किमी"
+      ],
+      "correctIndex": 2,
+      "explanation": "पूर्व 3 किमी तथा उत्तर 4 किमी से समकोण त्रिभुज बनता है; दूरी = √(3² + 4²) = 5 किमी।",
+      "subCategory": "तार्किक अभियोग्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0154",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "A man walks 3 km east, then turns left and walks 4 km. How far is he from the starting point?",
+        "options_en": [
+          "6 km",
+          "7 km",
+          "5 km",
+          "1 km"
+        ],
+        "explanation_en": "The eastward and northward distances 3 km and 4 km form a right triangle; distance = √(3² + 4²) = 5 km."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 30,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "एक पाई-चार्ट में पाँच खंड हैं जिनके कोण 90°, 60°, 75°, 45° और 90° हैं। 75° कोण वाले खंड का प्रतिशत क्या है?",
+      "options": [
+        "18.75 प्रतिशत",
+        "20.83 प्रतिशत",
+        "25 प्रतिशत",
+        "15 प्रतिशत"
+      ],
+      "correctIndex": 1,
+      "explanation": "पूरे वृत्त का कोण 360° होता है, अतः 75° वाले खंड का प्रतिशत 75/360 × 100 = 20.83 प्रतिशत होगा। सभी कोणों का योग 360° है, जो पाई-चार्ट की पुष्टि करता है।",
+      "subCategory": "औसत व अनुपात",
+      "questionType": "mcq",
+      "uuid": "math-uk-0027",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "A pie chart has five segments with angles 90, 60, 75, 45 and 90 degrees. What percentage does the 75 degree segment represent?",
+        "options_en": [
+          "18.75 percent",
+          "20.83 percent",
+          "25 percent",
+          "15 percent"
+        ],
+        "explanation_en": "Since a full circle is 360 degrees, the segment is 75/360 × 100 = 20.83 percent."
+      },
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 31,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "√1764 का मान कितना है?",
+      "options": [
+        "46",
+        "44",
+        "42",
+        "38"
+      ],
+      "correctIndex": 2,
+      "explanation": "42 × 42 = 1764, अतः √1764 = 42। इसी प्रकार √1764 का इकाई अंक 2 या 8 वाला होगा, जिससे 42 की पुष्टि होती है।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0087",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "The value of √1764 is:",
+        "options_en": [
+          "46",
+          "44",
+          "42",
+          "38"
+        ],
+        "explanation_en": "42 × 42 = 1764, so the square root is 42."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "questionNo": 32,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "प्रथम 40 प्राकृत संख्याओं का औसत कितना है?",
+      "options": [
+        "20",
+        "40",
+        "20.5",
+        "41"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रथम n प्राकृत संख्याओं का औसत = (n+1)/2 = (40+1)/2 = 20.5।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0163",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "What is the average of the first 40 natural numbers?",
+        "options_en": [
+          "20",
+          "40",
+          "20.5",
+          "41"
+        ],
+        "explanation_en": "Average = (n+1)/2 = 20.5."
+      },
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 33,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "यदि ΔABC एक समद्विबाहु त्रिभुज है जिसमें कोण C समकोण है, तो AB²/AC² का मान क्या है?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "इनमें से कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "explanation": "समकोण कोण C पर है, इसलिए AB कर्ण है और AC तथा BC बराबर भुजाएँ हैं। पाइथागोरस प्रमेय से AB² = AC² + BC² = 2AC², अतः AB²/AC² = 2 होगा।",
+      "subCategory": "बीजगणित व ज्यामिति",
+      "questionType": "mcq",
+      "uuid": "math-uk-0012",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "If triangle ABC is an isosceles triangle right angled at C, what is the value of AB²/AC²?",
+        "options_en": [
+          "4",
+          "3",
+          "2",
+          "None of these"
+        ],
+        "explanation_en": "AB is the hypotenuse and AC = BC, so AB² = AC² + BC² = 2AC², giving AB²/AC² = 2."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "questionNo": 34,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "गणितीय चिह्नों का सही संयोजन चुनिए जिससे ? चिह्नों के स्थान पर रखने पर समीकरण 36 ? 120 ? 4 ? 46 ? 20 सही हो जाए।",
+      "options": [
+        "+, ÷, -, =",
+        "+, ÷, =, ×",
+        "=, ×, ÷, -",
+        "×, ÷, +, ="
+      ],
+      "correctIndex": 0,
+      "explanation": "+, ÷, -, = रखने पर समीकरण 36 + 120 ÷ 4 - 46 = 20 बनता है। इसमें 120 ÷ 4 = 30, फिर 36 + 30 - 46 = 20, जो सही है।",
+      "subCategory": "संख्या श्रृंखला व सादृश्यता",
+      "questionType": "mcq",
+      "uuid": "math-uk-0029",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "Choose the correct combination of mathematical signs to replace the ? signs so that 36 ? 120 ? 4 ? 46 ? 20 is correct.",
+        "options_en": [
+          "+, ÷, -, =",
+          "+, ÷, =, ×",
+          "=, ×, ÷, -",
+          "×, ÷, +, ="
+        ],
+        "explanation_en": "Using +, ÷, -, = gives 36 + 120 ÷ 4 - 46 = 20, which is correct since 120 ÷ 4 = 30 and 36 + 30 - 46 = 20."
+      },
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 35,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "राजस्थान के प्रथम राज्यपाल कौन थे?",
+      "options": [
+        "सरदार पटेल",
+        "मोहनलाल सुखाड़िया",
+        "गुरुमुख निहाल सिंह",
+        "हीरालाल शास्त्री"
+      ],
+      "correctIndex": 2,
+      "explanation": "राज्य के पुनर्गठन के बाद गुरुमुख निहाल सिंह राजस्थान के प्रथम राज्यपाल बने।",
+      "subCategory": "राजस्थान का इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0189",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The first Governor of Rajasthan was:",
+        "options_en": [
+          "Sardar Patel",
+          "Mohan Lal Sukhadia",
+          "Gurmukh Nihal Singh",
+          "Heera Lal Shastri"
+        ],
+        "explanation_en": "Gurmukh Nihal Singh was Rajasthan's first Governor."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 36,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "डूंगरपुर की भील लड़की का नाम बताइए, जिसने जून 1947 में रस्तापाल आंदोलन के दौरान शहादत प्राप्त की थी।",
+      "options": [
+        "कालीबाई",
+        "मोतीबाई",
+        "हीराबाई",
+        "लक्ष्मीबाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "डूंगरपुर की कालीबाई भील ने 1947 के रस्तापाल आंदोलन में भाग लिया और पुलिस की गोली से शहीद हुई; इस आंदोलन का नेतृत्व भूरिया बाबा ने किया।",
+      "subCategory": "आधुनिक इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0040",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Name the Bhil girl of Dungarpur who attained martyrdom during the Rastapal movement in June 1947.",
+        "options_en": [
+          "Kalibai",
+          "Hirabai",
+          "Motibai",
+          "Laxmibai"
+        ],
+        "explanation_en": "Kalibai, a Bhil girl of Dungarpur, was martyred in the Rastapal movement."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 37,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "असहयोग आंदोलन किस घटना के बाद वापस लिया गया?",
+      "options": [
+        "साइमन कमीशन",
+        "रोलेट एक्ट",
+        "चौरी-चौरा कांड",
+        "जलियाँवाला बाग"
+      ],
+      "correctIndex": 2,
+      "explanation": "5 फरवरी 1922 को चौरी-चौरा में हिंसा के बाद गांधीजी ने असहयोग आंदोलन स्थगित कर दिया।",
+      "subCategory": "आधुनिक भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0168",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The Non-Cooperation Movement was withdrawn after:",
+        "options_en": [
+          "Simon Commission",
+          "Rowlatt Act",
+          "The Chauri Chaura incident",
+          "Jallianwala Bagh"
+        ],
+        "explanation_en": "Gandhi suspended the movement after the Chauri Chaura violence in 1922."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 38,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "कालीबंगा सभ्यता किस जिले में स्थित है?",
+      "options": [
+        "चूरू",
+        "श्रीगंगानगर",
+        "हनुमानगढ़",
+        "बीकानेर"
+      ],
+      "correctIndex": 2,
+      "explanation": "कालीबंगा घग्घर नदी के किनारे हनुमानगढ़ जिले में है, जहाँ हड़प्पाकालीन बस्ती तथा जुते खेत के प्रमाण मिले।",
+      "subCategory": "राजस्थान का इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0187",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The Kalibangan site is located in:",
+        "options_en": [
+          "Churu",
+          "Sriganganagar",
+          "Hanumangarh",
+          "Bikaner"
+        ],
+        "explanation_en": "Kalibangan on the Ghaggar lies in Hanumangarh district."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 39,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "चंद्रगुप्त द्वितीय के दरबार में कौन प्रसिद्ध कवि था?",
+      "options": [
+        "कालिदास",
+        "भवभूति",
+        "विशाखदत्त",
+        "बाणभट्ट"
+      ],
+      "correctIndex": 0,
+      "explanation": "कालिदास चंद्रगुप्त द्वितीय (विक्रमादित्य) के दरबारी कवि माने जाते हैं।",
+      "subCategory": "प्राचीन भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0091",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Which famous poet adorned Chandragupta II's court?",
+        "options_en": [
+          "Kalidasa",
+          "Bhavabhuti",
+          "Vishakhadatta",
+          "Banabhatta"
+        ],
+        "explanation_en": "Kalidasa is associated with Chandragupta II's court."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 40,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "किसके नेतृत्व में शेखावाटी किसान आंदोलन में 10,000 से अधिक जाट महिलाओं ने भाग लिया?",
+      "options": [
+        "रामदेवी",
+        "किशोरी देवी",
+        "दुर्गा देवी शर्मा",
+        "उत्तमा देवी"
+      ],
+      "correctIndex": 1,
+      "explanation": "शेखावाटी किसान आंदोलन में किशोरी देवी के नेतृत्व में दस हज़ार से अधिक जाट महिलाओं ने भाग लिया। यह आंदोलन जागीरदारी/लाग-बाग के विरुद्ध चला और इसमें महिलाओं की भागीदारी उल्लेखनीय रही।",
+      "subCategory": "स्वतंत्रता आंदोलन",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0050",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Under whose leadership did more than 10,000 Jat women take part in the Shekhawati peasant movement?",
+        "options_en": [
+          "Ramdevi",
+          "Durga Devi Sharma",
+          "Kishori Devi",
+          "Uttama Devi"
+        ],
+        "explanation_en": "Kishori Devi led the participation of over ten thousand Jat women."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 41,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "राजस्थान के निम्नलिखित क्षेत्रों में से, किस क्षेत्र में हर्षनाथ मंदिर स्थित है?",
+      "options": [
+        "बूंदी",
+        "जैसलमेर",
+        "सीकर",
+        "बांसवाड़ा"
+      ],
+      "correctIndex": 2,
+      "explanation": "हर्षनाथ मंदिर सीकर जिले के हर्ष पर्वत (हर्षगिरि) पर स्थित है। यह मंदिर अपनी प्राचीन मूर्तिकला और शिलालेखों के कारण प्रसिद्ध है तथा 973 ई. के शिलालेख से ज्ञात होता है कि इसका निर्माण विग्रहराज के शासनकाल में हुआ।",
+      "subCategory": "प्राचीन इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0033",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "In which region of Rajasthan is the Harshnath temple located?",
+        "options_en": [
+          "Jaisalmer",
+          "Sikar",
+          "Banswara",
+          "Bundi"
+        ],
+        "explanation_en": "The Harshnath temple is located in Sikar district."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 42,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "निम्नलिखित में से हिमालय का कौन-सा भाग मुख्य सीमान्त क्षेप और मुख्य केन्द्रीय क्षेप के मध्य स्थित है?",
+      "options": [
+        "केन्द्रीय रवेदार क्षेत्र",
+        "टेथिस हिमालयी क्षेत्र",
+        "लघु हिमालयी क्षेत्र",
+        "शिवालिक क्षेत्र"
+      ],
+      "correctIndex": 2,
+      "explanation": "मुख्य सीमान्त क्षेप (MBT) और मुख्य केन्द्रीय क्षेप (MCT) के बीच लघु हिमालयी क्षेत्र स्थित है। शिवालिक क्षेत्र MBT के दक्षिण में है। टेथिस हिमालय उच्च हिमालय के उत्तर में स्थित है।",
+      "subCategory": "भारत का भौतिक भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0008",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Which part of the Himalaya lies between the Main Boundary Thrust and the Main Central Thrust?",
+        "options_en": [
+          "Central crystalline zone",
+          "Tethys Himalayan zone",
+          "Lesser Himalayan zone",
+          "Shivalik zone"
+        ],
+        "explanation_en": "The Lesser Himalayan zone lies between the Main Boundary Thrust and the Main Central Thrust, while the Shivaliks lie south of the MBT."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 43,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "निम्नलिखित पर्वत चोटियों का ऊँचाई के अनुसार सही अवरोही क्रम कौन-सा है?",
+      "options": [
+        "बैराठ, नाग पहाड़, बाबई",
+        "बाबई, बैराठ, नाग पहाड़",
+        "नाग पहाड़, भैरच, बाबई",
+        "भैरच, नाग पहाड़, बाबई"
+      ],
+      "correctIndex": 2,
+      "explanation": "अरावली की प्रमुख चोटियों में नाग पहाड़ (लगभग 950 मीटर, अजमेर), भैरच (लगभग 920 मीटर) तथा बाबई (लगभग 780 मीटर) हैं, अतः अवरोही क्रम नाग पहाड़ → भैरच → बाबई है। राज्य की सर्वोच्च चोटी गुरु शिखर (1722 मीटर) है।",
+      "subCategory": "पर्वत",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0099",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Which is the correct descending order of the following mountain peaks by height?",
+        "options_en": [
+          "Bhairch, Nag Pahar, Babai",
+          "Babai, Bairath, Nag Pahar",
+          "Bairath, Nag Pahar, Babai",
+          "Nag Pahar, Bhairch, Babai"
+        ],
+        "explanation_en": "Among the main Aravalli peaks, Nag Pahar (about 950 m, Ajmer) is the highest, followed by Bhairch and then Babai."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 44,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "निम्नलिखित में से किस भारतीय राज्य में ‘अगस्त्यमाला बायोस्फीयर रिजर्व’ स्थित है?",
+      "options": [
+        "कर्नाटक",
+        "केरल",
+        "असम",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 1,
+      "explanation": "अगस्त्यमाला बायोस्फीयर रिजर्व केरल तथा तमिलनाडु की सीमा पर पश्चिमी घाट में स्थित है और इसे 2001 में बायोस्फीयर रिजर्व घोषित किया गया। यह अगस्त्यमलै पहाड़ियों के नाम पर है।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0057",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The Agasthyamalai Biosphere Reserve is located in which Indian state?",
+        "options_en": [
+          "Kerala",
+          "Assam",
+          "Karnataka",
+          "Andhra Pradesh"
+        ],
+        "explanation_en": "The Agasthyamalai Biosphere Reserve lies in the Western Ghats on the Kerala-Tamil Nadu border."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "questionNo": 45,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "गंगा की सबसे लंबी सहायक नदी कौन-सी है?",
+      "options": [
+        "सोन",
+        "घाघरा",
+        "यमुना",
+        "गंडक"
+      ],
+      "correctIndex": 2,
+      "explanation": "यमुना गंगा की सबसे लंबी सहायक नदी है।",
+      "subCategory": "भारत का भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0169",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The longest tributary of the Ganga is:",
+        "options_en": [
+          "Son",
+          "Ghaghara",
+          "Yamuna",
+          "Gandak"
+        ],
+        "explanation_en": "The Yamuna is the Ganga's longest tributary."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 46,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "निम्नलिखित में से राजस्थान की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "options": [
+        "सज्जनगढ़",
+        "लीलागढ़",
+        "गुरु शिखर",
+        "जरगा"
+      ],
+      "correctIndex": 2,
+      "explanation": "गुरु शिखर (1722 मीटर) सिरोही जिले में माउंट आबू पर स्थित है और यह राजस्थान तथा अरावली की सबसे ऊँची चोटी है। दूसरी सबसे ऊँची चोटी सिरोही की सेर (1597 मीटर) है।",
+      "subCategory": "पर्वत",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0050",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Which is the highest mountain peak of Rajasthan?",
+        "options_en": [
+          "Sajjangarh",
+          "Lilagarh",
+          "Guru Shikhar",
+          "Jarga"
+        ],
+        "explanation_en": "Guru Shikhar (1722 m) on Mount Abu in Sirohi district is the highest peak of Rajasthan and of the Aravalli range."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 47,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "science",
+      "question": "रणथंभौर राष्ट्रीय उद्यान राजस्थान के किस क्षेत्र में स्थित है?",
+      "options": [
+        "सवाई माधोपुर",
+        "झालावाड़",
+        "चित्तौड़गढ़",
+        "भरतपुर"
+      ],
+      "correctIndex": 0,
+      "explanation": "रणथंभौर राष्ट्रीय उद्यान सवाई माधोपुर जिले में स्थित है और यह राजस्थान का पहला बाघ परियोजना क्षेत्र (1973) है। यहाँ प्रसिद्ध रणथंभौर दुर्ग तथा पदमतालाब झील है।",
+      "subCategory": "वन्यजीव",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0054",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Ranthambore National Park is located in which area of Rajasthan?",
+        "options_en": [
+          "Jhalawar",
+          "Chittorgarh",
+          "Sawai Madhopur",
+          "Bharatpur"
+        ],
+        "explanation_en": "Ranthambore National Park is in Sawai Madhopur district and is famous for its tigers."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "questionNo": 48,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "राज्य के महाधिवक्ता की नियुक्ति की योग्यता क्या है?",
+      "options": [
+        "केवल विधि स्नातक",
+        "केवल 10 वर्ष का अनुभव",
+        "उच्च न्यायालय का न्यायाधीश बनने की योग्यता",
+        "केवल राज्य का निवासी"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 165 के अनुसार महाधिवक्ता ऐसा व्यक्ति होगा जो उच्च न्यायालय का न्यायाधीश नियुक्त होने योग्य हो।",
+      "subCategory": "राज्य व्यवस्था",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0186",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "The Advocate General must be qualified to be:",
+        "options_en": [
+          "A law graduate only",
+          "Ten years' experience only",
+          "A High Court judge",
+          "A resident of the state"
+        ],
+        "explanation_en": "Article 165 requires the Advocate General to be qualified as an HC judge."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 49,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारत के संविधान का कौन-सा अनुच्छेद भारत के क्षेत्र में कानून के समक्ष समानता तथा कानूनों के समान संरक्षण सुनिश्चित करता है?",
+      "options": [
+        "अनुच्छेद 17",
+        "अनुच्छेद 14",
+        "अनुच्छेद 52",
+        "अनुच्छेद 32"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 14 कहता है कि राज्य भारत के क्षेत्र में किसी व्यक्ति को कानून के समक्ष समता या कानूनों के समान संरक्षण से वंचित नहीं करेगा। यह समता के अधिकार का आधारभूत अनुच्छेद है।",
+      "subCategory": "मूल अधिकार",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0048",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Which Article of the Indian Constitution ensures equality before law and equal protection of laws?",
+        "options_en": [
+          "Article 14",
+          "Article 52",
+          "Article 17",
+          "Article 32"
+        ],
+        "explanation_en": "Article 14 provides equality before law and equal protection of laws."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "questionNo": 50,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखण्ड उच्च न्यायालय की स्थापना कब हुई?",
+      "options": [
+        "2001",
+        "1999",
+        "2002",
+        "2000"
+      ],
+      "correctIndex": 3,
+      "explanation": "उत्तराखण्ड उच्च न्यायालय की स्थापना 2000 में नैनीताल में हुई थी।",
+      "subCategory": "न्यायपालिका",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0181",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "When was the Uttarakhand High Court established?",
+        "options_en": [
+          "2001",
+          "1999",
+          "2002",
+          "2000"
+        ],
+        "explanation_en": "The Uttarakhand High Court was established at Nainital in 2000."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 51,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "प्रस्तावना को संविधान का भाग माना जाता है या नहीं, यह किस वाद में स्पष्ट हुआ?",
+      "options": [
+        "केशवानंद भारती वाद",
+        "गोलकनाथ वाद",
+        "मेनका गांधी वाद",
+        "मिनर्वा मिल्स वाद"
+      ],
+      "correctIndex": 0,
+      "explanation": "केशवानंद भारती वाद (1973) में सर्वोच्च न्यायालय ने प्रस्तावना को संविधान का भाग माना।",
+      "subCategory": "संविधान",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0141",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "In which case was it held that the Preamble is part of the Constitution?",
+        "options_en": [
+          "Kesavananda Bharati case",
+          "Golaknath case",
+          "Menaka Gandhi case",
+          "Minerva Mills case"
+        ],
+        "explanation_en": "In Kesavananda Bharati (1973) the Supreme Court held the Preamble to be part of the Constitution."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 52,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखण्ड विधानसभा में कितनी सीटें हैं?",
+      "options": [
+        "90",
+        "70",
+        "80",
+        "60"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखण्ड विधानसभा में 70 सदस्य हैं।",
+      "subCategory": "राज्य व्यवस्था",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0105",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "How many seats are in the Uttarakhand Assembly?",
+        "options_en": [
+          "90",
+          "70",
+          "80",
+          "60"
+        ],
+        "explanation_en": "The Uttarakhand Assembly has 70 members."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 53,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारत में राज्य मंत्रियों के वेतन और भत्ते का निर्धारण करने का अधिकार किसके पास है?",
+      "options": [
+        "संसद",
+        "संबंधित राज्य के राज्यपाल",
+        "राज्य विधानमंडल",
+        "भारत के राष्ट्रपति"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 164(5) के अनुसार मुख्यमंत्री तथा अन्य मंत्रियों के वेतन-भत्ते राज्य विधानमंडल द्वारा विधि से निर्धारित किए जाते हैं; जब तक ऐसा न हो, वे द्वितीय अनुसूची के अनुसार मिलते हैं।",
+      "subCategory": "राज्यपाल व मंत्रिपरिषद",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0049",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Who has the power to determine the salaries and allowances of state ministers?",
+        "options_en": [
+          "President of India",
+          "Governor of the state",
+          "Parliament",
+          "State Legislature"
+        ],
+        "explanation_en": "The State Legislature determines the salaries and allowances of state ministers."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "questionNo": 54,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "‘बहुराष्ट्रीय कंपनी’ (MNC) की पहचान है:",
+      "options": [
+        "केवल एक राज्य में कार्यरत कंपनी",
+        "केवल सरकार द्वारा संचालित कंपनी",
+        "केवल निर्यात करने वाली कंपनी",
+        "एक से अधिक देशों में उत्पादन/व्यवसाय करने वाली कंपनी"
+      ],
+      "correctIndex": 3,
+      "explanation": "बहुराष्ट्रीय कंपनी वह है जिसका मुख्यालय एक देश में हो परंतु उत्पादन व व्यापार अनेक देशों में फैला हो; इससे पूँजी, तकनीक तथा रोजगार का प्रवाह होता है। वैश्वीकरण के बाद MNC भारत में भी बड़े निवेशक बनीं।",
+      "subCategory": "अंतर्राष्ट्रीय अर्थशास्त्र",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0076",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "A 'multinational corporation' (MNC) is identified as:",
+        "options_en": [
+          "A company run only by the government",
+          "A company operating in only one state",
+          "A company producing or doing business in more than one country",
+          "A company that only exports"
+        ],
+        "explanation_en": "An MNC has its headquarters in one country but production and business across several countries."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "questionNo": 55,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "भारत में ‘व्यावसायिक बैंकों’ के सन्दर्भ में निम्नलिखित में से कौन सही है?",
+      "options": [
+        "ये सरकार द्वारा चलाए जाते हैं",
+        "ये केवल चालू खाते खोलते हैं",
+        "ये केवल विदेशी मुद्रा का लेन-देन करते हैं",
+        "ये जनता से जमा लेकर पुनः ऋण देते हैं"
+      ],
+      "correctIndex": 3,
+      "explanation": "व्यावसायिक बैंकों का मुख्य कार्य जमा स्वीकार करना तथा उस धन को ऋण व अग्रिम के रूप में देकर ब्याज का अंतर कमाना है। भारत में डिपॉजिट इंश्योरेंस, ब्याज दरें और ऋण वर्गीकरण RBI के नियंत्रण में होते हैं।",
+      "subCategory": "मुद्रा एवं बैंकिंग",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0066",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following is correct in the context of commercial banks in India?",
+        "options_en": [
+          "They are run by the government",
+          "They only open current accounts",
+          "They deal only in foreign exchange",
+          "They accept deposits and lend"
+        ],
+        "explanation_en": "Commercial banks accept deposits from the public and lend those funds as loans and advances."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 56,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "‘मेक इन इंडिया’ कार्यक्रम कब प्रारंभ हुआ?",
+      "options": [
+        "मार्च 2014",
+        "जनवरी 2015",
+        "अगस्त 2016",
+        "सितंबर 2014"
+      ],
+      "correctIndex": 3,
+      "explanation": "मेक इन इंडिया 25 सितंबर 2014 को विनिर्माण को बढ़ावा देने के लिए शुरू किया गया।",
+      "subCategory": "योजनाएँ",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0118",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "When did the Make in India programme begin?",
+        "options_en": [
+          "March 2014",
+          "January 2015",
+          "August 2016",
+          "September 2014"
+        ],
+        "explanation_en": "Make in India was launched on 25 September 2014."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 57,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "अंतर्राज्यीय लेन-देन की दशा में कौन-सा कर लगाया जाता है?",
+      "options": [
+        "यू.टी.जी.एस.टी",
+        "सी.जी.एस.टी",
+        "आई.जी.एस.टी",
+        "एस.जी.एस.टी"
+      ],
+      "correctIndex": 2,
+      "explanation": "दो या अधिक राज्यों के बीच होने वाले लेन-देन पर आई.जी.एस.टी (Integrated GST) लगता है, जिसे केंद्र सरकार वसूलती है और राज्यों में बाँटती है। राज्य के भीतर के लेन-देन पर सी.जी.एस.टी और एस.जी.एस.टी लगते हैं। जीएसटी 1 जुलाई 2017 से लागू हुआ।",
+      "subCategory": "राजकोषीय नीति, बजट व कर",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0001",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "Which tax is levied on inter-state transactions?",
+        "options_en": [
+          "UTGST",
+          "CGST",
+          "IGST",
+          "SGST"
+        ],
+        "explanation_en": "Inter-state supplies attract IGST, collected by the Centre and shared with the States, while intra-state supplies attract CGST and SGST together."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "questionNo": 58,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "भारत के केंद्रीय बजट 2025-26 के अनुसार वर्ष 2025-26 के लिए अनुमानित राजकोषीय घाटा कितना है?",
+      "options": [
+        "जी.डी.पी. का 3.6 प्रतिशत",
+        "जी.डी.पी. का 4.4 प्रतिशत",
+        "जी.डी.पी. का 7.1 प्रतिशत",
+        "जी.डी.पी. का 5.9 प्रतिशत"
+      ],
+      "correctIndex": 1,
+      "explanation": "केंद्रीय बजट 2025-26 में राजकोषीय घाटा जीडीपी के 4.4 प्रतिशत अनुमानित किया गया था। सरकार ने राजकोषीय समेकन का मार्ग अपनाते हुए घाटे को क्रमशः कम करने का लक्ष्य रखा। राजकोषीय घाटा सरकार के कुल व्यय और कुल आय के अंतर को दर्शाता है।",
+      "subCategory": "राजकोषीय नीति, बजट व कर",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0024",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "According to India's Union Budget 2025-26, what is the estimated fiscal deficit for 2025-26?",
+        "options_en": [
+          "3.6 percent of GDP",
+          "4.4 percent of GDP",
+          "7.1 percent of GDP",
+          "5.9 percent of GDP"
+        ],
+        "explanation_en": "The Union Budget 2025-26 estimated the fiscal deficit at 4.4 percent of GDP as part of the fiscal consolidation roadmap."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 59,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "पंचवर्षीय योजना में प्रयुक्त गाडगिल फॉर्मूला निम्नलिखित में से किससे संबंधित था?",
+      "options": [
+        "राज्यों को केंद्रीय सहायता का आवंटन",
+        "गरीबी रेखा का निर्धारण",
+        "कृषि उत्पादकता",
+        "औद्योगिक लाइसेंसिंग नीति"
+      ],
+      "correctIndex": 0,
+      "explanation": "गाडगिल फॉर्मूला केंद्रीय योजना सहायता को राज्यों में बाँटने की विधि से संबंधित था और यह चौथी पंचवर्षीय योजना के समय लागू हुआ। यह राज्यों की जनसंख्या, आय और विशेष आवश्यकताओं को ध्यान में रखता था। इसका नाम डी. आर. गाडगिल के नाम पर पड़ा।",
+      "subCategory": "नीति आयोग व केंद्र सरकार की योजनाएं",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0020",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "The Gadgil Formula used in Five Year Plans was related to which of the following?",
+        "options_en": [
+          "Allocation of central assistance to States",
+          "Determination of the poverty line",
+          "Agricultural productivity",
+          "Industrial licensing policy"
+        ],
+        "explanation_en": "The Gadgil Formula governed the allocation of central plan assistance among States during the Fourth Five Year Plan."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "questionNo": 60,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "भारतीय वन्यजीव संस्थान (डब्ल्यूआईआई) कहाँ स्थित है?",
+      "options": [
+        "देहरादून",
+        "हल्द्वानी",
+        "रानीखेत",
+        "नैनीताल"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारतीय वन्यजीव संस्थान देहरादून में स्थित है।",
+      "subCategory": "संस्थान",
+      "questionType": "mcq",
+      "uuid": "ukg-0364",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is the Wildlife Institute of India (WII) located?",
+        "options_en": [
+          "Dehradun",
+          "Haldwani",
+          "Ranikhet",
+          "Nainital"
+        ],
+        "explanation_en": "The Wildlife Institute of India is located at Dehradun."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 61,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'कस्तूरी मृग' के संरक्षण के लिए प्रसिद्ध स्थान कौन-सा है?",
+      "options": [
+        "केदारनाथ वन्यजीव अभयारण्य",
+        "राजाजी",
+        "नैनीताल झील",
+        "अस्कोट"
+      ],
+      "correctIndex": 0,
+      "explanation": "केदारनाथ अभयारण्य कस्तूरी मृग के लिए प्रसिद्ध है।",
+      "subCategory": "वन्यजीव",
+      "questionType": "mcq",
+      "uuid": "ukg-0342",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which area is known for musk deer conservation?",
+        "options_en": [
+          "Kedarnath sanctuary",
+          "Rajaji",
+          "Naini lake",
+          "Askot"
+        ],
+        "explanation_en": "Kedarnath sanctuary is known for musk deer."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 62,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'छोलिया' नृत्य मुख्यतः किस अवसर पर किया जाता है?",
+      "options": [
+        "मंदिर उत्सव",
+        "विवाह-बारात",
+        "राज्योत्सव",
+        "फसल कटाई"
+      ],
+      "correctIndex": 1,
+      "explanation": "छोलिया नृत्य गढ़वाल में बारात के अग्रभाग में किया जाता है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0328",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "On which occasion is the Chholiya dance mainly performed?",
+        "options_en": [
+          "Temple fair",
+          "Wedding processions",
+          "State festival",
+          "Harvest"
+        ],
+        "explanation_en": "Chholiya is performed at the head of wedding processions in Garhwal."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 63,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'टोंस' नदी किसकी सहायक नदी है?",
+      "options": [
+        "अलकनंदा",
+        "यमुना",
+        "गंगा",
+        "रामगंगा"
+      ],
+      "correctIndex": 1,
+      "explanation": "टोंस यमुना की सबसे बड़ी सहायक नदी है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0447",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Tons river is a tributary of which river?",
+        "options_en": [
+          "Alaknanda",
+          "Yamuna",
+          "Ganga",
+          "Ramganga"
+        ],
+        "explanation_en": "The Tons is the largest tributary of the Yamuna."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 64,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड का राज्य खेल कौन-सा घोषित है?",
+      "options": [
+        "फुटबॉल",
+        "क्रिकेट",
+        "हॉकी",
+        "बैडमिंटन"
+      ],
+      "correctIndex": 0,
+      "explanation": "फुटबॉल राज्य खेल घोषित है।",
+      "subCategory": "खेल",
+      "questionType": "mcq",
+      "uuid": "ukg-0417",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which sport is declared the state game of Uttarakhand?",
+        "options_en": [
+          "Football",
+          "Cricket",
+          "Hockey",
+          "Badminton"
+        ],
+        "explanation_en": "Football is the state game."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 65,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "चंडी प्रसाद भट्ट को किस प्रतिष्ठित पुरस्कार से सम्मानित किया गया?",
+      "options": [
+        "ज्ञानपीठ",
+        "रमन मैग्सेसे पुरस्कार",
+        "भारत रत्न",
+        "द्रोणाचार्य पुरस्कार"
+      ],
+      "correctIndex": 1,
+      "explanation": "चंडी प्रसाद भट्ट को 1982 में रमन मैग्सेसे पुरस्कार मिला।",
+      "subCategory": "विभूतियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0286",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Chandi Prasad Bhatt was honoured with which prestigious award?",
+        "options_en": [
+          "Jnanpith",
+          "Ramon Magsaysay Award",
+          "Bharat Ratna",
+          "Dronacharya Award"
+        ],
+        "explanation_en": "Chandi Prasad Bhatt received the Ramon Magsaysay Award in 1982."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 66,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "पंच बद्री में 'भविष्य बद्री' किस जिले में स्थित है?",
+      "options": [
+        "टिहरी",
+        "रुद्रप्रयाग",
+        "चमोली",
+        "पौड़ी"
+      ],
+      "correctIndex": 2,
+      "explanation": "भविष्य बद्री चमोली जिले में जोशीमठ के निकट स्थित है।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0032",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Bhavishya Badri of Panch Badri is located in which district?",
+        "options_en": [
+          "Tehri",
+          "Rudraprayag",
+          "Chamoli",
+          "Pauri"
+        ],
+        "explanation_en": "Bhavishya Badri lies near Joshimath in Chamoli district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 67,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड के पूर्व में कौन-सा देश स्थित है?",
+      "options": [
+        "भूटान",
+        "बांग्लादेश",
+        "चीन",
+        "नेपाल"
+      ],
+      "correctIndex": 3,
+      "explanation": "उत्तराखंड के पूर्व में नेपाल स्थित है।",
+      "subCategory": "भूगोल",
+      "questionType": "mcq",
+      "uuid": "ukg-0530",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which country lies to the east of Uttarakhand?",
+        "options_en": [
+          "Bhutan",
+          "Bangladesh",
+          "China",
+          "Nepal"
+        ],
+        "explanation_en": "Nepal lies to the east of Uttarakhand."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 68,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "बैजनाथ के राजवंश को कत्यूरी नाम किसने दिया?",
+      "options": [
+        "राहुल सांकृत्यायन",
+        "अलेक्जेंडर कनिंगहम",
+        "एडविन टी० एटकिंसन",
+        "मोर्टिमर व्हीलर"
+      ],
+      "correctIndex": 2,
+      "explanation": "बैजनाथ के राजवंश को कत्यूरी नाम एडविन टी० एटकिंसन ने दिया था। उन्होंने कुमाऊँ के प्रशासनिक और ऐतिहासिक विवरण तैयार करते समय यह नाम प्रचलित किया। एटकिंसन 1871 से 1882 तक कुमाऊँ के आयुक्त रहे।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0005",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Who gave the name Katyuri to the dynasty of Baijnath?",
+        "options_en": [
+          "Rahul Sankrityayan",
+          "Alexander Cunningham",
+          "Edwin T. Atkinson",
+          "Mortimer Wheeler"
+        ],
+        "explanation_en": "Edwin T. Atkinson gave the name Katyuri to the Baijnath dynasty while preparing his historical and administrative accounts of Kumaon. He was Commissioner of Kumaon from 1871 to 1882."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 69,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "कर्णप्रयाग में किन दो नदियों का संगम होता है?",
+      "options": [
+        "अलकनंदा और पिंडर",
+        "भागीरथी और भिलंगना",
+        "अलकनंदा और मंदाकिनी",
+        "अलकनंदा और धौलीगंगा"
+      ],
+      "correctIndex": 0,
+      "explanation": "कर्णप्रयाग में अलकनंदा और पिंडर नदियों का संगम होता है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0215",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which two rivers meet at Karnaprayag?",
+        "options_en": [
+          "Alaknanda and Pindar",
+          "Bhagirathi and Bhilangana",
+          "Alaknanda and Mandakini",
+          "Alaknanda and Dhauliganga"
+        ],
+        "explanation_en": "The Alaknanda and Pindar rivers meet at Karnaprayag."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 70,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "यमुनोत्री मंदिर किस जिले में स्थित है?",
+      "options": [
+        "देहरादून",
+        "उत्तरकाशी",
+        "टिहरी",
+        "चमोली"
+      ],
+      "correctIndex": 1,
+      "explanation": "यमुनोत्री धाम उत्तरकाशी जिले में स्थित है।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0249",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Yamunotri temple is located in which district?",
+        "options_en": [
+          "Dehradun",
+          "Uttarkashi",
+          "Tehri",
+          "Chamoli"
+        ],
+        "explanation_en": "Yamunotri shrine lies in Uttarkashi district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 71,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड से लोकसभा की कितनी सीटें हैं?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखंड से 5 लोकसभा सीटें हैं।",
+      "subCategory": "लोकसभा",
+      "questionType": "mcq",
+      "uuid": "ukg-0472",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "How many Lok Sabha seats does Uttarakhand have?",
+        "options_en": [
+          "6",
+          "5",
+          "4",
+          "7"
+        ],
+        "explanation_en": "Uttarakhand has five Lok Sabha seats."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 72,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "चम्पावत नगर किस नदी के किनारे बसा है?",
+      "options": [
+        "सरयू",
+        "काली",
+        "गोमती",
+        "लोहावती"
+      ],
+      "correctIndex": 3,
+      "explanation": "चम्पावत लोहावती नदी के किनारे बसा है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0492",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The town of Champawat is situated on the bank of which river?",
+        "options_en": [
+          "Saryu",
+          "Kali",
+          "Gomti",
+          "Lohawati"
+        ],
+        "explanation_en": "Champawat is situated on the bank of the Lohawati river."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 73,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'दयारा बुग्याल' किस जिले में है?",
+      "options": [
+        "रुद्रप्रयाग",
+        "पिथौरागढ़",
+        "चमोली",
+        "टिहरी"
+      ],
+      "correctIndex": 2,
+      "explanation": "दयारा बुग्याल चमोली जिले में है।",
+      "subCategory": "भूगोल",
+      "questionType": "mcq",
+      "uuid": "ukg-0206",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Dayara Bugyal is in which district?",
+        "options_en": [
+          "Rudraprayag",
+          "Pithoragarh",
+          "Chamoli",
+          "Tehri"
+        ],
+        "explanation_en": "Dayara Bugyal is in Chamoli district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 74,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "मुक्तेश्वर किस जिले में स्थित है?",
+      "options": [
+        "चम्पावत",
+        "अल्मोड़ा",
+        "नैनीताल",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 2,
+      "explanation": "मुक्तेश्वर नैनीताल जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0226",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Mukteshwar is located in which district?",
+        "options_en": [
+          "Champawat",
+          "Almora",
+          "Nainital",
+          "Pithoragarh"
+        ],
+        "explanation_en": "Mukteshwar lies in Nainital district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 75,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "कैंची धाम के संस्थापक संत कौन थे?",
+      "options": [
+        "नीम करोली बाबा",
+        "गोलू देवता",
+        "स्वामी रामतीर्थ",
+        "स्वामी विवेकानंद"
+      ],
+      "correctIndex": 0,
+      "explanation": "कैंची धाम नीम करोली बाबा से संबंधित है।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0321",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which saint founded Kainchi Dham?",
+        "options_en": [
+          "Neem Karoli Baba",
+          "Golu Devta",
+          "Swami Ramtirth",
+          "Swami Vivekananda"
+        ],
+        "explanation_en": "Kainchi Dham is associated with Neem Karoli Baba."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 76,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "जिम कॉर्बेट राष्ट्रीय उद्यान पहले किस नाम से जाना जाता था?",
+      "options": [
+        "हेली नेशनल पार्क",
+        "रामगंगा पार्क",
+        "राजाजी पार्क",
+        "कॉर्बेट हिल पार्क"
+      ],
+      "correctIndex": 0,
+      "explanation": "इसका पूर्व नाम हेली नेशनल पार्क था।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0166",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "By what name was Jim Corbett National Park earlier known?",
+        "options_en": [
+          "Hailey National Park",
+          "Ramganga Park",
+          "Rajaji Park",
+          "Corbett Hill Park"
+        ],
+        "explanation_en": "It was earlier called Hailey National Park."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 77,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गढ़वाल के इतिहास में किस परमार शासक को गर्व-भंजन के रूप में जाना जाता है?",
+      "options": [
+        "पृथ्वीपति शाह",
+        "श्याम शाह",
+        "मान शाह",
+        "महिपति शाह"
+      ],
+      "correctIndex": 3,
+      "explanation": "महिपति शाह को गर्व-भंजन कहा जाता है, क्योंकि उन्होंने गढ़वाल राज्य की खोई हुई प्रतिष्ठा को पुनः स्थापित किया। उन्होंने तिब्बत से युद्ध भी किया और कुछ क्षेत्र प्राप्त किए। उनका शासनकाल 1626 से 1641 तक माना जाता है।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0017",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Which Parmar ruler of Garhwal is known as Garv Bhanjan in history?",
+        "options_en": [
+          "Prithipati Shah",
+          "Shyam Shah",
+          "Man Shah",
+          "Mahipati Shah"
+        ],
+        "explanation_en": "Mahipati Shah is called Garv Bhanjan because he restored the lost prestige of the Garhwal kingdom. He also fought a war with Tibet and gained territory."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 78,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'चांचरी' उत्तराखंड में किससे संबंधित है?",
+      "options": [
+        "सामूहिक लोकगीत व नृत्य",
+        "वाद्य निर्माण",
+        "खेती",
+        "मंदिर निर्माण"
+      ],
+      "correctIndex": 0,
+      "explanation": "चांचरी सामूहिक लोकगीत-नृत्य है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0533",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Chanchari in Uttarakhand relates to?",
+        "options_en": [
+          "Collective folk song and dance",
+          "Instrument making",
+          "Farming",
+          "Temple building"
+        ],
+        "explanation_en": "Chanchari is a collective folk song and dance."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 79,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "‘भंकोरा’ किस प्रकार का वाद्य है?",
+      "options": [
+        "तार वाद्य",
+        "अवनद्ध वाद्य",
+        "घन वाद्य",
+        "फूँक वाद्य"
+      ],
+      "correctIndex": 3,
+      "explanation": "भंकोरा एक फूँक (सुषिर) वाद्य है जो धार्मिक अवसरों पर बजाया जाता है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0183",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What type of instrument is the Bhankora?",
+        "options_en": [
+          "String instrument",
+          "Percussion (membranophone)",
+          "Solid (idiophone) instrument",
+          "Wind instrument"
+        ],
+        "explanation_en": "The Bhankora is a wind instrument played on religious occasions."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 80,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "कुमाऊँ रेजिमेंट का रेजिमेंटल केंद्र कहाँ स्थित है?",
+      "options": [
+        "हल्द्वानी",
+        "रानीखेत",
+        "लैंसडाउन",
+        "देहरादून"
+      ],
+      "correctIndex": 1,
+      "explanation": "कुमाऊँ रेजिमेंट का केंद्र रानीखेत में है।",
+      "subCategory": "संस्थान",
+      "questionType": "mcq",
+      "uuid": "ukg-0220",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is the regimental centre of the Kumaon Regiment located?",
+        "options_en": [
+          "Haldwani",
+          "Ranikhet",
+          "Lansdowne",
+          "Dehradun"
+        ],
+        "explanation_en": "The Kumaon Regiment centre is at Ranikhet."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 81,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गढ़वाल राइफल्स का रेजिमेंटल केंद्र कहाँ स्थित है?",
+      "options": [
+        "रानीखेत",
+        "पिथौरागढ़",
+        "लैंसडाउन",
+        "देहरादून"
+      ],
+      "correctIndex": 2,
+      "explanation": "गढ़वाल राइफल्स का केंद्र लैंसडाउन में है।",
+      "subCategory": "संस्थान",
+      "questionType": "mcq",
+      "uuid": "ukg-0096",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is the regimental centre of the Garhwal Rifles located?",
+        "options_en": [
+          "Ranikhet",
+          "Pithoragarh",
+          "Lansdowne",
+          "Dehradun"
+        ],
+        "explanation_en": "The Garhwal Rifles centre is at Lansdowne."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 82,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखण्ड के कुमाऊँ क्षेत्र में सर्वाधिक गहरी झील कौन-सी है?",
+      "options": [
+        "नैनीताल झील",
+        "सरियाताल झील",
+        "भीमताल झील",
+        "नौकुछियाताल झील"
+      ],
+      "correctIndex": 3,
+      "explanation": "नौकुछियाताल (नैनीताल जिला) कुमाऊँ की सबसे गहरी झील है; इसकी गहराई लगभग 40 मीटर से अधिक मापी गई है। इसका आकार नौ कोनों जैसा होने के कारण इसे ‘नौकुचिया’ कहा जाता है।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0055",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Which is the deepest lake of the Kumaon region of Uttarakhand?",
+        "options_en": [
+          "Sariyatal lake",
+          "Naukuchiatal lake",
+          "Bhimtal lake",
+          "Nainital lake"
+        ],
+        "explanation_en": "Naukuchiatal in Nainital district is the deepest lake of Kumaon."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 83,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "जिम कॉर्बेट राष्ट्रीय उद्यान की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1936",
+        "1952",
+        "1973",
+        "1983"
+      ],
+      "correctIndex": 0,
+      "explanation": "1936 में इसकी स्थापना हेली नेशनल पार्क के रूप में हुई, जो भारत का प्रथम राष्ट्रीय उद्यान है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "questionType": "mcq",
+      "uuid": "ukg-0586",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which year was Jim Corbett National Park established?",
+        "options_en": [
+          "1936",
+          "1952",
+          "1973",
+          "1983"
+        ],
+        "explanation_en": "It was set up in 1936 as Hailey National Park, India's first national park."
+      },
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "questionNo": 84,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखण्ड की राजधानी देहरादून किस घाटी में स्थित है?",
+      "options": [
+        "निति घाटी",
+        "जोहार घाटी",
+        "केदार घाटी",
+        "दून घाटी"
+      ],
+      "correctIndex": 3,
+      "explanation": "देहरादून गंगा व यमुना के बीच दून घाटी में स्थित है।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0109",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Dehradun lies in which valley?",
+        "options_en": [
+          "Niti Valley",
+          "Johar Valley",
+          "Kedar Valley",
+          "Doon Valley"
+        ],
+        "explanation_en": "Dehradun lies in the Doon valley between the Ganga and Yamuna."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 85,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "इंडियन इंस्टीट्यूट ऑफ पेट्रोलियम (आईआईपी) कहाँ स्थित है?",
+      "options": [
+        "हरिद्वार",
+        "रुड़की",
+        "नैनीताल",
+        "देहरादून"
+      ],
+      "correctIndex": 3,
+      "explanation": "आईआईपी देहरादून में स्थित है।",
+      "subCategory": "संस्थान",
+      "questionType": "mcq",
+      "uuid": "ukg-0502",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is the Indian Institute of Petroleum (IIP) located?",
+        "options_en": [
+          "Haridwar",
+          "Roorkee",
+          "Nainital",
+          "Dehradun"
+        ],
+        "explanation_en": "IIP is located at Dehradun."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 86,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गंगा नदी किन दो नदियों के मिलन से बनती है?",
+      "options": [
+        "यमुना तथा टोंस",
+        "पिंडर तथा मंदाकिनी",
+        "भागीरथी तथा अलकनंदा",
+        "काली तथा गोमती"
+      ],
+      "correctIndex": 2,
+      "explanation": "देवप्रयाग में भागीरथी व अलकनंदा मिलकर गंगा बनती हैं।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0101",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The Ganga is formed by the confluence of:",
+        "options_en": [
+          "Yamuna and Tons",
+          "Pindar and Mandakini",
+          "Bhagirathi and Alaknanda",
+          "Kali and Gomti"
+        ],
+        "explanation_en": "Bhagirathi and Alaknanda meet at Devprayag to form the Ganga."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 87,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'रिखणीखाल' किस जिले में स्थित है?",
+      "options": [
+        "अल्मोड़ा",
+        "टिहरी",
+        "चमोली",
+        "पौड़ी"
+      ],
+      "correctIndex": 3,
+      "explanation": "रिखणीखाल पौड़ी गढ़वाल जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0341",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Rikhnikhal located?",
+        "options_en": [
+          "Almora",
+          "Tehri",
+          "Chamoli",
+          "Pauri"
+        ],
+        "explanation_en": "Rikhnikhal lies in Pauri Garhwal district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 88,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'पोखरी' किस जिले में स्थित है?",
+      "options": [
+        "चमोली",
+        "बागेश्वर",
+        "टिहरी",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 0,
+      "explanation": "पोखरी चमोली जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0517",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Pokhri located?",
+        "options_en": [
+          "Chamoli",
+          "Bageshwar",
+          "Tehri",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Pokhri lies in Chamoli district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 89,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "काफल क्या है?",
+      "options": [
+        "एक अनाज",
+        "एक औषधि",
+        "एक जंगली फल",
+        "एक वाद्य"
+      ],
+      "correctIndex": 2,
+      "explanation": "काफल पहाड़ों में पाया जाने वाला प्रसिद्ध जंगली फल है।",
+      "subCategory": "वन",
+      "questionType": "mcq",
+      "uuid": "ukg-0442",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What is Kafal?",
+        "options_en": [
+          "A grain",
+          "A medicine",
+          "A wild fruit",
+          "An instrument"
+        ],
+        "explanation_en": "Kafal is a popular wild fruit of the hills."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 90,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "लैंसडाउन किस जिले में स्थित है?",
+      "options": [
+        "पौड़ी",
+        "चमोली",
+        "देहरादून",
+        "टिहरी"
+      ],
+      "correctIndex": 0,
+      "explanation": "लैंसडाउन पौड़ी गढ़वाल जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0412",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Lansdowne is located in which district?",
+        "options_en": [
+          "Pauri",
+          "Chamoli",
+          "Dehradun",
+          "Tehri"
+        ],
+        "explanation_en": "Lansdowne lies in Pauri Garhwal district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 91,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "राजाजी राष्ट्रीय उद्यान किस वर्ष स्थापित हुआ?",
+      "options": [
+        "1988",
+        "1936",
+        "1990",
+        "1983"
+      ],
+      "correctIndex": 3,
+      "explanation": "राजाजी राष्ट्रीय उद्यान 1983 में अधिसूचित हुआ।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0462",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which year was Rajaji National Park established?",
+        "options_en": [
+          "1988",
+          "1936",
+          "1990",
+          "1983"
+        ],
+        "explanation_en": "Rajaji National Park was notified in 1983."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 92,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'पुरोला' किस जिले में स्थित है?",
+      "options": [
+        "चमोली",
+        "टिहरी",
+        "उत्तरकाशी",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 2,
+      "explanation": "पुरोला उत्तरकाशी जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0107",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Purola located?",
+        "options_en": [
+          "Chamoli",
+          "Tehri",
+          "Uttarkashi",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Purola lies in Uttarkashi district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 93,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "देहरादून घाटी को और किस नाम से जाना जाता है?",
+      "options": [
+        "चंद्र घाटी",
+        "दून घाटी",
+        "राम घाटी",
+        "नंदा घाटी"
+      ],
+      "correctIndex": 1,
+      "explanation": "देहरादून घाटी दून घाटी कहलाती है।",
+      "subCategory": "भूगोल",
+      "questionType": "mcq",
+      "uuid": "ukg-0253",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "By what other name is the Dehradun valley known?",
+        "options_en": [
+          "Chandra Valley",
+          "Doon Valley",
+          "Ram Valley",
+          "Nanda Valley"
+        ],
+        "explanation_en": "The Dehradun valley is called Doon Valley."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 94,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "चकराता किस जिले में स्थित है?",
+      "options": [
+        "पौड़ी",
+        "देहरादून",
+        "टिहरी",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 1,
+      "explanation": "चकराता देहरादून जिले में है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "questionType": "mcq",
+      "uuid": "ukg-0619",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Chakrata is located in which district?",
+        "options_en": [
+          "Pauri",
+          "Dehradun",
+          "Tehri",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Chakrata is in Dehradun district."
+      },
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "questionNo": 95,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'कर्णप्रयाग' किस जिले में स्थित है?",
+      "options": [
+        "पौड़ी",
+        "टिहरी",
+        "चमोली",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 2,
+      "explanation": "कर्णप्रयाग चमोली जिले में अलकनंदा-पिंडर संगम पर है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0334",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Karnaprayag located?",
+        "options_en": [
+          "Pauri",
+          "Tehri",
+          "Chamoli",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Karnaprayag lies at the Alaknanda-Pindar confluence in Chamoli district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 96,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'कांडा' किस जिले में स्थित है?",
+      "options": [
+        "बागेश्वर",
+        "अल्मोड़ा",
+        "नैनीताल",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 0,
+      "explanation": "कांडा बागेश्वर जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0030",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Kanda located?",
+        "options_en": [
+          "Bageshwar",
+          "Almora",
+          "Nainital",
+          "Pithoragarh"
+        ],
+        "explanation_en": "Kanda lies in Bageshwar district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 97,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "व्यांस घाटी किस जिले में स्थित है?",
+      "options": [
+        "अल्मोड़ा",
+        "पिथौरागढ़",
+        "चमोली",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 1,
+      "explanation": "व्यांस घाटी पिथौरागढ़ जिले में काली नदी की घाटी में है।",
+      "subCategory": "दर्रे व घाटियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0338",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Byans valley is located in which district?",
+        "options_en": [
+          "Almora",
+          "Pithoragarh",
+          "Chamoli",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Byans valley lies along the Kali river in Pithoragarh district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 98,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "रुद्रनाथ मंदिर किस जिले में स्थित है?",
+      "options": [
+        "पिथौरागढ़",
+        "चमोली",
+        "उत्तरकाशी",
+        "अल्मोड़ा"
+      ],
+      "correctIndex": 1,
+      "explanation": "रुद्रनाथ मंदिर चमोली जिले में स्थित है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "questionType": "mcq",
+      "uuid": "ukg-0606",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Rudranath temple is located in which district?",
+        "options_en": [
+          "Pithoragarh",
+          "Chamoli",
+          "Uttarkashi",
+          "Almora"
+        ],
+        "explanation_en": "Rudranath temple is located in Chamoli district."
+      },
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "questionNo": 99,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "कत्यूरी राजवंश की प्रमुख राजधानी कौन थी?",
+      "options": [
+        "गोविषाण",
+        "कटारमल",
+        "कार्तिकेयपुर",
+        "बैजनाथ"
+      ],
+      "correctIndex": 2,
+      "explanation": "कत्यूरी वंश की प्रारंभिक राजधानी कार्तिकेयपुर (जोशीमठ) थी।",
+      "subCategory": "कत्यूरी वंश",
+      "questionType": "mcq",
+      "uuid": "ukg-0310",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What was the main capital of the Katyuri dynasty?",
+        "options_en": [
+          "Govishan",
+          "Katar Mal",
+          "Kartikeyapur",
+          "Baijnath"
+        ],
+        "explanation_en": "The early Katyuri capital was Kartikeyapur (Joshimath)."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 100,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    }
+  ]
+}

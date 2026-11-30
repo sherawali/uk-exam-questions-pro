@@ -1,0 +1,3239 @@
+{
+  "id": "uksssc_inter_level_mock_06",
+  "paper_number": 211,
+  "year_badge": "2026",
+  "title_hi": "UKSSSC कनिष्ठ सहायक/इंटर स्तरीय मॉडल मॉक #06",
+  "title_en": "UKSSSC Inter Level Model Mock #06",
+  "title": "UKSSSC कनिष्ठ सहायक / इंटर स्तरीय — मॉडल मॉक 06",
+  "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + GS (30) + उत्तराखण्ड GK (40) + रीजनिंग (10)",
+  "years_covered": "2026",
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0.25,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य ज्ञान एवं अध्ययन",
+      "range": "21-50",
+      "questionsCount": 30
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "51-90",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 4: सामान्य बुद्धिमत्ता (रीजनिंग)",
+      "range": "91-100",
+      "questionsCount": 10
+    }
+  ],
+  "questions": [
+    {
+      "question": "निम्न में से कौन सर्वनाम का भेद नहीं है?",
+      "options": [
+        "निश्चयवाचक सर्वनाम",
+        "संबंधवाचक सर्वनाम",
+        "पुरुषवाचक सर्वनाम",
+        "अतिवादी सर्वनाम"
+      ],
+      "correctIndex": 3,
+      "explanation": "सर्वनाम के भेद हैं — पुरुषवाचक, निजवाचक, निश्चयवाचक, अनिश्चयवाचक, संबंधवाचक, प्रश्नवाचक; 'अतिवादी' ऐसा कोई भेद नहीं।",
+      "subCategory": "व्याकरण — शब्द व वाक्य",
+      "questionType": "mcq",
+      "uuid": "4f1979fd-c5ad-57b4-80d5-73cefb268be3",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 1,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "‘मन्वन्तर’ शब्द का संधि-विच्छेद है?",
+      "options": [
+        "मना + तर्",
+        "मन् + अन्तर",
+        "मानव + अन्तर",
+        "मन + वतर"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘मन्वन्तर’ = मन् + अन्तर; व्यंजन के बाद स्वर मिलने पर जो रूप बनता है वह स्वर-संधि का ही है।",
+      "subCategory": "संधि व समास",
+      "questionType": "mcq",
+      "uuid": "4b9794ab-9a42-5c17-a709-4335e64a3d0b",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 2,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "कड़वाहट और गरमाहट में प्रत्यय शब्द चयन कीजिए:",
+      "options": [
+        "कड़",
+        "गर",
+        "आहट",
+        "क व ग"
+      ],
+      "correctIndex": 2,
+      "explanation": "कड़वाहट = कड़वा + आहट और गरमाहट = गरम + आहट, अतः दोनों में ‘आहट’ प्रत्यय है, जो भाववाचक संज्ञा बनाता है। ‘कड़’ और ‘गर’ मूल शब्द के अंश हैं।",
+      "subCategory": "व्याकरण — शब्द व वाक्य",
+      "questionType": "mcq",
+      "uuid": "ecb4d6b1-93b2-54a3-bed9-5f817f267164",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 3,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "‘यही सच है’ किसकी कृति है?",
+      "options": [
+        "जयशंकर प्रसाद की",
+        "प्रेमचंद की",
+        "मन्नू भण्डारी की",
+        "भगवती चरण वर्मा की"
+      ],
+      "correctIndex": 2,
+      "explanation": "‘यही सच है’ मन्नू भण्डारी की कृति है। जयशंकर प्रसाद, प्रेमचंद और भगवती चरण वर्मा की यह रचना नहीं है।",
+      "subCategory": "साहित्यिक परिचय",
+      "questionType": "mcq",
+      "uuid": "fc64f1d8-212e-5f1a-abeb-a1d90f68420c",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 4,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "\"यह पुस्तक मुझसे पढ़ी नहीं जाती\" किस वाच्य का उदाहरण है?",
+      "options": [
+        "कर्मवाच्य",
+        "कर्तृवाच्य",
+        "भाववाच्य",
+        "कोई नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘पुस्तक … पढ़ी नहीं जाती’ में कर्म (पुस्तक) प्रधान है, इसलिए यह कर्मवाच्य है।",
+      "subCategory": "क्रिया, वाच्य व अलंकार",
+      "questionType": "mcq",
+      "uuid": "6fbf2dc1-6c8e-5a42-96fe-6218aac32f3f",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 5,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "निम्नलिखित में से ‘आलोक’ शब्द का विलोम है:",
+      "options": [
+        "अंधकार",
+        "अद्भुत",
+        "अज्ञात",
+        "रात्रि"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘आलोक’ का अर्थ प्रकाश है और इसका विलोम ‘अंधकार’ होता है; ‘प्रकाश’ तो ‘आलोक’ का पर्यायवाची है और ‘आलोकन’ का अर्थ देखना है, इसलिए शेष विकल्प विलोम नहीं हैं।",
+      "subCategory": "पर्यायवाची व विलोम",
+      "questionType": "mcq",
+      "uuid": "cbd5c0be-6533-590e-b028-1e54a48eee0c",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 6,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "'कबीर ग्रंथावली' का संपादन किसने किया?",
+      "options": [
+        "रामचंद्र शुक्ल",
+        "विश्वनाथ त्रिपाठी",
+        "हजारीप्रसाद द्विवेदी",
+        "श्यामसुंदर दास"
+      ],
+      "correctIndex": 3,
+      "explanation": "कबीर ग्रंथावली का संपादन श्यामसुंदर दास ने नागरी प्रचारिणी सभा के लिए किया; रामचंद्र शुक्ल ने 'हिन्दी साहित्य का इतिहास' लिखा।",
+      "subCategory": "साहित्यिक परिचय",
+      "questionType": "mcq",
+      "uuid": "728a3362-1d3f-510d-b13d-644f0b254f35",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 7,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "शब्दों का संक्षिप्त रूप लिखने के लिए प्रयुक्त होने वाला चिह्न इनमें से क्या कहलाता है?",
+      "options": [
+        "कोष्ठक",
+        "उद्धरण चिह्न",
+        "लाघव चिह्न",
+        "उप-विराम"
+      ],
+      "correctIndex": 2,
+      "explanation": "शब्दों का संक्षिप्त रूप लिखने के लिए लाघव चिह्न (छोटा गोल चिह्न) का प्रयोग होता है, जैसे — डॉक्टर के लिए डॉ.।",
+      "subCategory": "वाक्य-शुद्धि व विराम",
+      "questionType": "mcq",
+      "uuid": "781cac8c-d80c-5a11-8d53-7f1f77e3cf55",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 8,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "मोहन ने केला और संतरा खाया। यह वाक्य है:",
+      "options": [
+        "विधिवाचक",
+        "निषेधवाचक",
+        "प्रश्नवाचक",
+        "आदेशवाचक"
+      ],
+      "correctIndex": 0,
+      "explanation": "यह वाक्य किसी तथ्य का वर्णन करता है, इसलिए विधिवाचक है।",
+      "subCategory": "व्याकरण — शब्द व वाक्य",
+      "questionType": "mcq",
+      "uuid": "29d1eb26-19e4-51e0-8add-4d529e641713",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 9,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "क्रिया के मुख्यतः कितने भेद हैं (कर्म के आधार पर)?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "कर्म के आधार पर क्रिया के दो भेद हैं — सकर्मक और अकर्मक।",
+      "subCategory": "क्रिया, वाच्य व अलंकार",
+      "questionType": "mcq",
+      "uuid": "b5ccd24b-7b8a-5e1a-900c-bfed5ec0daaf",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 10,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "हिन्दी वर्णमाला में ‘अयोगवाह’ वर्ण है –",
+      "options": [
+        "अ, आ",
+        "इ, ई",
+        "उ, ऊ",
+        "अं, अः"
+      ],
+      "correctIndex": 3,
+      "explanation": "अं (अनुस्वार) और अः (विसर्ग) अयोगवाह कहलाते हैं, क्योंकि मात्राओं से इनका योग नहीं बनता।",
+      "subCategory": "वर्णमाला व वर्तनी",
+      "questionType": "mcq",
+      "uuid": "c117a2f7-9234-5afd-ad50-a53472862064",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 11,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "कोई मानक भाषा जब शासन के कार्यों में प्रयुक्त होती है, तो उसे कहते हैं?",
+      "options": [
+        "राजभाषा",
+        "राष्ट्रभाषा",
+        "मानक भाषा",
+        "संपर्क भाषा"
+      ],
+      "correctIndex": 0,
+      "explanation": "जब कोई मानक भाषा शासन के कार्यों में प्रयुक्त होती है तो उसे राजभाषा कहा जाता है; संविधान में यह व्यवस्था है।",
+      "subCategory": "भाषा एवं बोली",
+      "questionType": "mcq",
+      "uuid": "c8837ad8-1a81-53cd-acdc-80037e3a0f5c",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 12,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "निम्नलिखित में से कौन-सा तत्सम शब्द नहीं है?",
+      "options": [
+        "हल्दी",
+        "शलाका",
+        "गोमय",
+        "क्षीर"
+      ],
+      "correctIndex": 0,
+      "explanation": "‘हल्दी’ तद्भव शब्द है; इसका तत्सम रूप हरिद्रा है, इसलिए हल्दी तत्सम नहीं है।",
+      "subCategory": "तद्भव-तत्सम",
+      "questionType": "mcq",
+      "uuid": "a24aeea8-f238-5897-89a1-f6905e0ea6cc",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 13,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "समास का शाब्दिक अर्थ क्या है?",
+      "options": [
+        "संक्षेप",
+        "विस्तार",
+        "विभाजन",
+        "परिवर्तन"
+      ],
+      "correctIndex": 0,
+      "explanation": "समास का शाब्दिक अर्थ ‘संक्षेप’ है — कई शब्दों को मिलाकर एक छोटा पद बनाना।",
+      "subCategory": "संधि व समास",
+      "questionType": "mcq",
+      "uuid": "ec55da9a-cbae-5870-b42c-49d7878ab45a",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 14,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "“नौ क्वॉरी ब्या” लोकोक्ति का अर्थ है?",
+      "options": [
+        "असमंजस की स्थिति होना",
+        "गाँव में कुंवारी कन्या का विवाह हो",
+        "कार्य में अत्यंत जटिलता होना",
+        "टेढ़ा-मेढ़ा रास्ता होना"
+      ],
+      "correctIndex": 2,
+      "explanation": "नौ तरह की बातें जोड़कर विवाह जैसा काम बनाना — अर्थ है काम में अत्यंत जटिलता होना।",
+      "subCategory": "मुहावरे व लोकोक्तियां",
+      "questionType": "mcq",
+      "uuid": "e76ed38a-8dcd-50f0-92c0-87d83f633613",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 15,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "इनमें से ‘दर्पण’ का पर्यायवाची शब्द नहीं है:",
+      "options": [
+        "मुकुर",
+        "आरसी",
+        "आईना",
+        "दामिनी"
+      ],
+      "correctIndex": 3,
+      "explanation": "मुकुर, आरसी व आईना दर्पण के पर्यायवाची हैं; ‘दामिनी’ का अर्थ बिजली है।",
+      "subCategory": "पर्यायवाची व विलोम",
+      "questionType": "mcq",
+      "uuid": "406eedf5-13ff-50a8-8348-4af6490777ae",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 16,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "भतुआ, भटा, सेमी क्या हैं?",
+      "options": [
+        "स्थान के नाम हैं",
+        "वस्तुएँ हैं",
+        "वनस्पतियाँ हैं",
+        "बर्तन हैं"
+      ],
+      "correctIndex": 2,
+      "explanation": "भतुआ, भटा और सेमी पहाड़ी अनाज-फलियाँ हैं, इसलिए ये वनस्पतियाँ हैं — बर्तन या स्थान नहीं।",
+      "subCategory": "शब्द-भंडार",
+      "questionType": "mcq",
+      "uuid": "389df457-62a4-50a6-a03b-898094d98176",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 17,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "इंटरनेट अथवा इलेक्ट्रॉनिक मीडिया के प्रयोग से किसी व्यक्ति अथवा समूह अथवा संस्था को परेशान करने के लिए एक शब्द है?",
+      "options": [
+        "साइबर नेट",
+        "साइबर स्टॉकिंग",
+        "साइबर स्पेस",
+        "साइबर पोलिसिंग"
+      ],
+      "correctIndex": 1,
+      "explanation": "इंटरनेट या इलेक्ट्रॉनिक मीडिया से किसी को परेशान करने को साइबर स्टॉकिंग कहते हैं।",
+      "subCategory": "पत्र-लेखन व जनसंचार",
+      "questionType": "mcq",
+      "uuid": "c8e8d938-38dd-5da1-817d-d8213d90f346",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 18,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "कृतिदेव और चाणक्य किस प्रकार के साधन हैं?",
+      "options": [
+        "यूनिकोड-युक्त फ़ॉन्ट",
+        "यूनिकोड-रहित फ़ॉन्ट",
+        "मुद्रण यंत्र",
+        "टाइपिंग सॉफ़्टवेयर"
+      ],
+      "correctIndex": 1,
+      "explanation": "ये दोनों पुराने फ़ॉन्ट हैं, जिनमें अक्षर विशेष कूट में रहते हैं; यूनिकोड में ऐसा नहीं होता।",
+      "subCategory": "वर्णमाला व वर्तनी",
+      "questionType": "mcq",
+      "uuid": "9b70d1ae-061b-5223-8a5c-727f3fcf05b6",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 19,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "उत्तराखंड में सर्वाधिक बोली जाने वाली बोली कौन-सी है?",
+      "options": [
+        "कुमाऊँनी",
+        "जौनसारी",
+        "गढ़वाली",
+        "राजी"
+      ],
+      "correctIndex": 2,
+      "explanation": "गढ़वाल मंडल की जनसंख्या बड़ी होने से गढ़वाली बोलने वालों की संख्या सर्वाधिक मानी जाती है; कुमाऊँनी दूसरे स्थान पर है।",
+      "subCategory": "भाषा एवं बोली",
+      "questionType": "mcq",
+      "uuid": "6d86b3e8-72f2-5a00-b32b-1a7de334f0f9",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "General Hindi"
+      ],
+      "subjectId": "general_hindi",
+      "paperSection": "सामान्य हिन्दी",
+      "questionNo": 20,
+      "extra_data": {
+        "question_en": "",
+        "options_en": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "explanation_en": ""
+      }
+    },
+    {
+      "question": "इनमें उत्तराखंड उच्च न्यायालय के प्रथम न्यायाधीश कौन थे?",
+      "options": [
+        "आर. सी. लाहोटी",
+        "एस. एच. कपाडिया",
+        "ए. ए. देसाई",
+        "सी. जे. जोसेफ"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तराखंड उच्च न्यायालय के प्रथम मुख्य न्यायाधीश ए.ए. देसाई थे, जिन्होंने 2000 में पदभार संभाला; न्यायालय की स्थापना राज्य-गठन के साथ नैनीताल में हुई, इसलिए शेष नामों की यह भूमिका नहीं।",
+      "subCategory": "प्रशासनिक ढांचा",
+      "questionType": "mcq",
+      "uuid": "c1fe8085-361f-58b7-b67e-01dac8821479",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 21,
+      "extra_data": {
+        "question_en": "Who was the first Chief Justice of the Uttarakhand High Court?",
+        "options_en": [
+          "R. C. Lahoti",
+          "S. H. Kapadia",
+          "A. A. Desai",
+          "C. J. Joseph"
+        ],
+        "explanation_en": "A. A. Desai was the first Chief Justice of the Uttarakhand High Court and took charge in 2000; the Court was set up at Nainital along with the creation of the State, so none of the other names held this office."
+      }
+    },
+    {
+      "question": "एक रेलगाड़ी देहरादून से 30 सितम्बर 2022 को 16:30 बजे प्रस्थान करती है और अपने गंतव्य पर 2 अक्टूबर 2022 को 08:45 बजे पहुंचती है। इस यात्रा का कुल समय है?",
+      "options": [
+        "36 घंटे 15 मिनट",
+        "38 घंटे 45 मिनट",
+        "39 घंटे 45 मिनट",
+        "40 घंटे 15 मिनट"
+      ],
+      "correctIndex": 3,
+      "explanation": "30 सितंबर 16:30 से 2 अक्टूबर 08:45 तक की यात्रा में पहले दिन 7 घंटे 30 मिनट, पूरा 1 अक्टूबर 24 घंटे और अंतिम दिन 8 घंटे 45 मिनट जुड़ते हैं, इसलिए कुल समय 40 घंटे 15 मिनट है।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "6cd99345-8f0f-59fb-b493-ce2600b920ce",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 22,
+      "extra_data": {
+        "question_en": "A train leaves Dehradun at 16:30 on 30 September 2022 and reaches its destination at 08:45 on 2 October 2022. What is the total duration of the journey?",
+        "options_en": [
+          "36 hours 15 minutes",
+          "38 hours 45 minutes",
+          "39 hours 45 minutes",
+          "40 hours 15 minutes"
+        ],
+        "explanation_en": "From 16:30 on 30 September to 08:45 on 2 October the journey takes 7 hours 30 minutes on the first day, the full 24 hours of 1 October and 8 hours 45 minutes on the last day, so the total duration is 40 hours 15 minutes."
+      }
+    },
+    {
+      "question": "गंगाराम तथा खीमदेव नामक दो भाई किस आन्दोलन के दौरान शहीद हुए थे?",
+      "options": [
+        "नमक सत्याग्रह आन्दोलन",
+        "भारत छोड़ो आन्दोलन",
+        "डोला-पालकी आन्दोलन",
+        "कुली बेगार आन्दोलन"
+      ],
+      "correctIndex": 1,
+      "explanation": "गंगाराम और खीमदेव दो भाई भारत छोड़ो आंदोलन के दौरान शहीद हुए थे।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "7901e0e2-25c0-5fec-8b5e-e16ee001e493",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 23,
+      "extra_data": {
+        "question_en": "During which movement were the two brothers Gangaram and Khimdev martyred?",
+        "options_en": [
+          "Salt Satyagraha Movement",
+          "Quit India Movement",
+          "Dola-Palki Movement",
+          "Coolie Begar Movement"
+        ],
+        "explanation_en": "The two brothers Gangaram and Khimdev were martyred during the Quit India Movement."
+      }
+    },
+    {
+      "question": "मौण मेले की परंपरा किस वर्ष शुरू हुई थी?",
+      "options": [
+        "1857",
+        "1866",
+        "1901",
+        "1921"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्थानीय मान्यता के अनुसार 1866 में तत्कालीन टिहरी नरेश ने इस मेले की शुरुआत कराई थी।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "d21bc904-a6c9-5c63-9a7f-f485c8352ed5",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 24,
+      "extra_data": {
+        "question_en": "In which year did the tradition of the Maun fair begin?",
+        "options_en": [
+          "1857",
+          "1866",
+          "1901",
+          "1921"
+        ],
+        "explanation_en": "According to local belief, the then ruler of Tehri started this fair in 1866."
+      }
+    },
+    {
+      "question": "‘रामगंगा नदी घाटी परियोजना’ स्थित है:",
+      "options": [
+        "ऋषिकेश में",
+        "टनकपुर में",
+        "पौड़ी गढ़वाल में",
+        "रुद्रपुर में"
+      ],
+      "correctIndex": 2,
+      "explanation": "रामगंगा नदी घाटी परियोजना पौड़ी गढ़वाल में स्थित है; रामगंगा पर बने बाँध से सिंचाई के साथ जल-विद्युत भी उत्पादित होती है।",
+      "subCategory": "नदियां व ताल",
+      "questionType": "mcq",
+      "uuid": "d33980ee-3fd9-55c5-ba88-038c1e8e4ee7",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 25,
+      "extra_data": {
+        "question_en": "The Ramganga River Valley Project is located at:",
+        "options_en": [
+          "Rishikesh",
+          "Tanakpur",
+          "Pauri Garhwal",
+          "Rudrapur"
+        ],
+        "explanation_en": "The Ramganga River Valley Project is located in Pauri Garhwal; the dam built on the Ramganga produces hydel power along with irrigation."
+      }
+    },
+    {
+      "question": "बद्रीनाथ मंदिर के निर्माण के लिए किस कत्यूरी शासक ने भूमि दान दी थी?",
+      "options": [
+        "बसंत देव",
+        "ललित सूर देव",
+        "सोमचंद",
+        "ज्ञानचंद"
+      ],
+      "correctIndex": 1,
+      "explanation": "बद्रीनाथ मंदिर के निर्माण हेतु भूमि दान कत्यूरी शासक ललित सूर देव ने दिया था।",
+      "subCategory": "कत्यूरी व चंद वंश",
+      "questionType": "mcq",
+      "uuid": "7ad9310e-cb82-592d-8092-7cf5b3f01c69",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 26,
+      "extra_data": {
+        "question_en": "Which Katyuri ruler donated land for the construction of the Badrinath temple?",
+        "options_en": [
+          "Basanta Dev",
+          "Lalit Sur Dev",
+          "Somchand",
+          "Gyanchand"
+        ],
+        "explanation_en": "Land for the construction of the Badrinath temple was donated by the Katyuri ruler Lalit Sur Dev."
+      }
+    },
+    {
+      "question": "उत्तराखंड के हर जिले में समृद्ध पुस्तकालय की स्थापना राज्य सरकार की किस योजना का हिस्सा है?",
+      "options": [
+        "मुख्यमन्त्री उत्थान योजना",
+        "ऑनलाइन स्ट्डी मैटिरियल योजना",
+        "पुस्तकालय के मित्र",
+        "ज्ञान कोष योजना"
+      ],
+      "correctIndex": 3,
+      "explanation": "हर जिले में समृद्ध पुस्तकालय की स्थापना ज्ञान कोष योजना का हिस्सा है।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "a5f50327-1a0c-5835-917d-e12c97128ebc",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 27,
+      "extra_data": {
+        "question_en": "Setting up a well-stocked library in every district of Uttarakhand is part of which scheme of the State Government?",
+        "options_en": [
+          "Mukhyamantri Utthan Yojana",
+          "Online Study Material Yojana",
+          "Friend of the Library",
+          "Gyan Kosh Yojana"
+        ],
+        "explanation_en": "Setting up a well-stocked library in every district is part of the Gyan Kosh Yojana."
+      }
+    },
+    {
+      "question": "सूची-1 (संस्था) को सूची-2 (स्थान) से सुमेलित कीजिए: सूची-1 1. उत्तराखंड न्यायिक एवं विधिक अकादमी 2. डॉ. बड़थ्वाल हिन्दी अकादमी 3. राजीव गाँधी साहसिक खेल अकादमी 4. उत्तराखंड ग्राम्य विकास संस्थान। सूची-2 1. देहरादून 2. टिहरी 3. रूद्रपुर 4. भवाली। निम्न में से सही कूट कौन-सा है?",
+      "options": [
+        "1 2 3 4",
+        "4 1 2 3",
+        "4 1 3 2",
+        "4 3 2 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "न्यायिक अकादमी भवाली में, हिन्दी अकादमी देहरादून में, साहसिक खेल अकादमी टिहरी में और ग्राम्य विकास संस्थान रूद्रपुर में है।",
+      "subCategory": "प्रशासनिक ढांचा",
+      "questionType": "mcq",
+      "uuid": "be274c1b-26fe-550d-b91b-0dcde32be0a1",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 28,
+      "extra_data": {
+        "question_en": "Match List-1 (institution) with List-2 (place): List-1: 1. Uttarakhand Judicial and Legal Academy 2. Dr. Bhadthwal Hindi Academy 3. Rajiv Gandhi Adventure Sports Academy 4. Uttarakhand Rural Development Institute. List-2: 1. Dehradun 2. Tehri 3. Rudrapur 4. Bhowali. Which of the following codes is correct?",
+        "options_en": [
+          "1 2 3 4",
+          "4 1 2 3",
+          "4 1 3 2",
+          "4 3 2 1"
+        ],
+        "explanation_en": "The Judicial Academy is at Bhowali, the Hindi Academy at Dehradun, the Adventure Sports Academy at Tehri and the Rural Development Institute at Rudrapur."
+      }
+    },
+    {
+      "question": "सन् 1972 ई. में योजना आयोग द्वारा मंजूरी दिये जाने के समय टिहरी बांध परियोजना की अनुमानित विद्युत उत्पादन क्षमता थी:",
+      "options": [
+        "550 मेगा वाट",
+        "660 मेगा वाट",
+        "650 मेगा वाट",
+        "600 मेगा वाट"
+      ],
+      "correctIndex": 3,
+      "explanation": "1972 में योजना आयोग से मंजूरी के समय टिहरी बांध की अनुमानित क्षमता 600 मेगावाट थी, जिसे बाद में बढ़ाया गया।",
+      "subCategory": "नदियां व ताल",
+      "questionType": "mcq",
+      "uuid": "226abb36-9010-58ed-ac53-376398e0757b",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 29,
+      "extra_data": {
+        "question_en": "When the Planning Commission approved it in 1972, the estimated power generation capacity of the Tehri Dam Project was:",
+        "options_en": [
+          "550 megawatt",
+          "660 megawatt",
+          "650 megawatt",
+          "600 megawatt"
+        ],
+        "explanation_en": "At the time of approval by the Planning Commission in 1972, the estimated capacity of the Tehri Dam was 600 megawatt, which was raised later."
+      }
+    },
+    {
+      "question": "उत्तराखंड का प्रथम शहरी वन कौन-सा है, जो झाझरा वन रेंज परिसर में विकसित किया गया है?",
+      "options": [
+        "भावनगर अमरेली",
+        "आनंदवन",
+        "जिम कॉर्बेट",
+        "अमरारामबलम"
+      ],
+      "correctIndex": 1,
+      "explanation": "राज्य का पहला शहरी वन आनंदवन है, जो देहरादून के झाझरा वन रेंज परिसर में विकसित किया गया।",
+      "subCategory": "उत्तराखंड का भूगोल एवं राष्ट्रीय उद्यान",
+      "questionType": "mcq",
+      "uuid": "9293c066-0889-5e89-b455-14a4abd483ae",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 30,
+      "extra_data": {
+        "question_en": "Which is the first urban forest of Uttarakhand, developed in the Jhajhra forest range campus?",
+        "options_en": [
+          "Bhavnagar Amreli",
+          "Anandvan",
+          "Jim Corbett",
+          "Amararam Balm"
+        ],
+        "explanation_en": "The first urban forest of the State is Anandvan, developed in the Jhajhra forest range campus of Dehradun."
+      }
+    },
+    {
+      "question": "किसकी अध्यक्षता में सन् 1883 ई. में अल्मोड़ा में इलबर्ट बिल के समर्थन में सभा का आयोजन किया गया था?",
+      "options": [
+        "ताराचन्द गैरोला",
+        "मुकुन्दीलाल",
+        "बुद्धिबल्लभ पंत",
+        "सदानन्द"
+      ],
+      "correctIndex": 2,
+      "explanation": "1883 ई. में अल्मोड़ा में इलबर्ट बिल के समर्थन में हुई सभा की अध्यक्षता बुद्धिबल्लभ पंत ने की थी।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "a4a5fa92-0b84-538c-a2d7-93f975ead15d",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 31,
+      "extra_data": {
+        "question_en": "Under whose chairmanship was a meeting held at Almora in 1883 in support of the Ilbert Bill?",
+        "options_en": [
+          "Tarachand Gairola",
+          "Mukundilal",
+          "Budhiballabh Pant",
+          "Sadanand"
+        ],
+        "explanation_en": "The meeting held at Almora in 1883 in support of the Ilbert Bill was presided over by Budhiballabh Pant."
+      }
+    },
+    {
+      "question": "उत्तराखंड को सड़क व राजमार्ग परियोजनाओं के लिए केंद्र से लगभग कितनी राशि मिली?",
+      "options": [
+        "2,716 करोड़ रुपये",
+        "4,716 करोड़ रुपये",
+        "5,716 करोड़ रुपये",
+        "3,716 करोड़ रुपये"
+      ],
+      "correctIndex": 3,
+      "explanation": "जून 2026 में सड़क व राजमार्ग परियोजनाओं के लिए उत्तराखंड को लगभग 3,716 करोड़ रुपये की स्वीकृति मिली।",
+      "subCategory": "प्रशासनिक ढांचा",
+      "questionType": "mcq",
+      "uuid": "e84c5bcc-4144-5176-aad5-39e30c954e40",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 32,
+      "extra_data": {
+        "question_en": "Approximately how much money did Uttarakhand receive from the Centre for road and highway projects?",
+        "options_en": [
+          "Rs 2,716 crore",
+          "Rs 4,716 crore",
+          "Rs 5,716 crore",
+          "Rs 3,716 crore"
+        ],
+        "explanation_en": "In June 2026 Uttarakhand received approval of about Rs 3,716 crore for road and highway projects."
+      }
+    },
+    {
+      "question": "चन्द राजाओं का राज्य चिन्ह था –",
+      "options": [
+        "मोर",
+        "गुलाब",
+        "गाय",
+        "गंगा नदी"
+      ],
+      "correctIndex": 2,
+      "explanation": "चंद राजाओं का राज्य-चिह्न गाय था, जो उनके ताम्रपत्रों व मुद्राओं पर मिलता है — यह उनके पशुधन-आधारित अर्थतंत्र का प्रतीक है।",
+      "subCategory": "कत्यूरी व चंद वंश",
+      "questionType": "mcq",
+      "uuid": "f22f9e99-132b-5638-8b8b-52f0bd12cbed",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 33,
+      "extra_data": {
+        "question_en": "The State emblem of the Chand kings was:",
+        "options_en": [
+          "Peacock",
+          "Rose",
+          "Cow",
+          "Ganga river"
+        ],
+        "explanation_en": "The State emblem of the Chand kings was the cow, which is found on their copper plates and coins and symbolises their cattle-based economy."
+      }
+    },
+    {
+      "question": "बालेश्वर मंदिर तथा बावड़ी उत्तराखंड के कुमाऊँ क्षेत्र में कहाँ स्थित है?",
+      "options": [
+        "अल्मोड़ा में",
+        "चंपावत में",
+        "पिथौरागढ़ में",
+        "अस्कोट में"
+      ],
+      "correctIndex": 1,
+      "explanation": "बालेश्वर मंदिर तथा उसकी प्राचीन बावड़ी (नौला) कुमाऊँ क्षेत्र के चम्पावत जिले में चम्पावत नगर में स्थित है। भगवान शिव को समर्पित यह मंदिर समूह चंद राजवंश के शासकों द्वारा बनवाया गया माना जाता है और 1952 से भारतीय पुरातत्व सर्वेक्षण (ASI) के संरक्षण में राष्ट्रीय संरक्षित स्मारक है। मंदिर परिसर में ही 'नौला' नामक प्राचीन बावड़ी है। अतः विकल्प B (चम्पावत में) सही है।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "4702159b-0433-51c4-8e78-fb98b24b4a45",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 34,
+      "extra_data": {
+        "question_en": "Where in the Kumaon region of Uttarakhand are the Baleshwar temple and its baori located?",
+        "options_en": [
+          "In Almora",
+          "In Champawat",
+          "In Pithoragarh",
+          "In Askot"
+        ],
+        "explanation_en": "The Baleshwar temple and its ancient baori (naula) are located in Champawat town of Champawat district in the Kumaon region. The temple complex, dedicated to Lord Shiva, is believed to have been built by the Chand dynasty rulers, and it has been an ASI-protected monument of national importance since 1952. The ancient stepwell known as 'Naula' lies within the temple complex. Hence Option B (In Champawat) is correct."
+      }
+    },
+    {
+      "question": "उत्तराखंड सरकार द्वारा महालक्ष्मी योजना का शुभारम्भ किया गया है?",
+      "options": [
+        "गर्भवती महिलाओं के लिये",
+        "प्रथम प्रसव के बाद माँ के लिये",
+        "प्रसव के बाद माँ और कन्या शिशु के लिये",
+        "प्रसव के बाद दूसरे बच्चे के लिये"
+      ],
+      "correctIndex": 2,
+      "explanation": "महालक्ष्मी योजना प्रसव के बाद माँ और कन्या शिशु की सहायता के लिए शुरू की गई थी।",
+      "subCategory": "उत्तराखंड समसामयिकी",
+      "questionType": "mcq",
+      "uuid": "6d6f761a-d1ee-5f0a-8014-01d8fe1238fe",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 35,
+      "extra_data": {
+        "question_en": "The Mahalakshmi Yojana of the Uttarakhand Government was launched for:",
+        "options_en": [
+          "Pregnant women",
+          "The mother after first delivery",
+          "The mother and the girl child after delivery",
+          "A second child after delivery"
+        ],
+        "explanation_en": "The Mahalakshmi Yojana was launched to support the mother and the girl child after delivery."
+      }
+    },
+    {
+      "question": "पहाड़ी जिलों से हो रहे पलायन का मुख्य कारण क्या माना जाता है?",
+      "options": [
+        "जनसंख्या का अत्यधिक बढ़ना",
+        "रोजगार के अवसरों की कमी",
+        "वर्षा का अभाव",
+        "सिंचाई सुविधा"
+      ],
+      "correctIndex": 1,
+      "explanation": "पहाड़ में रोजगार, शिक्षा और स्वास्थ्य सुविधाओं की कमी के कारण लोग मैदानी क्षेत्रों की ओर जाते हैं, जिससे अनेक गाँव खाली हो गए हैं।",
+      "subCategory": "उत्तराखंड की अर्थव्यवस्था",
+      "questionType": "mcq",
+      "uuid": "b52390b3-7ef7-5243-93ab-17e13a8a4cb1",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 36,
+      "extra_data": {
+        "question_en": "What is considered the main cause of migration from the hill districts?",
+        "options_en": [
+          "Excessive growth of population",
+          "Lack of employment opportunities",
+          "Absence of rainfall",
+          "Irrigation facilities"
+        ],
+        "explanation_en": "Because of the shortage of employment, education and health facilities in the hills, people move to the plains, and many villages have been left empty."
+      }
+    },
+    {
+      "question": "अल्मोड़ा, बागेश्वर व पिथौरागढ़ की चयनित नदियों का अध्ययन किस संस्थान को दिया गया है?",
+      "options": [
+        "वन अनुसंधान संस्थान",
+        "भारतीय वन्यजीव संस्थान",
+        "जीबी पंत हिमालयी संस्थान",
+        "आईआईटी रुड़की"
+      ],
+      "correctIndex": 2,
+      "explanation": "अल्मोड़ा की जटा गंगा, बागेश्वर की गरुड़ गंगा और पिथौरागढ़ की पूर्वी रामगंगा — तीनों का अध्ययन जीबी पंत राष्ट्रीय हिमालयी पर्यावरण संस्थान करेगा।",
+      "subCategory": "आपदा प्रबंधन एवं पर्यावरण",
+      "questionType": "mcq",
+      "uuid": "60c50f07-8784-5bf6-a7c0-21feee15ec90",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 37,
+      "extra_data": {
+        "question_en": "The study of selected rivers of Almora, Bageshwar and Pithoragarh has been assigned to which institute?",
+        "options_en": [
+          "Forest Research Institute",
+          "Wildlife Institute of India",
+          "G. B. Pant Himalayan Institute",
+          "IIT Roorkee"
+        ],
+        "explanation_en": "The study of Jata Ganga in Almora, Garur Ganga in Bageshwar and Purvi Ramganga in Pithoragarh will be done by the G. B. Pant National Himalayan Environment Institute."
+      }
+    },
+    {
+      "question": "निम्नलिखित शिखरों में से कौन-सा एक उत्तराखंड में स्थित नहीं है?",
+      "options": [
+        "नन्दाकोट",
+        "चौखम्बा",
+        "कुला कांगड़ी",
+        "दुनागिरि"
+      ],
+      "correctIndex": 2,
+      "explanation": "कुला कांगड़ी उत्तराखंड में स्थित नहीं है; नंदा देवी, कामेट और त्रिशूल राज्य की चोटियाँ हैं।",
+      "subCategory": "पर्वत व दर्रे",
+      "questionType": "mcq",
+      "uuid": "104d4e5f-ee12-5e88-b199-ea16751d93ed",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 38,
+      "extra_data": {
+        "question_en": "Which one of the following peaks is not located in Uttarakhand?",
+        "options_en": [
+          "Nandakot",
+          "Chaukhamba",
+          "Kula Kangri",
+          "Dunagiri"
+        ],
+        "explanation_en": "Kula Kangri is not located in Uttarakhand; Nanda Devi, Kamet and Trishul are peaks of the State."
+      }
+    },
+    {
+      "question": "खेल महाकुंभ-2026 की मशाल किस उत्कृष्ट खिलाड़ी को सौंपी गई?",
+      "options": [
+        "गहना बिष्ट को",
+        "गहना नेगी को",
+        "गहना रावत को",
+        "गहना महर को"
+      ],
+      "correctIndex": 3,
+      "explanation": "मुख्यमंत्री ने उत्कृष्ट खिलाड़ी गहना महर को मशाल सौंपकर प्रतियोगिताओं की शुरुआत की।",
+      "subCategory": "उत्तराखंड समसामयिकी",
+      "questionType": "mcq",
+      "uuid": "b6a111cc-5fb7-5c63-8148-f41bc70dee9f",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 39,
+      "extra_data": {
+        "question_en": "To which outstanding sportsperson was the torch of Khel Mahakumbh-2026 handed over?",
+        "options_en": [
+          "Gehana Bisht",
+          "Gehana Negi",
+          "Gehana Rawat",
+          "Gehana Mahar"
+        ],
+        "explanation_en": "The Chief Minister handed the torch to the outstanding sportsperson Gehana Mahar and thereby started the competitions."
+      }
+    },
+    {
+      "question": "उत्तराखंड विधानसभा में निर्वाचित सदस्यों की संख्या कितनी है?",
+      "options": [
+        "60",
+        "71",
+        "70",
+        "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "विधानसभा में 70 निर्वाचित सदस्य होते हैं और एक सदस्य मनोनीत होता है, इस प्रकार कुल सदस्य 71 होते हैं।",
+      "subCategory": "प्रशासनिक ढांचा",
+      "questionType": "mcq",
+      "uuid": "08f373d0-424d-5f48-b970-6b0835795eb0",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 40,
+      "extra_data": {
+        "question_en": "How many elected members are there in the Uttarakhand Legislative Assembly?",
+        "options_en": [
+          "60",
+          "71",
+          "70",
+          "80"
+        ],
+        "explanation_en": "The Assembly has 70 elected members and one nominated member, so the total number of members is 71."
+      }
+    },
+    {
+      "question": "उत्तराखंड में ‘नमामि गंगे’ कार्यक्रम का शुभारम्भ कहाँ किया गया?",
+      "options": [
+        "ऋषिकुल मैदान",
+        "हर की पौड़ी",
+        "स्वर्गाश्रम",
+        "देवप्रयाग"
+      ],
+      "correctIndex": 0,
+      "explanation": "नमामि गंगे कार्यक्रम का शुभारंभ हरिद्वार के ऋषिकुल मैदान से किया गया था।",
+      "subCategory": "नदियां व ताल",
+      "questionType": "mcq",
+      "uuid": "9a75b408-c3f5-58c0-b13e-143d851cb97a",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 41,
+      "extra_data": {
+        "question_en": "Where in Uttarakhand was the Namami Gange programme launched?",
+        "options_en": [
+          "Rishikul Maidan",
+          "Har ki Pauri",
+          "Swargashram",
+          "Devprayag"
+        ],
+        "explanation_en": "The Namami Gange programme was launched from Rishikul Maidan in Haridwar."
+      }
+    },
+    {
+      "question": "वर्ष 2020-21 (संशोधित बजट अनुमान) के आधार पर उत्तराखंड सरकार को निम्न में किस मद से अधिकतम राजस्व प्राप्त हुआ?",
+      "options": [
+        "प्रत्यक्ष एवं अप्रत्यक्ष कर",
+        "ब्याज एवं सम्पत्ति प्राप्तियाँ",
+        "अन्य राजस्व प्राप्तियाँ",
+        "भारत सरकार से राजस्व अनुदान"
+      ],
+      "correctIndex": 3,
+      "explanation": "2020-21 के संशोधित बजट अनुमान में सर्वाधिक राजस्व भारत सरकार से राजस्व अनुदान के रूप में प्राप्त हुआ।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "18905db1-fb51-5ba3-8855-7039f9fbb924",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 42,
+      "extra_data": {
+        "question_en": "On the basis of 2020-21 (Revised Budget Estimates), from which of the following heads did the Uttarakhand Government receive the maximum revenue?",
+        "options_en": [
+          "Direct and indirect taxes",
+          "Interest and property receipts",
+          "Other revenue receipts",
+          "Revenue grant from the Government of India"
+        ],
+        "explanation_en": "In the Revised Budget Estimates of 2020-21 the largest revenue came as revenue grant from the Government of India."
+      }
+    },
+    {
+      "question": "अल्मोड़ा में कुमाऊँ परिषद के प्रथम अधिवेशन की अध्यक्षता किसने की?",
+      "options": [
+        "जयदत्त",
+        "बद्रीदत्त",
+        "तारादत्त",
+        "रामदत्त"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुमाऊँ परिषद के प्रथम अधिवेशन (अल्मोड़ा) की अध्यक्षता जयदत्त ने की थी।",
+      "subCategory": "कत्यूरी व चंद वंश",
+      "questionType": "mcq",
+      "uuid": "1768355f-ef94-5151-b310-064d5db1c086",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 43,
+      "extra_data": {
+        "question_en": "Who presided over the first session of the Kumaon Parishad at Almora?",
+        "options_en": [
+          "Jayadatt",
+          "Badridatt",
+          "Taradatt",
+          "Ramdatt"
+        ],
+        "explanation_en": "The first session of the Kumaon Parishad at Almora was presided over by Jayadatt."
+      }
+    },
+    {
+      "question": "वर्ष 1960-61 में 'गहन कृषि जिला कार्यक्रम' की पायलट परियोजना के लिए कितने जिले चुने गए थे?",
+      "options": [
+        "सात जिले",
+        "तीन जिले",
+        "पाँच जिले",
+        "नौ जिले"
+      ],
+      "correctIndex": 0,
+      "explanation": "हरित क्रांति की नींव रखने वाले इस कार्यक्रम में देश के सात जिलों का चयन हुआ था, जिनमें पंजाब और पश्चिमी उत्तर प्रदेश के जिले प्रमुख थे।",
+      "subCategory": "उत्तराखंड की अर्थव्यवस्था",
+      "questionType": "mcq",
+      "uuid": "8fee2906-9fdf-5787-8d99-5ab651e65ad0",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 44,
+      "extra_data": {
+        "question_en": "In 1960-61, how many districts were selected for the pilot project of the Intensive Agriculture District Programme?",
+        "options_en": [
+          "Seven districts",
+          "Three districts",
+          "Five districts",
+          "Nine districts"
+        ],
+        "explanation_en": "Seven districts of the country were selected for this programme that laid the foundation of the Green Revolution, prominent among them districts of Punjab and western Uttar Pradesh."
+      }
+    },
+    {
+      "question": "उत्तराखंड में निम्न में से किस जनपद की सबसे कम जनसंख्या है?",
+      "options": [
+        "देहरादून",
+        "बागेश्वर",
+        "हरिद्वार",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिए गए विकल्पों में बागेश्वर की जनसंख्या सबसे कम है; राज्य में सबसे कम आबादी रुद्रप्रयाग की है, उसके बाद चंपावत की।",
+      "subCategory": "प्रमुख जनजातियां",
+      "questionType": "mcq",
+      "uuid": "ef6e6f5e-5ed5-54eb-83b4-49d0fd68a964",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 45,
+      "extra_data": {
+        "question_en": "Which of the following districts of Uttarakhand has the smallest population?",
+        "options_en": [
+          "Dehradun",
+          "Bageshwar",
+          "Haridwar",
+          "Pithoragarh"
+        ],
+        "explanation_en": "Among the given options the population of Bageshwar is the smallest; in the State as a whole Rudraprayag has the smallest population, followed by Champawat."
+      }
+    },
+    {
+      "question": "मौलाराम की चित्रकला प्रसिद्ध है:",
+      "options": [
+        "कांगड़ा शैली के लिए",
+        "गुलेर शैली के लिए",
+        "गढ़वाल शैली के लिए",
+        "बसोली शैली के लिए"
+      ],
+      "correctIndex": 2,
+      "explanation": "मौलाराम गढ़वाल शैली के प्रसिद्ध चित्रकार थे और उनके चित्रों में रामायण-महाभारत के दृश्य तथा टिहरी-गढ़वाल का दरबारी जीवन दिखता है; कांगड़ा, गुलेर व बसोली अन्य पहाड़ी चित्रकला-शैलियाँ हैं।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "efc00b3f-86f6-5c2e-a9b1-d37814735515",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 46,
+      "extra_data": {
+        "question_en": "The painting of Molaram is famous for:",
+        "options_en": [
+          "The Kangra style",
+          "The Guler style",
+          "The Garhwal style",
+          "The Basohli style"
+        ],
+        "explanation_en": "Molaram was a famous painter of the Garhwal style and his paintings show scenes from the Ramayana and Mahabharata as well as the court life of Tehri-Garhwal; Kangra, Guler and Basohli are other Pahari painting styles."
+      }
+    },
+    {
+      "question": "लैंसडाउन में गढ़वाल राइफल्स की छावनी किस वर्ष स्थापित की गयी?",
+      "options": [
+        "1887",
+        "1858",
+        "1869",
+        "1877"
+      ],
+      "correctIndex": 0,
+      "explanation": "गढ़वाल राइफल्स की छावनी लैंसडाउन में 1887 में स्थापित की गई थी।",
+      "subCategory": "उत्तराखंड का भूगोल एवं राष्ट्रीय उद्यान",
+      "questionType": "mcq",
+      "uuid": "b3f17568-7e70-579a-9d6c-0d9d2d5d4fbc",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 47,
+      "extra_data": {
+        "question_en": "In which year was the cantonment of the Garhwal Rifles established at Lansdowne?",
+        "options_en": [
+          "1887",
+          "1858",
+          "1869",
+          "1877"
+        ],
+        "explanation_en": "The cantonment of the Garhwal Rifles was established at Lansdowne in 1887."
+      }
+    },
+    {
+      "question": "नवंबर 2022 के उत्तराखंड निर्यात आंकड़ों के अनुसार, निम्नलिखित में से कौन-सा मद उत्तराखंड के लिए सबसे बड़ा निर्यात मद रहा है?",
+      "options": [
+        "रासायनिक उत्पाद",
+        "सब्जी उत्पाद",
+        "लकड़ी के उत्पाद",
+        "प्लास्टिक-रबर"
+      ],
+      "correctIndex": 0,
+      "explanation": "नवंबर 2022 के आँकड़ों में उत्तराखंड का सबसे बड़ा निर्यात मद रासायनिक उत्पाद रहा।",
+      "subCategory": "सांख्यिकी व आँकड़े",
+      "questionType": "mcq",
+      "uuid": "cd4125f8-9eb2-5187-9223-a73e9b3b6ff1",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 48,
+      "extra_data": {
+        "question_en": "According to the export figures of Uttarakhand for November 2022, which of the following was the largest export item of Uttarakhand?",
+        "options_en": [
+          "Chemical products",
+          "Vegetable products",
+          "Wood products",
+          "Plastic and rubber"
+        ],
+        "explanation_en": "In the figures for November 2022 the largest export item of Uttarakhand was chemical products."
+      }
+    },
+    {
+      "question": "इन्वेस्टर समिट के बाद अब तक कितने निवेश की ग्राउंडिंग हो चुकी है?",
+      "options": [
+        "51 हज़ार करोड़ रुपये",
+        "71 हज़ार करोड़ रुपये",
+        "1.01 लाख करोड़ रुपये",
+        "1.51 लाख करोड़ रुपये"
+      ],
+      "correctIndex": 2,
+      "explanation": "उद्योग सचिव के अनुसार अब तक 1.01 लाख करोड़ रुपये से अधिक के निवेश की ग्राउंडिंग हो चुकी है।",
+      "subCategory": "उत्तराखंड की अर्थव्यवस्था",
+      "questionType": "mcq",
+      "uuid": "3efbbaf3-0db4-56c0-9311-d641df9da3bf",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 49,
+      "extra_data": {
+        "question_en": "How much investment has been grounded so far after the Investors Summit?",
+        "options_en": [
+          "Rs 51 thousand crore",
+          "Rs 71 thousand crore",
+          "Rs 1.01 lakh crore",
+          "Rs 1.51 lakh crore"
+        ],
+        "explanation_en": "According to the Industry Secretary, investment of more than Rs 1.01 lakh crore has been grounded so far."
+      }
+    },
+    {
+      "question": "एकमात्र असैनिक जिसने भारतीय वायुसेना द्वारा 2013 ई. की केदारनाथ आपदा में चलाई गई मदद की मुहिम में भागीदारी की थी वह है?",
+      "options": [
+        "योगेन्द्र राणा",
+        "योगेश सेमवाल",
+        "हरिन्दर रावत",
+        "प्रेम कुमार"
+      ],
+      "correctIndex": 0,
+      "explanation": "2013 की केदारनाथ आपदा में वायुसेना की मदद-मुहिम में भाग लेने वाले एकमात्र असैनिक योगेंद्र राणा थे।",
+      "subCategory": "पर्यटन",
+      "questionType": "mcq",
+      "uuid": "6fb59d61-bc39-5924-96f8-e2be57bc54ec",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 50,
+      "extra_data": {
+        "question_en": "Who is the only civilian who took part in the Indian Air Force's relief mission during the Kedarnath disaster of 2013?",
+        "options_en": [
+          "Yogendra Rana",
+          "Yogesh Semwal",
+          "Harinder Rawat",
+          "Prem Kumar"
+        ],
+        "explanation_en": "Yogendra Rana was the only civilian who took part in the relief mission of the Air Force during the Kedarnath disaster of 2013."
+      }
+    },
+    {
+      "question": "कपकोट तहसील कौन-से जिले में है?",
+      "options": [
+        "चंपावत",
+        "हरिद्वार",
+        "पौडी",
+        "बागेश्वर"
+      ],
+      "correctIndex": 3,
+      "explanation": "कपकोट तहसील बागेश्वर जनपद में है और सरयू घाटी का प्रमुख कस्बा है।",
+      "subCategory": "प्रशासनिक ढांचा",
+      "questionType": "mcq",
+      "uuid": "ae734da0-97c4-5511-9546-637cbe0f0c96",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 51,
+      "extra_data": {
+        "question_en": "Kapkot tehsil is in which district?",
+        "options_en": [
+          "Champawat",
+          "Haridwar",
+          "Pauri",
+          "Bageshwar"
+        ],
+        "explanation_en": "Kapkot tehsil is in Bageshwar district and is a prominent town of the Saryu valley."
+      }
+    },
+    {
+      "question": "निम्नलिखित दो कथनों पर विचार कीजिए: कथन 1: नेपाल नरेश अशोक चल्ल ने 1191 ईस्वी में उत्तराखंड पर आक्रमण किया था। कथन 2: उस समय कुमाऊँ में चन्द वंश का शासन था। उपर्युक्त दोनों कथनों में से कौन-सा सही है?",
+      "options": [
+        "केवल 2 सही है",
+        "केवल 1 सही है",
+        "दोनों सही हैं",
+        "दोनों गलत हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "नेपाल के राजा अशोक चल्ल के 1191 ईस्वी के आक्रमण का उल्लेख उत्तराखंड के इतिहास में मिलता है। उस काल में कुमाऊँ पर कत्यूरी वंश का शासन था; चन्द वंश की स्थापना इसके बाद तेरहवीं शताब्दी में हुई, इसलिए कथन 1 सही है और कथन 2 गलत है।",
+      "subCategory": "कत्यूरी व चंद वंश",
+      "questionType": "mcq",
+      "uuid": "8ac71974-92a6-5dcb-9c97-8f727639627b",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 52,
+      "extra_data": {
+        "question_en": "Consider the following two statements: Statement 1: The Nepalese king Ashok Challa attacked Uttarakhand in 1191 AD. Statement 2: At that time the Chand dynasty ruled Kumaon. Which of the two statements given above is correct?",
+        "options_en": [
+          "Only 2 is correct",
+          "Only 1 is correct",
+          "Both are correct",
+          "Both are wrong"
+        ],
+        "explanation_en": "The attack of the Nepalese king Ashok Challa in 1191 AD is mentioned in the history of Uttarakhand. In that period the Katyuri dynasty ruled Kumaon; the Chand dynasty was established later in the thirteenth century, so Statement 1 is correct and Statement 2 is wrong."
+      }
+    },
+    {
+      "question": "‘एक जिला–एक नदी’ कार्यक्रम में चयनित नदियों की डीपीआर किन दो जिलों में तैयार की जा रही है?",
+      "options": [
+        "अल्मोड़ा, चंपावत",
+        "चमोली, रुद्रप्रयाग",
+        "टिहरी, देहरादून",
+        "बागेश्वर, ऊधम सिंह नगर"
+      ],
+      "correctIndex": 3,
+      "explanation": "बागेश्वर (गरुड़ गंगा) व ऊधम सिंह नगर (फीका) में डीपीआर तैयार हो रही है; शेष जिलों में कार्य शुरू हो चुका या धनराशि जारी है।",
+      "subCategory": "उत्तराखंड समसामयिकी",
+      "questionType": "mcq",
+      "uuid": "254fbac7-23a4-5d00-ac43-0b2c6cd10ff6",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 53,
+      "extra_data": {
+        "question_en": "In the 'One District-One River' programme, the DPRs of the selected rivers are being prepared in which two districts?",
+        "options_en": [
+          "Almora, Champawat",
+          "Chamoli, Rudraprayag",
+          "Tehri, Dehradun",
+          "Bageshwar, Udham Singh Nagar"
+        ],
+        "explanation_en": "The DPR is being prepared in Bageshwar (Garur Ganga) and Udham Singh Nagar (Phika); work has already begun or funds have been released in the remaining districts."
+      }
+    },
+    {
+      "question": "पँवार वंश की राजधानी रहा श्रीनगर आज किस जिले में है?",
+      "options": [
+        "टिहरी गढ़वाल",
+        "चमोली जिला",
+        "रुद्रप्रयाग",
+        "पौड़ी गढ़वाल"
+      ],
+      "correctIndex": 3,
+      "explanation": "श्रीनगर अलकनंदा के तट पर पौड़ी गढ़वाल जिले में है और अजयपाल के बाद पँवार शासकों की राजधानी रहा।",
+      "subCategory": "उत्तराखंड का इतिहास",
+      "questionType": "mcq",
+      "uuid": "2420d069-b744-56dc-a42f-4b1139785e10",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 54,
+      "extra_data": {
+        "question_en": "Srinagar, once the capital of the Panwar dynasty, is today in which district?",
+        "options_en": [
+          "Tehri Garhwal",
+          "Chamoli district",
+          "Rudraprayag",
+          "Pauri Garhwal"
+        ],
+        "explanation_en": "Srinagar lies on the bank of the Alaknanda in Pauri Garhwal district and was the capital of the Panwar rulers after Ajaypal."
+      }
+    },
+    {
+      "question": "भूकम्प अंकन किया जाता है?",
+      "options": [
+        "अल्टोमीटर से",
+        "अमीटर से",
+        "बैरोमीटर से",
+        "सिस्मोग्राफ से"
+      ],
+      "correctIndex": 3,
+      "explanation": "भूकंप का अंकन सिस्मोग्राफ यंत्र से किया जाता है, जो भूकंप-तरंगों को कागज पर अभिलेखित करता है; भूकंप की तीव्रता रिक्टर पैमाने पर और वायु-वेग एनीमोमीटर से मापा जाता है।",
+      "subCategory": "आपदा प्रबंधन एवं पर्यावरण",
+      "questionType": "mcq",
+      "uuid": "9e9b6b6c-4267-565b-a598-e724c6ff1fb0",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 55,
+      "extra_data": {
+        "question_en": "Earthquakes are recorded by:",
+        "options_en": [
+          "An altometer",
+          "An ammeter",
+          "A barometer",
+          "A seismograph"
+        ],
+        "explanation_en": "Earthquakes are recorded with a seismograph, which traces seismic waves on paper; the intensity of an earthquake is measured on the Richter scale and wind speed with an anemometer."
+      }
+    },
+    {
+      "question": "उत्तराखंड में प्रथम “ट्यूलिप गार्डन” एवं प्रथम “काई (लिचेन) पार्क” निम्नलिखित में से किस जिले में विकसित किए गये?",
+      "options": [
+        "पिथौरागढ़",
+        "देहरादून",
+        "चमोली",
+        "नैनीताल"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रथम ट्यूलिप गार्डन और प्रथम लाइकेन पार्क पिथौरागढ़ जनपद में विकसित किए गए हैं।",
+      "subCategory": "नदियां व ताल",
+      "questionType": "mcq",
+      "uuid": "909906fa-b5b7-51ca-abce-00b7b17eb5da",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 56,
+      "extra_data": {
+        "question_en": "The first 'Tulip Garden' and the first 'Lichen Park' of Uttarakhand have been developed in which of the following districts?",
+        "options_en": [
+          "Pithoragarh",
+          "Dehradun",
+          "Chamoli",
+          "Nainital"
+        ],
+        "explanation_en": "The first Tulip Garden and the first Lichen Park have been developed in Pithoragarh district."
+      }
+    },
+    {
+      "question": "निम्नलिखित दो कथनों पर विचार कीजिए: कथन 1: हिमरेखा वह ऊँचाई है जिसके ऊपर वर्ष भर हिम रहता है। कथन 2: बुग्याल वृक्ष पंक्ति एवं हिमरेखा के बीच उगते हैं। उपर्युक्त दोनों कथनों में से कौन-सा सही है?",
+      "options": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "दोनों गलत हैं",
+        "दोनों सही हैं"
+      ],
+      "correctIndex": 3,
+      "explanation": "हिमरेखा वह तल है जिसके ऊपर का क्षेत्र सदैव हिम से आच्छादित रहता है। उत्तराखंड में वृक्ष पंक्ति के ऊपर तथा हिमरेखा के नीचे का ऊँचा घास-मैदान बुग्याल कहलाता है, जैसे बेदनी व दयारा बुग्याल। अतः कथन 1 और 2 दोनों सही हैं।",
+      "subCategory": "पर्वत व दर्रे",
+      "questionType": "mcq",
+      "uuid": "08245b12-56c9-5d15-8dc8-5aca8b485a0e",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 57,
+      "extra_data": {
+        "question_en": "Consider the following two statements: Statement 1: The snowline is that height above which snow remains throughout the year. Statement 2: Bugyals grow between the tree line and the snowline. Which of the two statements given above is correct?",
+        "options_en": [
+          "Only 1 is correct",
+          "Only 2 is correct",
+          "Both are wrong",
+          "Both are correct"
+        ],
+        "explanation_en": "The snowline is the level above which the region remains permanently covered with snow. In Uttarakhand the high grassland above the tree line and below the snowline is called a bugyal, for example Bedni and Dayara bugyal. Hence both Statements 1 and 2 are correct."
+      }
+    },
+    {
+      "question": "उत्तराखंड विधानसभा में अनुसूचित जनजाति के लिए कितनी सीटें आरक्षित हैं?",
+      "options": [
+        "3",
+        "2",
+        "5",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखंड विधानसभा की 70 सीटों में से अनुसूचित जनजाति के लिए दो सीटें आरक्षित हैं।",
+      "subCategory": "प्रमुख जनजातियां",
+      "questionType": "mcq",
+      "uuid": "2d03468b-03bd-5b68-892b-9e7a177ecc58",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 58,
+      "extra_data": {
+        "question_en": "How many seats are reserved for the Scheduled Tribes in the Uttarakhand Legislative Assembly?",
+        "options_en": [
+          "3",
+          "2",
+          "5",
+          "4"
+        ],
+        "explanation_en": "Of the 70 seats of the Uttarakhand Legislative Assembly, two seats are reserved for the Scheduled Tribes."
+      }
+    },
+    {
+      "question": "जैसे चैस या चौस्वाणी गढ़वाल का व्यंजन है, वैसे कुमाऊँ का व्यंजन कौन-सा है?",
+      "options": [
+        "फफरोला और गथ्वाणी",
+        "रोटाना और चैस",
+        "मंडुवा और झंगोरा",
+        "रस और ठट्वानी"
+      ],
+      "correctIndex": 3,
+      "explanation": "रस और ठट्वानी कुमाऊँ के पारंपरिक व्यंजन हैं, जबकि चैस-चौस्वाणी गढ़वाल की पहचान है; मंडुवा और झंगोरा अनाज हैं।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "63624bcc-0013-5bc8-b42e-4648d0fd2eb1",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 59,
+      "extra_data": {
+        "question_en": "Just as Chainsoo or Chauswani is a dish of Garhwal, which dish belongs to Kumaon?",
+        "options_en": [
+          "Phapharola and Gathwani",
+          "Rotana and Chais",
+          "Manduwa and Jhangora",
+          "Ras and Thatwani"
+        ],
+        "explanation_en": "Ras and Thatwani are traditional dishes of Kumaon, while Chais-Chauswani is the identity of Garhwal; Manduwa and Jhangora are grains."
+      }
+    },
+    {
+      "question": "पर्वतीय कस्तूरी मृग के संदर्भ में निम्न कथनों पर विचार कीजिए: 1. यह एकाकी प्राणी है, बंधनावस्था में इसे देखना मुश्किल है। 2. यह आई.यू.सी.एन. की रेड डाटा सूची में खतरे में नहीं है। 3. उत्तराखंड में यह प्रजाति अवैध शिकार के कारण खतरे में है। उपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल 1 एवं 2",
+        "केवल 1 एवं 3",
+        "केवल 2 एवं 3",
+        "1, 2 एवं 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "कस्तूरी मृग स्वभाव से एकाकी प्राणी है और कैद में इसे देखना कठिन होता है, अतः कथन 1 सही है। यह आई.यू.सी.एन. की रेड डाटा सूची में संकटग्रस्त (खतरे में) श्रेणी में है, अतः कथन 2 गलत है। उत्तराखंड में इसके कस्तूरी-ग्रंथि के लिए अवैध शिकार से यह प्रजाति संकट में है — कथन 3 सही है।",
+      "subCategory": "उत्तराखंड का भूगोल एवं राष्ट्रीय उद्यान",
+      "questionType": "mcq",
+      "uuid": "4145ec90-970b-5a59-9293-43b9bb85e1d7",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "subjectId": "uttarakhand_gk",
+      "paperSection": "उत्तराखंड सामान्य ज्ञान",
+      "questionNo": 60,
+      "extra_data": {
+        "question_en": "Consider the following statements in respect of the Himalayan musk deer: 1. It is a solitary animal and is difficult to see in captivity. 2. It is not threatened in the IUCN Red Data List. 3. In Uttarakhand this species is threatened because of poaching. Which of the statements given above are correct?",
+        "options_en": [
+          "Only 1 and 2",
+          "Only 1 and 3",
+          "Only 2 and 3",
+          "1, 2 and 3"
+        ],
+        "explanation_en": "The musk deer is a solitary animal by nature and is difficult to see in captivity, so Statement 1 is correct. It lies in the threatened category of the IUCN Red Data List, so Statement 2 is wrong. In Uttarakhand the species is in danger owing to poaching for its musk gland, so Statement 3 is correct."
+      }
+    },
+    {
+      "question": "निम्नलिखित दो कथनों पर विचार कीजिए: कथन 1: भारत छोड़ो आंदोलन के दौरान सतारा, तालचेर तथा बलिया में समानांतर सरकारें स्थापित हुईं। कथन 2: बलिया की समानांतर सरकार का नेतृत्व चित्तू पांडेय ने किया था। उपर्युक्त दोनों कथनों में से कौन-सा सही है?",
+      "options": [
+        "दोनों सही हैं",
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "दोनों गलत हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "1942 के भारत छोड़ो आंदोलन के दौरान सतारा, तालचेर और बलिया में समानांतर सरकारें बनीं, इसलिए कथन 1 सही है। बलिया (उत्तर प्रदेश) में चित्तू पांडेय ने समानांतर सरकार का नेतृत्व किया, अतः कथन 2 भी सही है।",
+      "subCategory": "भारतीय राष्ट्रीय आंदोलन व गांधी युग",
+      "questionType": "mcq",
+      "uuid": "2a7d3a57-3e41-51a7-80d7-72ff440cb04b",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "subjectId": "history",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 61,
+      "extra_data": {
+        "question_en": "Consider the following two statements: Statement 1: During the Quit India Movement parallel governments were established at Satara, Talcher and Ballia. Statement 2: The parallel government of Ballia was led by Chittu Pandey. Which of the two statements given above is correct?",
+        "options_en": [
+          "Both are correct",
+          "Only 1 is correct",
+          "Only 2 is correct",
+          "Both are wrong"
+        ],
+        "explanation_en": "During the Quit India Movement of 1942 parallel governments came up at Satara, Talcher and Ballia, so Statement 1 is correct. In Ballia (Uttar Pradesh) Chittu Pandey led the parallel government, hence Statement 2 is also correct."
+      }
+    },
+    {
+      "question": "बल्ब में सामान्यतः कौन-सी गैसें भरी जाती है?",
+      "options": [
+        "नाइट्रोजन और आर्गन",
+        "ऑक्सीजन और हाइड्रोजन",
+        "हीलियम और हाइड्रोजन",
+        "ऑक्सीजन और आर्गन"
+      ],
+      "correctIndex": 0,
+      "explanation": "बल्ब में नाइट्रोजन और आर्गन जैसी निष्क्रिय गैसें भरी जाती हैं, ताकि टंगस्टन-तंतु ऑक्सीजन की उपस्थिति में जलकर नष्ट न हो; ऑक्सीजन भरने से तंतु जल्दी जल जाता है।",
+      "subCategory": "दैनिक भौतिकी सिद्धांत",
+      "questionType": "mcq",
+      "uuid": "0269316a-e78e-5c27-8104-e0e8a0092e81",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Science"
+      ],
+      "subjectId": "science",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 62,
+      "extra_data": {
+        "question_en": "Which gases are generally filled in an electric bulb?",
+        "options_en": [
+          "Nitrogen and argon",
+          "Oxygen and hydrogen",
+          "Helium and hydrogen",
+          "Oxygen and argon"
+        ],
+        "explanation_en": "Inert gases such as nitrogen and argon are filled in a bulb so that the tungsten filament does not burn away in the presence of oxygen; if oxygen were filled, the filament would burn out quickly."
+      }
+    },
+    {
+      "question": "संघ लोक सेवा आयोग के अध्यक्ष को निम्नलिखित में से किसके द्वारा पद से हटाया जा सकता है?",
+      "options": [
+        "राष्ट्रपति द्वारा",
+        "प्रधानमंत्री द्वारा",
+        "महाभियोग द्वारा",
+        "मंत्रि-परिषद् द्वारा"
+      ],
+      "correctIndex": 0,
+      "explanation": "संघ लोक सेवा आयोग के अध्यक्ष को राष्ट्रपति द्वारा पद से हटाया जा सकता है, और वह भी सर्वोच्च न्यायालय की राय लेने के बाद।",
+      "subCategory": "संविधान संशोधन व आयोग",
+      "questionType": "mcq",
+      "uuid": "5c666cf0-1701-54f1-8ea9-15780b6a1871",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "subjectId": "polity",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 63,
+      "extra_data": {
+        "question_en": "By whom can the Chairman of the Union Public Service Commission be removed from office?",
+        "options_en": [
+          "By the President",
+          "By the Prime Minister",
+          "By impeachment",
+          "By the Council of Ministers"
+        ],
+        "explanation_en": "The Chairman of the Union Public Service Commission can be removed from office by the President, and that too after taking the opinion of the Supreme Court."
+      }
+    },
+    {
+      "question": "निम्नलिखित कथनों पर विचार कीजिये: कथन 1: सहकारी संघवाद नीति आयोग के मार्गदर्शक सिद्धान्तों में से एक है। कथन 2: नीति आयोग द्वारा ऊपर से नीचे की ओर दृष्टिकोण को अपनाया जाता है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": [
+        "केवल कथन 1 सही है",
+        "केवल कथन 2 सही है",
+        "कथन 1 और कथन 2 दोनों सही हैं",
+        "कथन 1 और कथन 2 दोनों गलत हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "सहकारी संघवाद नीति आयोग के मार्गदर्शक सिद्धांतों में शामिल है, इसलिए पहला कथन सही है। नीति आयोग ऊपर से नीचे की जगह नीचे से ऊपर का दृष्टिकोण अपनाता है — अतः दूसरा कथन गलत है।",
+      "subCategory": "भारतीय संविधान व राजव्यवस्था",
+      "questionType": "mcq",
+      "uuid": "cc353726-8bad-5f98-8003-04d02e82d537",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "subjectId": "polity",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 64,
+      "extra_data": {
+        "question_en": "Consider the following statements: Statement 1: Cooperative federalism is one of the guiding principles of NITI Aayog. Statement 2: NITI Aayog follows a top-down approach. Which of the statements given above is/are correct?",
+        "options_en": [
+          "Only Statement 1 is correct",
+          "Only Statement 2 is correct",
+          "Both Statement 1 and Statement 2 are correct",
+          "Both Statement 1 and Statement 2 are wrong"
+        ],
+        "explanation_en": "Cooperative federalism is among the guiding principles of NITI Aayog, so the first statement is correct. NITI Aayog follows a bottom-up approach instead of a top-down one, so the second statement is wrong."
+      }
+    },
+    {
+      "question": "काबिनी नदी किसकी सहायक नदी है?",
+      "options": [
+        "नर्मदा की",
+        "कावेरी की",
+        "तापी की",
+        "गोदावरी"
+      ],
+      "correctIndex": 1,
+      "explanation": "काबिनी नदी कावेरी की सहायक नदी है; यह कर्नाटक में बहती है।",
+      "subCategory": "मानसून व अपवाह तंत्र (नदियां)",
+      "questionType": "mcq",
+      "uuid": "1b1a0317-0f67-5dc1-bef1-ea54dd685e37",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "subjectId": "geography",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 65,
+      "extra_data": {
+        "question_en": "The Kabini river is a tributary of which river?",
+        "options_en": [
+          "Narmada",
+          "Kaveri",
+          "Tapti",
+          "Godavari"
+        ],
+        "explanation_en": "The Kabini river is a tributary of the Kaveri; it flows through Karnataka."
+      }
+    },
+    {
+      "question": "भारत की ग्यारहवीं पंचवर्षीय योजना के अंतर्गत किस क्षेत्र में सबसे अधिक परिव्यय किया गया?",
+      "options": [
+        "ऊर्जा क्षेत्र",
+        "ग्रामीण विकास",
+        "उद्योग व खनन",
+        "कृषि व सम्बद्ध"
+      ],
+      "correctIndex": 0,
+      "explanation": "ग्यारहवीं पंचवर्षीय योजना में सबसे अधिक परिव्यय ऊर्जा क्षेत्र के लिए रखा गया था।",
+      "subCategory": "नीति आयोग व केंद्र सरकार की योजनाएं",
+      "questionType": "mcq",
+      "uuid": "64ea8877-2406-50f1-84ef-6295d2a61d10",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "subjectId": "economics",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 66,
+      "extra_data": {
+        "question_en": "Under the Eleventh Five Year Plan of India, which sector received the largest outlay?",
+        "options_en": [
+          "Energy sector",
+          "Rural development",
+          "Industry and mining",
+          "Agriculture and allied sectors"
+        ],
+        "explanation_en": "In the Eleventh Five Year Plan the largest outlay was provided for the energy sector."
+      }
+    },
+    {
+      "question": "लेनिन की तीन माँगों, युद्ध समाप्त किया जाय, सारी जमीन किसानों के हवाले की जाय और बैंकों का राष्ट्रीयकरण किया जाय, को किस नाम से जाना जाता है?",
+      "options": [
+        "सोवियत थीसिस",
+        "कॉमिन्टर्न",
+        "अप्रैल थीसिस",
+        "पेत्रोग्राद थीसिस"
+      ],
+      "correctIndex": 2,
+      "explanation": "लेनिन की इन तीन माँगों को अप्रैल थीसिस कहा जाता है, जिसने रूसी क्रांति की दिशा तय की।",
+      "subCategory": "भारतीय राष्ट्रीय आंदोलन व गांधी युग",
+      "questionType": "mcq",
+      "uuid": "341ed1d3-7d59-58e8-a828-c9507ce37850",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "subjectId": "history",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 67,
+      "extra_data": {
+        "question_en": "Lenin's three demands, namely ending the war, handing over all land to the peasants and nationalising the banks, are known by which name?",
+        "options_en": [
+          "Soviet Thesis",
+          "Comintern",
+          "April Thesis",
+          "Petrograd Thesis"
+        ],
+        "explanation_en": "These three demands of Lenin are known as the April Thesis, which decided the direction of the Russian Revolution."
+      }
+    },
+    {
+      "question": "पौधों में जिंक का मुख्य कार्य क्या है?",
+      "options": [
+        "नाइट्रोजन का निर्माण",
+        "ट्रिप्टोफास के निर्माण हेतु आवश्यक",
+        "फास्फोरस का निर्माण",
+        "बोरोन की क्रिया को बढ़ाने हेतु"
+      ],
+      "correctIndex": 1,
+      "explanation": "पौधों में जिंक (जस्ता) सूक्ष्म पोषक है, जो ट्रिप्टोफास के निर्माण हेतु आवश्यक है; ट्रिप्टोफास से ऑक्सिन (इंडोल एसिटिक अम्ल) बनता है। जिंक की कमी से पत्तियों में क्लोरोसिस और वृद्धि-रुकावट होती है।",
+      "subCategory": "मानव शरीर व कार्यप्रणाली",
+      "questionType": "mcq",
+      "uuid": "bf4ec48f-cdd5-5d70-ad92-afced1bdb91a",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Science"
+      ],
+      "subjectId": "science",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 68,
+      "extra_data": {
+        "question_en": "What is the main function of zinc in plants?",
+        "options_en": [
+          "Formation of nitrogen",
+          "Necessary for the formation of tryptophan",
+          "Formation of phosphorus",
+          "To increase the action of boron"
+        ],
+        "explanation_en": "Zinc is a micronutrient in plants that is necessary for the formation of tryptophan; tryptophan gives rise to auxin (indole acetic acid). Deficiency of zinc causes chlorosis of leaves and stunted growth."
+      }
+    },
+    {
+      "question": "नौटंकी किस राज्य की लोक-नाट्य परंपरा है?",
+      "options": [
+        "राजस्थान राज्य",
+        "उत्तर प्रदेश",
+        "हरियाणा राज्य",
+        "बिहार राज्य"
+      ],
+      "correctIndex": 1,
+      "explanation": "नौटंकी उत्तर प्रदेश की लोक-नाट्य शैली है; राजस्थान में ख्याल, हरियाणा में सांग और बिहार में विद्यापति की परंपरा प्रसिद्ध है।",
+      "subCategory": "कला एवं संस्कृति",
+      "questionType": "mcq",
+      "uuid": "1a39fa56-f21a-5cee-90b7-55ff7d86f02c",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Current Affairs"
+      ],
+      "subjectId": "current_affairs",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 69,
+      "extra_data": {
+        "question_en": "Nautanki is the folk theatre tradition of which State?",
+        "options_en": [
+          "Rajasthan",
+          "Uttar Pradesh",
+          "Haryana",
+          "Bihar"
+        ],
+        "explanation_en": "Nautanki is a folk theatre form of Uttar Pradesh; Khyal is famous in Rajasthan, Sang in Haryana and the Vidyapati tradition in Bihar."
+      }
+    },
+    {
+      "question": "निम्नलिखित दो कथनों पर विचार कीजिए: कथन 1: सहकारी संघवाद भारतीय संविधान की एक मार्गदर्शक अवधारणा है। कथन 2: नीति आयोग ‘ऊपर से नीचे’ योजना बनाने की प्रणाली को बढ़ावा देता है। उपर्युक्त दोनों कथनों में से कौन-सा सही है?",
+      "options": [
+        "केवल 1 सही है",
+        "केवल 2 सही है",
+        "दोनों सही हैं",
+        "दोनों गलत हैं"
+      ],
+      "correctIndex": 0,
+      "explanation": "संविधान में संघ तथा राज्यों के बीच सहयोग की भावना को सहकारी संघवाद कहा जाता है और यह शासन की मार्गदर्शक अवधारणा है, अतः कथन 1 सही है। नीति आयोग राज्यों की भागीदारी वाला ‘नीचे से ऊपर’ दृष्टिकोण अपनाता है, इसलिए कथन 2 गलत है।",
+      "subCategory": "संविधान संशोधन व आयोग",
+      "questionType": "mcq",
+      "uuid": "8ec7a588-f1cb-5783-b21c-86fc3eb25ab3",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "subjectId": "polity",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 70,
+      "extra_data": {
+        "question_en": "Consider the following two statements: Statement 1: Cooperative federalism is a guiding concept of the Indian Constitution. Statement 2: NITI Aayog promotes a 'top-down' system of planning. Which of the two statements given above is correct?",
+        "options_en": [
+          "Only 1 is correct",
+          "Only 2 is correct",
+          "Both are correct",
+          "Both are wrong"
+        ],
+        "explanation_en": "The spirit of cooperation between the Union and the States is called cooperative federalism and it is a guiding concept of governance, so Statement 1 is correct. NITI Aayog follows a 'bottom-up' approach with the participation of States, so Statement 2 is wrong."
+      }
+    },
+    {
+      "question": "गोवा में कमीशन हुआ तटरक्षक पोत अमूल्य किस श्रेणी की तेज़ गश्ती नौका है?",
+      "options": [
+        "सामुद्र श्रेणी",
+        "विक्रांत श्रेणी",
+        "आदम्य श्रेणी",
+        "सुकन्या श्रेणी"
+      ],
+      "correctIndex": 2,
+      "explanation": "आई.सी.जी.एस. अमूल्य आदम्य श्रेणी की तीसरी नौका है, जिसे गोवा शिपयार्ड ने 60 प्रतिशत से अधिक स्वदेशी भागों से बनाया।",
+      "subCategory": "विज्ञान, रक्षा व पर्यावरण",
+      "questionType": "mcq",
+      "uuid": "8958fc8f-a289-5c0e-9325-2eec56d6e066",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Current Affairs"
+      ],
+      "subjectId": "current_affairs",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 71,
+      "extra_data": {
+        "question_en": "The coast guard vessel Amulya, commissioned in Goa, is a fast patrol boat of which class?",
+        "options_en": [
+          "Samudra class",
+          "Vikrant class",
+          "Adamya class",
+          "Sukanya class"
+        ],
+        "explanation_en": "I.C.G.S. Amulya is the third vessel of the Adamya class, built at Goa Shipyard with more than 60 per cent indigenous content."
+      }
+    },
+    {
+      "question": "निम्न में से कौन-सी पेटी ‘अश्व अक्षांश’ कहलाती है?",
+      "options": [
+        "उपोष्ण कटिबन्धीय उच्च दबाव पेटी",
+        "भूमध्यरेखीय निम्न दबाव पेटी",
+        "उपध्रुवीय निम्न दबाव पेटी",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "उपोष्ण कटिबंधीय उच्च दबाव पेटी को अश्व अक्षांश कहा जाता है, क्योंकि शांत हवा में घोड़े रुक जाते थे।",
+      "subCategory": "भारत का भौतिक भूगोल",
+      "questionType": "mcq",
+      "uuid": "ea3edee1-2947-5b79-955e-cd04160b73e3",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "subjectId": "geography",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 72,
+      "extra_data": {
+        "question_en": "Which of the following pressure belts is called the 'Horse Latitudes'?",
+        "options_en": [
+          "Sub-tropical high pressure belt",
+          "Equatorial low pressure belt",
+          "Sub-polar low pressure belt",
+          "None of the above"
+        ],
+        "explanation_en": "The sub-tropical high pressure belt is called the Horse Latitudes, because in the calm air the horses used to stand still."
+      }
+    },
+    {
+      "question": "वेदान्थंगल पक्षी अभयारण्य किस राज्य में स्थित है?",
+      "options": [
+        "महाराष्ट्र में",
+        "कर्नाटक में",
+        "केरल राज्य में",
+        "तमिलनाडु में"
+      ],
+      "correctIndex": 3,
+      "explanation": "वेदान्थंगल पक्षी अभयारण्य तमिलनाडु के चेंगलपट्टू ज़िले में है, जो प्रवासी पक्षियों के आगमन के साथ सक्रिय हो जाता है।",
+      "subCategory": "विज्ञान, रक्षा व पर्यावरण",
+      "questionType": "mcq",
+      "uuid": "012bdab8-4e29-5b3a-aba8-8a94e37e2696",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Current Affairs"
+      ],
+      "subjectId": "current_affairs",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 73,
+      "extra_data": {
+        "question_en": "In which State is the Vedanthangal Bird Sanctuary located?",
+        "options_en": [
+          "In Maharashtra",
+          "In Karnataka",
+          "In Kerala",
+          "In Tamil Nadu"
+        ],
+        "explanation_en": "The Vedanthangal Bird Sanctuary is in Chengalpattu district of Tamil Nadu and comes alive with the arrival of migratory birds."
+      }
+    },
+    {
+      "question": "निम्न कथनों में से कौन-सा कथन सही है/हैं? कथन 1: अनाज वाली फसलों में बाजरा सबसे अधिक शुष्क सहनशील फसल है। कथन 2: ‘पेनीसिटम ग्लॉकम’ बाजरा का वैज्ञानिक नाम है?",
+      "options": [
+        "केवल कथन 1",
+        "केवल कथन 2",
+        "कथन 1 और 2 दोनों",
+        "न कथन 1 और न कथन 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "बाजरा अनाज वाली फसलों में सबसे अधिक शुष्कता सहने वाली फसल माना जाता है, जो कम वर्षा वाले क्षेत्रों में भी पैदा हो जाता है। इसका वैज्ञानिक नाम पेनीसिटम ग्लॉकम है — इसलिए दोनों कथन सही हैं।",
+      "subCategory": "कृषि व खाद्य सुरक्षा",
+      "questionType": "mcq",
+      "uuid": "f74e7373-f726-5ce6-9f0a-f9d40be22da0",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "subjectId": "economics",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 74,
+      "extra_data": {
+        "question_en": "Which of the following statements is/are correct? Statement 1: Among cereal crops, bajra is the most drought tolerant crop. Statement 2: 'Pennisetum glaucum' is the scientific name of bajra.",
+        "options_en": [
+          "Only Statement 1",
+          "Only Statement 2",
+          "Both Statements 1 and 2",
+          "Neither Statement 1 nor Statement 2"
+        ],
+        "explanation_en": "Bajra is regarded as the most drought tolerant among cereal crops and grows even in low rainfall areas. Its scientific name is Pennisetum glaucum, so both statements are correct."
+      }
+    },
+    {
+      "question": "सिंधु जल संधि के अनुसार, भारत द्वारा उपयोग किए जा सकने वाले जल का प्रतिशत ________ है।",
+      "options": [
+        "50%",
+        "40%",
+        "30%",
+        "20%"
+      ],
+      "correctIndex": 3,
+      "explanation": "सिंधु जल संधि के अनुसार भारत पूर्वी नदियों (रावी, ब्यास, सतलुज) के जल का लगभग 20 प्रतिशत उपयोग कर सकता है।",
+      "subCategory": "भारत का भौतिक भूगोल",
+      "questionType": "mcq",
+      "uuid": "ebc51c5d-21af-5f0e-8c99-1db3d582700c",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "subjectId": "geography",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 75,
+      "extra_data": {
+        "question_en": "According to the Indus Waters Treaty, the percentage of water that India may use is ________.",
+        "options_en": [
+          "50%",
+          "40%",
+          "30%",
+          "20%"
+        ],
+        "explanation_en": "Under the Indus Waters Treaty India may use about 20 per cent of the water, that of the eastern rivers (Ravi, Beas and Sutlej)."
+      }
+    },
+    {
+      "question": "18 ग्राम में किस पदार्थ के अणुओं की संख्या सबसे अधिक होगी?",
+      "options": [
+        "मेथेन",
+        "जल",
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड"
+      ],
+      "correctIndex": 0,
+      "explanation": "मोल = द्रव्यमान ÷ मोलर द्रव्यमान; मेथेन 16 ग्राम/मोल से 18 ग्राम में 1.125 मोल बनते हैं, जबकि जल 1 मोल, ऑक्सीजन 0.56 मोल और कार्बन डाइऑक्साइड 0.41 मोल।",
+      "subCategory": "रासायनिक यौगिक व आवर्त सारणी",
+      "questionType": "mcq",
+      "uuid": "18f55abb-d11c-532c-b1fc-f80125dca8a1",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Science"
+      ],
+      "subjectId": "science",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 76,
+      "extra_data": {
+        "question_en": "In 18 grams of which substance will the number of molecules be the largest?",
+        "options_en": [
+          "Methane",
+          "Water",
+          "Oxygen",
+          "Carbon dioxide"
+        ],
+        "explanation_en": "Moles = mass divided by molar mass; with methane at 16 grams per mole, 18 grams gives 1.125 moles, whereas water gives 1 mole, oxygen 0.56 mole and carbon dioxide 0.41 mole."
+      }
+    },
+    {
+      "question": "तरल सम्पत्तियों में कौन शामिल नहीं है?",
+      "options": [
+        "देनदार",
+        "बैंक में रोकड",
+        "रहतिया",
+        "हाथ में रोकड"
+      ],
+      "correctIndex": 2,
+      "explanation": "तरल संपत्तियों में रहतिया (स्टॉक) शामिल नहीं होता, क्योंकि उसे तुरंत नकद में बदलना कठिन है।",
+      "subCategory": "बैंकिंग व आरबीआई मौद्रिक नीति",
+      "questionType": "mcq",
+      "uuid": "d83881eb-9cb6-5e2d-8b4a-7b4c376aee80",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "subjectId": "economics",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 77,
+      "extra_data": {
+        "question_en": "Which of the following is not included in liquid assets?",
+        "options_en": [
+          "Debtors",
+          "Cash in bank",
+          "Stock in hand",
+          "Cash in hand"
+        ],
+        "explanation_en": "Stock in hand is not included in liquid assets because it cannot be converted into cash immediately."
+      }
+    },
+    {
+      "question": "‘इल्बर्ट बिल विवाद’ किससे सम्बन्धित था?",
+      "options": [
+        "शिक्षा व्यवस्था विषय",
+        "सैन्य बल विषय",
+        "कर प्रणाली विषय",
+        "न्यायपालिका विषय"
+      ],
+      "correctIndex": 3,
+      "explanation": "इल्बर्ट बिल विवाद भारतीय न्यायाधीशों की न्यायपालिका में भागीदारी से जुड़ा था, इसलिए यह न्यायपालिका विषय है।",
+      "subCategory": "भारतीय संविधान व राजव्यवस्था",
+      "questionType": "mcq",
+      "uuid": "595745f7-005f-53d8-90fb-065eeca3a0e7",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "subjectId": "polity",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 78,
+      "extra_data": {
+        "question_en": "The 'Ilbert Bill controversy' was related to which subject?",
+        "options_en": [
+          "Education system",
+          "Armed forces",
+          "Taxation system",
+          "Judiciary"
+        ],
+        "explanation_en": "The Ilbert Bill controversy was connected with the participation of Indian judges in the judiciary, so it relates to the judiciary."
+      }
+    },
+    {
+      "question": "सही विकल्प का चुनाव करें कि नीचे दिये गये कथन क्रमशः सत्य हैं या असत्य: 1. मनुष्य के कानों के लिये सुनाई देने वाली रेंज 20 हर्ट्ज़ से 20000 हर्ट्ज़ है। 2. अल्ट्रासाउंड में कम्पनों की आवृत्ति 20000 हर्ट्ज़ से अधिक होती है। 3. 1 हर्ट्ज़, 1 कम्पन प्रति मिनट के बराबर होता है। 4. 1 हर्ट्ज़, 60 कम्पन प्रति मिनट के बराबर होता है।",
+      "options": [
+        "1 सत्य, 2 सत्य, 3 असत्य, 4 सत्य",
+        "1 सत्य, 2 सत्य, 3 सत्य, 4 असत्य",
+        "1 सत्य, 2 असत्य, 3 सत्य, 4 असत्य",
+        "1 असत्य, 2 सत्य, 3 असत्य, 4 सत्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "मनुष्य 20 से 20000 हर्ट्ज़ तक की ध्वनि सुन सकता है और 20000 हर्ट्ज़ से अधिक आवृत्ति की ध्वनि अल्ट्रासाउंड कहलाती है। 1 हर्ट्ज़ का अर्थ 1 कंपन प्रति सेकंड है, यानी 60 कंपन प्रति मिनट — अतः कथन 1, 2 और 4 सत्य तथा कथन 3 असत्य है।",
+      "subCategory": "दैनिक भौतिकी सिद्धांत",
+      "questionType": "mcq",
+      "uuid": "2e5ad404-fbce-5114-ac45-160ab6cb89da",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Science"
+      ],
+      "subjectId": "science",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 79,
+      "extra_data": {
+        "question_en": "Choose the correct option showing whether the statements given below are true or false respectively: 1. The audible range for human ears is 20 hertz to 20000 hertz. 2. In ultrasound the frequency of vibrations is more than 20000 hertz. 3. 1 hertz is equal to 1 vibration per minute. 4. 1 hertz is equal to 60 vibrations per minute.",
+        "options_en": [
+          "1 True, 2 True, 3 False, 4 True",
+          "1 True, 2 True, 3 True, 4 False",
+          "1 True, 2 False, 3 True, 4 False",
+          "1 False, 2 True, 3 False, 4 True"
+        ],
+        "explanation_en": "A human being can hear sound from 20 to 20000 hertz and sound of frequency more than 20000 hertz is called ultrasound. 1 hertz means 1 vibration per second, that is 60 vibrations per minute, so Statements 1, 2 and 4 are true and Statement 3 is false."
+      }
+    },
+    {
+      "question": "निम्नलिखित कथनों पर विचार कीजिये: कथन 1: ‘नई रोश्नी’ 18 से 65 वर्ष की आयु वर्ग की अल्पसंख्यक समुदाय की महिलाओं के लिए एक केन्द्रीय क्षेत्र की योजना है। कथन 2: इस योजना को अब ‘पी.एम.-विकास’ के एक घटक के रूप में विलय कर दिया गया है। उपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "options": [
+        "केवल कथन 1 सही है",
+        "कथन 1 और कथन 2 दोनों सही हैं",
+        "केवल कथन 2 सही है",
+        "कथन 1 और कथन 2 दोनों गलत हैं"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘नई रोश्नी’ अल्पसंख्यक समुदाय की 18 से 65 वर्ष की महिलाओं के नेतृत्व-विकास के लिए केंद्रीय क्षेत्र की योजना है। इसे अब पी.एम.-विकास (प्रधानमंत्री विरासत का संवर्धन) योजना के घटक के रूप में समाहित कर दिया गया है — अतः दोनों कथन सही हैं।",
+      "subCategory": "योजनाएं व कार्यक्रम",
+      "questionType": "mcq",
+      "uuid": "2cf357d2-6f96-5a25-99af-930026dccf36",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Current Affairs"
+      ],
+      "subjectId": "current_affairs",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 80,
+      "extra_data": {
+        "question_en": "Consider the following statements: Statement 1: 'Nai Roshni' is a central sector scheme for women of minority communities in the age group of 18 to 65 years. Statement 2: This scheme has now been merged as a component of 'P.M.-VIKAS'. Which of the statements given above is/are correct?",
+        "options_en": [
+          "Only Statement 1 is correct",
+          "Both Statement 1 and Statement 2 are correct",
+          "Only Statement 2 is correct",
+          "Both Statement 1 and Statement 2 are wrong"
+        ],
+        "explanation_en": "'Nai Roshni' is a central sector scheme for leadership development of women of the minority community aged 18 to 65 years. It has now been subsumed as a component of the P.M.-VIKAS (Pradhan Mantri Virasat Ka Samvardhan) scheme, so both statements are correct."
+      }
+    },
+    {
+      "question": "निम्नलिखित तीन कथनों पर विचार कीजिए: कथन 1: कीव यूक्रेन की राजधानी है। कथन 2: क्षेत्रफल की दृष्टि से यूक्रेन यूरोप का तीसरा सबसे बड़ा देश है। कथन 3: यूक्रेन की सीमा रूस से लगती है। उपर्युक्त तीनों कथनों में से कौन-से सही हैं?",
+      "options": [
+        "केवल 1 और 2 सही हैं",
+        "केवल 2 और 3 सही हैं",
+        "केवल 1 और 3 सही हैं",
+        "1, 2 और 3 सही हैं"
+      ],
+      "correctIndex": 2,
+      "explanation": "कीव यूक्रेन की राजधानी है और यूक्रेन की सीमा रूस सहित बेलारूस, पोलैंड, स्लोवाकिया, हंगरी, रोमानिया तथा मोल्दोवा से लगती है, अतः कथन 1 और 3 सही हैं। क्षेत्रफल के आधार पर यूक्रेन यूरोप का दूसरा सबसे बड़ा देश है (रूस के बाद), तीसरा नहीं — इसलिए कथन 2 गलत है।",
+      "subCategory": "विश्व भूगोल व महाद्वीप",
+      "questionType": "mcq",
+      "uuid": "e7c291bf-6558-53f5-91a4-e848af0b3816",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "subjectId": "geography",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 81,
+      "extra_data": {
+        "question_en": "Consider the following three statements: Statement 1: Kyiv is the capital of Ukraine. Statement 2: In terms of area Ukraine is the third largest country of Europe. Statement 3: Ukraine shares a border with Russia. Which of the three statements given above are correct?",
+        "options_en": [
+          "Only 1 and 2 are correct",
+          "Only 2 and 3 are correct",
+          "Only 1 and 3 are correct",
+          "1, 2 and 3 are correct"
+        ],
+        "explanation_en": "Kyiv is the capital of Ukraine and Ukraine shares borders with several countries including Russia, so Statements 1 and 3 are correct. The largest country of Europe is Russia; Ukraine does not stand third in area, so Statement 2 is wrong."
+      }
+    },
+    {
+      "question": "किस वर्ष में मुगल बादशाह आलम के द्वारा कम्पनी को ‘बंगाल की दीवानी’ प्रदान की गई थी?",
+      "options": [
+        "1762 में",
+        "1765 में",
+        "1763 में",
+        "1764 में"
+      ],
+      "correctIndex": 1,
+      "explanation": "1765 में शाह आलम द्वितीय ने कंपनी को बंगाल, बिहार और उड़ीसा की दीवानी दी; यही कंपनी-राज की शुरुआत मानी जाती है।",
+      "subCategory": "भारतीय राष्ट्रीय आंदोलन व गांधी युग",
+      "questionType": "mcq",
+      "uuid": "8a43ea27-d5d9-58cd-bd3e-50ad561fe44d",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "subjectId": "history",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 82,
+      "extra_data": {
+        "question_en": "In which year did the Mughal Emperor Alam grant the Diwani of Bengal to the Company?",
+        "options_en": [
+          "In 1762",
+          "In 1765",
+          "In 1763",
+          "In 1764"
+        ],
+        "explanation_en": "In 1765 Shah Alam II gave the Company the diwani of Bengal, Bihar and Orissa, which is taken as the beginning of Company rule."
+      }
+    },
+    {
+      "question": "हड़प्पा सभ्यता के निम्नांकित स्थलों में किस स्थान पर पुराविदों को जुते हुए खेत के प्रमाण मिले हैं?",
+      "options": [
+        "हड़प्पा",
+        "मोहनजोदड़ो",
+        "बनवाली",
+        "कालीबंगा"
+      ],
+      "correctIndex": 3,
+      "explanation": "हड़प्पा सभ्यता के स्थल कालीबंगा में पुरातत्वविदों को जुते हुए खेत के प्रमाण मिले हैं, जो कृषि का स्पष्ट साक्ष्य है।",
+      "subCategory": "प्राचीन भारत व वैदिक काल",
+      "questionType": "mcq",
+      "uuid": "a2da1b28-b182-5fb7-8a9f-c20ab322c584",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "subjectId": "history",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 83,
+      "extra_data": {
+        "question_en": "At which of the following sites of the Harappan civilisation did archaeologists find evidence of a ploughed field?",
+        "options_en": [
+          "Harappa",
+          "Mohenjodaro",
+          "Banawali",
+          "Kalibangan"
+        ],
+        "explanation_en": "Archaeologists found evidence of a ploughed field at Kalibangan, a site of the Harappan civilisation, which is clear proof of agriculture."
+      }
+    },
+    {
+      "question": "एशियाई राइफ़ल व पिस्टल चैंपियनशिप 2026 में ईशा सिंह ने महिलाओं की 10 मीटर एयर पिस्टल स्पर्धा में कौन-सा पदक जीता?",
+      "options": [
+        "स्वर्ण पदक",
+        "रजत पदक",
+        "कांस्य पदक",
+        "कोई पदक नहीं"
+      ],
+      "correctIndex": 0,
+      "explanation": "दिल्ली में हुई एशियाई राइफ़ल व पिस्टल चैंपियनशिप में ईशा सिंह ने 10 मीटर एयर पिस्टल की व्यक्तिगत स्पर्धा में स्वर्ण जीता।",
+      "subCategory": "पुरस्कार व खेल 2026",
+      "questionType": "mcq",
+      "uuid": "942b857d-fa36-5ad7-82dd-b08eb4071f29",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Current Affairs"
+      ],
+      "subjectId": "current_affairs",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 84,
+      "extra_data": {
+        "question_en": "Which medal did Isha Singh win in the women's 10 metre air pistol event at the Asian Rifle and Pistol Championship 2026?",
+        "options_en": [
+          "Gold medal",
+          "Silver medal",
+          "Bronze medal",
+          "No medal"
+        ],
+        "explanation_en": "At the Asian Rifle and Pistol Championship held in Delhi, Isha Singh won gold in the individual 10 metre air pistol event."
+      }
+    },
+    {
+      "question": "यदि राष्ट्रपति का पद किन्हीं कारणों से रिक्त हो जाता है तो इसे कितनी समय सीमा के अन्दर भरा जाना आवश्यक है?",
+      "options": [
+        "1 वर्ष",
+        "18 माह",
+        "6 माह",
+        "3 माह"
+      ],
+      "correctIndex": 2,
+      "explanation": "राष्ट्रपति का पद रिक्त होने पर उपराष्ट्रपति कार्यभार संभालते हैं और 6 माह के भीतर नया निर्वाचन होना आवश्यक है; यह व्यवस्था अनुच्छेद 62 में है।",
+      "subCategory": "संसद व राष्ट्रपति",
+      "questionType": "mcq",
+      "uuid": "02850981-717d-55fd-8544-2199f4703723",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "subjectId": "polity",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 85,
+      "extra_data": {
+        "question_en": "If the office of the President falls vacant for any reason, within what period must it be filled?",
+        "options_en": [
+          "1 year",
+          "18 months",
+          "6 months",
+          "3 months"
+        ],
+        "explanation_en": "When the office of the President falls vacant the Vice-President takes charge and a fresh election must be held within six months; this arrangement is in Article 62."
+      }
+    },
+    {
+      "question": "कंप्यूटर की द्वितीय पीढ़ी में किसका प्रयोग हुआ था?",
+      "options": [
+        "ट्रांजिस्टर",
+        "वैक्यूम ट्यूब",
+        "एकीकृत परिपथ",
+        "माइक्रोप्रोसेसर"
+      ],
+      "correctIndex": 0,
+      "explanation": "ट्रांजिस्टर के आने से कंप्यूटर छोटे, तेज़ और कम ऊष्मा बनाने वाले हो गए।",
+      "subCategory": "हार्डवेयर व कंप्यूटर मेमोरी",
+      "questionType": "mcq",
+      "uuid": "63577a1b-c179-5154-bec7-5c2bfc937298",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer"
+      ],
+      "subjectId": "computer",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 86,
+      "extra_data": {
+        "question_en": "What was used in the second generation of computers?",
+        "options_en": [
+          "Transistors",
+          "Vacuum tubes",
+          "Integrated circuits",
+          "Microprocessors"
+        ],
+        "explanation_en": "With the arrival of transistors, computers became smaller, faster and generated less heat."
+      }
+    },
+    {
+      "question": "एम.एस. एक्सेल की कार्यपुस्तिका सामान्य विस्तार क्या है?",
+      "options": [
+        "एक्स.एल.एस.एक्स.",
+        "एक्स.एल.एस.डब्ल्यू.",
+        "डी.ओ.सी.एक्स.",
+        "पी.पी.टी.एक्स."
+      ],
+      "correctIndex": 0,
+      "explanation": "एक्सेल की कार्यपुस्तिका एक्स.एल.एस.एक्स. में सुरक्षित होती है, जिसमें कई कार्यपत्रक रह सकते हैं।",
+      "subCategory": "ऑपरेटिंग सिस्टम व सॉफ़्टवेयर",
+      "questionType": "mcq",
+      "uuid": "446f3363-6b78-56d7-870e-b2635799570e",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer"
+      ],
+      "subjectId": "computer",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 87,
+      "extra_data": {
+        "question_en": "What is the usual extension of a workbook in MS Excel?",
+        "options_en": [
+          ".XLSX",
+          ".XLSW",
+          ".DOCX",
+          ".PPTX"
+        ],
+        "explanation_en": "An Excel workbook is saved as .XLSX, and it may contain several worksheets."
+      }
+    },
+    {
+      "question": "निम्नलिखित में से कौन-सा एक मदरबोर्ड कारक आमतौर पर अतिरिक्त घटकों के लिए सबसे अधिक विस्तार स्लाट प्रदान करता है?",
+      "options": [
+        "मिनी आई.टी.एक्स. बोर्ड",
+        "मानक ए.टी.एक्स. बोर्ड",
+        "माइक्रो ए.टी.एक्स. बोर्ड",
+        "डी.टी.एक्स. बोर्ड"
+      ],
+      "correctIndex": 1,
+      "explanation": "मानक ए.टी.एक्स. बोर्ड में सबसे अधिक विस्तार स्लॉट मिलते हैं, इसलिए अतिरिक्त घटक जोड़ने में यह सबसे सुविधाजनक है।",
+      "subCategory": "हार्डवेयर व कंप्यूटर मेमोरी",
+      "questionType": "mcq",
+      "uuid": "1805cb55-1acd-5135-9198-fce21963ff72",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer"
+      ],
+      "subjectId": "computer",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 88,
+      "extra_data": {
+        "question_en": "Which of the following motherboard form factors usually provides the largest number of expansion slots for additional components?",
+        "options_en": [
+          "Mini-ITX board",
+          "Standard ATX board",
+          "Micro-ATX board",
+          "DTX board"
+        ],
+        "explanation_en": "A standard ATX board offers the largest number of expansion slots, so it is the most convenient for adding extra components."
+      }
+    },
+    {
+      "question": "विंडोज़ चिह्न के साथ डी दबाने पर क्या होता है?",
+      "options": [
+        "सभी फ़ाइलें खुल जाती हैं",
+        "नई विंडो बन जाती है",
+        "कंप्यूटर बंद हो जाता है",
+        "डेस्कटॉप दिखने लगता है"
+      ],
+      "correctIndex": 3,
+      "explanation": "यह संयोजन खुली विंडो को छिपाकर सीधे डेस्कटॉप पर ले आता है।",
+      "subCategory": "ऑपरेटिंग सिस्टम व सॉफ़्टवेयर",
+      "questionType": "mcq",
+      "uuid": "a6ac2307-3291-5f67-855a-827cfd1ab64f",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer"
+      ],
+      "subjectId": "computer",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 89,
+      "extra_data": {
+        "question_en": "What happens when you press D along with the Windows key?",
+        "options_en": [
+          "All files open",
+          "A new window is created",
+          "The computer shuts down",
+          "The desktop is shown"
+        ],
+        "explanation_en": "This combination hides the open windows and brings you directly to the desktop."
+      }
+    },
+    {
+      "question": "जिस हमले में अत्यधिक अनुरोध भरकर सेवा रोक दी जाती है, वह क्या कहलाता है?",
+      "options": [
+        "ट्रोजन हॉर्स",
+        "स्पैम ई-मेल",
+        "डिनायल ऑफ सर्विस",
+        "फिशिंग हमला"
+      ],
+      "correctIndex": 2,
+      "explanation": "डिनायल ऑफ सर्विस (डॉस) हमले में सर्वर पर अनुरोधों की बाढ़ आ जाती है और वैध उपयोगकर्ता सेवा नहीं पा पाते; ट्रोजन और फिशिंग अलग प्रकार के हमले हैं।",
+      "subCategory": "साइबर सुरक्षा",
+      "questionType": "mcq",
+      "uuid": "039fb862-d42c-5bab-b42d-0957aee6353b",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer"
+      ],
+      "subjectId": "computer",
+      "paperSection": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "questionNo": 90,
+      "extra_data": {
+        "question_en": "An attack in which a service is stopped by flooding it with excessive requests is called:",
+        "options_en": [
+          "Trojan horse",
+          "Spam e-mail",
+          "Denial of service",
+          "Phishing attack"
+        ],
+        "explanation_en": "In a denial of service (DoS) attack a flood of requests reaches the server and genuine users cannot get the service; Trojans and phishing are different kinds of attacks."
+      }
+    },
+    {
+      "question": "निम्नलिखित कथनों का परीक्षण कीजिये: 1. क, ख से अधिक अंक अर्जित करता है। 2. ख, ग से कम अंक अर्जित करता है। 3. ग, क से अधिक अंक अर्जित करता है। 4. घ, क से अधिक अंक लेकिन ग से कम अंक अर्जित करता है। उपर्युक्त के आधार पर कौन सबसे अधिक अंक अर्जित करता है?",
+      "options": [
+        "क",
+        "ग",
+        "ख",
+        "घ"
+      ],
+      "correctIndex": 1,
+      "explanation": "कथन 1 व 2 से क सबसे अधिक और ख सबसे कम नहीं, बल्कि ग क से ऊपर है (कथन 3), इसलिए क्रम ग, क, ख बनता है। घ, क से अधिक पर ग से कम है, अतः घ दूसरे स्थान पर आता है और सबसे अधिक अंक ग के हैं।",
+      "subCategory": "दिशा, पंक्ति व घड़ी-कैलेंडर",
+      "questionType": "mcq",
+      "uuid": "e232156a-5b2f-56f9-bd05-b33db13cd007",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 91,
+      "extra_data": {
+        "question_en": "Test the following statements: 1. K scores more marks than Kh. 2. Kh scores less marks than G. 3. G scores more marks than K. 4. Gh scores more marks than K but less than G. On the basis of the above, who scores the highest marks?",
+        "options_en": [
+          "K",
+          "G",
+          "Kh",
+          "Gh"
+        ],
+        "explanation_en": "From Statements 1 and 2, K is above Kh; Statement 3 puts G above K, so the order is G, K, Kh. Gh is above K but below G, hence Gh comes second and G scores the highest marks."
+      }
+    },
+    {
+      "question": "एक थैले में 5 और 10 रुपये के सिक्के 3:2 में हैं; कुल सिक्के 70 हैं, तो 5 रुपये के सिक्के कितने हैं?",
+      "options": [
+        "42",
+        "28",
+        "35",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल 5 भाग = 70, इसलिए 1 भाग 14; 5 रुपये के सिक्के 3 × 14 = 42 हैं।",
+      "subCategory": "अंकगणितीय तर्क",
+      "questionType": "mcq",
+      "uuid": "d93a6c83-6904-5fa4-8fbf-325793a319c1",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 92,
+      "extra_data": {
+        "question_en": "In a bag the five rupee and ten rupee coins are in the ratio 3:2; if the total number of coins is 70, how many five rupee coins are there?",
+        "options_en": [
+          "42",
+          "28",
+          "35",
+          "45"
+        ],
+        "explanation_en": "The total is 5 parts = 70, so one part is 14; the five rupee coins are 3 × 14 = 42."
+      }
+    },
+    {
+      "question": "एक पंक्ति में राम बाएँ से बारहवें और दाएँ से नौवें स्थान पर है; पंक्ति में कुल कितने व्यक्ति हैं?",
+      "options": [
+        "20",
+        "19",
+        "21",
+        "22"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल संख्या = 12 + 9 − 1 = 20; राम को दोनों बार गिनने के कारण एक घटाया जाता है।",
+      "subCategory": "दिशा, पंक्ति व घड़ी-कैलेंडर",
+      "questionType": "mcq",
+      "uuid": "f1c5cedf-72cb-5353-aaaa-8d0bf32157fa",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 93,
+      "extra_data": {
+        "question_en": "In a row Ram is twelfth from the left and ninth from the right; how many persons are there in the row?",
+        "options_en": [
+          "20",
+          "19",
+          "21",
+          "22"
+        ],
+        "explanation_en": "Total number = 12 + 9 − 1 = 20; one is subtracted because Ram has been counted twice."
+      }
+    },
+    {
+      "question": "किसी कूट में प्रत्येक व्यंजन के स्थान पर उसके तुरंत बाद वाला व्यंजन लिखा जाता है, जैसे कमल का कूट खयव है। नगर का कूट क्या होगा?",
+      "options": [
+        "मघल",
+        "पघल",
+        "पगल",
+        "पघव"
+      ],
+      "correctIndex": 1,
+      "explanation": "वर्णमाला में न के बाद प, ग के बाद घ और र के बाद ल आता है; इसलिए नगर का कूट पघल होगा।",
+      "subCategory": "कोडिंग-डिकोडिंग",
+      "questionType": "mcq",
+      "uuid": "579f7611-1888-5d4e-b2f2-52a1b9ae91d3",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 94,
+      "extra_data": {
+        "question_en": "In a certain code each consonant is replaced by the consonant immediately following it, for example Kamal is coded as Khayav. What will be the code of Nagar?",
+        "options_en": [
+          "Maghal",
+          "Paghal",
+          "Pagal",
+          "Paghv"
+        ],
+        "explanation_en": "In the alphabet the letter after Na is Pa, after Ga is Gha and after Ra is La, so the code of Nagar will be Paghal."
+      }
+    },
+    {
+      "question": "किसी वर्ष 26 जनवरी को शुक्रवार था; उस वर्ष लीप वर्ष होने पर अगले वर्ष 26 जनवरी को कौन-सा दिन होगा?",
+      "options": [
+        "शनिवार",
+        "रविवार",
+        "सोमवार",
+        "मंगलवार"
+      ],
+      "correctIndex": 1,
+      "explanation": "लीप वर्ष में 366 दिन होते हैं, यानी 52 सप्ताह और 2 दिन अतिरिक्त — शुक्रवार से दो दिन आगे रविवार।",
+      "subCategory": "दिशा, पंक्ति व घड़ी-कैलेंडर",
+      "questionType": "mcq",
+      "uuid": "f004530b-cec7-50f5-abbc-01041903c1e0",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 95,
+      "extra_data": {
+        "question_en": "In a certain year 26 January was a Friday; if that year was a leap year, what day will 26 January of the next year be?",
+        "options_en": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Tuesday"
+        ],
+        "explanation_en": "A leap year has 366 days, that is 52 weeks and 2 extra days, so two days after Friday is Sunday."
+      }
+    },
+    {
+      "question": "एक व्यक्ति दक्षिण की ओर 6 किमी चला, फिर बाएँ मुड़कर 4 किमी चला, फिर बाएँ मुड़कर 5 किमी चला, फिर दाएँ मुड़कर 3 किमी चला। अब उसका मुँह किस दिशा में है?",
+      "options": [
+        "उत्तर",
+        "पूर्व",
+        "दक्षिण",
+        "पश्चिम"
+      ],
+      "correctIndex": 1,
+      "explanation": "दक्षिण से बाएँ मुड़ने पर मुँह पूर्व, फिर बाएँ मुड़ने पर उत्तर, अंत में दाएँ मुड़ने पर मुँह पूर्व की ओर हो जाता है।",
+      "subCategory": "दिशा, पंक्ति व घड़ी-कैलेंडर",
+      "questionType": "mcq",
+      "uuid": "03ed5f0e-242a-59d3-a741-1caf241dd435",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "subjectId": "reasoning",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 96,
+      "extra_data": {
+        "question_en": "A person walked 6 km towards the south, then turned left and walked 4 km, then turned left and walked 5 km, then turned right and walked 3 km. In which direction is he facing now?",
+        "options_en": [
+          "North",
+          "East",
+          "South",
+          "West"
+        ],
+        "explanation_en": "Turning left from south the face turns east, turning left again it turns north, and finally turning right the face turns east."
+      }
+    },
+    {
+      "question": "दो घनों के आयतनों का अनुपात 27:64 है; उनके सम्पूर्ण पृष्ठों के क्षेत्रफलों का अनुपात क्या होगा?",
+      "options": [
+        "3:8",
+        "3:4",
+        "27:64",
+        "9:16"
+      ],
+      "correctIndex": 3,
+      "explanation": "आयतन भुजा की तीसरी घात के अनुपात में होता है, इसलिए भुजाओं का अनुपात 3:4 है; पृष्ठ-क्षेत्रफल भुजा की दूसरी घात के अनुपात में होता है, अतः सम्पूर्ण पृष्ठों का अनुपात 9:16 होगा।",
+      "subCategory": "अंकगणितीय तर्क",
+      "questionType": "mcq",
+      "uuid": "75df4c63-f39f-5c41-8157-91e2078c0b92",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "subjectId": "math",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 97,
+      "extra_data": {
+        "question_en": "The ratio of the volumes of two cubes is 27:64; what will be the ratio of their total surface areas?",
+        "options_en": [
+          "3:8",
+          "3:4",
+          "27:64",
+          "9:16"
+        ],
+        "explanation_en": "Volume varies as the cube of the side, so the ratio of the sides is 3:4; surface area varies as the square of the side, hence the ratio of total surface areas will be 9:16."
+      }
+    },
+    {
+      "question": "12 मीटर × 10 मीटर × 4 मीटर के कमरे का आयतन कितना होगा?",
+      "options": [
+        "120 घन मीटर",
+        "240 घन मीटर",
+        "640 घन मीटर",
+        "480 घन मीटर"
+      ],
+      "correctIndex": 3,
+      "explanation": "आयतन लंबाई × चौड़ाई × ऊँचाई = 12 × 10 × 4 = 480 घन मीटर।",
+      "subCategory": "अंकगणितीय तर्क",
+      "questionType": "mcq",
+      "uuid": "d0b45757-111e-5c28-b28d-c08a6c206bd6",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "subjectId": "math",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 98,
+      "extra_data": {
+        "question_en": "What will be the volume of a room measuring 12 metre × 10 metre × 4 metre?",
+        "options_en": [
+          "120 cubic metre",
+          "240 cubic metre",
+          "640 cubic metre",
+          "480 cubic metre"
+        ],
+        "explanation_en": "Volume = length × breadth × height = 12 × 10 × 4 = 480 cubic metre."
+      }
+    },
+    {
+      "question": "किसी त्रिभुज के तीनों अंतःकोणों का योग कितना होता है?",
+      "options": [
+        "90 अंश",
+        "180 अंश",
+        "270 अंश",
+        "360 अंश"
+      ],
+      "correctIndex": 1,
+      "explanation": "त्रिभुज के तीनों अंतःकोणों का योग सदैव 180 अंश होता है; चतुर्भुज में यह योग 360 अंश होता है।",
+      "subCategory": "अंकगणितीय तर्क",
+      "questionType": "mcq",
+      "uuid": "fe983aee-a8af-5a75-92ab-f84b3bade078",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "subjectId": "math",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 99,
+      "extra_data": {
+        "question_en": "What is the sum of the three interior angles of a triangle?",
+        "options_en": [
+          "90 degree",
+          "180 degree",
+          "270 degree",
+          "360 degree"
+        ],
+        "explanation_en": "The sum of the three interior angles of a triangle is always 180 degree; in a quadrilateral the sum is 360 degree."
+      }
+    },
+    {
+      "question": "नीचे दो वक्तव्य दिए गए हैं, एक को अभिकथन तथा दूसरे को कारण कहा गया है: अभिकथन: जनसंख्या के आयु-ढाँचे में कार्यशील जनसंख्या की हिस्सेदारी बढ़ने से जो आर्थिक लाभ मिलता है, उसे जनांकिकीय लाभ कहते हैं। कारण: घटती जन्म-दर जनसंख्या के आयु-ढाँचे को बदल देती है। उपर्युक्त दोनों के आधार पर सही विकल्प कौन-सा है?",
+      "options": [
+        "दोनों सही हैं, परन्तु कारण, अभिकथन की व्याख्या नहीं है",
+        "अभिकथन सही है, परन्तु कारण गलत है",
+        "दोनों सही हैं और कारण, अभिकथन की सही व्याख्या है",
+        "अभिकथन गलत है, परन्तु कारण सही है"
+      ],
+      "correctIndex": 2,
+      "explanation": "कार्यशील आयु-वर्ग की हिस्सेदारी बढ़ने पर उत्पादन एवं बचत बढ़ती है, इसे ही जनांकिकीय लाभ कहते हैं, अतः अभिकथन सही है। जन्म-दर घटने से आयु-ढाँचा बदलता है और कार्यशील जनसंख्या का अनुपात बढ़ता है, इसलिए कारण सही है और अभिकथन की व्याख्या भी करता है।",
+      "subCategory": "जनसंख्या व जनगणना",
+      "questionType": "mcq",
+      "uuid": "96f2486a-724a-5e47-a6d6-de41de62af13",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "subjectId": "economics",
+      "paperSection": "तर्कशक्ति",
+      "questionNo": 100,
+      "extra_data": {
+        "question_en": "Two statements are given below, one is called the Assertion and the other the Reason: Assertion: The economic benefit that comes from a rise in the share of the working population in the age structure of the population is called the demographic dividend. Reason: A falling birth rate changes the age structure of the population. On the basis of the two given above, which option is correct?",
+        "options_en": [
+          "Both are correct, but the Reason is not the explanation of the Assertion",
+          "The Assertion is correct, but the Reason is wrong",
+          "Both are correct and the Reason is the correct explanation of the Assertion",
+          "The Assertion is wrong, but the Reason is correct"
+        ],
+        "explanation_en": "When the share of the working age group rises, production and savings increase, and this is called the demographic dividend, so the Assertion is correct. A falling birth rate changes the age structure and raises the proportion of the working population, so the Reason is correct and also explains the Assertion."
+      }
+    }
+  ]
+}

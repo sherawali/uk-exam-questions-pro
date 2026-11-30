@@ -1,0 +1,3994 @@
+{
+  "id": "uksssc_graduate_level_mock_09",
+  "paper_number": 235,
+  "year_badge": "2026",
+  "title_hi": "UKSSSC स्नातक स्तरीय रिवीजन मॉक #09",
+  "title_en": "UKSSSC Graduate Level Revision Mock #09",
+  "title": "UKSSSC स्नातक स्तरीय (Group C) — रिवीजन मॉक 09",
+  "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + GS (40) + उत्तराखण्ड GK (40)",
+  "years_covered": "2026",
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0.25,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "range": "21-60",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "61-100",
+      "questionsCount": 40
+    }
+  ],
+  "questions": [
+    {
+      "subject_id": "general_hindi",
+      "question": "‘उचित’ का विलोम शब्द क्या है?",
+      "options": [
+        "अनुचित",
+        "ठीक",
+        "समीचीन",
+        "योग्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "उचित का विलोम अनुचित है, जिसमें ‘अन्’ उपसर्ग निषेध का बोध कराता है।",
+      "subCategory": "विलोम",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0160",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Antonym of 'Uchit':",
+        "options_en": [
+          "Anuchit",
+          "Theek",
+          "Samichin",
+          "Yogya"
+        ],
+        "explanation_en": "Anuchit is the antonym of Uchit."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 1,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'वृक्ष' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        "तरल",
+        "तरंग",
+        "तरणि",
+        "तरु"
+      ],
+      "correctIndex": 3,
+      "explanation": "वृक्ष के पर्यायवाची हैं तरु, पादप, विटप आदि।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "hindx-0039",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which is a synonym of 'Vriksha'?",
+        "options_en": [
+          "Taral",
+          "Tarang",
+          "Tarani",
+          "Taru"
+        ],
+        "explanation_en": "Synonyms of vriksha include taru, paadap and vitap."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 2,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘सुनहरा’ शब्द में कौन-सा प्रत्यय है?",
+      "options": [
+        "हरा",
+        "सुन",
+        "सोना",
+        "रा"
+      ],
+      "correctIndex": 0,
+      "explanation": "सुनहरा = सोना (सुन) + हरा, जहाँ ‘हरा’ प्रत्यय जोड़कर ‘सोने जैसा/सोने का’ भाव बना है। इसी प्रकार रूपहरा, नीहरा जैसे शब्द बनते हैं।",
+      "subCategory": "उपसर्ग-प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0047",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which suffix is used in the word 'sunhara'?",
+        "options_en": [
+          "Hara",
+          "Sun",
+          "Sona",
+          "Ra"
+        ],
+        "explanation_en": "Sunhara = sona (sun) + hara, where the suffix 'hara' denotes 'like gold'."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 3,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘वह कुल्हाड़ी से वृक्ष काटता है।’ वाक्य में ‘से’ किस कारक का चिह्न है?",
+      "options": [
+        "संप्रदान कारक",
+        "संबंध कारक",
+        "अपादान कारक",
+        "करण कारक"
+      ],
+      "correctIndex": 3,
+      "explanation": "क्रिया को पूरा करने में सहायक साधन (यहाँ कुल्हाड़ी) करण कारक होता है और इसका विभक्ति-चिह्न ‘से’/‘के द्वारा’ है। अपादान में ‘से’ अलगाव का भाव दर्शाता है, जैसे- ‘पेड़ से पत्ता गिरा’।",
+      "subCategory": "वाक्य भेद, कारक व वाच्य",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0029",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "In the sentence 'Vah kulhadi se vriksh kaatta hai', 'se' marks which karaka?",
+        "options_en": [
+          "Sampradan karaka",
+          "Sambandh karaka",
+          "Apadan karaka",
+          "Karan karaka"
+        ],
+        "explanation_en": "'Se' here denotes the instrument, hence karan karaka."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 4,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'अपराजित' शब्द में कौन-सा उपसर्ग है?",
+      "options": [
+        "अपि",
+        "अ",
+        "परा",
+        "अप"
+      ],
+      "correctIndex": 3,
+      "explanation": "अप + जित = अपराजित, जिसमें 'अप' उपसर्ग है।",
+      "subCategory": "उपसर्ग-प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hindx-0019",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which prefix is used in the word 'Aparajit'?",
+        "options_en": [
+          "Api",
+          "A",
+          "Para",
+          "Apa"
+        ],
+        "explanation_en": "Apa + jita = aparajita, in which 'apa' is the prefix."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 5,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'जो कम बोलता है' के लिए एक शब्द कौन-सा है?",
+      "options": [
+        "मितभाषी",
+        "वाचाल",
+        "अल्पज्ञ",
+        "मुखर"
+      ],
+      "correctIndex": 0,
+      "explanation": "कम बोलने वाले को मितभाषी कहते हैं।",
+      "subCategory": "एक शब्द",
+      "questionType": "mcq",
+      "uuid": "hindx-0062",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which single word means 'one who speaks little'?",
+        "options_en": [
+          "Mitbhashi (taciturn)",
+          "Vachaal (talkative)",
+          "Alpagya (ignorant)",
+          "Mukhar (outspoken)"
+        ],
+        "explanation_en": "One who speaks little is called mitbhashi."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 6,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘निराशा’ में कौन-सा उपसर्ग है?",
+      "options": [
+        "अ",
+        "निर्",
+        "निरा",
+        "नि"
+      ],
+      "correctIndex": 1,
+      "explanation": "निराशा = निर् + आशा, जिसमें ‘निर्’ उपसर्ग अभाव का बोध कराता है।",
+      "subCategory": "उपसर्ग",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0114",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The prefix in 'Nirasha' is:",
+        "options_en": [
+          "A",
+          "Nir",
+          "Nira",
+          "Ni"
+        ],
+        "explanation_en": "Nirasha is nir + asha, where 'nir' denotes absence."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 7,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘लड़ाई’ शब्द में कौन-सा प्रत्यय है?",
+      "options": [
+        "इ",
+        "लड़",
+        "ई",
+        "आई"
+      ],
+      "correctIndex": 3,
+      "explanation": "लड़ाई = लड़ + आई; ‘आई’ भाववाचक प्रत्यय है।",
+      "subCategory": "प्रत्यय",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0189",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The suffix in 'Ladai' is:",
+        "options_en": [
+          "I (short)",
+          "Lad",
+          "I",
+          "Aai"
+        ],
+        "explanation_en": "Ladai uses the suffix 'aai'."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 8,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "निम्न में से संयुक्त वाक्य है:",
+      "options": [
+        "मालिक ने कहा कि कल छुट्टी रहेगी।",
+        "मोहन भोजन कर रहा है।",
+        "वह रोटी खाकर विद्यालय गया।",
+        "जल्दी कीजिए अन्यथा रेल छूट जाएगी।"
+      ],
+      "correctIndex": 3,
+      "explanation": "जिस वाक्य में दो या अधिक स्वतंत्र सरल वाक्य योजक चिह्न (और, अन्यथा, परंतु आदि) से जुड़े हों, वह संयुक्त वाक्य है। ‘जल्दी कीजिए अन्यथा रेल छूट जाएगी’ में दो स्वतंत्र उपवाक्य ‘अन्यथा’ से जुड़े हैं। पहला वाक्य मिश्र, चौथा सरल वाक्य है।",
+      "subCategory": "वाक्य भेद, कारक व वाच्य",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0027",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following is a compound (sanyukt) sentence?",
+        "options_en": [
+          "The owner said that tomorrow would be a holiday.",
+          "Mohan is eating food.",
+          "He went to school after eating bread.",
+          "Hurry up, otherwise the train will be missed."
+        ],
+        "explanation_en": "A compound sentence joins two or more independent clauses with a coordinating word such as 'anyatha'. The first option is complex and the fourth is a simple sentence."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 9,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘शशि’ का पर्यायवाची शब्द क्या है?",
+      "options": [
+        "सूर्य",
+        "पर्वत",
+        "अग्नि",
+        "चंद्रमा"
+      ],
+      "correctIndex": 3,
+      "explanation": "शशि, चंद्र, इंदु, राकेश, निशाकर आदि चंद्रमा के पर्यायवाची हैं।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0123",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "'Shashi' means:",
+        "options_en": [
+          "Sun",
+          "Mountain",
+          "Fire",
+          "Moon"
+        ],
+        "explanation_en": "Shashi is a synonym of the moon."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 10,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘विद्यार्थी’ का संधि-विच्छेद क्या है?",
+      "options": [
+        "विद्य + अर्थी",
+        "विद्या + अर्थी",
+        "विद् + यार्थी",
+        "विद्यार्थ + ई"
+      ],
+      "correctIndex": 1,
+      "explanation": "विद्या + अर्थी में आ + अ = आ होकर दीर्घ संधि बनती है।",
+      "subCategory": "संधि",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0181",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Sandhi-vichchhed of 'Vidyarthi':",
+        "options_en": [
+          "Vidya + arthi (short)",
+          "Vidya + arthi",
+          "Vid + yarthi",
+          "Vidyarth + i"
+        ],
+        "explanation_en": "Vidya + arthi makes a dirgha sandhi."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 11,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "निम्नलिखित शब्दों में से कौन-सा शब्द विदेशज नहीं है?",
+      "options": [
+        "आलपीन",
+        "अक्ल",
+        "टिकट",
+        "लोटा"
+      ],
+      "correctIndex": 3,
+      "explanation": "‘लोटा’ देशज शब्द है, जो स्थानीय बोली से हिंदी में आया। ‘आलपीन’ (पुर्तगाली), ‘टिकट’ (अंग्रेजी) तथा ‘अक्ल’ (अरबी) विदेशज शब्द हैं।",
+      "subCategory": "तत्सम-तद्भव व शब्द भंडार",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0035",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following words is NOT a foreign (videshaj) word?",
+        "options_en": [
+          "Aalpin",
+          "Aql",
+          "Ticket",
+          "Lota"
+        ],
+        "explanation_en": "Lota is a deshaj (indigenous) word, while Aalpin (Portuguese), Ticket (English) and Aql (Arabic) are loan words."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 12,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘नौ दो ग्यारह होना’ मुहावरे का अर्थ क्या है?",
+      "options": [
+        "गिनती सीखना",
+        "भाग जाना",
+        "लाभ कमाना",
+        "झगड़ा करना"
+      ],
+      "correctIndex": 1,
+      "explanation": "‘नौ दो ग्यारह होना’ का अर्थ है भाग जाना या चुपचाप खिसक जाना। मुहावरे का अर्थ शब्दों के शाब्दिक अर्थ से भिन्न होता है।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0087",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "What is the meaning of the idiom 'nau do gyarah hona'?",
+        "options_en": [
+          "To learn counting",
+          "To run away",
+          "To earn profit",
+          "To quarrel"
+        ],
+        "explanation_en": "'Nau do gyarah hona' means to slip away or run off."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 13,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘पेड़’ का तत्सम रूप क्या है?",
+      "options": [
+        "वृक्ष",
+        "वृक्षा",
+        "पेड़क",
+        "पादप"
+      ],
+      "correctIndex": 0,
+      "explanation": "पेड़ का तत्सम रूप वृक्ष है, जबकि पादप भी वृक्ष का पर्यायवाची है।",
+      "subCategory": "तत्सम-तद्भव",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0149",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Tatsam of 'Ped':",
+        "options_en": [
+          "Vriksh",
+          "Vriksha",
+          "Pedak",
+          "Padap"
+        ],
+        "explanation_en": "Vriksh is the tatsam form."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 14,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'लोहे के चने चबाना' मुहावरे का अर्थ क्या है?",
+      "options": [
+        "आलस करना",
+        "कठिन कार्य करना",
+        "लोहा खाना",
+        "व्यर्थ बोलना"
+      ],
+      "correctIndex": 1,
+      "explanation": "लोहे के चने चबाने का अर्थ अत्यंत कठिन कार्य करना है।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "hindx-0044",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "What does the idiom 'lohe ke chane chabana' mean?",
+        "options_en": [
+          "To be lazy",
+          "To do a very difficult task",
+          "To eat iron",
+          "To talk uselessly"
+        ],
+        "explanation_en": "'Lohe ke chane chabana' means to do an extremely difficult task."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 15,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘प्रतिदिन’ में कौन-सा उपसर्ग है?",
+      "options": [
+        "प्र",
+        "प्रती",
+        "प्रति",
+        "ति"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रतिदिन = प्रति + दिन, जिसमें ‘प्रति’ उपसर्ग है।",
+      "subCategory": "उपसर्ग",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0115",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The prefix in 'Pratidin' is:",
+        "options_en": [
+          "Pra",
+          "Prati (long)",
+          "Prati",
+          "Ti"
+        ],
+        "explanation_en": "Pratidin = prati + din."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 16,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'जिसका कोई शत्रु न हो' के लिए एक शब्द कौन-सा है?",
+      "options": [
+        "शत्रुघ्न",
+        "अजातशत्रु",
+        "निराश्रय",
+        "अजेय"
+      ],
+      "correctIndex": 1,
+      "explanation": "जिसका शत्रु न हो उसे अजातशत्रु कहते हैं।",
+      "subCategory": "एक शब्द",
+      "questionType": "mcq",
+      "uuid": "hindx-0060",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Which single word means 'one who has no enemy'?",
+        "options_en": [
+          "Shatrughna",
+          "Ajatashatru",
+          "Nirashraya",
+          "Ajeya"
+        ],
+        "explanation_en": "One without an enemy is called ajatashatru."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 17,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘अहंकार’ का पर्यायवाची शब्द क्या है?",
+      "options": [
+        "नम्रता",
+        "सरलता",
+        "गर्व",
+        "विनय"
+      ],
+      "correctIndex": 2,
+      "explanation": "अहंकार के पर्यायवाची गर्व, दंभ, मद, अभिमान हैं; शेष विकल्प विलोम भाव के हैं।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0174",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "Synonym of 'Ahankar':",
+        "options_en": [
+          "Namrata",
+          "Sarlata",
+          "Garv",
+          "Vinay"
+        ],
+        "explanation_en": "Garv and dambh are synonyms of pride."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 18,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘करुण रस’ का स्थायी भाव क्या है?",
+      "options": [
+        "उत्साह",
+        "हास",
+        "शोक",
+        "जुगुप्सा"
+      ],
+      "correctIndex": 2,
+      "explanation": "करुण रस का स्थायी भाव ‘शोक’ है, जबकि हास्य का ‘हास’, वीर का ‘उत्साह’ तथा वीभत्स का ‘जुगुप्सा’ होता है।",
+      "subCategory": "रस",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0101",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "What is the permanent emotion (sthayi bhava) of Karun rasa?",
+        "options_en": [
+          "Utsah",
+          "Haas",
+          "Shok",
+          "Jugupsa"
+        ],
+        "explanation_en": "The sthayi bhava of Karun rasa is 'Shok' (sorrow)."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 19,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "‘सुगंध’ में कौन-सा उपसर्ग है?",
+      "options": [
+        "सु",
+        "स",
+        "सुग",
+        "गंध"
+      ],
+      "correctIndex": 0,
+      "explanation": "सुगंध = सु + गंध, जिसमें ‘सु’ उपसर्ग अच्छा होने का बोध कराता है।",
+      "subCategory": "उपसर्ग",
+      "questionType": "mcq",
+      "uuid": "hind-uk-0116",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Hindi"
+      ],
+      "extra_data": {
+        "question_en": "The prefix in 'Sugandh' is:",
+        "options_en": [
+          "Su",
+          "Sa",
+          "Sug",
+          "Gandh"
+        ],
+        "explanation_en": "Sugandh = su + gandh."
+      },
+      "section": "General Hindi",
+      "sectionHi": "सामान्य हिन्दी",
+      "part": 1,
+      "questionNo": 20,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "मानक कीबोर्ड में कितनी फंक्शन कुंजियाँ होती हैं?",
+      "options": [
+        "10",
+        "16",
+        "12",
+        "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "मानक कीबोर्ड में F1 से F12 तक 12 फंक्शन कुंजियाँ होती हैं।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0068",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "How many function keys are there on a standard keyboard?",
+        "options_en": [
+          "10",
+          "16",
+          "12",
+          "14"
+        ],
+        "explanation_en": "A standard keyboard has 12 function keys, F1 to F12."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 21,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "सशक्त पासवर्ड का गुण क्या है?",
+      "options": [
+        "केवल नाम होना",
+        "छोटा और सरल होना",
+        "बड़े-छोटे अक्षर, अंक व विशेष चिह्न का मिश्रण",
+        "सभी के लिए एक ही होना"
+      ],
+      "correctIndex": 2,
+      "explanation": "सशक्त पासवर्ड में बड़े-छोटे अक्षर, अंक और विशेष चिह्न होते हैं तथा वह लंबा होता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0056",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "What is the mark of a strong password?",
+        "options_en": [
+          "It is only a name",
+          "It is short and simple",
+          "A mix of upper and lower case letters, digits and special characters",
+          "The same for everyone"
+        ],
+        "explanation_en": "A strong password is long and mixes upper and lower case letters, digits and special symbols."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 22,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "कीबोर्ड में F5 कुंजी का सामान्यतः क्या कार्य है?",
+      "options": [
+        "प्रिंट करना",
+        "रिफ्रेश करना",
+        "कॉपी करना",
+        "फ़ाइल खोलना"
+      ],
+      "correctIndex": 1,
+      "explanation": "F5 से स्क्रीन या वेबपेज रिफ्रेश होता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0028",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "What does the F5 key normally do?",
+        "options_en": [
+          "Print",
+          "Refresh",
+          "Copy",
+          "Open a file"
+        ],
+        "explanation_en": "F5 refreshes the screen or a web page."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 23,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "हार्ड डिस्क किस प्रकार की स्मृति है?",
+      "options": [
+        "रजिस्टर",
+        "द्वितीयक (स्थायी भंडारण)",
+        "कैश",
+        "प्राथमिक"
+      ],
+      "correctIndex": 1,
+      "explanation": "हार्ड डिस्क द्वितीयक भंडारण है जिसमें डेटा स्थायी रूप से रहता है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0010",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "The hard disk is which type of memory?",
+        "options_en": [
+          "Register",
+          "Secondary (permanent storage)",
+          "Cache",
+          "Primary"
+        ],
+        "explanation_en": "A hard disk is secondary storage that keeps data permanently."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 24,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "SQL का मुख्य उपयोग क्या है?",
+      "options": [
+        "चित्र संपादित करना",
+        "डेटाबेस से डेटा प्राप्त करना एवं प्रबंधित करना",
+        "वेब पेज डिज़ाइन करना",
+        "वीडियो चलाना"
+      ],
+      "correctIndex": 1,
+      "explanation": "SQL (Structured Query Language) डेटाबेस में डेटा खोजने और प्रबंधित करने की भाषा है।",
+      "subCategory": "कंप्यूटर ज्ञान",
+      "questionType": "mcq",
+      "uuid": "comp-0062",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Computer Knowledge"
+      ],
+      "extra_data": {
+        "question_en": "What is the main use of SQL?",
+        "options_en": [
+          "Editing pictures",
+          "Retrieving and managing data in a database",
+          "Designing web pages",
+          "Playing video"
+        ],
+        "explanation_en": "SQL (Structured Query Language) is used to retrieve and manage data in databases."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Computer Knowledge",
+      "topicHi": "कंप्यूटर ज्ञान",
+      "questionNo": 25,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "दी गई श्रंखला में अगली संख्या ज्ञात कीजिए: 2, 9, 23, 51, 107, ?",
+      "options": [
+        "224",
+        "214",
+        "219",
+        "217"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रत्येक पद = पिछला पद × 2 + 5; अतः अगला पद 107 × 2 + 5 = 219।",
+      "subCategory": "तार्किक अभियोग्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0108",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "Find the next number in the series: 2, 9, 23, 51, 107, ?",
+        "options_en": [
+          "224",
+          "214",
+          "219",
+          "217"
+        ],
+        "explanation_en": "Each term = previous term × 2 + 5; hence the next term = 107 × 2 + 5 = 219."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 26,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "अ, ब का पिता है लेकिन ब, अ का पुत्र नहीं है। दोनों में क्या संबंध है?",
+      "options": [
+        "पुत्री",
+        "भांजा",
+        "भतीजी",
+        "भाई"
+      ],
+      "correctIndex": 0,
+      "explanation": "अ, ब का पिता है, परंतु ब, अ का पुत्र नहीं है, इसका अर्थ है कि ब अ की संतान है और पुत्री है। इसलिए ब अ की पुत्री है।",
+      "subCategory": "रक्त संबंध (Blood Relations)",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0001",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "A is the father of B but B is not the son of A. What is the relationship between them?",
+        "options_en": [
+          "Daughter",
+          "Nephew",
+          "Niece",
+          "Brother"
+        ],
+        "explanation_en": "Since A is B's father but B is not his son, B must be A's daughter."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 27,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "श्रृंखला में अगला पद ज्ञात कीजिए: 121, 144, 169, 196, ?",
+      "options": [
+        "256",
+        "225",
+        "289",
+        "216"
+      ],
+      "correctIndex": 1,
+      "explanation": "ये 11², 12², 13², 14² हैं, अतः अगला पद 15² = 225 होगा।",
+      "subCategory": "श्रृंखला व सादृश्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0063",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "Find the next term in the series: 121, 144, 169, 196, ?",
+        "options_en": [
+          "289",
+          "256",
+          "225",
+          "216"
+        ],
+        "explanation_en": "These are 11^2, 12^2, 13^2, 14^2, so the next term is 15^2 = 225."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 28,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "X, Y का पुत्र है; Y, Z की पुत्री है। X का Z से क्या संबंध है?",
+      "options": [
+        "पुत्र",
+        "भाई",
+        "पिता",
+        "पौत्र"
+      ],
+      "correctIndex": 3,
+      "explanation": "Y, Z की पुत्री है और X, Y का पुत्र है, अतः X, Z का पौत्र है।",
+      "subCategory": "तार्किक अभियोग्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0194",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "X is Y's son and Y is Z's daughter. How is X related to Z?",
+        "options_en": [
+          "Son",
+          "Brother",
+          "Father",
+          "Grandson"
+        ],
+        "explanation_en": "Y is Z's daughter and X is Y's son, so X is Z's grandson."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 29,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "दी गई श्रंखला में अगली संख्या ज्ञात कीजिए: 5, 13, 29, 61, 125, ?",
+      "options": [
+        "256",
+        "251",
+        "253",
+        "250"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रत्येक पद = पिछला पद × 2 + 3; अतः अगला पद 125 × 2 + 3 = 253।",
+      "subCategory": "तार्किक अभियोग्यता",
+      "questionType": "mcq",
+      "uuid": "reas-uk-0106",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Reasoning"
+      ],
+      "extra_data": {
+        "question_en": "Find the next number in the series: 5, 13, 29, 61, 125, ?",
+        "options_en": [
+          "256",
+          "251",
+          "253",
+          "250"
+        ],
+        "explanation_en": "Each term = previous term × 2 + 3; hence the next term = 125 × 2 + 3 = 253."
+      },
+      "topic": "Reasoning",
+      "topicHi": "तर्कशक्ति",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 30,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "दो संख्याओं के HCF तथा LCM का अनुपात 1:6 है। यदि दोनों संख्याओं का गुणनफल 96 है, तो उनका LCM कितना है?",
+      "options": [
+        "18",
+        "24",
+        "12",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCF × LCM = दोनों संख्याओं का गुणनफल। मान लें HCF = x, LCM = 6x, तब x × 6x = 96 → x² = 16 → x = 4। अतः LCM = 6 × 4 = 24।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0072",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "The ratio of HCF and LCM of two numbers is 1:6 and their product is 96. Find the LCM.",
+        "options_en": [
+          "18",
+          "24",
+          "12",
+          "48"
+        ],
+        "explanation_en": "HCF × LCM = product, so x · 6x = 96 giving x = 4 and LCM = 24."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "questionNo": 31,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "1 से 200 तक कितनी प्राकृतिक संख्याएँ हैं जो 2 तथा 3 दोनों से विभाजित होती हैं?",
+      "options": [
+        "32",
+        "33",
+        "31",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 और 3 दोनों से विभाज्य संख्याएँ 6 की गुणज होती हैं। 200 तक 6 के गुणजों की संख्या 200 ÷ 6 = 33 (पूर्णांक भाग) है। अतः 33 संख्याएँ ऐसी हैं।",
+      "subCategory": "संख्या पद्धति व ल.स.-म.स.",
+      "questionType": "mcq",
+      "uuid": "math-uk-0003",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "How many natural numbers from 1 to 200 are divisible by both 2 and 3?",
+        "options_en": [
+          "32",
+          "33",
+          "31",
+          "30"
+        ],
+        "explanation_en": "Numbers divisible by both 2 and 3 are multiples of 6, and there are 33 such numbers up to 200."
+      },
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 32,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल कितना होगा? (π = 22/7)",
+      "options": [
+        "132 वर्ग सेमी",
+        "176 वर्ग सेमी",
+        "154 वर्ग सेमी",
+        "144 वर्ग सेमी"
+      ],
+      "correctIndex": 2,
+      "explanation": "क्षेत्रफल = πr² = 22/7 × 7 × 7 = 154 वर्ग सेमी। परिधि = 2πr = 44 सेमी होती है।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0082",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "Find the area of a circle of radius 7 cm (π = 22/7).",
+        "options_en": [
+          "132 sq cm",
+          "176 sq cm",
+          "154 sq cm",
+          "144 sq cm"
+        ],
+        "explanation_en": "Area = πr² = 22/7 × 49 = 154 sq cm."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "questionNo": 33,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "15 पुरुष एक कार्य को 20 दिन में पूरा करते हैं। उसी कार्य को 20 पुरुष कितने दिनों में पूरा करेंगे?",
+      "options": [
+        "15 दिन",
+        "18 दिन",
+        "12 दिन",
+        "25 दिन"
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्य = 15 × 20 = 300 पुरुष-दिन; अतः 20 पुरुषों को 300/20 = 15 दिन लगेंगे (व्युत्क्रम अनुपात)।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0089",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "15 men finish a work in 20 days. How long will 20 men take?",
+        "options_en": [
+          "15 days",
+          "18 days",
+          "12 days",
+          "25 days"
+        ],
+        "explanation_en": "Work = 300 man-days, so 20 men need 15 days."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "questionNo": 34,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "√2116 का मान कितना है?",
+      "options": [
+        "46",
+        "44",
+        "48",
+        "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "46 × 46 = 2116, अतः √2116 = 46।",
+      "subCategory": "अंकगणित",
+      "questionType": "mcq",
+      "uuid": "math-uk-0172",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mathematics"
+      ],
+      "extra_data": {
+        "question_en": "The value of √2116 is:",
+        "options_en": [
+          "46",
+          "44",
+          "48",
+          "50"
+        ],
+        "explanation_en": "46 × 46 = 2116, so the square root is 46."
+      },
+      "topic": "Mathematics",
+      "topicHi": "गणित",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 35,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "चित्तौड़ के किले में स्थित विजय स्तंभ का निर्माण किसने कराया था?",
+      "options": [
+        "राणा कुम्भा",
+        "राणा उदय सिंह",
+        "राणा सांगा",
+        "राणा प्रताप"
+      ],
+      "correctIndex": 0,
+      "explanation": "विजय स्तंभ (कीर्ति स्तंभ) चित्तौड़गढ़ दुर्ग में महाराणा कुम्भा ने 1440-1460 ई. के बीच बनवाया, मालवा के सुल्तान महमूद खिलजी पर विजय की स्मृति में। यह 9 मंजिला स्तंभ है और इसे ‘भारत की विजय-मीनार’ भी कहा जाता है।",
+      "subCategory": "कला व स्थापत्य",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0062",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Who built the Vijay Stambh (Tower of Victory) at Chittor fort?",
+        "options_en": [
+          "Rana Uday Singh",
+          "Rana Pratap",
+          "Rana Sanga",
+          "Rana Kumbha"
+        ],
+        "explanation_en": "Rana Kumbha built the Vijay Stambh at Chittor."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 36,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "कैबिनेट मिशन भारत कब आया?",
+      "options": [
+        "1947",
+        "1942",
+        "1946",
+        "1945"
+      ],
+      "correctIndex": 2,
+      "explanation": "मार्च 1946 में पेथिक लॉरेंस, क्रिप्स व एलेक्जेंडर की कैबिनेट मिशन भारत आई और संविधान सभा का प्रस्ताव दिया।",
+      "subCategory": "आधुनिक भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0174",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The Cabinet Mission came to India in:",
+        "options_en": [
+          "1947",
+          "1942",
+          "1946",
+          "1945"
+        ],
+        "explanation_en": "The three-member Cabinet Mission arrived in March 1946."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 37,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "खिज्र खान दिल्ली का शासक था, निम्नलिखित में से किस राजवंश से संबंधित था?",
+      "options": [
+        "सैय्यद राजवंश",
+        "लोदी राजवंश",
+        "तुर्की राजवंश",
+        "तुगलक राजवंश"
+      ],
+      "correctIndex": 0,
+      "explanation": "खिज्र खान ने 1414 में सैय्यद वंश की स्थापना की और दिल्ली की सत्ता संभाली। सैय्यद वंश दिल्ली सल्तनत का चौथा राजवंश था, जिसने 1414 से 1451 तक शासन किया। इसके बाद लोदी वंश सत्ता में आया।",
+      "subCategory": "मध्यकालीन भारत व मुगल काल",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0008",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Khizr Khan was a ruler of Delhi. To which of the following dynasties did he belong?",
+        "options_en": [
+          "Sayyid dynasty",
+          "Lodi dynasty",
+          "Turkish dynasty",
+          "Tughlaq dynasty"
+        ],
+        "explanation_en": "Khizr Khan founded the Sayyid dynasty in 1414 and ruled Delhi. The Sayyid dynasty was the fourth dynasty of the Delhi Sultanate and ruled from 1414 to 1451."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "questionNo": 38,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "कुतुब मीनार का निर्माण कार्य किसने पूर्ण कराया?",
+      "options": [
+        "कुतुबुद्दीन ऐबक",
+        "अलाउद्दीन खिलजी",
+        "इल्तुतमिश",
+        "बलबन"
+      ],
+      "correctIndex": 2,
+      "explanation": "ऐबक ने निर्माण आरंभ किया और इल्तुतमिश ने उसे पूरा कराया; बाद में फिरोजशाह तुगलक ने मरम्मत कराई।",
+      "subCategory": "मध्यकालीन भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0111",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Who completed the construction of the Qutub Minar?",
+        "options_en": [
+          "Qutbuddin Aibak",
+          "Alauddin Khalji",
+          "Iltutmish",
+          "Balban"
+        ],
+        "explanation_en": "Aibak began it and Iltutmish completed it."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 39,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "रज़िया सुल्तान किसकी पुत्री थी?",
+      "options": [
+        "इल्तुतमिश",
+        "ऐबक",
+        "अलाउद्दीन मसूद",
+        "बलबन"
+      ],
+      "correctIndex": 0,
+      "explanation": "इल्तुतमिश ने रज़िया को अपना उत्तराधिकारी बनाया; वह दिल्ली की प्रथम मुस्लिम महिला शासक थी।",
+      "subCategory": "मध्यकालीन भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0113",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "Razia Sultan was the daughter of:",
+        "options_en": [
+          "Iltutmish",
+          "Aibak",
+          "Alauddin Masud",
+          "Balban"
+        ],
+        "explanation_en": "Razia, daughter of Iltutmish, was Delhi's first woman ruler."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 40,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "बौद्ध धर्म में ‘प्रथम संगीति’ कहाँ आयोजित हुई थी?",
+      "options": [
+        "वैशाली",
+        "राजगृह",
+        "कुंडलवन",
+        "पाटलिपुत्र"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रथम संगीति राजगृह में अजातशत्रु के संरक्षण में महाकश्यप की अध्यक्षता में हुई।",
+      "subCategory": "प्राचीन भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0075",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The First Buddhist Council was held at:",
+        "options_en": [
+          "Vaishali",
+          "Rajgriha",
+          "Kundalvana",
+          "Pataliputra"
+        ],
+        "explanation_en": "The First Council met at Rajgriha under Ajatashatru's patronage."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 41,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "दांडी यात्रा कहाँ से आरंभ हुई?",
+      "options": [
+        "वर्धा",
+        "अहमदाबाद",
+        "दांडी",
+        "साबरमती आश्रम"
+      ],
+      "correctIndex": 3,
+      "explanation": "12 मार्च 1930 को गांधीजी ने साबरमती आश्रम से 24 दिन की यात्रा कर दांडी में नमक कानून तोड़ा।",
+      "subCategory": "आधुनिक भारत",
+      "questionType": "mcq",
+      "uuid": "hist-uk-0171",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "History"
+      ],
+      "extra_data": {
+        "question_en": "The Dandi march started from:",
+        "options_en": [
+          "Wardha",
+          "Ahmedabad",
+          "Dandi",
+          "Sabarmati Ashram"
+        ],
+        "explanation_en": "Gandhi began the march from Sabarmati Ashram on 12 March 1930."
+      },
+      "topic": "History",
+      "topicHi": "इतिहास",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 42,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "विश्व का सबसे बड़ा द्वीप कौन-सा है?",
+      "options": [
+        "मेडागास्कर",
+        "न्यू गिनी",
+        "बोर्नियो",
+        "ग्रीनलैंड"
+      ],
+      "correctIndex": 3,
+      "explanation": "ग्रीनलैंड विश्व का सबसे बड़ा द्वीप है (ऑस्ट्रेलिया महाद्वीप माना जाता है)।",
+      "subCategory": "विश्व भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0159",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Largest island of the world:",
+        "options_en": [
+          "Madagascar",
+          "New Guinea",
+          "Borneo",
+          "Greenland"
+        ],
+        "explanation_en": "Greenland is the world's largest island."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 43,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "थार मरुस्थल का विस्तार मुख्यतः किस राज्य में है?",
+      "options": [
+        "पंजाब",
+        "राजस्थान",
+        "गुजरात",
+        "हरियाणा"
+      ],
+      "correctIndex": 1,
+      "explanation": "थार मरुस्थल का सबसे बड़ा भाग राजस्थान में है।",
+      "subCategory": "राजस्थान का भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0192",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The Thar Desert lies mainly in:",
+        "options_en": [
+          "Punjab",
+          "Rajasthan",
+          "Gujarat",
+          "Haryana"
+        ],
+        "explanation_en": "Most of the Thar Desert lies in Rajasthan."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 44,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "science",
+      "question": "राजस्थान में ‘वन विहार अभयारण्य’ निम्नलिखित में से किस क्षेत्र में स्थित है?",
+      "options": [
+        "चित्तौड़गढ़",
+        "बारां",
+        "उदयपुर",
+        "धौलपुर"
+      ],
+      "correctIndex": 3,
+      "explanation": "वन विहार वन्यजीव अभयारण्य धौलपुर जिले में चंबल नदी के किनारे स्थित है और यह अपने घड़ियाल तथा मगरमच्छ संरक्षण के लिए प्रसिद्ध है।",
+      "subCategory": "वन्यजीव",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0037",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "In which area of Rajasthan is the 'Van Vihar Sanctuary' located?",
+        "options_en": [
+          "Chittorgarh",
+          "Dholpur",
+          "Udaipur",
+          "Baran"
+        ],
+        "explanation_en": "Van Vihar wildlife sanctuary lies in Dholpur district on the bank of the Chambal."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 45,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "वाकल, मेश्वा तथा हथमति किस नदी की सहायक नदियाँ हैं?",
+      "options": [
+        "पश्चिमी बनास",
+        "सोम",
+        "जाखम",
+        "साबरमती"
+      ],
+      "correctIndex": 3,
+      "explanation": "वाकल, मेश्वा और हथमति साबरमती नदी की सहायक नदियाँ हैं। साबरमती राजस्थान के उदयपुर की पद्मावती पहाड़ियों से निकलती है और गुजरात में अरब सागर में गिरती है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0043",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Wakal, Meshwa and Hathmati are tributaries of which river?",
+        "options_en": [
+          "Som",
+          "Sabarmati",
+          "Western Banas",
+          "Jakham"
+        ],
+        "explanation_en": "Wakal, Meshwa and Hathmati are tributaries of the Sabarmati river."
+      },
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 46,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "निम्नलिखित में से कौन-सी पर्वत चोटी हिमालय में स्थित नहीं है?",
+      "options": [
+        "माउंट एवरेस्ट",
+        "कामेट",
+        "गुरु शिखर",
+        "नंदा देवी"
+      ],
+      "correctIndex": 2,
+      "explanation": "गुरु शिखर अरावली पर्वतमाला की सबसे ऊँची चोटी है, जो माउंट आबू (राजस्थान) में स्थित है। कामेट, एवरेस्ट और नंदा देवी हिमालय की प्रमुख चोटियाँ हैं। नंदा देवी उत्तराखण्ड की सबसे ऊँची चोटी है।",
+      "subCategory": "भारत का भौतिक भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0015",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "Which of the following peaks is not located in the Himalaya?",
+        "options_en": [
+          "Mount Everest",
+          "Kamet",
+          "Guru Shikhar",
+          "Nanda Devi"
+        ],
+        "explanation_en": "Guru Shikhar is the highest peak of the Aravalli range, located at Mount Abu in Rajasthan. Kamet, Everest and Nanda Devi are Himalayan peaks."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "questionNo": 47,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "बृहत् या उच्च हिमालय जोन को लघु या निम्न हिमालय जोन से अलग करता है:",
+      "options": [
+        "मुख्य केन्द्रीय भ्रंश",
+        "मुन्स्यारी भ्रंश",
+        "मुख्य सीमा भ्रंश",
+        "हर्सिल भ्रंश"
+      ],
+      "correctIndex": 0,
+      "explanation": "मुख्य केन्द्रीय भ्रंश (Main Central Thrust) उच्च हिमालय को लघु हिमालय से अलग करता है। मुख्य सीमा भ्रंश (Main Boundary Thrust) लघु हिमालय और शिवालिक के बीच स्थित है। हर्सिल भ्रंश उच्च हिमालय के भीतर टेथिस हिमालय को अलग करता है।",
+      "subCategory": "भारत का भौतिक भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0007",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The Greater or Higher Himalaya zone is separated from the Lesser Himalaya zone by:",
+        "options_en": [
+          "Main Central Thrust",
+          "Munsyari Thrust",
+          "Main Boundary Thrust",
+          "Harsil Thrust"
+        ],
+        "explanation_en": "The Main Central Thrust separates the Greater Himalaya from the Lesser Himalaya, while the Main Boundary Thrust lies between the Lesser Himalaya and the Shivaliks."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Geography",
+      "topicHi": "भूगोल",
+      "questionNo": 48,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारतीय संविधान के अनुच्छेद 51 में अंतर्राष्ट्रीय शांति और सुरक्षा के संवर्धन के लिए कहा गया है। यह अनुच्छेद संबंधित है:",
+      "options": [
+        "राज्य की नीति निर्देशक तत्व से",
+        "नागरिकता से",
+        "धर्मनिरपेक्षता से",
+        "मौलिक अधिकार से"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 51 राज्य के नीति निर्देशक तत्वों के अंतर्गत आता है और राज्य को अंतर्राष्ट्रीय शांति व सुरक्षा को बढ़ावा देने का निर्देश देता है। यह भाग 4 में स्थित है, जो न्यायालय द्वारा लागू करवाने योग्य नहीं है। अनुच्छेद 51A मूल कर्तव्यों से संबंधित है।",
+      "subCategory": "नीति निर्देशक तत्व",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0010",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Article 51 of the Indian Constitution speaks of promoting international peace and security. This Article relates to:",
+        "options_en": [
+          "Directive Principles of State Policy",
+          "Citizenship",
+          "Secularism",
+          "Fundamental Rights"
+        ],
+        "explanation_en": "Article 51 falls under the Directive Principles of State Policy and directs the State to promote international peace and security."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "questionNo": 49,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "पंचायत समिति का प्रशासनिक अधिकारी कौन होता है?",
+      "options": [
+        "तहसीलदार",
+        "कलेक्टर",
+        "मुख्य कार्यकारी अधिकारी",
+        "विकास अधिकारी"
+      ],
+      "correctIndex": 3,
+      "explanation": "पंचायत समिति (ब्लॉक स्तर) का प्रशासनिक अधिकारी विकास अधिकारी/बीडीओ होता है।",
+      "subCategory": "स्थानीय शासन",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0199",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Who is the administrative officer of a Panchayat Samiti?",
+        "options_en": [
+          "Tehsildar",
+          "Collector",
+          "Chief Executive Officer",
+          "Block Development Officer"
+        ],
+        "explanation_en": "The Block Development Officer is its administrative head."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 50,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "राज्य का राज्यपाल राज्य के मंत्रिपरिषद की नियुक्ति किसकी सलाह पर करता है?",
+      "options": [
+        "केंद्रीय गृह मंत्री",
+        "उच्च न्यायालय के मुख्य न्यायाधीश",
+        "जिला कलेक्टर",
+        "मुख्यमंत्री"
+      ],
+      "correctIndex": 3,
+      "explanation": "राज्यपाल मुख्यमंत्री की सलाह पर अन्य मंत्रियों की नियुक्ति करता है; मुख्यमंत्री की नियुक्ति वह स्वयं करता है, क्योंकि विधानसभा चुनाव के बाद बहुमत दल के नेता को मुख्यमंत्री बनाया जाता है (अनुच्छेद 164)।",
+      "subCategory": "राज्यपाल व मंत्रिपरिषद",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0046",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "On whose advice does the Governor appoint the state Council of Ministers?",
+        "options_en": [
+          "Chief Justice of the High Court",
+          "District Collector",
+          "Chief Minister",
+          "Union Home Minister"
+        ],
+        "explanation_en": "The Governor appoints the Council of Ministers on the advice of the Chief Minister."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "questionNo": 51,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारत में कितने उच्च न्यायालयों का क्षेत्राधिकार एक से अधिक राज्यों पर है (संघ शासित प्रदेश शामिल नहीं)?",
+      "options": [
+        "सात",
+        "आठ",
+        "पाँच",
+        "तीन"
+      ],
+      "correctIndex": 3,
+      "explanation": "तीन उच्च न्यायालयों का अधिकार क्षेत्र एक से अधिक राज्यों पर है- पंजाब एवं हरियाणा उच्च न्यायालय (चंडीगढ़), गुवाहाटी उच्च न्यायालय (असम, नागालैंड, मिजोरम, अरुणाचल प्रदेश) तथा बॉम्बे उच्च न्यायालय (महाराष्ट्र और गोवा)।",
+      "subCategory": "न्यायपालिका",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0039",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "How many High Courts in India have jurisdiction over more than one state (excluding union territories)?",
+        "options_en": [
+          "Eight",
+          "Five",
+          "Seven",
+          "Three"
+        ],
+        "explanation_en": "Three High Courts - Punjab and Haryana, Guwahati and Bombay - have multi-state jurisdiction."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "questionNo": 52,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "निम्न में से कौन-सा राज्यों का समूह भारत के संविधान की छठी अनुसूची से संबंधित है?",
+      "options": [
+        "नागालैंड, सिक्किम, मणिपुर और पश्चिम बंगाल",
+        "असम, मेघालय, त्रिपुरा और मिज़ोरम",
+        "छत्तीसगढ़, झारखंड, उत्तराखंड और ओडिशा",
+        "असम, मणिपुर, त्रिपुरा और अरुणाचल प्रदेश"
+      ],
+      "correctIndex": 1,
+      "explanation": "छठी अनुसूची असम, मेघालय, त्रिपुरा और मिजोरम के जनजातीय क्षेत्रों के प्रशासन से संबंधित है। यह अनुसूची स्वायत्त जिला परिषदों और क्षेत्रीय परिषदों का प्रावधान करती है। पाँचवीं अनुसूची अन्य राज्यों के अनुसूचित क्षेत्रों के लिए है।",
+      "subCategory": "संविधान संशोधन व आयोग",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0020",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Which group of States is related to the Sixth Schedule of the Indian Constitution?",
+        "options_en": [
+          "Nagaland, Sikkim, Manipur and West Bengal",
+          "Assam, Meghalaya, Tripura and Mizoram",
+          "Chhattisgarh, Jharkhand, Uttarakhand and Odisha",
+          "Assam, Manipur, Tripura and Arunachal Pradesh"
+        ],
+        "explanation_en": "The Sixth Schedule deals with the administration of tribal areas in Assam, Meghalaya, Tripura and Mizoram and provides for autonomous district and regional councils."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 53,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "सदन की बैठक का कोरम कितना होता है?",
+      "options": [
+        "100 सदस्य",
+        "50 सदस्य",
+        "चौथा भाग",
+        "कुल सदस्य संख्या का दसवाँ भाग"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुच्छेद 100(3) के अनुसार कोरम दसवाँ भाग है।",
+      "subCategory": "संसद",
+      "questionType": "mcq",
+      "uuid": "pol-uk-0094",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Polity"
+      ],
+      "extra_data": {
+        "question_en": "Quorum for a House sitting is:",
+        "options_en": [
+          "100 members",
+          "50 members",
+          "One-fourth",
+          "One-tenth of total membership"
+        ],
+        "explanation_en": "Article 100(3) fixes quorum at one-tenth."
+      },
+      "topic": "Polity",
+      "topicHi": "राजव्यवस्था",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 54,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "‘मानव विकास सूचकांक’ (HDI) किन तीन संकेतकों पर आधारित है?",
+      "options": [
+        "औद्योगिक उत्पादन, निर्यात, रोजगार",
+        "प्रति व्यक्ति आय, शिक्षा, जीवन प्रत्याशा",
+        "जनसंख्या, क्षेत्रफल, वन",
+        "बचत, निवेश, कर"
+      ],
+      "correctIndex": 1,
+      "explanation": "HDI में तीन आयाम शामिल हैं- जीवन प्रत्याशा (स्वास्थ्य), शिक्षा (औसत विद्यालयी वर्ष तथा अपेक्षित वर्ष) और प्रति व्यक्ति सकल राष्ट्रीय आय (PPP)। इसे UNDP द्वारा जारी किया जाता है; महबूब-उल-हक व अमर्त्य सेन ने इसकी अवधारणा दी।",
+      "subCategory": "मानव विकास",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0083",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "The Human Development Index (HDI) is based on which three indicators?",
+        "options_en": [
+          "Industrial output, exports, employment",
+          "Per capita income, education, life expectancy",
+          "Population, area, forest",
+          "Savings, investment, taxes"
+        ],
+        "explanation_en": "HDI combines life expectancy, education and per capita income (PPP)."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 55,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "‘महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम’ कब लागू हुआ?",
+      "options": [
+        "2008",
+        "2005",
+        "2010",
+        "2006"
+      ],
+      "correctIndex": 3,
+      "explanation": "मनरेगा 2 फरवरी 2006 से लागू हुआ; इसमें ग्रामीण परिवार को 100 दिन का रोजगार गारंटी मिलता है।",
+      "subCategory": "योजनाएँ",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0176",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "When did MGNREGA come into force?",
+        "options_en": [
+          "2008",
+          "2005",
+          "2010",
+          "2006"
+        ],
+        "explanation_en": "MGNREGA came into force in February 2006 and guarantees 100 days of work."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 56,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "भारत में ‘रेपो दर’ तय करने का कार्य किस समिति के द्वारा किया जाता है?",
+      "options": [
+        "नीति आयोग",
+        "वित्त मंत्रालय",
+        "वित्त आयोग",
+        "मौद्रिक नीति समिति"
+      ],
+      "correctIndex": 3,
+      "explanation": "मौद्रिक नीति समिति (MPC) में 6 सदस्य होते हैं - 3 RBI के तथा 3 सरकार द्वारा नामित - जो द्वैमासिक रूप से रेपो दर तय करती है। मुद्रास्फीति 4 प्रतिशत (±2 प्रतिशत) रखने का लक्ष्य निर्धारित है।",
+      "subCategory": "मुद्रा एवं बैंकिंग",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0071",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "Which committee decides the 'repo rate' in India?",
+        "options_en": [
+          "NITI Aayog",
+          "Ministry of Finance",
+          "Monetary Policy Committee",
+          "Finance Commission"
+        ],
+        "explanation_en": "The Monetary Policy Committee (MPC) has six members - three from the RBI and three nominated by the government - and sets the policy repo rate."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 57,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "‘स्टैंड-अप इंडिया’ योजना किन्हें ऋण देती है?",
+      "options": [
+        "केवल बड़े उद्योगों को",
+        "SC/ST तथा महिला उद्यमियों को",
+        "केवल विद्यार्थियों को",
+        "केवल विदेशी कंपनियों को"
+      ],
+      "correctIndex": 1,
+      "explanation": "स्टैंड-अप इंडिया में SC/ST व महिला उद्यमियों को ₹10 लाख से ₹1 करोड़ तक ऋण मिलता है।",
+      "subCategory": "योजनाएँ",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0191",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "Stand-Up India provides loans to:",
+        "options_en": [
+          "Only large industries",
+          "SC/ST and women entrepreneurs",
+          "Only students",
+          "Only foreign companies"
+        ],
+        "explanation_en": "Stand-Up India gives Rs 10 lakh to Rs 1 crore loans to SC/ST and women entrepreneurs."
+      },
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "questionNo": 58,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "current_affairs",
+      "question": "निम्नलिखित में से किस राज्य या केंद्रशासित प्रदेश ने सामाजिक प्रगति सूचकांक 2022 में सर्वोच्च अंक प्राप्त किए?",
+      "options": [
+        "तमिलनाडु",
+        "केरल",
+        "पुडुचेरी",
+        "गोवा"
+      ],
+      "correctIndex": 2,
+      "explanation": "सामाजिक प्रगति सूचकांक 2022 में पुडुचेरी ने सर्वोच्च अंक प्राप्त किए। यह सूचकांक पोषण, स्वास्थ्य, शिक्षा, जल-स्वच्छता और व्यक्तिगत अधिकारों जैसे मानकों पर आधारित है। राज्यों में केरल अग्रणी रहा।",
+      "subCategory": "रिपोर्ट व सूचकांक",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0029",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "Which State or Union Territory scored the highest in the Social Progress Index 2022?",
+        "options_en": [
+          "Tamil Nadu",
+          "Kerala",
+          "Puducherry",
+          "Goa"
+        ],
+        "explanation_en": "Puducherry topped the Social Progress Index 2022, which measures nutrition, health, education, water and sanitation and personal rights."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "questionNo": 59,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "भारत के केंद्रीय बजट 2025-26 के अनुसार वर्ष 2025-26 के लिए अनुमानित राजकोषीय घाटा है:",
+      "options": [
+        "जीडीपी का 7.1 प्रतिशत",
+        "जीडीपी का 3.6 प्रतिशत",
+        "जीडीपी का 4.4 प्रतिशत",
+        "जीडीपी का 5.9 प्रतिशत"
+      ],
+      "correctIndex": 2,
+      "explanation": "केंद्रीय बजट 2025-26 में राजकोषीय घाटा जीडीपी का 4.4 प्रतिशत अनुमानित किया गया, जो राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) के ग्लाइड पाथ के अनुरूप है।",
+      "subCategory": "सार्वजनिक वित्त",
+      "questionType": "mcq",
+      "uuid": "eco-uk-0042",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Economics"
+      ],
+      "extra_data": {
+        "question_en": "According to the Union Budget 2025-26, the estimated fiscal deficit for 2025-26 is:",
+        "options_en": [
+          "7.1 per cent of GDP",
+          "3.6 per cent of GDP",
+          "4.4 per cent of GDP",
+          "5.9 per cent of GDP"
+        ],
+        "explanation_en": "The Union Budget 2025-26 pegged the fiscal deficit at 4.4 per cent of GDP."
+      },
+      "section": "GK & General Studies",
+      "sectionHi": "सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "part": 2,
+      "topic": "Economics",
+      "topicHi": "अर्थशास्त्र",
+      "questionNo": 60,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड विधानसभा की कुल सीटें कितनी हैं?",
+      "options": [
+        "75",
+        "70",
+        "60",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "राज्य विधानसभा में 70 सीटें हैं।",
+      "subCategory": "विधानसभा",
+      "questionType": "mcq",
+      "uuid": "ukg-0353",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "How many seats are there in the Uttarakhand Assembly?",
+        "options_en": [
+          "75",
+          "70",
+          "60",
+          "80"
+        ],
+        "explanation_en": "The state Assembly has 70 seats."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 61,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "‘देवरिया ताल’ किस पर्वत श्रेणी के निकट प्रसिद्ध है?",
+      "options": [
+        "नंदा देवी के निकट",
+        "केदारनाथ शिखर के निकट",
+        "पंचाचूली के निकट",
+        "कामेट के निकट"
+      ],
+      "correctIndex": 1,
+      "explanation": "देवरिया ताल से चौखंभा तथा केदारनाथ शिखर का दृश्य दिखता है।",
+      "subCategory": "झीलें",
+      "questionType": "mcq",
+      "uuid": "ukg-0213",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Deoria Tal is famous for its proximity to which peak?",
+        "options_en": [
+          "Near Nanda Devi",
+          "Near Kedarnath peak",
+          "Near Panchachuli",
+          "Near Kamet"
+        ],
+        "explanation_en": "Deoria Tal offers views of the Chaukhamba and Kedarnath peaks."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 62,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में विद्युत उत्पादन का सर्वाधिक स्रोत कौन-सा है?",
+      "options": [
+        "सौर ऊर्जा",
+        "पवन ऊर्जा",
+        "ताप विद्युत",
+        "जल विद्युत"
+      ],
+      "correctIndex": 3,
+      "explanation": "नदियों की उपलब्धता के कारण राज्य में जल विद्युत प्रमुख स्रोत है।",
+      "subCategory": "जल विद्युत",
+      "questionType": "mcq",
+      "uuid": "ukg-0013",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which is the largest source of electricity generation in Uttarakhand?",
+        "options_en": [
+          "Solar power",
+          "Wind power",
+          "Thermal power",
+          "Hydel power"
+        ],
+        "explanation_en": "Given its rivers, hydel power is the main source of electricity in the state."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 63,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "दोला पालकर आंदोलन किस वर्ष प्रारंभ हुआ?",
+      "options": [
+        "1946",
+        "1930",
+        "1938",
+        "1921"
+      ],
+      "correctIndex": 1,
+      "explanation": "दोला पालकर आंदोलन 1930 में श्रीदेव सुमन के नेतृत्व में चला।",
+      "subCategory": "सामाजिक आंदोलन",
+      "questionType": "mcq",
+      "uuid": "ukg-0109",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which year did the Dola Palkar movement begin?",
+        "options_en": [
+          "1946",
+          "1930",
+          "1938",
+          "1921"
+        ],
+        "explanation_en": "The Dola Palkar movement was led by Shridev Suman in 1930."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 64,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "अंग्रेज-गोरखा युद्ध किस संधि के साथ समाप्त हुआ?",
+      "options": [
+        "सुगौली संधि",
+        "सगौली संधि (1815) से पहले लाहौर संधि",
+        "इलाहाबाद की संधि",
+        "बेसिन की संधि"
+      ],
+      "correctIndex": 0,
+      "explanation": "1816 की सुगौली संधि के बाद गोरखों का शासन समाप्त हुआ।",
+      "subCategory": "गोरखा शासन",
+      "questionType": "mcq",
+      "uuid": "ukg-0508",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Anglo-Gorkha war ended with which treaty?",
+        "options_en": [
+          "Treaty of Sagauli",
+          "Treaty of Lahore",
+          "Treaty of Allahabad",
+          "Treaty of Bassein"
+        ],
+        "explanation_en": "The Treaty of Sagauli (1816) ended Gorkha rule."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 65,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "पिंडर नदी किसकी सहायक नदी है?",
+      "options": [
+        "यमुना",
+        "अलकनंदा",
+        "कोसी",
+        "भागीरथी"
+      ],
+      "correctIndex": 1,
+      "explanation": "पिंडर नदी अलकनंदा की सहायक है और कर्णप्रयाग के निकट मिलती है।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0119",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "The Pindar is a tributary of:",
+        "options_en": [
+          "Yamuna",
+          "Alaknanda",
+          "Kosi",
+          "Bhagirathi"
+        ],
+        "explanation_en": "The Pindar joins the Alaknanda near Karnaprayag."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 66,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में ग्राम प्रधान का कार्यकाल कितने वर्ष का होता है?",
+      "options": [
+        "5 वर्ष",
+        "6 वर्ष",
+        "3 वर्ष",
+        "4 वर्ष"
+      ],
+      "correctIndex": 0,
+      "explanation": "ग्राम प्रधान का कार्यकाल पाँच वर्ष का होता है।",
+      "subCategory": "पंचायती राज",
+      "questionType": "mcq",
+      "uuid": "ukg-0163",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What is the term of a gram pradhan in Uttarakhand?",
+        "options_en": [
+          "5 years",
+          "6 years",
+          "3 years",
+          "4 years"
+        ],
+        "explanation_en": "The term of a gram pradhan is five years."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 67,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'जसपुर' किस जिले में स्थित है?",
+      "options": [
+        "बिजनौर",
+        "चम्पावत",
+        "उधम सिंह नगर",
+        "नैनीताल"
+      ],
+      "correctIndex": 2,
+      "explanation": "जसपुर उधम सिंह नगर जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0124",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Jaspur located?",
+        "options_en": [
+          "Bijnor",
+          "Champawat",
+          "Udham Singh Nagar",
+          "Nainital"
+        ],
+        "explanation_en": "Jaspur lies in Udham Singh Nagar district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 68,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "मंदाकिनी नदी मुख्यतः किस जिले में बहती है?",
+      "options": [
+        "पौड़ी",
+        "चमोली",
+        "टिहरी",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 3,
+      "explanation": "मंदाकिनी नदी केदारनाथ से निकलकर रुद्रप्रयाग जिले में बहती है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0371",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Mandakini river mainly flows through which district?",
+        "options_en": [
+          "Pauri",
+          "Chamoli",
+          "Tehri",
+          "Rudraprayag"
+        ],
+        "explanation_en": "The Mandakini rises near Kedarnath and flows through Rudraprayag district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 69,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "मुलिंग ला दर्रा किस जिले में स्थित है?",
+      "options": [
+        "पिथौरागढ़",
+        "चमोली",
+        "नैनीताल",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 3,
+      "explanation": "मुलिंग ला दर्रा उत्तरकाशी जिले में गंगोत्री के निकट स्थित है।",
+      "subCategory": "दर्रे व घाटियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0433",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Muling La Pass located?",
+        "options_en": [
+          "Pithoragarh",
+          "Chamoli",
+          "Nainital",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Muling La Pass is located near Gangotri in Uttarkashi district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 70,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड मुक्त विश्वविद्यालय कहाँ स्थित है?",
+      "options": [
+        "नैनीताल",
+        "हल्द्वानी",
+        "हरिद्वार",
+        "देहरादून"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखंड मुक्त विश्वविद्यालय हल्द्वानी में स्थित है।",
+      "subCategory": "संस्थान",
+      "questionType": "mcq",
+      "uuid": "ukg-0087",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is Uttarakhand Open University located?",
+        "options_en": [
+          "Nainital",
+          "Haldwani",
+          "Haridwar",
+          "Dehradun"
+        ],
+        "explanation_en": "Uttarakhand Open University is located at Haldwani."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 71,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "मोनाल किस परिवार का पक्षी है?",
+      "options": [
+        "तोता कुल",
+        "तीतर कुल",
+        "बत्तख कुल",
+        "बगुला कुल"
+      ],
+      "correctIndex": 1,
+      "explanation": "मोनाल तीतर कुल का पक्षी है और राज्य पक्षी है।",
+      "subCategory": "वन्यजीव",
+      "questionType": "mcq",
+      "uuid": "ukg-0475",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Monal belongs to which family of birds?",
+        "options_en": [
+          "Parrot family",
+          "Pheasant family",
+          "Duck family",
+          "Heron family"
+        ],
+        "explanation_en": "The Monal is a pheasant and the state bird."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 72,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "टिहरी नगर (पुराना) किस नदी के तट पर बसा था?",
+      "options": [
+        "अलकनंदा",
+        "टोंस",
+        "यमुना",
+        "भागीरथी"
+      ],
+      "correctIndex": 3,
+      "explanation": "पुराना टिहरी नगर भागीरथी तथा भिलंगना के संगम के निकट था।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0343",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The old town of Tehri was situated on the bank of which river?",
+        "options_en": [
+          "Alaknanda",
+          "Tons",
+          "Yamuna",
+          "Bhagirathi"
+        ],
+        "explanation_en": "The old Tehri town stood near the Bhagirathi-Bhilangana confluence."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 73,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'बराड़ा नृत्य' किस क्षेत्र की विशेषता है?",
+      "options": [
+        "टिहरी",
+        "कुमाऊँ",
+        "चमोली",
+        "जौनसार"
+      ],
+      "correctIndex": 3,
+      "explanation": "बराड़ा नृत्य जौनसार-बावर क्षेत्र का लोकप्रिय नृत्य है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0064",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Barada Nati dance belongs to which region?",
+        "options_en": [
+          "Tehri",
+          "Kumaon",
+          "Chamoli",
+          "Jaunsar"
+        ],
+        "explanation_en": "Barada Nati belongs to the Jaunsar-Bawar region."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 74,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "देवदार के वन मुख्यतः किस ऊँचाई पर पाए जाते हैं?",
+      "options": [
+        "3,500 मी. से ऊपर",
+        "500-1,000 मी.",
+        "500 मी. से नीचे",
+        "1,500-3,000 मी."
+      ],
+      "correctIndex": 3,
+      "explanation": "देवदार 1,500 से 3,000 मी. की ऊँचाई पर मिलते हैं।",
+      "subCategory": "वन",
+      "questionType": "mcq",
+      "uuid": "ukg-0570",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Deodar forests are found mainly at which altitude?",
+        "options_en": [
+          "Above 3,500 m",
+          "500-1,000 m",
+          "Below 500 m",
+          "1,500-3,000 m"
+        ],
+        "explanation_en": "Deodar grows between about 1,500 and 3,000 m."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 75,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड का राज्य पक्षी कौन-सा है?",
+      "options": [
+        "चीर तीतर",
+        "हिमालयी मोनाल",
+        "बाज",
+        "मोर"
+      ],
+      "correctIndex": 1,
+      "explanation": "हिमालयी मोनाल उत्तराखंड का राज्य पक्षी है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "questionType": "mcq",
+      "uuid": "ukg-0573",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which is the state bird of Uttarakhand?",
+        "options_en": [
+          "Cheer Pheasant",
+          "Himalayan Monal",
+          "Hawk",
+          "Peacock"
+        ],
+        "explanation_en": "The Himalayan Monal is the state bird of Uttarakhand."
+      },
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "questionNo": 76,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "दोला पालकर आंदोलन किस रियासत से संबंधित है?",
+      "options": [
+        "गढ़वाल",
+        "टिहरी",
+        "कुमाऊँ",
+        "अल्मोड़ा"
+      ],
+      "correctIndex": 1,
+      "explanation": "दोला पालकर/दोला आंदोलन टिहरी रियासत में 1930 के आसपास हुआ।",
+      "subCategory": "सामाजिक आंदोलन",
+      "questionType": "mcq",
+      "uuid": "ukg-0071",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Dola Palkar movement is associated with which princely state?",
+        "options_en": [
+          "Garhwal",
+          "Tehri",
+          "Kumaon",
+          "Almora"
+        ],
+        "explanation_en": "The Dola Palkar movement took place in Tehri around 1930."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 77,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "हेमवती नंदन बहुगुणा मुख्यतः किस रूप में प्रसिद्ध हैं?",
+      "options": [
+        "स्वतंत्रता सेनानी",
+        "चित्रकार",
+        "पर्वतारोही",
+        "खिलाड़ी"
+      ],
+      "correctIndex": 0,
+      "explanation": "हेमवती नंदन बहुगुणा स्वतंत्रता सेनानी तथा राजनेता थे।",
+      "subCategory": "विभूतियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0324",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Hemwati Nandan Bahuguna is mainly known as what?",
+        "options_en": [
+          "Freedom fighter",
+          "Painter",
+          "Mountaineer",
+          "Sportsperson"
+        ],
+        "explanation_en": "Hemwati Nandan Bahuguna was a freedom fighter and politician."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 78,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गोविंद बल्लभ पंत भारत के किस राज्य के मुख्यमंत्री रहे?",
+      "options": [
+        "उत्तर प्रदेश",
+        "बिहार",
+        "उत्तराखंड",
+        "मध्य प्रदेश"
+      ],
+      "correctIndex": 0,
+      "explanation": "गोविंद बल्लभ पंत संयुक्त प्रांत/उत्तर प्रदेश के प्रथम मुख्यमंत्री रहे।",
+      "subCategory": "विभूतियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0043",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Govind Ballabh Pant was Chief Minister of which Indian state?",
+        "options_en": [
+          "Uttar Pradesh",
+          "Bihar",
+          "Uttarakhand",
+          "Madhya Pradesh"
+        ],
+        "explanation_en": "Govind Ballabh Pant was the first Chief Minister of Uttar Pradesh."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 79,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "श्रीदेव सुमन का संबंध किस रियासत से था?",
+      "options": [
+        "गढ़वाल",
+        "टिहरी",
+        "बनारस",
+        "कुमाऊँ"
+      ],
+      "correctIndex": 1,
+      "explanation": "श्रीदेव सुमन टिहरी रियासत के स्वतंत्रता सेनानी थे।",
+      "subCategory": "स्वतंत्रता आंदोलन",
+      "questionType": "mcq",
+      "uuid": "ukg-0439",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Shridev Suman belonged to which princely state?",
+        "options_en": [
+          "Garhwal",
+          "Tehri",
+          "Banaras",
+          "Kumaon"
+        ],
+        "explanation_en": "Shridev Suman was a freedom fighter of the Tehri princely state."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 80,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "सैलाकुई औद्योगिक क्षेत्र किस जिले में है?",
+      "options": [
+        "उधम सिंह नगर",
+        "देहरादून",
+        "नैनीताल",
+        "हरिद्वार"
+      ],
+      "correctIndex": 1,
+      "explanation": "सैलाकुई (देहरादून) प्रमुख औद्योगिक क्षेत्र है।",
+      "subCategory": "उद्योग",
+      "questionType": "mcq",
+      "uuid": "ukg-0223",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Selaqui industrial area is in which district?",
+        "options_en": [
+          "Udham Singh Nagar",
+          "Dehradun",
+          "Nainital",
+          "Haridwar"
+        ],
+        "explanation_en": "Selaqui in Dehradun is a major industrial area."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 81,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'आदि कैलाश' यात्रा किस जिले से संबंधित है?",
+      "options": [
+        "चमोली",
+        "बागेश्वर",
+        "पिथौरागढ़",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 2,
+      "explanation": "आदि कैलाश यात्रा पिथौरागढ़ जिले से होकर जाती है।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0161",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Adi Kailash yatra is associated with which district?",
+        "options_en": [
+          "Chamoli",
+          "Bageshwar",
+          "Pithoragarh",
+          "Uttarkashi"
+        ],
+        "explanation_en": "The Adi Kailash route lies in Pithoragarh district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 82,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "जागेश्वर मंदिर समूह किस नदी घाटी में स्थित है?",
+      "options": [
+        "गौला",
+        "जटागंगा",
+        "सरयू",
+        "कोसी"
+      ],
+      "correctIndex": 1,
+      "explanation": "जागेश्वर मंदिर जटागंगा नदी की घाटी में स्थित हैं।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0075",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "The Jageshwar temple complex lies in the valley of which river?",
+        "options_en": [
+          "Gaula",
+          "Jataganga",
+          "Saryu",
+          "Kosi"
+        ],
+        "explanation_en": "The Jageshwar temples lie in the Jataganga valley."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 83,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "राज्य में 'कॉर्बेट टाइगर रिजर्व' का मुख्यालय कहाँ है?",
+      "options": [
+        "रामनगर",
+        "कोटद्वार",
+        "हल्द्वानी",
+        "नैनीताल"
+      ],
+      "correctIndex": 0,
+      "explanation": "कॉर्बेट टाइगर रिजर्व का मुख्यालय रामनगर में है।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0006",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Where is the headquarters of Corbett Tiger Reserve?",
+        "options_en": [
+          "Ramnagar",
+          "Kotdwar",
+          "Haldwani",
+          "Nainital"
+        ],
+        "explanation_en": "Corbett Tiger Reserve is headquartered at Ramnagar."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 84,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गंगोत्री मंदिर किस नदी के किनारे स्थित है?",
+      "options": [
+        "अलकनंदा",
+        "मंदाकिनी",
+        "भागीरथी",
+        "यमुना"
+      ],
+      "correctIndex": 2,
+      "explanation": "गंगोत्री मंदिर भागीरथी नदी के किनारे है।",
+      "subCategory": "धार्मिक स्थल",
+      "questionType": "mcq",
+      "uuid": "ukg-0086",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Gangotri temple is located on the bank of which river?",
+        "options_en": [
+          "Alaknanda",
+          "Mandakini",
+          "Bhagirathi",
+          "Yamuna"
+        ],
+        "explanation_en": "Gangotri temple stands on the bank of the Bhagirathi."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 85,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'कुमाऊँ का इतिहास' पुस्तक के लेखक कौन हैं?",
+      "options": [
+        "इंद्रमणि बडोनी",
+        "बद्री दत्त पांडे",
+        "मोहन उप्रेती",
+        "गिरीश तिवारी गिरदा"
+      ],
+      "correctIndex": 1,
+      "explanation": "बद्री दत्त पांडे ने 'कुमाऊँ का इतिहास' लिखा।",
+      "subCategory": "इतिहास",
+      "questionType": "mcq",
+      "uuid": "ukg-0490",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Who is the author of the book 'Kumaon Ka Itihas'?",
+        "options_en": [
+          "Indramani Badoni",
+          "Badri Datt Pandey",
+          "Mohan Upreti",
+          "Girish Tiwari Girda"
+        ],
+        "explanation_en": "Badri Datt Pandey wrote 'Kumaon Ka Itihas'."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 86,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "राजाजी राष्ट्रीय उद्यान से कौन-सी नदी बहती है?",
+      "options": [
+        "गंगा",
+        "यमुना",
+        "कोसी",
+        "रामगंगा"
+      ],
+      "correctIndex": 0,
+      "explanation": "राजाजी पार्क से गंगा नदी बहती है।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0519",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which river flows through Rajaji National Park?",
+        "options_en": [
+          "Ganga",
+          "Yamuna",
+          "Kosi",
+          "Ramganga"
+        ],
+        "explanation_en": "The Ganga flows through Rajaji National Park."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 87,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "पिंडारी ग्लेशियर से कौन-सी नदी निकलती है?",
+      "options": [
+        "पिंडर",
+        "रामगंगा",
+        "दhauliganga",
+        "अलकनंदा"
+      ],
+      "correctIndex": 0,
+      "explanation": "पिंडारी ग्लेशियर से पिंडर नदी निकलती है।",
+      "subCategory": "नदियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0288",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which river rises from the Pindari glacier?",
+        "options_en": [
+          "Pindar",
+          "Ramganga",
+          "Dhauliganga",
+          "Alaknanda"
+        ],
+        "explanation_en": "The Pindar river rises from the Pindari glacier."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 88,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "गोलू देवता किस क्षेत्र के प्रमुख लोकदेवता हैं?",
+      "options": [
+        "जौनसार",
+        "तराई",
+        "कुमाऊँ",
+        "गढ़वाल"
+      ],
+      "correctIndex": 2,
+      "explanation": "गोलू देवता कुमाऊँ क्षेत्र के लोकदेवता हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "questionType": "mcq",
+      "uuid": "ukg-0611",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Golu Devta is the main folk deity of which region?",
+        "options_en": [
+          "Jaunsar",
+          "Terai",
+          "Kumaon",
+          "Garhwal"
+        ],
+        "explanation_en": "Golu Devta is the folk deity of the Kumaon region."
+      },
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "questionNo": 89,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में ब्लॉक स्तर का प्रमुख विकास अधिकारी कौन होता है?",
+      "options": [
+        "जिलाधिकारी",
+        "खंड विकास अधिकारी",
+        "तहसीलदार",
+        "मुख्य सचिव"
+      ],
+      "correctIndex": 1,
+      "explanation": "ब्लॉक स्तर पर खंड विकास अधिकारी (बीडीओ) प्रमुख होता है।",
+      "subCategory": "पंचायती राज",
+      "questionType": "mcq",
+      "uuid": "ukg-0025",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Who is the chief development officer at the block level in Uttarakhand?",
+        "options_en": [
+          "District Magistrate",
+          "Block Development Officer",
+          "Tehsildar",
+          "Chief Secretary"
+        ],
+        "explanation_en": "The Block Development Officer heads administration at block level."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 90,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड की सबसे प्राचीन लोकगाथा परंपरा में 'पंवाड़ा' क्या है?",
+      "options": [
+        "लोरी",
+        "विवाह गीत",
+        "फसल गीत",
+        "वीरगाथा"
+      ],
+      "correctIndex": 3,
+      "explanation": "पंवाड़ा वीरों की गाथा गाने की परंपरा है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0104",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What is a 'panwada' in the folk tradition?",
+        "options_en": [
+          "Lullaby",
+          "Wedding song",
+          "Harvest song",
+          "A heroic ballad"
+        ],
+        "explanation_en": "Panwada is the tradition of singing heroic ballads."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 91,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "माना दर्रा किस जिले में स्थित है?",
+      "options": [
+        "पिथौरागढ़",
+        "रुद्रप्रयाग",
+        "चमोली",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना दर्रा चमोली जिले में बद्रीनाथ के आगे स्थित है और तिब्बत की ओर जाता है।",
+      "subCategory": "दर्रे व घाटियाँ",
+      "questionType": "mcq",
+      "uuid": "ukg-0138",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Mana Pass located?",
+        "options_en": [
+          "Pithoragarh",
+          "Rudraprayag",
+          "Chamoli",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Mana Pass lies beyond Badrinath in Chamoli district and leads towards Tibet."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 92,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड का सबसे बड़ा वन्यजीव अभयारण्य कौन-सा है?",
+      "options": [
+        "गोविंद",
+        "राजाजी",
+        "केदारनाथ",
+        "अस्कोट"
+      ],
+      "correctIndex": 1,
+      "explanation": "राजाजी सबसे बड़ा संरक्षित क्षेत्र है।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0137",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Which is the largest wildlife sanctuary of Uttarakhand?",
+        "options_en": [
+          "Govind",
+          "Rajaji",
+          "Kedarnath",
+          "Askot"
+        ],
+        "explanation_en": "Rajaji is the largest protected area."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 93,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "डीडीहाट किस जिले में स्थित है?",
+      "options": [
+        "पिथौरागढ़",
+        "अल्मोड़ा",
+        "चम्पावत",
+        "बागेश्वर"
+      ],
+      "correctIndex": 0,
+      "explanation": "डीडीहाट पिथौरागढ़ जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0429",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "Didihaat is located in which district?",
+        "options_en": [
+          "Pithoragarh",
+          "Almora",
+          "Champawat",
+          "Bageshwar"
+        ],
+        "explanation_en": "Didihaat lies in Pithoragarh district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 94,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखण्ड का राजकीय पशु कौन-सा है?",
+      "options": [
+        "बाघ",
+        "कस्तूरी मृग",
+        "भालू",
+        "हाथी"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखण्ड का राजकीय पशु कस्तूरी मृग तथा राजकीय पक्षी मोनाल है।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0127",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "State animal of Uttarakhand:",
+        "options_en": [
+          "Tiger",
+          "Musk deer",
+          "Bear",
+          "Elephant"
+        ],
+        "explanation_en": "The musk deer is the state animal and the monal the state bird."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 95,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "वन्यजीव (संरक्षण) अधिनियम किस वर्ष पारित हुआ?",
+      "options": [
+        "1991",
+        "1986",
+        "1980",
+        "1972"
+      ],
+      "correctIndex": 3,
+      "explanation": "वन्यजीव संरक्षण अधिनियम 1972 में पारित हुआ।",
+      "subCategory": "वन",
+      "questionType": "mcq",
+      "uuid": "ukg-0294",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which year was the Wildlife (Protection) Act passed?",
+        "options_en": [
+          "1991",
+          "1986",
+          "1980",
+          "1972"
+        ],
+        "explanation_en": "The Wildlife (Protection) Act was passed in 1972."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 96,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "‘जाड़’ उत्तराखण्ड के किस जनजाति की एक उप-जाति है?",
+      "options": [
+        "जौनसारी",
+        "राजी",
+        "भोटिया",
+        "थारू"
+      ],
+      "correctIndex": 2,
+      "explanation": "‘जाड़’ भोटिया जनजाति की उप-जाति है; भोटिया मुख्यतः उच्च हिमालयी क्षेत्रों में निवास करते हैं और व्यापार तथा पशुपालन से जुड़े हैं। जौनसारी, राजी और थारू उत्तराखण्ड की अन्य प्रमुख जनजातियाँ हैं।",
+      "subCategory": "उत्तराखण्ड भूगोल",
+      "questionType": "mcq",
+      "uuid": "geo-uk-0076",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Geography"
+      ],
+      "extra_data": {
+        "question_en": "'Jaad' is a sub-caste of which tribe of Uttarakhand?",
+        "options_en": [
+          "Tharu",
+          "Bhotia",
+          "Jaunsari",
+          "Raji"
+        ],
+        "explanation_en": "'Jaad' is a sub-caste of the Bhotia tribe, who mainly live in the high Himalayan region."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 97,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'पाटी' किस जिले में स्थित है?",
+      "options": [
+        "चम्पावत",
+        "उधम सिंह नगर",
+        "नैनीताल",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 0,
+      "explanation": "पाटी चम्पावत जिले में स्थित है।",
+      "subCategory": "जिले व मुख्यालय",
+      "questionType": "mcq",
+      "uuid": "ukg-0255",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "In which district is Pati located?",
+        "options_en": [
+          "Champawat",
+          "Udham Singh Nagar",
+          "Nainital",
+          "Pithoragarh"
+        ],
+        "explanation_en": "Pati lies in Champawat district."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 98,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'रिंगाल' किस काम आता है?",
+      "options": [
+        "ईंधन",
+        "टोकरी आदि बनाने",
+        "छत बनाने",
+        "कपड़ा बुनने"
+      ],
+      "correctIndex": 1,
+      "explanation": "रिंगाल (बाँस) से टोकरी आदि बनाई जाती है।",
+      "subCategory": "लोक संस्कृति",
+      "questionType": "mcq",
+      "uuid": "ukg-0480",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "What is ringal used for?",
+        "options_en": [
+          "Fuel",
+          "Making baskets and similar items",
+          "Roofing",
+          "Weaving cloth"
+        ],
+        "explanation_en": "Ringal (hill bamboo) is used to make baskets."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 99,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "नंदा देवी राष्ट्रीय उद्यान को यूनेस्को विश्व धरोहर का दर्जा कब मिला?",
+      "options": [
+        "1992",
+        "1979",
+        "2005",
+        "1988"
+      ],
+      "correctIndex": 3,
+      "explanation": "नंदा देवी राष्ट्रीय उद्यान 1988 में विश्व धरोहर घोषित हुआ।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "ukg-0227",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Uttarakhand GK"
+      ],
+      "extra_data": {
+        "question_en": "When did Nanda Devi National Park get UNESCO World Heritage status?",
+        "options_en": [
+          "1992",
+          "1979",
+          "2005",
+          "1988"
+        ],
+        "explanation_en": "Nanda Devi National Park became a World Heritage Site in 1988."
+      },
+      "topic": "Uttarakhand",
+      "topicHi": "उत्तराखंड",
+      "section": "Uttarakhand GK",
+      "sectionHi": "उत्तराखंड सामान्य ज्ञान",
+      "part": 3,
+      "questionNo": 100,
+      "postId": "uksssc_graduate_level",
+      "examId": "uksssc_graduate_level",
+      "post_id": "uksssc_graduate_level",
+      "exam_id": "uksssc_graduate_level"
+    }
+  ]
+}

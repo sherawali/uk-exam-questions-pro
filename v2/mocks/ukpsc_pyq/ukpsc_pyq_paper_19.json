@@ -1,0 +1,4417 @@
+{
+  "id": "ukpsc_pyq_paper_19",
+  "paper_number": 19,
+  "year_badge": "MOCK",
+  "title_hi": "UKPSC अभ्यास मॉडल पेपर 01",
+  "title_en": "UKPSC Practice Model Paper 01",
+  "title": "UKPSC अभ्यास मॉडल पेपर 01",
+  "subtitle": "150 प्रश्न • 100 सामान्य अध्ययन + 50 सीसैट",
+  "years_covered": "2002-2024",
+  "is_pro_only": true,
+  "is_booklet_only": true,
+  "totalQuestions": 150,
+  "durationMinutes": 120,
+  "sections": [
+    {
+      "name": "भाग-1: सामान्य अध्ययन एवं उत्तराखण्ड सामान्य ज्ञान",
+      "range": "1-100",
+      "questionsCount": 100
+    },
+    {
+      "name": "भाग-2: सामान्य बुद्धिमत्ता, सांख्यिकी एवं प्रारंभिक गणित",
+      "range": "101-150",
+      "questionsCount": 50
+    }
+  ],
+  "questions": [
+    {
+      "uuid": "89bb3857-6bd5-5af6-9ca0-6857ff439d2c",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड की दूसरी राजभाषा क्या है?",
+      "options": [
+        "गढ़वाली",
+        "कुमाऊँनी",
+        "अंग्रेजी",
+        "संस्कृत"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "संस्कृत",
+      "explanation": "हिंदी उत्तराखंड की प्रथम राजभाषा है, और जनवरी 2010 में संस्कृत को उत्तराखंड की दूसरी राजभाषा का दर्जा दिया गया।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What is the second official language of Uttarakhand?",
+        "options_en": [
+          "Garhwali",
+          "kumaoni",
+          "english",
+          "Sanskrit"
+        ],
+        "explanation_en": "Hindi is the first official language of Uttarakhand, and in January 2010, Sanskrit was given the status of the second official language of Uttarakhand."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0271",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Miscellaneous Mughal Period",
+      "question": "अकबर के शासनकाल में एक अधिकारी 'अमिल' को प्रशासन के किस स्तर पर नियुक्त किया गया था?",
+      "options": [
+        "सूबा",
+        "सरकार",
+        "परगना",
+        "ग्राम"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "पर्गाना",
+      "explanation": "व्याख्या: अकबर के शासनकाल में 'अमिल' (या अमल-गुज़ार) नामक अधिकारी को 'परगना' स्तर पर राजस्व संग्रह के लिए नियुक्त किया गया था। अमिल का मुख्य कार्य भू-राजस्व का निर्धारण व वसूली करना तथा कृषकों की सुरक्षा सुनिश्चित करना था।",
+      "subCategory": "मध्यकालीन इतिहास — विभिन्न मुगल काल",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Patwari Lekhpal Exam-2022",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Miscellaneous Mughal Period",
+        "question_en": "During the reign of Akbar, an official named 'Amil' was appointed at which level of administration?",
+        "options_en": [
+          "Subah",
+          "Sarkar",
+          "Pargana",
+          "Village"
+        ],
+        "explanation_en": "During Akbar's reign, the official named 'Amil' (or Amal-guzar) was appointed at the Pargana level as the revenue collector responsible for assessment and collection of land revenue."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0272",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "निम्नलिखित में से कौन शिवाजी अष्ट प्रधान में आधुनिक समय के विदेश सचिव के बराबर था?",
+      "options": [
+        "मजूमदार",
+        "शुरू नौईस",
+        "सर-इ-नौबात",
+        "दाबीर"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "दाबीर",
+      "explanation": "व्याख्या: अष्ट प्रधान शिवजी के मराठा साम्राज्य में मंत्रियों के प्रतिनिधिमंडल की एक प्रणाली थी। दबीर शिवजी में आधुनिक समय के विदेश सचिव के बराबर था।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC FRO/ACF (Pre)-2021",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "Who among the following was equivalent to modern day Foreign Secretary in Shivaji Asht Pradhan?",
+        "options_en": [
+          "Majumdar",
+          "Shuru Nawis",
+          "Sar-i-Naubat",
+          "Dabir"
+        ],
+        "explanation_en": "Ashta Pradhan was a system of delegation of ministers in the Maratha empire of Shivaji. Dabir was equivalent to modern day Foreign Secretary in Shivaji Asht Pradhan."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0281",
+      "subject_en": "History",
+      "topic_en": "Modern India - East India Company and Regional States",
+      "question": "पंजाब की राजे रंजीत सिंह की राजधानी कहाँ स्थित थी?",
+      "options": [
+        "अमृतसर",
+        "लाहौर",
+        "रावल पिंडी",
+        "पेशावार"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "लाहौर",
+      "explanation": "व्याख्या: अठारहवीं शताब्दी के अंत में सिख क्षेत्र सिंधु से लेकर यमुना तक फैला लेकिन वे अलग-अलग शासकों के तहत विभाजित हो गए। उनमें से एक महाराजा रंजीत सिंह ने इन समूहों को एक साथ लाया और 1799 में लाहौर में अपनी राजधानी की स्थापना की।",
+      "subCategory": "आधुनिक भारत-पूर्व भारत कंपनी और क्षेत्रीय राज्य",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) - 2006-07",
+        "subject_en": "History",
+        "topic_en": "Modern India - East India Company and Regional States",
+        "question_en": "The capital of Raja Ranjit Singh of Punjab was located at?",
+        "options_en": [
+          "Amritsar",
+          "Lahore",
+          "Rawal Pindi",
+          "Peshawar"
+        ],
+        "explanation_en": "The Sikh territories in the late eighteenth century extended from the Indus to the Yamuna but they were divided under different rulers. One of them, Maharaja Ranjit Singh, reunited these groups and established his capital at Lahore in 1799."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2197",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत के निम्नलिखित में से किस प्रधानमंत्री ने अपने कार्यकाल के दौरान संसद में कभी भाग नहीं लिया?",
+      "options": [
+        "अटल बिहारी वाजपेयी",
+        "वीपी सिंह",
+        "चंद्रशेखर",
+        "चौधरी चरण सिंह"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "चौधरी चरण सिंह",
+      "explanation": "व्याख्या: 1979 से 1980 तक भारत के प्रधानमंत्री चौधरी चरण सिंह ने अपने कार्यकाल के दौरान कभी संसद में भाग नहीं लिया।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)-2006",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Which one of the following prime ministers of India, never attended the parliament during his tenure?",
+        "options_en": [
+          "Atal Bihari Vajpayee",
+          "V.P. Singh",
+          "Chandra Shekhar",
+          "Chaudhari Charan Singh"
+        ],
+        "explanation_en": "Chaudhari Charan Singh, Prime Minister of India from 1979 to 1980 never attended the parliament during his tenure."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1153",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "भारत की वित्तीय राजधानी कहा जाने वाला शहर",
+      "options": [
+        "बैंगलोर",
+        "दिल्ली",
+        "हैदराबाद",
+        "मुंबई"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "मुंबई",
+      "explanation": "व्याख्या: मुंबई को भारत की वित्तीय राजधानी कहा जाता है क्योंकि मुंबई में भारत के कुछ प्रमुख वित्तीय संस्थानों जैसे रिज़र्व बैंक ऑफ इंडिया, स्टेट बैंक ऑफ इंडिया, बॉम्बे स्टॉक एक्सचेंज और शीर्ष कॉर्पोरेट कार्यालयों का मुख्यालय है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "The city which is called financial capital of India is",
+        "options_en": [
+          "Bangalore",
+          "Delhi",
+          "Hyderabad",
+          "Mumbai"
+        ],
+        "explanation_en": "Mumbai is called financial capital of India as Mumbai houses headquarters of some of the major financial institutions of India such as Reserve Bank of India, State Bank of India, Bombay Stock Exchange and top corporate offices."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3243",
+      "subject_en": "Science",
+      "topic_en": "Chemistry - Miscellaneous",
+      "question": "पेट्रोल की तुलना में शराब की धक्का-रोधी विशेषताएं हैंः",
+      "options": [
+        "बेहतर",
+        "गरीब",
+        "वही",
+        "बदलता रहता है"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "बेहतर",
+      "explanation": "व्याख्या: शराब का पेट्रोल की तुलना में अधिक ऑक्टेन रेटिंग होती है, आमतौर पर विशिष्ट शराब और मिश्रण अनुपात के आधार पर 100 से 113 की सीमा में होती है। इसका मतलब है कि शराब में पेट्रोल की तुलना में बेहतर विरोधी-बैक विशेषताएं होती हैं। जीवविज्ञान 1. जीवविज्ञान और इसकी प्रमुख शाखाओं का परिचय",
+      "subCategory": "रसायन विज्ञान — विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Regional Inspector (Technical) Exam - 2022",
+        "subject_en": "Science",
+        "topic_en": "Chemistry - Miscellaneous",
+        "question_en": "Anti-knock characteristics of alcohol, compared to gasoline is:",
+        "options_en": [
+          "Better",
+          "Poor",
+          "Same",
+          "Keeps changing"
+        ],
+        "explanation_en": "Alcohol has a higher octane rating than gasoline, typically in the range of 100 to 113, depending on the specific alcohol and blend ratio. This means that alcohol has better anti-knock characteristics than gasoline. Biology 1. Introduction of Biology and its Major Branches"
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_3244",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "कीटों का वैज्ञानिक अध्ययन के नाम से जाना जाता है",
+      "options": [
+        "इथिओलॉजी",
+        "जीव विज्ञान",
+        "परजीवी विज्ञान",
+        "मल्कोलॉजी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "जीव विज्ञान",
+      "explanation": "व्याख्या: जीवविज्ञान जीव विज्ञान की एक शाखा है जो कीड़ों के वैज्ञानिक अध्ययन से संबंधित है। जीव विज्ञान मनुष्यों, पर्यावरण और अन्य जीवों के साथ कीड़ों के संबंध पर केंद्रित है।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC UDA/LDA (Pre)-2003",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "The scientific study of insects is known as–",
+        "options_en": [
+          "Ichthyology",
+          "Entomology",
+          "Parasitology",
+          "Malacology"
+        ],
+        "explanation_en": "Entomology is a branch of zoology that deal with the scientific study of insects. Entomology focuses on the relationship of insects to humans, the environment and other organisms."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2898",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "सामुदायिक विकास कार्यक्रम की शुरुआत (2 अक्टूबर, 1952) ने",
+      "options": [
+        "आर्थिक नियोजन का आयोजन",
+        "पंचायती राज का संगठन",
+        "एससी और एसटी का विकास",
+        "बालिकाओं की सुरक्षा"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "आर्थिक नियोजन का आयोजन",
+      "explanation": "व्याख्या: उपरोक्त स्पष्टीकरण देखें।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Mains)–2006",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "The launching of Community Development Programme (on 2nd October, 1952) set the stage for",
+        "options_en": [
+          "Organisation of economic planning",
+          "Organisation of Panchayati Raj",
+          "Development of SC and ST",
+          "Protection of girl child"
+        ],
+        "explanation_en": "See the above explanation."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3619",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "जो कंप्यूटर का घटक नहीं है?",
+      "options": [
+        "इनपुट इकाई",
+        "आउटपुट इकाई",
+        "स्मृति इकाई",
+        "मूल इकाई"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "मूल इकाई",
+      "explanation": "व्याख्या: मूल इकाई कंप्यूटर का घटक नहीं है बाकी कम्प्यूटर के घटक हैं।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Mains) -2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "Which is not the component of the computer?",
+        "options_en": [
+          "Input Unit",
+          "Output Unit",
+          "Memory Unit",
+          "Basic Unit"
+        ],
+        "explanation_en": "Basic unit is not the component of a computer. Rest are components of a computer."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "7f27cc21-434b-531d-ba64-e7f30355ebef",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड के संदर्भ में 'झोड़ा' और 'चांचरी' क्या हैं?",
+      "options": [
+        "पारंपरिक व्यंजन",
+        "लोक वाद्य यंत्र",
+        "लोक नृत्य के प्रकार",
+        "पर्वतीय वस्त्र"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "लोक नृत्य के प्रकार",
+      "explanation": "झोड़ा और चांचरी उत्तराखंड के कुमाऊँ और गढ़वाल क्षेत्रों में प्रचलित सामूहिक लोक नृत्यों के प्रकार हैं, जो विभिन्न उत्सवों और सामाजिक अवसरों पर किए जाते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What are 'Jhoda' and 'Chanchri' in the context of Uttarakhand?",
+        "options_en": [
+          "traditional dishes",
+          "folk musical instruments",
+          "types of folk dance",
+          "mountain clothing"
+        ],
+        "explanation_en": "Jhoda and Chanchari are types of mass folk dances prevalent in the Kumaon and Garhwal regions of Uttarakhand, performed on various festivals and social occasions."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0273",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "अज़ीमुल्ला खान",
+      "options": [
+        "नाना साहेब",
+        "तन्त्या टोपे",
+        "रानी लक्ष्मी बाई",
+        "कुंवर सिंह"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "नाना साहेब",
+      "explanation": "व्याख्या: अज़ीमुल्ला खान 1857 में भारतीय विद्रोह के दौरान एक प्रमुख नेता नाना साहेब के सलाहकार थे।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) -2012",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "Azimullah Khan was an advisor to",
+        "options_en": [
+          "Nana Saheb",
+          "Tantya Tope",
+          "Rani Laxmi Bai",
+          "Kunwar Singh"
+        ],
+        "explanation_en": "Azimullah Khan was an advisor to Nana Saheb, a prominent leader during Indian mutiny in 1857."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0282",
+      "subject_en": "History",
+      "topic_en": "Modern India - East India Company and Regional States",
+      "question": "नादिर शाह ने वर्ष में भारत पर आक्रमण किया",
+      "options": [
+        "1398",
+        "1756",
+        "1739",
+        "1761"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "1739",
+      "explanation": "व्याख्या: नादिर शाह ईरान के शासक और अफशरीद वंश के संस्थापक थे। उन्होंने 1739 में उत्तरी भारत पर आक्रमण किया।",
+      "subCategory": "आधुनिक भारत-पूर्व भारत कंपनी और क्षेत्रीय राज्य",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC RO/ARO (Pre)–2022",
+        "subject_en": "History",
+        "topic_en": "Modern India - East India Company and Regional States",
+        "question_en": "Nadir Shah invaded India in the year",
+        "options_en": [
+          "1398",
+          "1756",
+          "1739",
+          "1761"
+        ],
+        "explanation_en": "Nadir Shah was the ruler of Iran and the founder of Afsharid dynasty. He invaded northern India in 1739."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2198",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत के राष्ट्रपति लोकसभा में प्रतिनिधित्व करने के लिए दो सदस्यों को नामित कर सकते हैं",
+      "options": [
+        "भारतीय मसीही",
+        "एंग्लो-इंडियन",
+        "बौद्ध",
+        "पारसी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "एंग्लो-इंडियन",
+      "explanation": "व्याख्या: भारत के राष्ट्रपति लोकसभा में दो सदस्यों को नामित कर सकते हैं ताकि वे एंग्लो-भारतीय समुदाय को प्रतिनिधित्व दे सकें यदि उनकी राय में समुदाय का सदन में पर्याप्त प्रतिनिधित्व नहीं है। • नोट- जनवरी 2020 में, भारत की लोकसभा और राज्य विधानमंडलों में एंग्लो-भारतीय आरक्षित सीटें 126 वें संवैधानिक संशोधन विधेयक 2019 द्वारा समाप्त कर दी गईं। जब इसे 104 वें संवैधानिक संशोधन अधिनियम 2019 के रूप में अधिनियमित किया गया था।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)-2006",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "The President of India can nominate two members in the Lok Sabha to give representation",
+        "options_en": [
+          "Indian Christians",
+          "Anglo-Indians",
+          "Buddhists",
+          "Parsis"
+        ],
+        "explanation_en": "The President of India can nominate two members in the Lok Sabha to give representation to the Anglo-Indian community if in his opinion that the community is not adequately represented in the House. • Note- In January 2020, Anglo Indian reserved seats in the Lok Sabha and state legislatures of India were abolished by the 126th constitutional Amendment bill 2019. when it was enacted as the 104th constitutional amendment Act 2019."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1154",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "निम्नलिखित में से एक मेघालय राज्य की राजधानी हैः",
+      "options": [
+        "शिलोंग",
+        "इम्फाल",
+        "विघटन",
+        "आइज़ॉल"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "शिलोंग",
+      "explanation": "व्याख्या: शिलोंग मेघालय राज्य की राजधानी है। जबकि इम्फाल मणिपुर की राजधानी है, डिस्पर असम की राजधानी है और आइज़ोल मिजोरम की राजधानी है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "One among the following is capital of Meghalaya State:",
+        "options_en": [
+          "Shillong",
+          "Imphal",
+          "Dispur",
+          "Aizawl"
+        ],
+        "explanation_en": "Shillong is the capital of Meghalaya State. While Imphal is the capital of Manipur, Dispur is the Capital of Assam and Aizawl is the Capital of Mizoram."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3245",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "पुरातात्विक विज्ञान के अंतर्गत वैज्ञानिक अध्ययन",
+      "options": [
+        "चट्टानों के अंदर अचल पशु जीवाश्म",
+        "शैवाल",
+        "कवक",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "चट्टानों के अंदर अचल पशु जीवाश्म",
+      "explanation": "व्याख्या: पालेओनटॉलजी में वैज्ञानिकों ने जीवाश्मों का अध्ययन किया है, विशेष रूप से चट्टानों में निहित जानवरों का। पालेओनटॉलजी जीवाश्मों के माध्यम से पृथ्वी पर जीवन के इतिहास का अध्ययन है, जो चट्टानों में पौधों, जानवरों, कवक और अन्य जीवों के संरक्षित अवशेष या छाप हैं।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) - 2004-05",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "Under Paleontology, scientist study–",
+        "options_en": [
+          "Animal fossils embedded inside rocks",
+          "Algae",
+          "Fungi",
+          "None of these"
+        ],
+        "explanation_en": "In paleontology, scientists study of fossils, particularly those of animals embedded in rocks. Paleontology is the study of the history of life on Earth through fossils, which are the preserved remains or impressions of plants, animals, fungi and other organisms in rocks. 2. Cells and Cells Structures, Division"
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2899",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "निम्नलिखित में से किस अर्थशास्त्री ने 1929-30 की महामंदी को ठीक करने के लिए राजकोषीय नीति को एक उपकरण के रूप में पेश किया?",
+      "options": [
+        "प्रो. केयन्स",
+        "प्रो. पिगौ",
+        "प्रो. मार्शल",
+        "प्रो. क्रॉथर"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "प्रो. केयन्स",
+      "explanation": "व्याख्या: ब्रिटिश अर्थशास्त्री जॉन मेनार्ड केयन्स ने 1929-30 की महान मंदी को सुधारने के लिए एक उपकरण के रूप में राजकोषीय नीति पेश की। केयन्स ने तर्क दिया कि अपर्याप्त समग्र मांग उच्च बेरोजगारी की लंबी अवधि के लिए नेतृत्व कर सकती है। एक अर्थव्यवस्था में वस्तुओं और सेवाओं का उत्पादन चार घटकों का योग हैः खपत, निवेश, सरकारी खरीद और शुद्ध निर्यात। मांग में कोई भी वृद्धि इन चार घटकों में से किसी एक से होनी चाहिए। लेकिन मंदी के दौरान, मजबूत ताकतें अक्सर खर्च में कमी के रूप में मांग को धीमा करती हैं। उपभोक्ताओं द्वारा खर्च में कमी के परिणामस्वरूप व्यवसायों द्वारा निवेश खर्च कम हो सकता है, क्योंकि कंपनियां अपने उत्पादों के लिए कमजोर मांग का जवाब देती हैं। केनेसियन अर्थशास्त्र के अनुसार, आर्थिक गतिविधि में उछाल और बस्ट को नियंत्रित करने के लिए राज्य की हस्तक्षेप आवश्यक है, जिसे व्यवसाय चक्र के रूप में भी जाना जाता है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) -2012",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "Which of the following economists, introduced fiscal policy as a tool to rectify the Great Depression of 1929-30?",
+        "options_en": [
+          "Prof. Keynes",
+          "Prof. Pigou",
+          "Prof. Marshall",
+          "Prof. Crowther"
+        ],
+        "explanation_en": "British economist John Maynard Keynes introduced fiscal policy as a tool to rectify the Great Depression of 1929-30. Keynes argued that inadequate overall demand could lead to prolonged periods of high unemployment. An economy’s output of goods and services is the sum of four components: consumption, investment, government purchases and net exports. Any increase in demand has to come from one of these four components. But during a recession, strong forces often dampen demand as spending goes down. This reduction in spending by consumers can result in less investment spending by businesses, as firms respond to weakened demand for their products. This puts the task of increasing output on the shoulders of the government. According to Keynesian economics, state intervention is necessary to moderate the booms and busts in economic activity, otherwise known as the business cycle."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3620",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "द्विआधारी संख्याएं हैं",
+      "options": [
+        "0 और 1",
+        "0 और 10",
+        "1 और 10",
+        "1 और 100"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "0 और 1",
+      "explanation": "व्याख्या: 0 और 1 द्विआधारी संख्याएं हैं।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Mains) -2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "Binary numbers are",
+        "options_en": [
+          "0 and 1",
+          "0 and 10",
+          "1 and 10",
+          "1 and 100"
+        ],
+        "explanation_en": "0 and 1 are binary numbers."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "8ba2d38a-650d-5b02-862b-5fe7cee6f508",
+      "subject_id": "uttarakhand",
+      "question": "'कंडाली' या 'किरजी' उत्सव किस जनजाति द्वारा मनाया जाता है?",
+      "options": [
+        "थारू",
+        "जौनसारी",
+        "भोटिया (शौका)",
+        "बोक्सा"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "भोटिया (शौका)",
+      "explanation": "कंडाली या किरजी उत्सव प्रत्येक बारह वर्ष में एक बार पिथौरागढ़ जिले की शौका (भोटिया) जनजाति द्वारा मनाया जाता है। यह कंडाली नामक पौधे के खिलने से संबंधित है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "'Kandali' or 'Kirji' festival is celebrated by which tribe?",
+        "options_en": [
+          "Tharu",
+          "Jaunsari",
+          "bhotiya (hobby)",
+          "box"
+        ],
+        "explanation_en": "Kandali or Kirji festival is celebrated by the Shauka (Bhotiya) tribe of Pithoragarh district once in every twelve years."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0274",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "तिहाई युद्ध पानिपत वर्ष में लड़ा गया था",
+      "options": [
+        "1526 ईस्वी",
+        "1761 ई.",
+        "१५५६ ई.",
+        "1857 ई."
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "1761 ई.",
+      "explanation": "व्याख्या: पानिपत की तीसरी लड़ाई 14 जनवरी 1761 को पानिपत में मराठा साम्राज्य की उत्तरी अभियान बल और अफगानिस्तान के राजा अहमद शाह अब्दाली के गठबंधन के बीच दो भारतीय मुस्लिम सहयोगियों के साथ हुई थी, अर्थात् दोब के रोहिला अफगान और अवध के नवाब शुजा-उद-दौला।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Mains)–2006",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "The Third Battle of Panipat was fought in the year",
+        "options_en": [
+          "1526 A.D.",
+          "1761 A.D.",
+          "1556A.D.",
+          "1857A.D."
+        ],
+        "explanation_en": "The Third Battle of Panipat took place on 14 January 1761, at Panipat between a northern expeditionary force of the Maratha Empire and a coalition of the King of Afghanistan, Ahmad Shah Abdali with two Indian Muslim allies namely the Rohilla Afghans of the Doab and Shuja-ud-Daula, the Nawab of Awadh."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0283",
+      "subject_en": "History",
+      "topic_en": "Modern India - East India Company and Regional States",
+      "question": "मुगल सम्राट शाह आलम ने ईस्ट इंडिया कंपनी को वार्षिक रूपए के बदले बंगाल, बिहार और उड़ीसा की दीवानी दी है।",
+      "options": [
+        "10 लाख में",
+        "20 लाख में",
+        "26 लक्स में",
+        "30 लाख में"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "26 लक्स में",
+      "explanation": "व्याख्या: इलाहाबाद संधि, 1765 दो भागों में समाप्त हुई, पहले भाग में रॉबर्ट क्लाइव ने अवध के नवाब और दूसरे भाग में शाह आलम द्वितीय के साथ बातचीत की। दूसरे संधि के तहत रॉबर्ट क्लाइव ने शाह आलम द्वितीय के साथ वार्षिक भुगतान के बदले में ईस्ट इंडिया कंपनी को बंगाल, बिहार और उड़ीसा के दीवानी दिए गए।",
+      "subCategory": "आधुनिक भारत-पूर्व भारत कंपनी और क्षेत्रीय राज्य",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC RO/ARO (Pre)–2022",
+        "subject_en": "History",
+        "topic_en": "Modern India - East India Company and Regional States",
+        "question_en": "Mughal Emperor Shah Alam has granted the Diwani of Bengal, Bihar and Orissa to East India Company in exchange of yearly payment of Rupees",
+        "options_en": [
+          "In 10 Lacs",
+          "In 20 Lacs",
+          "In 26 Lacs",
+          "In 30 Lacs"
+        ],
+        "explanation_en": "Treaty of Allahabad, 1765 were concluded in two parts, in first part Robert Clive negotiated with Nawab of Awadh and in second part negotiated with Shah Alam II. Under the second treaty Robert Clive with Shah Alam II the Diwani of Bengal, Bihar and Orissa were granted to the East India Company in lieu of an annual payment of Rs. 26 lakhs."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2199",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत में राज्यसभा के लिए 12 सदस्यों को कौन नामित करता है?",
+      "options": [
+        "प्रधानमंत्री",
+        "प्रधान न्यायाधीश",
+        "राष्ट्रपति",
+        "उपराष्ट्रपति"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "राष्ट्रपति",
+      "explanation": "व्याख्या: संविधान के अनुच्छेद 80 के अनुसार, राज्यों की परिषद (राज्यसभा) में 250 से अधिक सदस्य नहीं होते हैं, जिनमें से 12 को भारत के राष्ट्रपति द्वारा ऐसे व्यक्तियों से नामित किया जाता है जिनके पास साहित्य, विज्ञान, कला और सामाजिक सेवा जैसे मामलों के संबंध में विशेष ज्ञान या व्यावहारिक अनुभव है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC Revenue Inspector 2023 UK PSC (RO/ARO) (Pre)–2016",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Who nominates the 12 members for Rajya Sabha in India?",
+        "options_en": [
+          "Prime Minister",
+          "Chief Justice",
+          "President",
+          "Vice President"
+        ],
+        "explanation_en": "Under Article 80 of the Constitution, the Council of States (Rajya Sabha) is composed of not more than 250 members, of whom 12 are nominated by the President of India from amongst persons who have special knowledge or practical experience in respect of such matters as literature, science, art and social service."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1155",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "लक्षद्वीप द्वीप समूह",
+      "options": [
+        "हिंद महासागर",
+        "अरब सागर",
+        "बंगाल की खाड़ी",
+        "प्रशांत महासागर"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "अरब सागर",
+      "explanation": "व्याख्या: लक्षद्वीप द्वीप समूह अरब सागर में स्थित है। यह भारत का सबसे छोटा केंद्र शासित प्रदेश और द्वीपसमूह है जिसमें 32 वर्ग किलोमीटर के क्षेत्रफल के साथ 36 द्वीप शामिल हैं।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "Lakshadweep islands are situated in",
+        "options_en": [
+          "Indian Ocean",
+          "Arabian Sea",
+          "Bay of Bengal",
+          "Pacific Ocean"
+        ],
+        "explanation_en": "Lakshadweep islands are situated in Arabian Sea. It is smallest Union Territory of India and archipelago which consist 36 islands with an area of 32 sq km."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3246",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "मानव शरीर की कोशिकाओं में पाए जाने वाले गुणसूत्र जोड़े की संख्या है",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "23",
+      "explanation": "व्याख्या: मानव में 23 जोड़े गुणसूत्र हैं, कुल 46 गुणसूत्र हैं जिनमें 22 जोड़े गुणसूत्र पुरुष और महिला में समान हैं और एक-दूसरे के समकक्ष जोड़े में हैं। उन्हें सामूहिक रूप से ऑटोसोम कहा जाता है। 23 वां जोड़ा, लिंग गुणसूत्र, पुरुषों और महिलाओं के बीच भिन्न होता है। इन गुणसूत्रों को हेटेरसोम के रूप में जाना जाता है।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC UDA/LDA (Pre)-2003 UK PSC (Mains) 2004-05",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "The number of chromosome pairs found in cells of the human body is–",
+        "options_en": [
+          "21",
+          "22",
+          "23",
+          "24"
+        ],
+        "explanation_en": "Humans have 23 pairs of chromosomes, for a total of 46 chromosomes in which 22 pairs of chromosomes are same in male and female and homologus to each other in pair. They are collectively known as autosomes. The 23rd pair, the sex chromosomes, differ between males and females. These chromosomes are known as heterosomes."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2900",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "हाइड्रोपोनिक्स",
+      "options": [
+        "जल रहित कृषि",
+        "जल रहित वन",
+        "मिट्टी रहित कृषि",
+        "मिट्टी कम वन"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मिट्टी रहित कृषि",
+      "explanation": "व्याख्या: हाइड्रोपोनिक्स पौधों की खेती की एक विधि है जिसमें मिट्टी का उपयोग करने के बजाय, पानी आधारित पोषक तत्वों से भरपूर समाधान का उपयोग किया जाता है। इसे मिट्टी रहित कृषि के रूप में भी जाना जाता है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APS (Mains) -2017",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "‘Hydroponics’ is",
+        "options_en": [
+          "Waterless agriculture",
+          "Waterless forestry",
+          "Soil-less agriculture",
+          "Soil – less forestry"
+        ],
+        "explanation_en": "‘Hydroponics’ is a method of growing plants in which, instead of using soil, water based nutrient rich solution is used. It is also known as soil-less agriculture."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3621",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "ओ.एम.आर. का अर्थ है",
+      "options": [
+        "ऑप्टिकल मार्क रीडर",
+        "ऑप्टिकल मशीन रीडर",
+        "ऑक्टल मशीन रीडर",
+        "ऑक्टल मार्क रीडर"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "ऑप्टिकल मार्क रीडर",
+      "explanation": "व्याख्या: ओ.एम.आर. ऑप्टिकल मार्क रीडर के लिए खड़ा है। ओ.एम.आर. ऑप्टिकल मार्क रीडर प्रश्नों या टिक लिस्ट प्रमाणीकरण के जवाब के रूप में कागज के रूपों पर पूर्व-परिभाषित स्थानों पर किए गए पेंसिल या कलम के निशान पढ़ता है। ओ.एम.आर. डेटा प्रविष्टि प्रणाली में मार्कों की उपस्थिति या अनुपस्थिति को कंप्यूटर डेटा फ़ाइल में बदलने के लिए जानकारी होती है।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Mains) -2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "O.M.R. stands for",
+        "options_en": [
+          "Optical Mark Reader",
+          "Optical Machine Reader",
+          "Octal Machine Reader",
+          "Octal Mark Reader"
+        ],
+        "explanation_en": "O.M.R. stands for Optical Mark Reader. Optical Mark Reader reads pencil or pen marks made in pre-defined positions on paper forms as responses to questions or tick list prompts. The O.M.R. data entry system contains the information to convert the presence or absence of marks into a computer data file."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "130a31cc-6d5b-5e37-a2fc-29b5d0f7347f",
+      "subject_id": "uttarakhand",
+      "question": "'हिलजात्रा' उत्सव का संबंध किस जिले से है?",
+      "options": [
+        "अल्मोड़ा",
+        "बागेश्वर",
+        "चम्पावत",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "पिथौरागढ़",
+      "explanation": "हिलजात्रा, जो कृषि और पशुपालन से संबंधित एक लोकनाट्य है, मुख्यतः पिथौरागढ़ जिले के सोर घाटी क्षेत्र में मनाया जाता है। इसका मुख्य पात्र लखिया भूत है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "'Hiljatra' festival is related to which district?",
+        "options_en": [
+          "Almora",
+          "Bageshwar",
+          "Champawat",
+          "Pithoragarh"
+        ],
+        "explanation_en": "Hiljatra, a folk drama related to agriculture and animal husbandry, is celebrated mainly in the Soor Valley region of Pithoragarh district."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0275",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "निम्नलिखित में से कौन-सी संधि ने प्रथम एंग्लो-मराठा युद्ध को समाप्त कर दिया?",
+      "options": [
+        "सूरत की संधि",
+        "मंग्लोर की संधि",
+        "साल्बाई की संधि",
+        "अमृतसर की संधि"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "साल्बाई की संधि",
+      "explanation": "व्याख्या: ईस्ट इंडिया कंपनी के साथ युद्धों की एक श्रृंखला में मराठों को मात दी गई। साल 1782 में सालबाई की संधि के साथ समाप्त होने वाले पहले एंग्लो-मराठा युद्ध में, कोई स्पष्ट विजेता नहीं था। द्वितीय एंग्लो-मराठा युद्ध (1803-05) विभिन्न मोर्चों पर लड़ा गया था, इन लड़ाईओं में सभी मराठा बलों को अंग्रेजों द्वारा हराया गया था और संधियों की एक श्रृंखला पर हस्ताक्षर किए गए जैसे कि सुरजी-अर्जंगांव संधि, भोंसल्स के साथ देवगन संधि, राजघाट के संधि, होल्करों के साथ संधि। अंत में, 1817-19 के तीसरे एंग्लो-मराठा युद्ध ने मराठा शक्ति को कुचल दिया। पेशवा को पद से हटा दिया गया और उन्हें पेंशन के साथ कानपुर के पास बिथूर भेजा गया। कंपनी के पास अब विंधिया के दक्षिण के क्षेत्रों पर पूर्ण नियंत्रण था।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "Which of the following treaty ended the first Anglo-Maratha War?",
+        "options_en": [
+          "Treaty of Surat",
+          "Treaty of Manglore",
+          "Treaty of Salbai",
+          "Treaty of Amritsar UKPCS Lower (Pre)-2016"
+        ],
+        "explanation_en": "The Marathas were subdued in a series of wars with East India Company. In the first Anglo- Maratha war that ended in 1782 with the Treaty of Salbai, there was no clear victor. The Second Anglo Maratha War (1803-05) was fought on different fronts, All the Maratha forces were defeated by British in these battles and signed a series of treaties e.g. treaty of Surji - Arjangaon with Scindias, treaty of Deogaon with Bhonsles, treaty of Rajghat with Holkars. Finally, the Third Anglo-Maratha War of 1817-19 crushed Maratha power. The Peshwa was dethroned and sent him to Bithur near Kanpur with a pension. The Company now had complete control over the territories south of the Vindhyas."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0284",
+      "subject_en": "History",
+      "topic_en": "Modern India - East India Company and Regional States",
+      "question": "सिखों का अंतिम गुरु कौन था?",
+      "options": [
+        "गुरु तेग बहादुर",
+        "गुरु हरि किशन",
+        "गुरु गोविंद सिंह",
+        "गुरु रामदास"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "गुरु गोविंद सिंह",
+      "explanation": "व्याख्या: सिखों के अंतिम गुरु गुरु गोविंद सिंह थे। उनका जन्म 22 दिसंबर, 1666 ईस्वी को पटना (बिहार) में हुआ था। वह गुरु तेग बहादुर सिंह का बेटा था। वह केवल 9 साल की उम्र में सिंहासन पर चढ़ गए। गुरु गोविंद सिंह ने खालसा संप्रदाय की स्थापना की जो सैनिक-संतों का एक विशेष समूह था। सिख परंपरा के अनुसार, सिख धर्म की स्थापना गुरु नानक ने की थी।",
+      "subCategory": "आधुनिक भारत-पूर्व भारत कंपनी और क्षेत्रीय राज्य",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APS (Mains) 2021",
+        "subject_en": "History",
+        "topic_en": "Modern India - East India Company and Regional States",
+        "question_en": "Who was the last Guru of Sikhs ?",
+        "options_en": [
+          "Guru Teg bahadur",
+          "Guru Har Kishan",
+          "Guru Govind Singh",
+          "Guru Ramdas"
+        ],
+        "explanation_en": "The last Guru of the Sikhs was Guru Govind Singh. He was born on 22 December, 1666 AD in Patna (Bihar). He was the son of Guru Teg Bahadur Singh. He ascended the throne in just 9 years of age. Guru Govind Singh founded the Khalsa sect which was an exclusive group of Soldier-saints. According to Sikh tradition, Sikkhism was founded by Guru Nanak."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2200",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "लोकसभा के समर्थक अध्यक्ष की नियुक्ति",
+      "options": [
+        "भारत के राष्ट्रपति",
+        "भारत के उपराष्ट्रपति",
+        "भारत के प्रधानमंत्री",
+        "भारत के प्रधान न्यायाधीश"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "भारत के राष्ट्रपति",
+      "explanation": "व्याख्या: लोकसभा के समर्थक अध्यक्ष को भारत के राष्ट्रपति द्वारा नियुक्त किया जाता है। समर्थक अध्यक्ष अस्थायी अध्यक्ष हैं जो आम चुनाव के बाद निचले सदन (लोकसभा) की पहली बैठक की अध्यक्षता करते हैं। समर्थक अध्यक्ष उस सत्र की अध्यक्षता करते हैं जिसमें अध्यक्ष को नवनिर्वाचित सदन के लिए चुना जाता है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Mains)–2016",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Pro-tem Speaker of Lok Sabha is appointed by",
+        "options_en": [
+          "President of India",
+          "Vice-President of India",
+          "Prime Minister of India",
+          "Chief Justice of India"
+        ],
+        "explanation_en": "Pro-tem Speaker of Lok Sabha is appointed by President of India. Pro-tem speaker is the temporary speaker who presides over the first meeting of lower House of Parliament (Lok Sabha) after the general elections. Pro-tem Speaker presides over the sitting in which the Speaker is elected for the newly elected House."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1156",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "मैक-महोन लाइन बीच में है",
+      "options": [
+        "भारत और पाकिस्तान",
+        "भारत और बांग्लादेश",
+        "भारत और चीन",
+        "भारत और म्यांमार"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "भारत और चीन",
+      "explanation": "व्याख्या: मैक-महोन रेखा, जिसे हेनरी मैकमहोन ने 1914 के सिमला सम्मेलन में बनाया था, चीन और भारत के बीच सीमा है, हालांकि इसकी कानूनी स्थिति पर चीनी सरकार विवाद करती है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC FRO/ACF (Pre)-2019",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "Mac-Mahon line is in between",
+        "options_en": [
+          "India and Pakistan",
+          "India and Bangladesh",
+          "India and China",
+          "India and Myanmar"
+        ],
+        "explanation_en": "Mac-Mahon line, coined by Henry MacMahon at the 1914 Simla Convention, is the boundary between China and India, although its legal status is disputed by the Chinese government."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3247",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "मीओटिक कोशिका विभाजन के किस चरण में चिआस्माट का गठन होता है?",
+      "options": [
+        "मेटाफेज",
+        "अनाफाज",
+        "प्रोफाज़",
+        "टेलोफाज"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "प्रोफाज़",
+      "explanation": "व्याख्या: चियास्माटा मेयोसिस-I के प्रोफेस के दौरान बनते हैं। यह वह चरण है जहां समान गुणसूत्र जोड़े जाते हैं और पार करने के माध्यम से आनुवंशिक सामग्री का आदान-प्रदान करते हैं, जो आनुवंशिक विविधता के लिए आवश्यक है।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC FRO/ACF (Pre)-2021",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "In which stage of meiotic cell division are chiasmata formed?",
+        "options_en": [
+          "Metaphase",
+          "Anaphase",
+          "Prophase",
+          "Telophase"
+        ],
+        "explanation_en": "Chiasmata are formed during prophase of meiosis-I. This is the stage where homologous chromosomes pair up and exchange genetic material through crossing over, which is essential for genetic diversity."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2901",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "प्रधान मंत्री मुद्रा योजना से संबंधित हैः",
+      "options": [
+        "ग्रामीण बैंक",
+        "लघु व्यवसाय इकाई",
+        "मध्यम उद्योग",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "लघु व्यवसाय इकाई",
+      "explanation": "व्याख्या: प्रधानमंत्री मुद्रा योजना (PMMY) भारत सरकार की एक योजना है, जिसे 8 अप्रैल 2015 को शुरू किया गया था। इस योजना का उद्देश्य छोटे और मध्यम उद्यमियों (MSME) को अपना व्यवसाय शुरू करने या विस्तार करने के लिए वित्तीय सहायता प्रदान करना है। प्रधानमंत्री मुद्रा योजना के तहत तीन प्रकार के ऋण दिए जाते हैंः • इस श्रेणी के तहत 50,000 रुपये तक का ऋण दिया जाता हैः • किशोरः इस श्रेणी के तहत 50,001 रुपये से लेकर 5 लाख रुपये तक के ऋण दिए जाते हैं। • तरुणः इस श्रेणी के तहत 5 लाख रुपये से लेकर 10 लाख रुपये तक के ऋण दिए जाते हैं।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC RO/ARO (Pre)- 2023",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "‘Pradhan Mantri Mudra Yojna’ is related to:",
+        "options_en": [
+          "Rural Banks",
+          "Small Business Units",
+          "Medium Industries",
+          "None of these"
+        ],
+        "explanation_en": "Pradhan Mantri Mudra Yojana (PMMY) is a scheme of the Government of India, launched an 8 April 2015. The scheme aims to provide financial assistance to small and medium entrepreneurs (MSMEs) to start or expand their businesses. There are three types of loans offered under the Pradhan Mantri Mudra Yojana: • Shishu : Loan upto Rs 50,000 is given under this category. • Kishore : Under this category, loans ranging from Rs. 50,001 to Rs. 5 lakh are given. • Tarun : Under this category, loans ranging from Rs. 5 lakh to Rs. 10 lakh are given."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3622",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "निम्नलिखित में से कौन-सा आउटपुट डिवाइस नहीं है?",
+      "options": [
+        "मॉनिटर",
+        "प्रिंटर",
+        "माउस",
+        "साजिश"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "माउस",
+      "explanation": "व्याख्या: दिए गए विकल्पों में से, माउस एक इनपुट डिवाइस है। बाकी आउटपुट डिवाइस हैं।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Mains) -2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "Which of the following is not an output device?",
+        "options_en": [
+          "Monitor",
+          "Printer",
+          "Mouse",
+          "Plotters"
+        ],
+        "explanation_en": "Among the given options, mouse is an input device. Rest are output device."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "b5b062fa-7983-5395-bf06-d61ee8ed2e34",
+      "subject_id": "uttarakhand",
+      "question": "निम्नलिखित में से कौन सा मंदिर 'पंच केदारों' में शामिल नहीं है?",
+      "options": [
+        "केदारनाथ",
+        "तुंगनाथ",
+        "रुद्रनाथ",
+        "बैजनाथ"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "बैजनाथ",
+      "explanation": "पंच केदार भगवान शिव को समर्पित पांच मंदिर हैं: केदारनाथ, तुंगनाथ, रुद्रनाथ, मद्महेश्वर और कल्पेश्वर। बैजनाथ एक शिव मंदिर है परन्तु पंच केदारों में शामिल नहीं है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which of the following temples is not included in 'Panch Kedar'?",
+        "options_en": [
+          "Kedarnath",
+          "Tungnath",
+          "Rudranath",
+          "Baijnath"
+        ],
+        "explanation_en": "Panch Kedar are five temples dedicated to Lord Shiva: Kedarnath, Tungnath, Rudranath, Madmaheshwar and Kalpeshwar."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0276",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "Chauth एक कर था",
+      "options": [
+        "मुगल",
+        "सिख",
+        "मराठा",
+        "अफगान"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मराठा",
+      "explanation": "व्याख्या: भारत में मराठा साम्राज्य द्वारा चौथ पर कर लगाया गया था। यह मराठाओं को दिए गए भूमि राजस्व का एक चौथाई हिस्सा था ताकि मराठा छापेमारी से बचा जा सके।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "‘Chauth’ was a tax collected by",
+        "options_en": [
+          "Mughals",
+          "Sikhs",
+          "Marathas",
+          "Afghans"
+        ],
+        "explanation_en": "Chauth was tax imposed, by the Maratha empire in India. It was one Fourth of the land revenue paid to Marathas in order to avoid Maratha raids."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_0285",
+      "subject_en": "History",
+      "topic_en": "Modern India - East India Company and Regional States",
+      "question": "प्लासी की लड़ाई कब लड़ी गई थी?",
+      "options": [
+        "20 मार्च, 1755 ई.",
+        "06 जून, 1756 ईस्वी",
+        "10 अगस्त, 1756 ई.",
+        "23 जून, 1757 ई."
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "23 जून, 1757 ई.",
+      "explanation": "व्याख्या: प्लासी की लड़ाई बंगाल की सिराज-उद-दौला और ब्रिटिश ईस्ट इंडिया कंपनी और मिर जाफर के बीच 23 जून, 1757 को लड़ी गई थी। इस लड़ाई ने ब्रिटिश साम्राज्य की नींव रखी और यह सिराज-उद-दौला पर ब्रिटिश ईस्ट इंडिया कंपनी की जीत के साथ समाप्त हुई। 2. भारत में यूरोपीय वाणिज्यिक कंपनियों का आगमन।",
+      "subCategory": "आधुनिक भारत-पूर्व भारत कंपनी और क्षेत्रीय राज्य",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Personal Assistant 2019 UKPSC RO/ARO (Pre) 2006",
+        "subject_en": "History",
+        "topic_en": "Modern India - East India Company and Regional States",
+        "question_en": "When was the battle of Plassey fought?",
+        "options_en": [
+          "March 20, 1755 A.D.",
+          "June 06, 1756 A.D.",
+          "August 10, 1756 A.D.",
+          "June 23, 1757 A.D."
+        ],
+        "explanation_en": "The battle of Plassey was fought between Siraj-ud-daula of Bengal and the British East India Company and Mir Jafar on 23 June, 1757. This battle laid the foundation of the British empire it ended with the victory of the British East India company over Siraj-ud-Daula. 2. Arrival of European Commercial Companies in India"
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2201",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "लोकसभा के पहले अध्यक्ष कौन थे?",
+      "options": [
+        "हुक सिंह",
+        "एम.ए. अय्यांगर",
+        "जी.वी. मावलंकर",
+        "जीएमसी बालीओगी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "जी.वी. मावलंकर",
+      "explanation": "व्याख्या: जी.वी. मावलंकर, लोकसभा के पिता के रूप में मान्यता प्राप्त, प्रथम लोकसभा (1952-56) के अध्यक्ष थे।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC Constable Exam-2021 UK PSC CFO Exam - 2021 UK PSC (J) 2022 UKPCS Lower (Pre)-2016 UK PSC (RO/ARO Pre.) 2006 UKPCS (Mains)-2006",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Who was the first speaker of Lok Sabha ?",
+        "options_en": [
+          "Hukum Singh",
+          "M.A. Ayyangar",
+          "G.V. Mavalankar",
+          "G.M.C Balyogi"
+        ],
+        "explanation_en": "G.V. Mavalankar, acknowledged as Father of Lok Sabha was the Speaker of the first Lok Sabha (1952-56)."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1157",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "क्षेत्रफल के मामले में भारत का कौन-सा राज्य सबसे बड़ा है?",
+      "options": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "उत्तर प्रदेश"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "राजस्थान",
+      "explanation": "व्याख्या: क्षेत्रफल के मामले में राजस्थान भारत का सबसे बड़ा राज्य है। जबकि मध्य प्रदेश दूसरा सबसे बड़ा राज्य है, महाराष्ट्र तीसरा और उत्तर प्रदेश चौथा सबसे बड़ा राज्य है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APO 2009",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "In terms of area which Indian State is the largest?",
+        "options_en": [
+          "Rajasthan",
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Uttar Pradesh"
+        ],
+        "explanation_en": "Rajasthan is the largest state of India in term of area. Whereas Madhya Pradesh is the second largest state, Maharashtra is the third and Uttar Pradesh is the fourth largest state."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3248",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "निम्नलिखित में से किस कोशिका में सबसे अधिक पुनरुत्पादन क्षमता है?",
+      "options": [
+        "चिकनी मांसपेशियों की कोशिकाएं",
+        "वयस्क कोशिकाएँ",
+        "प्रतिबद्ध स्टेम सेल",
+        "भिन्न कोशिकाएँ"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "प्रतिबद्ध स्टेम सेल",
+      "explanation": "व्याख्या: प्रतिबद्ध स्टेम सेल में अन्य सूचीबद्ध कोशिका प्रकारों की तुलना में अधिक पुनरुत्पादन क्षमता होती है क्योंकि वे विशिष्ट कोशिका प्रकारों में भिन्न होने और क्षतिग्रस्त या मृत कोशिकाओं की जगह लेने के लिए प्रकोप करने की क्षमता बनाए रखते हैं।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC CFO Exam-2021",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "Which of the following cells have the most regenerative capacity?",
+        "options_en": [
+          "Smooth muscle cells",
+          "Adult cells",
+          "Committed stem cells",
+          "Differentiated cells"
+        ],
+        "explanation_en": "Committed stem cell have a higher regenerative capacity compared to other cell types listed because they retain the ability to differentiate into specific cell types and proliferate to replace damaged or dead cells. 3. Nutrient Substances"
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2902",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "निम्नलिखित में से कौन-सा बहुआयामी गरीबी सूचकांक (एमपीआई) में शामिल नहीं है?",
+      "options": [
+        "हिथ",
+        "शिक्षा",
+        "जीवन मानक",
+        "प्रति व्यक्ति आय"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "प्रति व्यक्ति आय",
+      "explanation": "व्याख्या: बहुआयामी गरीबी सूचकांक (एमपीआई) गरीबी का एक उपाय है जो शिक्षा, स्वास्थ्य और जीवन स्तर के क्षेत्रों में गरीब लोगों को कई प्रकार की वंचितियों का सामना करना पड़ता है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC RO/ARO (Pre)- 2023",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "Which one of the following is not included in Multidimensional Poverty Index (MPI)?",
+        "options_en": [
+          "Heath",
+          "Education",
+          "Living Standard",
+          "Per Capita Income"
+        ],
+        "explanation_en": "Multidimensional Poverty Index (MPI) is a poverty measure that reflects the multiple deprivations that poor people face in the areas of education, health and living standards."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3623",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "'विश्व कंप्यूटर साक्षरता दिवस' मनाया जाता है",
+      "options": [
+        "2 दिसंबर",
+        "5 जुलाई",
+        "14 नवंबर",
+        "3 नवंबर"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "2 दिसंबर",
+      "explanation": "व्याख्या: हर साल 2 दिसंबर को कंप्यूटर के बढ़ते उपयोग और महत्व के बारे में जागरूकता पैदा करने के लिए विश्व कंप्यूटर साक्षरता दिवस के रूप में मनाया जाता है। प्रतिष्ठित भारतीय कंप्यूटर कंपनी, नेशनल इंस्टीट्यूट ऑफ सूचना प्रौद्योगिकी (NIIT) ने पहली बार NIIT की स्थापना की 20 वीं वर्षगांठ पर 2001 में इस दिन का जश्न मनाया। विश्व कंप्यूटर साक्षरता दिवस, 2021 का विषय है \"मानव-केंद्रित वसूली के लिए साक्षरताः डिजिटल अंतर को संकुचित करना। \"",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)–2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "'World Computer Literacy Day' is celebrated on",
+        "options_en": [
+          "2nd December",
+          "5th July",
+          "14th November",
+          "3rd November"
+        ],
+        "explanation_en": "Every year 2nd December is observed as World Computer Literacy Day to create awareness about the growing use and importance of computers. The renowned Indian computer company, National Institute of Information Technology (NIIT), first celebrated this day in 2001 on the 20th anniversary of the NIIT's establishment. Theme of World Computer Literacy Day, 2021 is “Literacy for human-centered recovery: Narrowing the digital divide.\""
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "489b4332-51bf-5f18-83b7-879527727e27",
+      "subject_id": "uttarakhand",
+      "question": "प्रसिद्ध 'चिपको आंदोलन' की शुरुआत उत्तराखंड के किस गाँव से हुई थी?",
+      "options": [
+        "लाता गाँव",
+        "मलारी गाँव",
+        "रैणी गाँव",
+        "माणा गाँव"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "रैणी गाँव",
+      "explanation": "पर्यावरण संरक्षण के लिए विश्व प्रसिद्ध चिपको आंदोलन की शुरुआत 1973-74 में चमोली जिले के रैणी गाँव से हुई थी, जहाँ गौरा देवी के नेतृत्व में महिलाओं ने पेड़ों से चिपककर उन्हें कटने से बचाया था।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The famous 'Chipko Movement' started from which village of Uttarakhand?",
+        "options_en": [
+          "lata village",
+          "Malari village",
+          "Raini village",
+          "Maana village"
+        ],
+        "explanation_en": "The world famous Chipko movement for environmental protection started in 1973-74 from Raini village of Chamoli district, where women under the leadership of Gaura Devi saved them from cutting by clinging to trees."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0277",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "शिवाजी ने अपनी राजधानी को",
+      "options": [
+        "सिंहगढ़",
+        "रायगढ़",
+        "पुरानदार",
+        "पुणे"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "रायगढ़",
+      "explanation": "व्याख्या: रायगढ़ किला महाराष्ट्र के रायगढ़ जिले में स्थित एक प्रसिद्ध किला है, जिसे छत्रपति शिवाजी ने 1674 में अपनी राजधानी के रूप में स्थापित किया था।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APO 2009",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "Shivaji stationed his capital in",
+        "options_en": [
+          "Singhgarh",
+          "Raigarh",
+          "Purandar",
+          "Pune"
+        ],
+        "explanation_en": "Raigarh fort is a famous fort located in Raigarh district of Maharastra, which Chhatrapati Shivaji established in 1674 as his capital."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2202",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "संसद के दो सत्रों के बीच अधिकतम अवधि क्या हो सकती है?",
+      "options": [
+        "6 महीने",
+        "3 महीने",
+        "नौ महीने",
+        "1 माह"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "6 महीने",
+      "explanation": "व्याख्या: संसद के दो सत्रों के बीच अधिकतम अवधि 6 महीने है, जिसका अर्थ है कि संसद का प्रत्येक वर्ष कम से कम दो सत्र होना चाहिए।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "What can be the maximum period between two Sessions of Parliament?",
+        "options_en": [
+          "6 months",
+          "3 months",
+          "9 months",
+          "1 months"
+        ],
+        "explanation_en": "Maximum period between two sessions of Parliament is 6 months. It means that there must be at least two sessions of Parliament every year."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1158",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "निम्नलिखित में से किस देश के साथ उत्तराखंड, सिक्किम, बंगाल, उत्तर प्रदेश और बिहार की सीमा है?",
+      "options": [
+        "चीन",
+        "बांग्लादेश",
+        "भूटान",
+        "नेपाल"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "नेपाल",
+      "explanation": "व्याख्या: नेपाल की सीमाएं उत्तर प्रदेश, बिहार, पश्चिम बंगाल, उत्तराखंड, सिक्किम और चीन से मिलती हैं।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APO 2015",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "With which of the following countries Uttarakhand, Sikkim, Bengal, Uttar Pradesh and Bihar all have a frontier?",
+        "options_en": [
+          "China",
+          "Bangladesh",
+          "Bhutan",
+          "Nepal"
+        ],
+        "explanation_en": "Nepal shares its border with U.P., Bihar, West Bengal, Uttrakhand, Sikkim and China."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3249",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "कोप्रॉफैजी निम्न में पाई जाती हैः",
+      "options": [
+        "बदाम",
+        "स्किरा",
+        "खरगोश",
+        "इनमें से कोई भी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "खरगोश",
+      "explanation": "व्याख्या: कोप्रॉफैजी (ग्रीक से \"फूस खाने के लिए\") एक ऐसा व्यवहार है जिसमें एक जानवर अपना खुद का निकासी मल निगलता है। यह खरगोशों, चूहे, हम्स्टर, जिंजा और चिंचिला में देखा गया है। इस व्यवहार को अधिक सटीक रूप से सेकोट्रोफी कहा जाता है, जड़ी बूटी वाले जानवरों में खरगोश।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "Coprophagy is seen in:",
+        "options_en": [
+          "Frogs",
+          "Squirrels",
+          "Rabbits",
+          "None of these UKPSCAPO Exam - 2021"
+        ],
+        "explanation_en": "Coprophagy (From the Greek \"to eat dung\") is a behavior where an animal ingests its own excreted feces. It has been observed in rabbits, mouse, hamster, guinea pigs and chinchillas. This behaviour is more accurately called cecotrophy, in herbivorous animals the rabbits.."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2903",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "भारत सरकार के निम्नलिखित कार्यक्रमों में से कौन-सा जल जीवन मिशन के तहत परिचालन में है?",
+      "options": [
+        "नमामी गंगे",
+        "स्वच्छता पखवाड़ा",
+        "हर घार जल",
+        "जल उपचार संयंत्र"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "हर घार जल",
+      "explanation": "व्याख्या: हर घर जल योजना भारत सरकार द्वारा वर्ष 2019 में शुरू की गई एक योजना है जिसका उद्देश्य वर्ष 2024 तक हर ग्रामीण परिवार को नल का पानी उपलब्ध कराना है। जल जीवन मिशन के तहत हर घर जल योजना का उद्देश्य वर्ष 2024 तक ग्रामीण भारत के सभी परिवारों को व्यक्तिगत घरेलू टॉप कनेक्शन के माध्यम से सुरक्षित और पर्याप्त पेयजल उपलब्ध कराना है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC RO/ARO (Pre)- 2023",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "Which of the following programme of Government of India is operative under ‘Jal- Jeevan Mission’?",
+        "options_en": [
+          "Namami Gange",
+          "Swachhata Pakhwada",
+          "Har Ghar Jal",
+          "Water Treatment Plants"
+        ],
+        "explanation_en": "Har Ghar Jal Yojana is a scheme launched by the Government of India in 2019 with the aim of providing tap water to every rural household by 2024. • Har Ghar Jal Yojana under Jal Jeevan Mission aims to provide safe and adequate drinking water through individual household top connections to all households in rural India by 2024."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3624",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "डिजिटल कंप्यूटर किस सिद्धांत पर काम करता है?",
+      "options": [
+        "गणना",
+        "माप",
+        "विद्युत",
+        "तर्कसंगत"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "गणना",
+      "explanation": "व्याख्या: डिजिटल कंप्यूटर 0 और 1 द्विआधारी अंकों का उपयोग करके गणना के सिद्धांत पर काम करता है।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)–2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "On which principle digital computer works?",
+        "options_en": [
+          "Calculation",
+          "Measurement",
+          "Electric",
+          "Logical"
+        ],
+        "explanation_en": "Digital computer works on the principle of calculation by using binary digits 0 and 1."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "57ba6301-08e4-5fdb-9af1-0dca5bab8fcc",
+      "subject_id": "uttarakhand",
+      "question": "प्रसिद्ध 'कैंची धाम' मंदिर (आश्रम) किस संत को समर्पित है?",
+      "options": [
+        "सोमवारी बाबा",
+        "हैड़ाखान बाबा",
+        "नीम करौली बाबा",
+        "देवरहा बाबा"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "नीम करौली बाबा",
+      "explanation": "नैनीताल जिले में स्थित कैंची धाम मंदिर 20वीं सदी के महान संत नीम करौली बाबा को समर्पित है और यह देश-विदेश के श्रद्धालुओं के लिए आस्था का केंद्र है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The famous 'Kainchi Dham' temple (ashram) is dedicated to which saint?",
+        "options_en": [
+          "Monday Baba",
+          "Haidakhan Baba",
+          "Neem Karauli Baba",
+          "sister-in-law baba"
+        ],
+        "explanation_en": "Kainchi Dham temple located in Nainital district is dedicated to the great saint of the 20th century, Neem Karauli Baba and is a center of faith for devotees from India and abroad."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0278",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "मराठों ने गुरिल्ला युद्ध की कला को इस प्रकार से सीखाः",
+      "options": [
+        "महाबद खान",
+        "मान सिंह",
+        "मलिक अंबर",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मलिक अंबर",
+      "explanation": "व्याख्या: मलिक अंबर ने भारत के दक्कन क्षेत्र में एक सिद्दी सैन्य नेता थे। मलिक अंबर मराठों के पीछे एक जुटाने वाली ताकत भी थे, जो मलिक अंबर द्वारा महान योद्धाओं में बदल गए थे। \"गेरिला\" शब्द स्पेनिश से \"छोटा युद्ध\" के लिए आता है, जिसका उपयोग स्पेन के 1808 के विद्रोह को वर्णन करने के लिए किया जाता है, लेकिन इस तरह की लड़ाई का तरीका पुराने मानव सभ्यता के रूप में है।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Junior Assistant 2022",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "The Marathas learnt the art of guerilla warfare from:",
+        "options_en": [
+          "Mahabat Khan",
+          "Man Singh",
+          "Malik Amber",
+          "None of the above"
+        ],
+        "explanation_en": "The Marathas learnt the art of guerilla warfare from Malik Ambar. Malik Ambar was a Siddi military leader in the Deccan region of India. Malik Ambar was also the mobilizing force behind the Marathas, the farmers turned into great warriors by Mailk Ambar. The word \"guerrilla\" comes from the Spanish for \"Little war\", used to describe Spain's 1808 uprising against Napoleon's troops, but such a way of fighting is as old human civilized itself."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2203",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "निम्नलिखित में से किसको संसद को संबोधित करने का अधिकार है?",
+      "options": [
+        "भारत के महान्यायिक",
+        "भारत के मुख्य निर्वाचन आयुक्त",
+        "भारत के प्रधान न्यायाधीश",
+        "राष्ट्रीय सुरक्षा सलाहकार"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "भारत के महान्यायिक",
+      "explanation": "व्याख्या: संविधान के अनुच्छेद 88 के अनुसार, भारत के अटॉर्नी जनरल संसद के किसी भी सदन की कार्यवाही में बोल सकते हैं और भाग ले सकते हैं, लेकिन उन्हें मतदान करने का अधिकार नहीं है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Forest Ranger (Pre)-2012",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Which one of the following has the right to address the Parliament?",
+        "options_en": [
+          "Attorney General of India",
+          "Chief Election Commissioner of India",
+          "Chief Justice of India",
+          "National Security Advisor"
+        ],
+        "explanation_en": "As per Article 88 of the Constitution Attorney General of India can speak and take part in the proceedings of either House of the Parliament but not entitled to vote."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1159",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "2021 में भारत में कितने राज्य हैं?",
+      "options": [
+        "27",
+        "30",
+        "29",
+        "28"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "28",
+      "explanation": "व्याख्या: वर्ष 2021 में भारत में राज्यों की संख्या 28 है और 8 केंद्रशासित प्रदेश हैं। अगस्त 2019 से पहले भारत में कुल 29 राज्य और 7 केंद्रशासित प्रदेश थे। लेकिन 5 अगस्त 2019 को राज्य को दो केंद्रशासित प्रदेशों (जम्मू कश्मीर और लद्दाख) में विभाजित किया गया था।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APS (Mains) 2021",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "What is the number of states in India in 2021?",
+        "options_en": [
+          "27",
+          "30",
+          "29",
+          "28"
+        ],
+        "explanation_en": "In the year 2021, the number of states in India is 28 and 8 are union territories. Before August 2019, there were a total of 29 states and 7 union territories in India. But on August 5, 2019, the state was divided into two union territories (Jammu Kashmir and Ladakh) after that number of states in India is 28 and 8 are union territories."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3250",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "पोल्ट्री फीड में किस विटामिन का स्तर उच्च रहता है?",
+      "options": [
+        "विटामिन ए और विटामिन सी",
+        "विटामिन ए और विटामिन के",
+        "विटामिन बी और विटामिन सी",
+        "विटामिन सी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "विटामिन ए और विटामिन के",
+      "explanation": "व्याख्या: पोल्ट्री फीड में विटामिन ए और के को उच्च मात्रा में रखा जाता है। विटामिन ए विकास, दृष्टि और प्रजनन क्षमता का समर्थन करता है। विटामिन के रक्त के थक्के और हड्डियों के स्वास्थ्य के लिए महत्वपूर्ण है।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Junior Assistant 2022",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "The levels of which Vitamins are kept high in the poultry feeds?",
+        "options_en": [
+          "Vitamin A and Vitamin C",
+          "Vitamin A and Vitamin K",
+          "Vitamin B and Vitamin C",
+          "Vitamin C"
+        ],
+        "explanation_en": "Vitamin A and K are kept high in the poultry feeds. Vitamin A supports growth, vision and fertility. Vitamin-K is important for blood clotting and bone health."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2904",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "1991 में आर्थिक सुधारों के बाद भारतीय अर्थव्यवस्था में निम्नलिखित में से कौन-सा परिवर्तन हुआ है?",
+      "options": [
+        "जीडीपी में कृषि का हिस्सा बहुत बढ़ गया है",
+        "एफडीआई की आवक बढ़ी है",
+        "विदेशी मुद्रा भंडार में वृद्धि हुई है",
+        "दोनों (ख) और (ग)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "दोनों (ख) और (ग)",
+      "explanation": "व्याख्या: भारत में 1991 में आर्थिक सुधारों की शुरुआत 1 जुलाई 1991 को रुपए के अवमूल्यन के साथ हुई थी। इसके बाद मुंबई में आरबीआई की रिजर्व परिसंपत्तियों से इंग्लैंड बैंक में कुल 46.91 टन सोने का हस्तांतरण किया गया था, जिससे भारत ने अपनी तरलता समस्याओं को हल करने के लिए 400 मिलियन डॉलर उधार लिया था। कई क्षेत्रों में प्रत्यक्ष विदेशी निवेश (एफडीआई) की अनुमति दी गई थी और सरकार ने भारत में विदेशी कंपनियों के संचालन को आसान बनाया था। आर्थिक सुधारों के कारण, भारत में एफडीआई का प्रवाह और विदेशी मुद्रा भंडार दोनों में वृद्धि हुई है। भारत में कृषि मानसून पर निर्भर है और उपलब्ध भूमि प्रति परिवार बहुत कम है। भारत में कृषि एक लाभदायक व्यवसाय नहीं है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) -2021",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "Which of the following changes have taken place in Indian Economy after Economic Reforms in 1991?",
+        "options_en": [
+          "Share of agriculture in GDP has increased enormously",
+          "FDI inflows have increased",
+          "Foreign exchange reserve has increased",
+          "Both (b) and (c)"
+        ],
+        "explanation_en": "In India, economic reforms began in 1991 with the devaluation of the rupee on July 1, 1991, followed by a second round of transfer of a total of 46.91 tonnes of gold from the reserve assets of the RBI in Mumbai to the Bank of England, which enabled India to borrow $400 million to solve its liquidity problems. Foreign Direct Investment (FDI) was allowed in many sectors and government eased the operation of foreign companies in India. Due to economic reforms, Both the FDI inflow to the India and foreign exchange reserve has increased. Agriculture in India is dependent on Monsoon and available land per family is very less. Agriculture in India is not a profitable business."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3625",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "कंप्यूटर में 'माउस' किस प्रकार का उपकरण है?",
+      "options": [
+        "स्मृति",
+        "सीपीयू",
+        "इनपुट डिवाइस",
+        "आउटपुट डिवाइस"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "इनपुट डिवाइस",
+      "explanation": "व्याख्या: माउस एक हाथ से इस्तेमाल किया जाने वाला छोटा हार्डवेयर इनपुट डिवाइस है। यह कंप्यूटर स्क्रीन पर कर्सर की गति को नियंत्रित करता है और उपयोगकर्ताओं को कंप्यूटर पर फ़ोल्डर, पाठ, फ़ाइलें और आइकन को स्थानांतरित करने और चुनने की अनुमति देता है।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)–2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "'MOUSE' is",
+        "options_en": [
+          "Memory",
+          "C.P.U.",
+          "Input Device",
+          "Output Device"
+        ],
+        "explanation_en": "A mouse is a small hardware input device used by hand. It controls the movement of the cursor on the computer screen and allows users to move and select folders, text, files and icons on a computer."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "d9d4cc69-bcf1-524b-a3e7-d61ad1920e88",
+      "subject_id": "uttarakhand",
+      "question": "'बिस्सू मेला' किस जनजाति से संबंधित है?",
+      "options": [
+        "भोटिया",
+        "बोक्सा",
+        "थारू",
+        "जौनसारी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "जौनसारी",
+      "explanation": "बिस्सू मेला (विषुवत संक्रांति) जौनसार-बावर क्षेत्र में जौनसारी जनजाति द्वारा मनाया जाने वाला एक प्रमुख वसंतोत्सव है। यह चकराता के पास आयोजित होता है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "'Bissu Mela' is related to which tribe?",
+        "options_en": [
+          "bhotiya",
+          "box",
+          "Tharu",
+          "Jaunsari"
+        ],
+        "explanation_en": "Bissu Mela (Equinox) is a major spring festival celebrated by the Jaunsari tribe in the Jaunsar-Bawar region."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0279",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "'पुरंदर संधि' पर निम्नलिखित के बीच हस्ताक्षर किए गए थे-",
+      "options": [
+        "अकबर और राणा प्रताप",
+        "जय सिंह और शिवाजी",
+        "औरंगजेब और साहू",
+        "जय सिंह और गोलकुंडा"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "जय सिंह और शिवाजी",
+      "explanation": "व्याख्या: पुरांदर की संधि जय सिंह और शिवाजी के बीच 22 जून 1665 ईस्वी को हुई थी। पुरांदर की संधि के परिणामस्वरूप, शिवजी को अपने 23 किले और चार लाख हूनों को मुगलों को सौंपने पड़े और उन्हें बिजापुर के खिलाफ मुगलों की मदद करने का वादा करना पड़ा। पुरांदर की संधि जयसिंह की शक्ति की जीत थी।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC AE 2013",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "The 'Treaty of Purandar' was signed between:-",
+        "options_en": [
+          "Akbar and Rana Pratap",
+          "Jai Singh and Shivaji",
+          "Aurangzeb and Sahu",
+          "Jai Singh and Golkunda"
+        ],
+        "explanation_en": "Treaty of Purandar was concluded between Jai Singh and Shivaji on 22 June 1665 AD. As a result of the Treaty of Purandar, Shivaji had to hand over his 23 forts with four lakh Huns to the Mughals and had to promise to help the Mughals against Bijapur. The treaty of purandar was the victory of Jaisingh's power."
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2204",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत के संविधान के अनुसार राज्य विधानमंडल का निर्माण या उन्मूलन",
+      "options": [
+        "राज्य विधान सभा",
+        "भारत की संसद",
+        "राज्यपाल",
+        "राष्ट्रपति का आदेश"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "भारत की संसद",
+      "explanation": "व्याख्या: संविधान के अनुच्छेद 169 के अनुसार, संसद किसी राज्य में परिषद बना सकती है या उसे समाप्त कर सकती है, यदि उस राज्य की विधान सभा विशेष बहुमत से इस संबंध में एक प्रस्ताव पारित करती है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC FRO/ACF (Pre)-2019",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "According to Constitution of India the Upper House of State Legislature can be created or abolished by",
+        "options_en": [
+          "State Legislature Assembly",
+          "Parliament of India",
+          "Governor of State",
+          "Presidential order"
+        ],
+        "explanation_en": "According to Article 169 of the Constitution, Parliament may create or abolish the Council in a State, if the Legislative Assembly of that State passes a resolution to that effect by a special majority."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1160",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "इंदिरा बिंदु",
+      "options": [
+        "छोटा निकोबार",
+        "महान निकोबार",
+        "तमिलनाडु",
+        "केरल"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "महान निकोबार",
+      "explanation": "व्याख्या: ग्रेट निकोबार में स्थित इंदिरा बिंदु देश का सबसे दक्षिणी बिंदु है जो कि अंडमान और निकोबार का केंद्र शासित प्रदेश है। यह बिंदु उत्तर अक्षांश के लगभग 6°4' पर स्थित है। कन्याकुमारी भारतीय मुख्य भूमि का सबसे दक्षिणी बिंदु है। इंदिरा बिंदु को पहले पिग्मेलियन बिंदु या पार्संस बिंदु के रूप में जाना जाता था।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APS (Mains) 2017",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "‘Indira Point’ is situated in",
+        "options_en": [
+          "Little Nicobar",
+          "Great Nicobar",
+          "Tamil Nadu",
+          "Kerala"
+        ],
+        "explanation_en": "'Indira Point' located in Great Nicobar is the southernmost point of country which is the Union Territory of Andaman and Nicobar. This point is located at approximately 6°4' north latitude. Kanyakumari is the Southernmost point of the Indian mainland. Indira Point was earlier known as Pygmalion Point or Parsons Point."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3251",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "प्रोटीन में",
+      "options": [
+        "न्यूक्लिक एसिड",
+        "वसा एसिड",
+        "अमीनो एसिड",
+        "चीनी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अमीनो एसिड",
+      "explanation": "व्याख्या: प्रोटीन अमीनो एसिड से बने होते हैं। प्रोटीन कार्बन, हाइड्रोजन, ऑक्सीजन और नाइट्रोजन से बने जटिल कार्बनिक यौगिक होते हैं। अमीनो एसिड प्रोटीन के निर्माण ब्लॉक होते हैं और वे विकास, ऊतकों की मरम्मत और विभिन्न जैविक कार्यों के लिए आवश्यक होते हैं।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC AE 2007",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "Proteins are made up of",
+        "options_en": [
+          "Nucleic acids",
+          "Fatty acids",
+          "Amino acids",
+          "Sugars"
+        ],
+        "explanation_en": "Proteins are made up of amino acids. Proteins are complex organic compounds composed of Carbon, hydrogen, oxygen and nitrogen. Amino acids are the building blocks of proteins and they are essential for growth, tissue repair and various biological functions."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2905",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "राष्ट्रीय ग्रामीण विकास संस्थान में स्थित है",
+      "options": [
+        "नई दिल्ली",
+        "मुंबई",
+        "कानपुर",
+        "हैदराबाद"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "हैदराबाद",
+      "explanation": "व्याख्या: राष्ट्रीय ग्रामीण विकास संस्थान हैदराबाद के राजेन्द्रनगर में स्थित है। राष्ट्रीय ग्रामीण विकास संस्थान और पंचायती राज (एनआईआरडी एंड पीआर), केंद्रीय ग्रामीण विकास मंत्रालय के तहत एक स्वायत्त संगठन, ग्रामीण विकास और पंचायती राज में उत्कृष्टता का एक प्रमुख राष्ट्रीय केंद्र है।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC UDA/LDA (Pre)-2003",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "National Rural Development Institute is located in–",
+        "options_en": [
+          "New Delhi",
+          "Mumbai",
+          "Kanpur",
+          "Hyderabad"
+        ],
+        "explanation_en": "National Rural Development Institute is located in Rajendra Nagar, Hyderabad, The National Institute of Rural Development and Panchayati Raj (NIRD & PR), an autonomous organisation under the Union Ministry of Rural Development, is a premier national centre of excellence in Rural Development and Panchayati Raj."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "ukpsc_pyq_3626",
+      "subject_en": "Science and Technology and Computers",
+      "topic_en": "Science and Technology and Computers",
+      "question": "कंप्यूटर शब्दावली में, यूएसबी का अर्थ है",
+      "options": [
+        "यूनिवर्सल सीरियल बस",
+        "यूनिवर्सल सेट बस",
+        "एकीकृत धारावाहिक बस",
+        "अपरिभाषित धारावाहिक बस"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "यूनिवर्सल सीरियल बस",
+      "explanation": "व्याख्या: यूएसबी यूनिवर्सल सीरियल बस के लिए खड़ा है। यूएसबी पोर्ट का उपयोग विभिन्न परिधीय उपकरणों जैसे स्पीकर, कैमरा, स्कैनर, पेन ड्राइव आदि को जोड़ने के लिए किया जाता है।",
+      "subCategory": "विज्ञान और प्रौद्योगिकी और कंप्यूटर",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (RO/ARO) (Pre)–2006",
+        "subject_en": "Science and Technology and Computers",
+        "topic_en": "Science and Technology and Computers",
+        "question_en": "In computer terminology U.S.B. stands for",
+        "options_en": [
+          "Universal Serial Bus",
+          "Universal set bus",
+          "Unified serial bus",
+          "Undefined serial Bus"
+        ],
+        "explanation_en": "U.S.B. stands for Universal Serial Bus. USB port is used to connect various peripheral devices such as speaker, camera, scanner, pen drive etc."
+      },
+      "subject_id": "computer"
+    },
+    {
+      "uuid": "640944fd-3dd6-5045-83c0-d687a2f8ab80",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड का कौन सा स्थान प्राचीन शिवलिंगों और मूर्तियों के बड़े संग्रह के लिए प्रसिद्ध है?",
+      "options": [
+        "जागेश्वर",
+        "द्वाराहाट",
+        "लाखामंडल",
+        "कटारमल"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "लाखामंडल",
+      "explanation": "देहरादून जिले में यमुना नदी के तट पर स्थित लाखामंडल अपने प्राचीन शिव मंदिर और पुरातात्विक महत्व के शिवलिंगों तथा मूर्तियों के विशाल संग्रह के लिए प्रसिद्ध है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which place in Uttarakhand is famous for its large collection of ancient Shivalingas and idols?",
+        "options_en": [
+          "Jageshwar",
+          "Dwarahat",
+          "Lakhamandal",
+          "Katarmal"
+        ],
+        "explanation_en": "Lakhamandal, located on the banks of river Yamuna in Dehradun district, is famous for its ancient Shiva temple and a huge collection of Shivalingas and sculptures of archaeological importance."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_0280",
+      "subject_en": "History",
+      "topic_en": "Medieval History - Maratha State and Union",
+      "question": "निम्नलिखित में से किस राज्य के शासक ने शिवाजी को पकड़े जाने के लिए अफजल खान को भेजा?",
+      "options": [
+        "गोलकुंडा",
+        "बिजापुर",
+        "अहमदनगर",
+        "खांदेश"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "बिजापुर",
+      "explanation": "व्याख्या: 1659 में, बिजापुर सरकार ने अफजल खान को छत्रपति शिवाजी महाराज (मराठा साम्राज्य के संस्थापक) के अधीन करने के लिए भेजा। शिवाजी शाहजी के दूसरे बेटे थे, मराठा राष्ट्र के निर्माता थे। शिवाजी ने मालवा, कोंकण और देश क्षेत्रों के मराठा प्रमुखों को एक छोटे से राज्य को बनाने के लिए एकजुट किया। आधुनिक भारत का इतिहास 1. मुगल साम्राज्य का पतन और स्वायत्त राज्यों का उदय।",
+      "subCategory": "मध्यकालीन इतिहास — मराठा राज्य और संघ",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Regional Inspector (Technical) Exam-2022",
+        "subject_en": "History",
+        "topic_en": "Medieval History - Maratha State and Union",
+        "question_en": "The ruler of which of the following State sent Afzal Khan to capture Shivaji?",
+        "options_en": [
+          "Golkunda",
+          "Bijapur",
+          "Ahmadnagar",
+          "Khandesh"
+        ],
+        "explanation_en": "In 1659, the Bijapur government sent Afzal Khan to Subjugate Chhatrapati Shivaji Maharaj (Founder of Maratha Empire). Shivaji was the second son of Shahji, was the creater of the Maratha nation. Shivaji united the Maratha chiefs from Malwa, Konkan and Desh regions to carve out a small kingdom. History of Modern India 1. Decline of the Mughal Empire and Rise of Autonomous States"
+      },
+      "subject_id": "history"
+    },
+    {
+      "uuid": "ukpsc_pyq_2205",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत के प्रधानमंत्री निम्नलिखित के प्रमुख हैं:",
+      "options": [
+        "राज्य",
+        "सरकार",
+        "राज्य और सरकार दोनों",
+        "न राज्य और न सरकार"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "सरकार",
+      "explanation": "व्याख्या: प्रधानमंत्री सरकार का कार्यकारी प्रमुख है जबकि राष्ट्रपति का पद सरकार का नाममात्र प्रमुख है। वह सभी कार्यकारी प्राधिकरण का वास्तविक संरक्षक है प्रधानमंत्री को लोकसभा में बहुमत दल से नियुक्त किया जाता है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC CFO Exam-2021",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "The Prime Minister of India is the head of :",
+        "options_en": [
+          "State",
+          "Government",
+          "Both State and Government",
+          "Neither State nor Government"
+        ],
+        "explanation_en": "The Prime minister is the executory head of the government while the post of president is the nominal head of government. He is the real custodian of all executive authority the prime minister is appointed from a majority party in the Lok Sabha."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1161",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "भारत में कुल राज्य और केंद्र शासित प्रदेश",
+      "options": [
+        "29 राज्य और 7 केंद्र शासित प्रदेश",
+        "28 राज्य और 8 संघ राज्यक्षेत्र",
+        "27 राज्य और 7 संघ राज्यक्षेत्र",
+        "30 राज्य और 8 संघ राज्यक्षेत्र"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "28 राज्य और 8 संघ राज्यक्षेत्र",
+      "explanation": "व्याख्या: वर्तमान में भारत में 28 राज्य और 8 केंद्र शासित प्रदेश हैं।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (J) 2022",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "In India total States and Union Territories are",
+        "options_en": [
+          "29 States and 7 Union Territories are",
+          "28 States and 8 Union Territories",
+          "27 States and 7 Union Territories",
+          "30 States and 8 Union Territories"
+        ],
+        "explanation_en": "In present time, there are 28 states and 8 union territories in India."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3252",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "विटामिन सी का रासायनिक नाम है",
+      "options": [
+        "लिक्विड एसिड",
+        "एस्कॉर्बिक एसिड",
+        "एसिटिक एसिड",
+        "टार्टारिक एसिड"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "एस्कॉर्बिक एसिड",
+      "explanation": "व्याख्या: विटामिन-सी या एल-एस्कॉर्बिक एसिड मानव और विभिन्न अन्य पशु प्रजातियों के लिए एक आवश्यक पोषक तत्व है। यह विटामिन के रूप में कार्य करता है। यह पौधों और जानवरों दोनों में कई चयापचय प्रतिक्रियाओं के लिए महत्वपूर्ण है।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC AE 2007",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "The Chemical name of Vitamin C is",
+        "options_en": [
+          "Citric Acid",
+          "Ascorbic Acid",
+          "Acetic Acid",
+          "Tartaric Acid"
+        ],
+        "explanation_en": "Vitamin-C or L-ascorbic acid is an essential nutrient for humans and various other animal species. It acts as a vitamin. It is crucial for many metabolic reactions in both plants and animals."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2906",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "औद्योगिक नीति घोषणा, 1977 का मुख्य उद्देश्य",
+      "options": [
+        "बड़े पैमाने पर उद्योग",
+        "छोटे पैमाने पर उद्योग",
+        "छोटे उद्योग और कॉटेज उद्योग",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "छोटे उद्योग और कॉटेज उद्योग",
+      "explanation": "व्याख्या: औद्योगिक नीति 1977 में छोटे पैमाने पर और कॉटेज उद्योगों को सर्वोच्च प्राथमिकता देने पर ध्यान केंद्रित किया गया।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APO 2015",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "The main thrust of the Industrial Policy Statement, 1977 was on",
+        "options_en": [
+          "large scale industries",
+          "small scale industries",
+          "small and cottage industries",
+          "None of the above"
+        ],
+        "explanation_en": "The Industrial Policy 1977 focused on giving top priority to small scale and cottage industries."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "f6e66a13-c2bb-5de6-951a-2d548d51bf23",
+      "subject_id": "uttarakhand",
+      "question": "प्रसिद्ध कुमाऊँनी गीत 'बेडू पाको बारों मासा' के संगीतकार के रूप में किन्हें श्रेय दिया जाता है?",
+      "options": [
+        "नरेंद्र सिंह नेगी",
+        "गजेन्द्र राणा",
+        "मोहन उप्रेती",
+        "हीरा सिंह राणा"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मोहन उप्रेती",
+      "explanation": "लोकप्रिय गीत 'बेडू पाको बारों मासा' को व्यापक पहचान दिलाने और इसके संगीत संयोजन का श्रेय मुख्यतः लोक कलाकार मोहन उप्रेती को दिया जाता है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Who is credited as the composer of the famous Kumaoni song 'Bedu Pako Baron Masa'?",
+        "options_en": [
+          "Narendra Singh Negi",
+          "Gajendra Rana",
+          "Mohan Upreti",
+          "Heera Singh Rana"
+        ],
+        "explanation_en": "The credit for giving widespread recognition to the popular song 'Bedu Pako Baron Masa' and its musical composition is mainly given to folk artist Mohan Upreti."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_2206",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "संसद के दो सदनों के बीच एक साधारण विधेयक पर मतभेद होने पर, इसे इस प्रकार हल किया जाता हैः",
+      "options": [
+        "राष्ट्रपति.",
+        "लोकसभा के अध्यक्ष।",
+        "दोनों सदनों की संयुक्त बैठक बुलाई।",
+        "दोनों सदनों की संयुक्त समिति।"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "दोनों सदनों की संयुक्त बैठक बुलाई।",
+      "explanation": "व्याख्या: संसद के दो सदनों के बीच एक साधारण विधेयक पर मतभेद होने पर संकल्प प्रक्रिया में लोकसभा और राज्यसभा का संयुक्त सत्र बुलाया जाता है। इस संयुक्त सत्र की अध्यक्षता लोकसभा के अध्यक्ष द्वारा की जाती है। दोनों सदनों के सदस्य उपस्थित और मतदान करने वाले सदस्यों की साधारण बहुमत से निर्धारित किए जाते हैं।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC CFO Exam-2021",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "In case of differences between the two houses of the Parliament on an ordinary bill, the same is resolved by:",
+        "options_en": [
+          "The President.",
+          "The Speakera of Lok Sabha.",
+          "Convening joint sitting of the two houses.",
+          "A joint committee of the two houses."
+        ],
+        "explanation_en": "In case of differences between the two houses of parliament on an ordinary bill, the resolution process involves convening a joint sitting of the Lok Sabha and the Rajya Sabha. This joint sitting is presided over by the speaker of the Lok Sabha. The member of both houses is determined by a simple majority of the member present and voting."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1162",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "निम्नलिखित में से किस भारतीय राज्य में सबसे लंबी तटरेखा है?",
+      "options": [
+        "महाराष्ट्र",
+        "केरल",
+        "तमिलनाडु",
+        "गुजरात"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "गुजरात",
+      "explanation": "व्याख्या: गुजरात भारत की सबसे लंबी तटीय रेखा है। इसकी लंबाई 1214.7 किलोमीटर है। लगभग 16.16% भारतीय समुद्री तट।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Jail Warders 2022",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "Which one of the following Indian state has longest coastline?",
+        "options_en": [
+          "Maharashtra",
+          "Kerala",
+          "Tamil Nadu",
+          "Gujarat"
+        ],
+        "explanation_en": "Gujarat has the longest coastline in India. Its length is 1214.7 kilometers. Almost 16.16% of the Indian sea coast."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3253",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "निम्नलिखित में से किस में 'विटामिन सी' की मात्रा सबसे अधिक है?",
+      "options": [
+        "गाजर",
+        "गुआवा",
+        "मंगा",
+        "नारंगी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "गुआवा",
+      "explanation": "व्याख्या: गुआवा विटामिन-सी की उच्चतम एकाग्रता वाला फल है। पौधे विटामिन-सी की एकाग्रता 100 ग्राम में मिलीग्राम गुआवा 100 गाजर 14 mango 28 नारंगी 50",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) - 2002-03",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "In which of the following, 'Vitamin C' is found in highest quantity?",
+        "options_en": [
+          "Carrot",
+          "Guava",
+          "Mango",
+          "Orange"
+        ],
+        "explanation_en": "Guava is the fruit with the highest concentration of Vitamin-C. Plant Vitamin C concentration in mg (100 g) Guava 100 Carrot 14 Mango 28 Orange 50"
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "ukpsc_pyq_2907",
+      "subject_en": "Indian Economy",
+      "topic_en": "Indian Economy Miscellaneous",
+      "question": "भारत में किस औद्योगिक नीति प्रस्ताव ने मिश्रित अर्थव्यवस्था संरचना पर विचार किया है?",
+      "options": [
+        "औद्योगिक नीति - 1948",
+        "औद्योगिक नीति - 1956",
+        "औद्योगिक नीति - 1977",
+        "औद्योगिक नीति - 1980"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "औद्योगिक नीति - 1948",
+      "explanation": "व्याख्या: स्वतंत्रता के बाद पहली औद्योगिक नीति की घोषणा 6 अप्रैल 1948 को तत्कालीन उद्योग मंत्री श्यामा प्रसाद मुखर्जी ने की थी। 1948 की औद्योगिक नीति में सार्वजनिक और निजी दोनों क्षेत्रों के महत्व को मान्यता दी गई थी। लेकिन बुनियादी उद्योगों के विकास की जिम्मेदारी सार्वजनिक क्षेत्र को सौंपी गई थी।",
+      "subCategory": "भारतीय अर्थव्यवस्था विविध",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC APO 2015 312 YCT",
+        "subject_en": "Indian Economy",
+        "topic_en": "Indian Economy Miscellaneous",
+        "question_en": "Which industrial policy resolution has contemplated a mixed economy structure in India?",
+        "options_en": [
+          "Industrial Policy - 1948",
+          "Industrial Policy - 1956",
+          "Industrial Policy - 1977",
+          "Industrial Policy - 1980"
+        ],
+        "explanation_en": "The first industrial policy after independence was announced on 6 April 1948 by the then Industry Minsiter Shyama Prasad Mukherjee. The importance of both the public and private sectors was acknowledged in the industrial policy of 1948. But the responsibility of developing basic industries was entrusted to the public sector."
+      },
+      "subject_id": "economics"
+    },
+    {
+      "uuid": "9af21cb2-f179-53b6-b0a2-272b53b6940b",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड के प्रथम मुख्यमंत्री कौन थे?",
+      "options": [
+        "भगत सिंह कोश्यारी",
+        "नारायण दत्त तिवारी",
+        "नित्यानंद स्वामी",
+        "भुवन चंद्र खंडूरी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "नित्यानंद स्वामी",
+      "explanation": "उत्तराखंड राज्य के गठन के बाद नित्यानंद स्वामी राज्य के पहले मुख्यमंत्री (अंतरिम) बने। उनका कार्यकाल 9 नवंबर 2000 से 29 अक्टूबर 2001 तक रहा।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Who was the first Chief Minister of Uttarakhand?",
+        "options_en": [
+          "Bhagat Singh Koshyari",
+          "Narayan Dutt Tiwari",
+          "Nityananda Swami",
+          "Bhuvan Chandra Khanduri"
+        ],
+        "explanation_en": "After the formation of Uttarakhand state, Nityanand Swami became the first Chief Minister (Interim) of the state."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_2207",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "भारत में सरकार का संसदीय रूप है क्योंकि:",
+      "options": [
+        "संसद जनता द्वारा चुनी जाती है",
+        "संसद एक संप्रभु निकाय है",
+        "संसद में दो सदन हैं",
+        "कार्यकारी विधायक के प्रति उत्तरदायी है"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "कार्यकारी विधायक के प्रति उत्तरदायी है",
+      "explanation": "व्याख्या: भारत में सरकार का एक संसदीय रूप है क्योंकि कार्यकारी विधायिका के प्रति जवाबदेह है। • यह विशेषता एक संसदीय प्रणाली को अलग करती है, जहां कार्यकारी शाखा (प्रधानमंत्री और मंत्रिपरिषद) विधायिका (संसद) से डूबी हुई है और विशेष रूप से लोकसभा के प्रति जवाबदेह है।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC CFO Exam-2021",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "In India, there is parliamentary form of government because:",
+        "options_en": [
+          "Parliament is elected by the people",
+          "Parliament is a sovereign body",
+          "Parliament has two houses",
+          "Executive is accountable to legislature"
+        ],
+        "explanation_en": "In India, there is a parliamentary form of government primarily because executive is accountable to the legislature. • This characteristic distinguishes a parliamentary system, where the executive branch (Prime Minister and council of Ministers) is drown from and accountable to the legislature (Parliament) Particularly the Lok Sabha."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1163",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "निम्नलिखित में से किस देश की भारत के साथ अधिकतम सीमा है?",
+      "options": [
+        "चीन",
+        "बांग्लादेश",
+        "नेपाल",
+        "पाकिस्तान"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "बांग्लादेश",
+      "explanation": "व्याख्या: बांग्लादेश भारत के साथ 4096 किमी लंबी अंतरराष्ट्रीय सीमा साझा करता है जो सबसे लंबी सीमा है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Revenue Inspector 2023",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "Which of the following countries shares its maximum border with India?",
+        "options_en": [
+          "China",
+          "Bangladesh",
+          "Nepal",
+          "Pakistan"
+        ],
+        "explanation_en": "Bangladesh shares a 4096 km. long international border with India which is longest border."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "ukpsc_pyq_3254",
+      "subject_en": "Science",
+      "topic_en": "Biology - Nutrients",
+      "question": "एंजाइम एक",
+      "options": [
+        "विटामिन",
+        "बैक्टीरिया",
+        "जैव उत्प्रेरक",
+        "वायरस"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "जैव उत्प्रेरक",
+      "explanation": "व्याख्या: एंजाइम प्राकृतिक जैव उत्प्रेरक हैं जो अत्यधिक कुशल और बहुमुखी जैव उत्प्रेरक हैं जो जीवित जीवों में महत्वपूर्ण भूमिका निभाते हैं। अधिकांश एंजाइम प्रोटीन हैं, जो जटिल, बड़े, अच्छी तरह से परिभाषित हैं।",
+      "subCategory": "जीवविज्ञान - पोषक तत्व",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (Pre) -2011",
+        "subject_en": "Science",
+        "topic_en": "Biology - Nutrients",
+        "question_en": "Enzyme is a",
+        "options_en": [
+          "Vitamin",
+          "Bacterium",
+          "Bio-catalyst",
+          "Virus"
+        ],
+        "explanation_en": "Enzymes are natural bio-catalysts which are highly efficient and versatile biocatalysts that have vital roles in living organisms. Most enzymes are proteins, which are complex, large, well-defined."
+      },
+      "subject_id": "science"
+    },
+    {
+      "uuid": "e48f3281-c3c1-5a04-b1e7-d637006bb56b",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड के प्रथम राज्यपाल कौन थे?",
+      "options": [
+        "रोमेश भंडारी",
+        "सुरजीत सिंह बरनाला",
+        "मोतीलाल वोरा",
+        "बी.एल. जोशी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "सुरजीत सिंह बरनाला",
+      "explanation": "सुरजीत सिंह बरनाला उत्तराखंड के पहले राज्यपाल थे। उन्होंने 9 नवंबर 2000 को पदभार ग्रहण किया और 7 जनवरी 2003 तक इस पद पर रहे।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Who was the first Governor of Uttarakhand?",
+        "options_en": [
+          "Romesh Bhandari",
+          "Surjit Singh Barnala",
+          "Motilal Vora",
+          "B.L. Joshi"
+        ],
+        "explanation_en": "Surjit Singh Barnala was the first Governor of Uttarakhand."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_2208",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "यह किसने प्रमाणित किया है कि कोई भी बिल एक पैसा बिल है?",
+      "options": [
+        "वित्त मंत्री",
+        "लोकसभा अध्यक्ष",
+        "प्रधानमंत्री",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "लोकसभा अध्यक्ष",
+      "explanation": "व्याख्या: भारतीय संविधान के अनुच्छेद 110 (3) के अनुसार यदि कोई प्रश्न उठता है कि क्या विधेयक धन विधेयक है या नहीं, तो लोकसभा अध्यक्ष का निर्णय अंतिम होगा।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (J) 2009",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Who is to certify that any bill is a Money Bill?",
+        "options_en": [
+          "Finance Minister",
+          "Speaker of Lok Sabha",
+          "Prime Minister",
+          "None of the above"
+        ],
+        "explanation_en": "According to Article 110(3) of the Indian constitution if a question arises whether a bill is a money bill or not, the decision of the Speaker of the Lok Sabha shall be final."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "ukpsc_pyq_1164",
+      "subject_en": "Geography",
+      "topic_en": "Indian Geography - General Introduction",
+      "question": "निम्नलिखित में से किस राज्य से कैंसर का उष्णकटिबंध नहीं गुजरता है?",
+      "options": [
+        "झारखंड",
+        "छत्तीसगढ़",
+        "त्रिपुरा",
+        "मणिपुर"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "मणिपुर",
+      "explanation": "व्याख्या: मणिपुर राज्य कैंसर के उष्णकटिबंध से नहीं गुजरता है।",
+      "subCategory": "भारत का भूगोल — सामान्य परिचय",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC Revenue Inspector 2023",
+        "subject_en": "Geography",
+        "topic_en": "Indian Geography - General Introduction",
+        "question_en": "Which of the following states does the Tropic of Cancer not pass through?",
+        "options_en": [
+          "Jharkhand",
+          "Chhattisgarh",
+          "Tripura",
+          "Manipur"
+        ],
+        "explanation_en": "Manipur state does not pass through the Tropic of cancer."
+      },
+      "subject_id": "geography"
+    },
+    {
+      "uuid": "6c70255e-fb17-5cb9-9967-f719cbcffc7a",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड विधानसभा में निर्वाचित सदस्यों की कुल संख्या कितनी है?",
+      "options": [
+        "60",
+        "70",
+        "75",
+        "80"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "70",
+      "explanation": "उत्तराखंड विधानसभा में कुल 70 निर्वाचित सदस्य होते हैं। पहले एक सदस्य एंग्लो-इंडियन समुदाय से मनोनीत होता था, परन्तु यह प्रावधान अब समाप्त कर दिया गया है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What is the total number of elected members in Uttarakhand Assembly?",
+        "options_en": [
+          "60",
+          "70",
+          "75",
+          "80"
+        ],
+        "explanation_en": "There are total 70 elected members in Uttarakhand Assembly."
+      }
+    },
+    {
+      "uuid": "ukpsc_pyq_2209",
+      "subject_en": "Indian Constitution and Governance",
+      "topic_en": "Union Executive and Parliament",
+      "question": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता",
+      "options": [
+        "भारत के राष्ट्रपति",
+        "राज्यसभा अध्यक्ष",
+        "लोकसभा अध्यक्ष",
+        "उपर्युक्त में से कोई नहीं"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "लोकसभा अध्यक्ष",
+      "explanation": "व्याख्या: भारतीय संविधान के अनुच्छेद 108 के अनुसार संसद के दोनों सदनों के संयुक्त सत्र से संबंधित एक प्रावधान है। लोकसभा के अध्यक्ष दोनों सदनों के संयुक्त सत्र की अध्यक्षता करते हैं। यदि विधेयक दोनों सदनों के संयुक्त सत्र में उपस्थित और दोनों सदनों में मतदान करने वाले सदस्यों के बहुमत द्वारा पारित किया जाता है, तो इसे दोनों सदनों द्वारा पारित माना जाएगा।",
+      "subCategory": "संघ कार्यकारी और संसद",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UK PSC (J) 2009",
+        "subject_en": "Indian Constitution and Governance",
+        "topic_en": "Union Executive and Parliament",
+        "question_en": "Joint Meeting of both Houses of Parliament is chaired by",
+        "options_en": [
+          "President of India",
+          "Chairman of Rajya Sabha",
+          "Speaker of Lok Sabha",
+          "None of the above"
+        ],
+        "explanation_en": "According to Article 108 of the Indian constitution, there is a provision related to joint sitting of both the Houses of Parliament. The Speaker of the Lok Sabha presides over the joint sitting of both the Houses. If the bill is passed in a joint sitting of both the Houses by a majority of the members present and voting in both the Houses, it will be deemed to have been passed by both the Houses."
+      },
+      "subject_id": "polity"
+    },
+    {
+      "uuid": "3c3e508f-61be-587a-be64-c210e54129d8",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड से लोकसभा की कितनी सीटें हैं?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "5",
+      "explanation": "उत्तराखंड राज्य से भारतीय संसद के निचले सदन, लोकसभा के लिए 5 सदस्य निर्वाचित होते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "How many Lok Sabha seats are there from Uttarakhand?",
+        "options_en": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "explanation_en": "5 members are elected to the Lok Sabha, the lower house of the Indian Parliament, from the state of Uttarakhand."
+      }
+    },
+    {
+      "uuid": "5b8e6360-88cf-5f62-b18b-3a3aea36ce61",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड से राज्यसभा की कितनी सीटें हैं?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "3",
+      "explanation": "उत्तराखंड राज्य से भारतीय संसद के ऊपरी सदन, राज्यसभा के लिए 3 सदस्य निर्वाचित होते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "How many Rajya Sabha seats are there from Uttarakhand?",
+        "options_en": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "explanation_en": "3 members are elected to the Rajya Sabha, the upper house of the Indian Parliament, from the state of Uttarakhand."
+      }
+    },
+    {
+      "uuid": "3812a96a-71b0-550e-90c2-6598dad20fd9",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड उच्च न्यायालय कहाँ स्थित है?",
+      "options": [
+        "देहरादून",
+        "हरिद्वार",
+        "नैनीताल",
+        "पौड़ी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "नैनीताल",
+      "explanation": "उत्तराखंड उच्च न्यायालय की स्थापना राज्य गठन के साथ ही 9 नवंबर 2000 को नैनीताल में की गई थी।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is Uttarakhand High Court located?",
+        "options_en": [
+          "Dehradun",
+          "Haridwar",
+          "nainital",
+          "Pauri"
+        ],
+        "explanation_en": "The Uttarakhand High Court was established at Nainital on 9 November 2000 with the formation of the state."
+      }
+    },
+    {
+      "uuid": "f765a07a-4ddf-51e0-a367-728d4d7f0587",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड का राजकीय पुष्प क्या है?",
+      "options": [
+        "गुलाब",
+        "कमल",
+        "बुरांश",
+        "ब्रह्मकमल"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "ब्रह्मकमल",
+      "explanation": "ब्रह्मकमल (Saussurea obvallata) उत्तराखंड का राजकीय पुष्प है। यह उच्च हिमालयी क्षेत्रों में खिलता है और इसका धार्मिक महत्व भी है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What is the state flower of Uttarakhand?",
+        "options_en": [
+          "Rose",
+          "Lotus",
+          "Buransh",
+          "Brahmakamal"
+        ],
+        "explanation_en": "Brahmakamal (Saussurea obvallata) is the state flower of Uttarakhand."
+      }
+    },
+    {
+      "uuid": "27caf242-755a-5f14-bf22-e67527443edb",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड राज्य का गठन किस अधिनियम के तहत हुआ था?",
+      "options": [
+        "राज्य पुनर्गठन अधिनियम, 1956",
+        "उत्तर प्रदेश पुनर्गठन अधिनियम, 2000",
+        "उत्तराखंड राज्य अधिनियम, 2000",
+        "विशेष राज्य दर्जा अधिनियम"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "उत्तर प्रदेश पुनर्गठन अधिनियम, 2000",
+      "explanation": "उत्तराखंड राज्य का गठन भारत की संसद द्वारा पारित 'उत्तर प्रदेश पुनर्गठन अधिनियम, 2000' के अंतर्गत किया गया था।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Under which Act was the state of Uttarakhand formed?",
+        "options_en": [
+          "States Reorganization Act, 1956",
+          "Uttar Pradesh Reorganization Act, 2000",
+          "Uttarakhand State Act, 2000",
+          "special status act"
+        ],
+        "explanation_en": "The state of Uttarakhand was formed under the 'Uttar Pradesh Reorganization Act, 2000' passed by the Parliament of India."
+      }
+    },
+    {
+      "uuid": "d4fcfee8-f873-5644-a5cd-2d87c3062e1c",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड में पंचायती राज व्यवस्था कितने स्तरीय है?",
+      "options": [
+        "एक-स्तरीय",
+        "द्वि-स्तरीय",
+        "त्रि-स्तरीय",
+        "चतुर्थ-स्तरीय"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "त्रि-स्तरीय",
+      "explanation": "उत्तराखंड में त्रि-स्तरीय पंचायती राज व्यवस्था लागू है, जिसमें ग्राम पंचायत, क्षेत्र पंचायत (ब्लॉक स्तर पर) और जिला पंचायत शामिल हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "How many tiers are there in the Panchayati Raj system in Uttarakhand?",
+        "options_en": [
+          "one-tier",
+          "two-tier",
+          "three-tier",
+          "fourth-tier"
+        ],
+        "explanation_en": "A three-tier Panchayati Raj system is implemented in Uttarakhand, which includes Gram Panchayat, Area Panchayat (at the block level) and District Panchayat."
+      }
+    },
+    {
+      "uuid": "def2155f-3830-5384-96d4-589a5efc6a93",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड लोक सेवा आयोग (UKPSC) का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "देहरादून",
+        "नैनीताल",
+        "हरिद्वार",
+        "अल्मोड़ा"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "हरिद्वार",
+      "explanation": "उत्तराखंड लोक सेवा आयोग का मुख्यालय हरिद्वार में स्थित है। इसकी स्थापना राज्य की विभिन्न प्रशासनिक सेवाओं के लिए भर्ती प्रक्रिया आयोजित करने हेतु की गई थी।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is the headquarters of Uttarakhand Public Service Commission (UKPSC) located?",
+        "options_en": [
+          "Dehradun",
+          "nainital",
+          "Haridwar",
+          "Almora"
+        ],
+        "explanation_en": "The headquarters of Uttarakhand Public Service Commission is located in Haridwar."
+      }
+    },
+    {
+      "uuid": "9de5072d-d8af-5e47-9b35-632608d4d842",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड के मुख्यमंत्री की नियुक्ति कौन करता है?",
+      "options": [
+        "भारत के राष्ट्रपति",
+        "प्रधानमंत्री",
+        "उच्च न्यायालय के मुख्य न्यायाधीश",
+        "राज्यपाल"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "राज्यपाल",
+      "explanation": "भारतीय संविधान के अनुसार, राज्य के मुख्यमंत्री की नियुक्ति राज्यपाल द्वारा की जाती है। राज्यपाल विधानसभा में बहुमत दल के नेता को मुख्यमंत्री नियुक्त करते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Who appoints the Chief Minister of Uttarakhand?",
+        "options_en": [
+          "President of India",
+          "Prime Minister",
+          "Chief Justice of High Court",
+          "Governor"
+        ],
+        "explanation_en": "According to the Indian Constitution, the Chief Minister of the state is appointed by the Governor"
+      }
+    },
+    {
+      "uuid": "c051a789-4f48-545f-a4ed-484387bf5eaf",
+      "subject_id": "uttarakhand",
+      "question": "प्रशासनिक सुविधा के लिए उत्तराखंड राज्य को कुल कितने मंडलों (Divisions) में विभाजित किया गया है?",
+      "options": [
+        "एक",
+        "दो",
+        "तीन",
+        "चार"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "दो",
+      "explanation": "उत्तराखंड राज्य को प्रशासनिक रूप से दो मंडलों में विभाजित किया गया है: कुमाऊँ मंडल और गढ़वाल मंडल।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "For administrative convenience, the state of Uttarakhand has been divided into how many divisions?",
+        "options_en": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "explanation_en": "The state of Uttarakhand is administratively divided into two divisions: Kumaon division and Garhwal division."
+      }
+    },
+    {
+      "uuid": "c78ad7c9-eb8a-5892-b7f3-1d7b2aa4f8cc",
+      "subject_id": "uttarakhand",
+      "question": "कुमाऊँ मंडल का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "अल्मोड़ा",
+        "हल्द्वानी",
+        "नैनीताल",
+        "पिथौरागढ़"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "नैनीताल",
+      "explanation": "कुमाऊँ मंडल का मुख्यालय नैनीताल में स्थित है। कुमाऊँ मंडल के अंतर्गत 6 जिले आते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is the headquarters of Kumaon division located?",
+        "options_en": [
+          "Almora",
+          "Haldwani",
+          "nainital",
+          "Pithoragarh"
+        ],
+        "explanation_en": "The headquarters of Kumaon division is located in Nainital."
+      }
+    },
+    {
+      "uuid": "1d09863c-85b1-5be5-b950-07241c0e9bc7",
+      "subject_id": "uttarakhand",
+      "question": "गढ़वाल मंडल का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "देहरादून",
+        "टिहरी",
+        "श्रीनगर",
+        "पौड़ी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "पौड़ी",
+      "explanation": "गढ़वाल मंडल का मुख्यालय पौड़ी (पौड़ी गढ़वाल) में स्थित है। गढ़वाल मंडल के अंतर्गत 7 जिले आते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is the headquarters of Garhwal division located?",
+        "options_en": [
+          "Dehradun",
+          "Tehri",
+          "Srinagar",
+          "Pauri"
+        ],
+        "explanation_en": "The headquarters of Garhwal division is located at Pauri (Pauri Garhwal)."
+      }
+    },
+    {
+      "uuid": "35a4a6ef-011c-5a69-bb6b-b925935f8e39",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड में पहली बार राष्ट्रपति शासन कब लागू हुआ था?",
+      "options": [
+        "2010",
+        "2014",
+        "2016",
+        "2018"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "2016",
+      "explanation": "उत्तराखंड में पहली बार राष्ट्रपति शासन 27 मार्च 2016 को लगाया गया था, जो कुछ समय तक चला।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "When was Presidents rule imposed for the first time in Uttarakhand?",
+        "options_en": [
+          "2010",
+          "2014",
+          "2016",
+          "2018"
+        ],
+        "explanation_en": "Presidents rule was imposed for the first time in Uttarakhand on 27 March 2016, which lasted for some time."
+      }
+    },
+    {
+      "uuid": "bb195055-3bb4-5ee3-989f-485cbf7522f9",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड की अर्थव्यवस्था का मुख्य आधार क्या है?",
+      "options": [
+        "उद्योग और खनन",
+        "कृषि और वानिकी",
+        "पर्यटन, जलविद्युत और सेवा क्षेत्र",
+        "केवल हस्तशिल्प"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "पर्यटन, जलविद्युत और सेवा क्षेत्र",
+      "explanation": "उत्तराखंड की अर्थव्यवस्था मुख्य रूप से पर्यटन, तीर्थाटन, जलविद्युत उत्पादन, कृषि, वानिकी और सेवा क्षेत्र पर आधारित है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What is the mainstay of Uttarakhands economy?",
+        "options_en": [
+          "Industry and Mining",
+          "Agriculture and Forestry",
+          "Tourism, Hydropower and Service Sector",
+          "only handicrafts"
+        ],
+        "explanation_en": "The economy of Uttarakhand is mainly based on tourism, pilgrimage, hydropower generation, agriculture, forestry and service sector."
+      }
+    },
+    {
+      "uuid": "b515ae8b-54bb-5b72-affc-231b940e9a37",
+      "subject_id": "uttarakhand",
+      "question": "'उत्तराखंड ग्रामीण बैंक' का मुख्यालय कहाँ स्थित है?",
+      "options": [
+        "नैनीताल",
+        "अल्मोड़ा",
+        "देहरादून",
+        "हरिद्वार"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "देहरादून",
+      "explanation": "उत्तराखंड ग्रामीण बैंक का मुख्यालय देहरादून में स्थित है। यह राज्य में वित्तीय समावेशन और ग्रामीण विकास में महत्वपूर्ण भूमिका निभाता है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is the headquarters of 'Uttarakhand Gramin Bank' located?",
+        "options_en": [
+          "nainital",
+          "Almora",
+          "Dehradun",
+          "Haridwar"
+        ],
+        "explanation_en": "The headquarters of Uttarakhand Gramin Bank is located in Dehradun."
+      }
+    },
+    {
+      "uuid": "c85058e1-25d1-5ede-9728-0cd1a388fa88",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड में 'सिडकुल' (SIDCUL) का पूर्ण रूप क्या है?",
+      "options": [
+        "राज्य औद्योगिक विकास एवं निर्माण लिमिटेड",
+        "राज्य सूचना एवं दिशा-निर्देशन केंद्र उत्तराखंड लिमिटेड",
+        "राज्य औद्योगिक विकास निगम उत्तराखंड लिमिटेड",
+        "सतत एकीकृत विकास एवं शहरी स्थानीय निकाय"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "राज्य औद्योगिक विकास निगम उत्तराखंड लिमिटेड",
+      "explanation": "सिडकुल (SIDCUL) का पूर्ण रूप है 'State Industrial Development Corporation of Uttarakhand Limited' (राज्य औद्योगिक विकास निगम उत्तराखंड लिमिटेड)। यह राज्य में औद्योगिक विकास को बढ़ावा देने वाली संस्था है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What is the full form of 'SIDCUL' in Uttarakhand?",
+        "options_en": [
+          "State Industrial Development and Construction Limited",
+          "State Information and Guidance Center Uttarakhand Limited",
+          "State Industrial Development Corporation Uttarakhand Limited",
+          "Sustainable Integrated Development and Urban Local Bodies"
+        ],
+        "explanation_en": "The full form of SIDCUL is 'State Industrial Development Corporation of Uttarakhand Limited'."
+      }
+    },
+    {
+      "uuid": "f697bbb5-cc2b-55c6-8e51-036a7cea2a53",
+      "subject_id": "uttarakhand",
+      "question": "उत्तराखंड में कौन सा क्षेत्र चाय उत्पादन के लिए विशेष रूप से जाना जाता है?",
+      "options": [
+        "दून घाटी",
+        "हरिद्वार तराई",
+        "कौसानी और बागेश्वर क्षेत्र",
+        "उत्तरकाशी घाटी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "कौसानी और बागेश्वर क्षेत्र",
+      "explanation": "उत्तराखंड में कौसानी (जिला बागेश्वर), नैनीताल, चम्पावत और गरुड़ जैसे क्षेत्र अपनी गुणवत्ता वाली चाय के उत्पादन के लिए जाने जाते हैं।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "medium",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which region in Uttarakhand is especially known for tea production?",
+        "options_en": [
+          "Doon Valley",
+          "Haridwar Terai",
+          "Kausani and Bageshwar area",
+          "Uttarkashi Valley"
+        ],
+        "explanation_en": "Regions like Kausani (District Bageshwar), Nainital, Champawat and Garud in Uttarakhand are known for their quality tea production"
+      }
+    },
+    {
+      "uuid": "cc750777-2c3f-5bcb-8a7d-af748836cb4d",
+      "subject_id": "uttarakhand",
+      "question": "विश्व प्रसिद्ध 'पतंजलि योगपीठ' कहाँ स्थित है?",
+      "options": [
+        "ऋषिकेश",
+        "देहरादून",
+        "हरिद्वार",
+        "नैनीताल"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "हरिद्वार",
+      "explanation": "पतंजलि योगपीठ, जो योग और आयुर्वेद का एक प्रमुख केंद्र है, हरिद्वार में स्थित है। इसकी स्थापना योग गुरु बाबा रामदेव द्वारा की गई है।",
+      "subCategory": "उत्तराखंड सामान्य ज्ञान",
+      "difficulty": "easy",
+      "questionType": "mcq",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Where is the world famous 'Patanjali Yogpeeth' located?",
+        "options_en": [
+          "Rishikesh",
+          "Dehradun",
+          "Haridwar",
+          "nainital"
+        ],
+        "explanation_en": "Patanjali Yogpeeth, a major center of yoga and Ayurveda, is located in Haridwar."
+      }
+    },
+    {
+      "id": "ukpsc_apt_letser_35",
+      "subject_id": "reasoning",
+      "question": "दी गई अक्षर श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर कौन सा अक्षर आएगा?\nB, E, H, K, N, ?",
+      "options": [
+        "P",
+        "S",
+        "Q",
+        "R"
+      ],
+      "correctIndex": 2,
+      "answer": "Q",
+      "explanation": "वर्णमाला क्रम में प्रत्येक अक्षर में +3 का विस्थापन है। N + 3 = Q।",
+      "correctAnswer": "Q",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which letter will come in place of question mark (?) in the given letter series?\nB, E, H, K, N, ?",
+        "options_en": [
+          "P",
+          "S",
+          "Q",
+          "R"
+        ],
+        "explanation_en": "Each letter in alphabetical order has a displacement of +3"
+      }
+    },
+    {
+      "id": "ukpsc_f48d78028ad6",
+      "subject_id": "math",
+      "question": "एक थैले में 5 हरी और 5 पीली गेंदें हैं। एक गेंद निकालने पर हरी गेंद निकलने की प्रायिकता क्या है?",
+      "options": [
+        "2/4",
+        "3/4",
+        "1/3",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "answer": "1/2",
+      "explanation": "कुल गेंदें = 10। हरी गेंदें = 5। प्रायिकता = 5/10 = 1/2।",
+      "correctAnswer": "1/2",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "There are 5 green and 5 yellow balls in a bag. What is the probability of getting a green ball when drawing one ball?",
+        "options_en": [
+          "2/4",
+          "3/4",
+          "1/3",
+          "1/2"
+        ],
+        "explanation_en": "Total balls = 10"
+      }
+    },
+    {
+      "id": "ukpsc_1ea0fb0124fc",
+      "subject_id": "reasoning",
+      "question": "यदि 'WIT' को 'XJU' लिखा जाता है, तो 'NET' को क्या लिखा जाएगा?",
+      "options": [
+        "QHW",
+        "OFU",
+        "NET",
+        "PGV"
+      ],
+      "correctIndex": 1,
+      "answer": "OFU",
+      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है। NET → OFU।",
+      "correctAnswer": "OFU",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "If 'WIT' is written as 'XJU', then how will 'NET' be written?",
+        "options_en": [
+          "QHW",
+          "OFU",
+          "NET",
+          "PGV"
+        ],
+        "explanation_en": "Each letter is moved forward 1 space"
+      }
+    },
+    {
+      "id": "ukpsc_b2de6040bc28",
+      "subject_id": "math",
+      "question": "6000 रुपये पर 5% वार्षिक चक्रवृद्धि ब्याज दर से 3 वर्ष का चक्रवृद्धि ब्याज कितना होगा?",
+      "options": [
+        "945.75 रुपये",
+        "845.75 रुपये",
+        "1145.75 रुपये",
+        "1045.75 रुपये"
+      ],
+      "correctIndex": 0,
+      "answer": "945.75 रुपये",
+      "explanation": "CI = P[(1+R/100)^T - 1] = 6000[(1+5/100)^3 - 1] = 945.75 रुपये।",
+      "correctAnswer": "945.75 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What will be the compound interest on Rs 6000 at 5% compounded annually for 3 years?",
+        "options_en": [
+          "Rs 945.75",
+          "Rs 845.75",
+          "Rs 1145.75",
+          "Rs 1045.75"
+        ],
+        "explanation_en": "CI = P[(1+R/100)^T - 1] = 6000[(1+5/100)^3 - 1] = Rs 945.75"
+      }
+    },
+    {
+      "id": "ukpsc_apt_dir_2",
+      "subject_id": "reasoning",
+      "question": "एक व्यक्ति अपने घर से पश्चिम दिशा में 5 किमी चलता है, फिर वह बाएँ मुड़कर 12 किमी चलता है। अब वह अपने प्रारंभिक बिंदु से सीधी रेखा में कितनी दूरी पर है?",
+      "options": [
+        "12 किमी",
+        "13 किमी",
+        "16 किमी",
+        "15 किमी"
+      ],
+      "correctIndex": 1,
+      "answer": "13 किमी",
+      "explanation": "पाइथागोरस प्रमेय के अनुसार: अभीष्ट सीधी दूरी = √(5² + 12²) = √(25 + 144) = √169 = 13 किमी।",
+      "correctAnswer": "13 किमी",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A man walks 5 km west from his home, then turns left and walks 12 km. At what distance is he now in a straight line from his starting point?",
+        "options_en": [
+          "12 km",
+          "13 km",
+          "16 km",
+          "15 km"
+        ],
+        "explanation_en": "According to Pythagoras theorem: Required straight distance = √(5² + 12²) = √(25 + 144) = √169 = 13 km"
+      }
+    },
+    {
+      "id": "ukpsc_fb3a2c8809b8",
+      "subject_id": "math",
+      "question": "एक वस्तु को 25% हानि पर बेचने पर विक्रय मूल्य 300 रुपये है। क्रय मूल्य क्या था?",
+      "options": [
+        "350 रुपये",
+        "375 रुपये",
+        "400 रुपये",
+        "425 रुपये"
+      ],
+      "correctIndex": 2,
+      "answer": "400 रुपये",
+      "explanation": "SP = CP × (100 - हानि%)/100। 300 = CP × 75/100। CP = 300 × 100/75 = 400 रुपये।",
+      "correctAnswer": "400 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The selling price of an article sold at 25% loss is Rs 300. What was the purchase price?",
+        "options_en": [
+          "350 rupees",
+          "Rs 375",
+          "400 rupees",
+          "Rs 425"
+        ],
+        "explanation_en": "SP = CP × (100 - Loss%)/100"
+      }
+    },
+    {
+      "id": "ukpsc_apt_rank_5",
+      "subject_id": "reasoning",
+      "question": "छात्रों की एक पंक्ति में अमित का स्थान बाएँ छोर से 22वाँ है तथा दाएँ छोर से 9वाँ है। उस पंक्ति में कुल कितने छात्र उपस्थित हैं?",
+      "options": [
+        "31",
+        "30",
+        "32",
+        "29"
+      ],
+      "correctIndex": 1,
+      "answer": "30",
+      "explanation": "पंक्ति में कुल व्यक्तियों की संख्या = (बाएँ से स्थान + दाएँ से स्थान) - 1 = (22 + 9) - 1 = 31 - 1 = 30।",
+      "correctAnswer": "30",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In a row of students, Amits position is 22nd from the left end and 9th from the right end. How many total students are present in that row?",
+        "options_en": [
+          "31",
+          "30",
+          "32",
+          "29"
+        ],
+        "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (22 + 9) – 1 = 31 – 1 = 30"
+      }
+    },
+    {
+      "id": "ukpsc_apt_si_33",
+      "subject_id": "math",
+      "question": "किसी धनराशि पर 5% वार्षिक साधारण ब्याज की दर से 4 वर्षों में उपार्जित साधारण ब्याज 1200 रुपये है। वह मूल धनराशि कितनी है?",
+      "options": [
+        "7000 रुपये",
+        "6000 रुपये",
+        "5500 रुपये",
+        "6500 रुपये"
+      ],
+      "correctIndex": 1,
+      "answer": "6000 रुपये",
+      "explanation": "मूलधन (P) = (साधारण ब्याज × 100) / (दर × समय) = (1200 × 100) / (5 × 4) = 120000 / 20 = 6000 रुपये।",
+      "correctAnswer": "6000 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The simple interest earned on a sum of money at the rate of 5% per annum simple interest in 4 years is Rs 1200. What is that principal amount?",
+        "options_en": [
+          "7000 rupees",
+          "6000 rupees",
+          "5500 rupees",
+          "6500 rupees"
+        ],
+        "explanation_en": "Principal (P) = (Simple Interest × 100) / (Rate × Time) = (1200 × 100) / (5 × 4) = 120000 / 20 = Rs 6000"
+      }
+    },
+    {
+      "id": "ukpsc_apt_numser_33",
+      "subject_id": "reasoning",
+      "question": "दी गई संख्या श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर कौन सी संख्या आएगी?\n8, 19, 41, 85, 173, ?",
+      "options": [
+        "349",
+        "347",
+        "351",
+        "353"
+      ],
+      "correctIndex": 0,
+      "answer": "349",
+      "explanation": "श्रृंखला का नियम: प्रत्येक पद × 2 + 3 है। अगला पद = 173 × 2 + 3 = 349।",
+      "correctAnswer": "349",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which number will come in place of the question mark (?) in the given number series?\n8, 19, 41, 85, 173, ?",
+        "options_en": [
+          "349",
+          "347",
+          "351",
+          "353"
+        ],
+        "explanation_en": "Series rule: Each term is × 2 + 3"
+      }
+    },
+    {
+      "id": "ukpsc_a869f46c0ca5",
+      "subject_id": "math",
+      "question": "25000 रुपये पर 4% वार्षिक दर से 3 वर्ष का साधारण ब्याज कितना होगा?",
+      "options": [
+        "3000 रुपये",
+        "3200 रुपये",
+        "3400 रुपये",
+        "3600 रुपये"
+      ],
+      "correctIndex": 0,
+      "answer": "3000 रुपये",
+      "explanation": "SI = (25000 × 4 × 3) ÷ 100 = 3000 रुपये।",
+      "correctAnswer": "3000 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What will be the simple interest on Rs 25000 at 4% per annum for 3 years?",
+        "options_en": [
+          "3000 rupees",
+          "3200 rupees",
+          "Rs 3400",
+          "Rs 3600"
+        ],
+        "explanation_en": "SI = (25000 × 4 × 3) ÷ 100 = Rs 3000"
+      }
+    },
+    {
+      "id": "ukpsc_3bd3cfe2cc2e",
+      "subject_id": "reasoning",
+      "question": "'डॉक्टर' : 'अस्पताल' :: 'शिक्षक' : ?",
+      "options": [
+        "घर",
+        "विद्यालय",
+        "मंदिर",
+        "बाजार"
+      ],
+      "correctIndex": 1,
+      "answer": "विद्यालय",
+      "explanation": "जैसे डॉक्टर का संबंध अस्पताल से है, वैसे ही शिक्षक का संबंध विद्यालय से है।",
+      "correctAnswer": "विद्यालय",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "'Doctor' : 'Hospital' :: 'Teacher' : ?",
+        "options_en": [
+          "Home",
+          "School",
+          "Temple",
+          "Market"
+        ],
+        "explanation_en": "Just as a doctor is related to a hospital, a teacher is related to a school."
+      }
+    },
+    {
+      "id": "ukpsc_7651b1bd09f9",
+      "subject_id": "math",
+      "question": "A एक काम को 12 दिनों में और B 18 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "options": [
+        "7.2 दिन",
+        "8 दिन",
+        "9 दिन",
+        "10 दिन"
+      ],
+      "correctIndex": 0,
+      "answer": "7.2 दिन",
+      "explanation": "A की कार्य क्षमता = 1/12, B की = 1/18। कुल कार्य क्षमता = 1/12 + 1/18 = (3 + 2)/36 = 5/36। समय = 36/5 = 7.2 दिन।",
+      "correctAnswer": "7.2 दिन",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A can do a piece of work in 12 days and B in 18 days. In how many days will both of them together do it?",
+        "options_en": [
+          "7.2 days",
+          "8 days",
+          "9 days",
+          "10 days"
+        ],
+        "explanation_en": "Work efficiency of A = 1/12, of B = 1/18"
+      }
+    },
+    {
+      "id": "ukpsc_e3b6532d18b0",
+      "subject_id": "reasoning",
+      "question": "यदि किसी कूटभाषा में 'EARTH' को 'GCTVJ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+      "options": [
+        "OQQP",
+        "NPPO",
+        "PRRQ",
+        "OPPN"
+      ],
+      "correctIndex": 0,
+      "answer": "OQQP",
+      "explanation": "प्रत्येक अक्षर में +2 की वृद्धि की गई है: E+2=G, A+2=C, R+2=T, T+2=V, H+2=J। इसी प्रकार: M+2=O, O+2=Q, O+2=Q, N+2=P। अतः 'OQQP' सही उत्तर है।",
+      "correctAnswer": "OQQP",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "If in a code language 'EARTH' is written as 'GCTVJ', then how will 'MOON' be written?",
+        "options_en": [
+          "OKQP",
+          "NPPO",
+          "PRRQ",
+          "OPPN"
+        ],
+        "explanation_en": "Each letter is increased by +2: E+2=G, A+2=C, R+2=T, T+2=V, H+2=J"
+      }
+    },
+    {
+      "id": "ukpsc_apt_train_3",
+      "subject_id": "math",
+      "question": "एक 240 मीटर लंबी रेलगाड़ी 108 किमी/घंटा की समान चाल से दौड़ते हुए रेलवे ट्रैक के किनारे खड़े एक खंभे (या व्यक्ति) को कितने सेकंड में पार कर लेगी?",
+      "options": [
+        "6 सेकंड",
+        "11 सेकंड",
+        "8 सेकंड",
+        "13 सेकंड"
+      ],
+      "correctIndex": 2,
+      "answer": "8 सेकंड",
+      "explanation": "रेलगाड़ी की चाल मीटर/सेकंड में = 108 × (5/18) = 30 मी/सेकंड। खंभे को पार करने में तय दूरी = गाड़ी की लंबाई = 240 मीटर। अभीष्ट समय = दूरी / चाल = 240 / 30 = 8 सेकंड।",
+      "correctAnswer": "8 सेकंड",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In how many seconds will a 240 meter long train running at a uniform speed of 108 km/hr cross a pillar (or a person) standing on the side of a railway track?",
+        "options_en": [
+          "6 seconds",
+          "11 seconds",
+          "8 seconds",
+          "13 seconds"
+        ],
+        "explanation_en": "Speed ​​of train in meters/second = 108 × (5/18) = 30 m/second"
+      }
+    },
+    {
+      "id": "ukpsc_apt_letser_10",
+      "subject_id": "reasoning",
+      "question": "दी गई अक्षर श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर कौन सा अक्षर आएगा?\nF, I, L, O, R, ?",
+      "options": [
+        "W",
+        "T",
+        "V",
+        "U"
+      ],
+      "correctIndex": 3,
+      "answer": "U",
+      "explanation": "वर्णमाला क्रम में प्रत्येक अक्षर में +3 का विस्थापन है। R + 3 = U।",
+      "correctAnswer": "U",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which letter will come in place of question mark (?) in the given letter series?\nF, I, L, O, R, ?",
+        "options_en": [
+          "W",
+          "T",
+          "v",
+          "u"
+        ],
+        "explanation_en": "Each letter in alphabetical order has a displacement of +3"
+      }
+    },
+    {
+      "id": "ukpsc_80428bb93633",
+      "subject_id": "math",
+      "question": "एक घन की भुजा 3 सेमी है। इसका आयतन कितना होगा?",
+      "options": [
+        "54 घन सेमी",
+        "30 घन सेमी",
+        "27 घन सेमी",
+        "77 घन सेमी"
+      ],
+      "correctIndex": 2,
+      "answer": "27 घन सेमी",
+      "explanation": "आयतन = भुजा³ = 3³ = 27 घन सेमी।",
+      "correctAnswer": "27 घन सेमी",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The side of a cube is 3 cm. What will be its volume?",
+        "options_en": [
+          "54 cubic cm",
+          "30 cubic cm",
+          "27 cubic cm",
+          "77 cubic cm"
+        ],
+        "explanation_en": "Volume = side³ = 3³ = 27 cubic cm"
+      }
+    },
+    {
+      "id": "ukpsc_417a26122482",
+      "subject_id": "reasoning",
+      "question": "एक पंक्ति में 18 छात्र हैं। राम बाएँ से 4वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": [
+        "17वाँ",
+        "15वाँ",
+        "14वाँ",
+        "16वाँ"
+      ],
+      "correctIndex": 1,
+      "answer": "15वाँ",
+      "explanation": "दाएँ से स्थान = कुल - बाएँ से + 1 = 18 - 4 + 1 = 15।",
+      "correctAnswer": "15वाँ",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "There are 18 students in a row. Ram is 4th from the left. What will be his position from the right?",
+        "options_en": [
+          "17th",
+          "15th",
+          "14th",
+          "16th"
+        ],
+        "explanation_en": "Places from right = Total – From left + 1 = 18 – 4 + 1 = 15"
+      }
+    },
+    {
+      "id": "ukpsc_apt_si_31",
+      "subject_id": "math",
+      "question": "किसी धनराशि पर 6% वार्षिक साधारण ब्याज की दर से 4 वर्षों में उपार्जित साधारण ब्याज 480 रुपये है। वह मूल धनराशि कितनी है?",
+      "options": [
+        "2000 रुपये",
+        "3000 रुपये",
+        "1500 रुपये",
+        "2500 रुपये"
+      ],
+      "correctIndex": 0,
+      "answer": "2000 रुपये",
+      "explanation": "मूलधन (P) = (साधारण ब्याज × 100) / (दर × समय) = (480 × 100) / (6 × 4) = 48000 / 24 = 2000 रुपये।",
+      "correctAnswer": "2000 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The simple interest earned on a sum of money in 4 years at the rate of 6% per annum is Rs 480. What is that principal amount?",
+        "options_en": [
+          "2000 rupees",
+          "3000 rupees",
+          "1500 rupees",
+          "2500 rupees"
+        ],
+        "explanation_en": "Principal (P) = (Simple Interest × 100) / (Rate × Time) = (480 × 100) / (6 × 4) = 48000 / 24 = Rs 2000"
+      }
+    },
+    {
+      "id": "ukpsc_4e64546e68fd",
+      "subject_id": "reasoning",
+      "question": "निम्नलिखित में से विषम संख्या कौन सी है? 27, 7, 37, 19",
+      "options": [
+        "27",
+        "7",
+        "37",
+        "19"
+      ],
+      "correctIndex": 0,
+      "answer": "27",
+      "explanation": "27 अभाज्य संख्या नहीं है जबकि बाकी सभी अभाज्य हैं।",
+      "correctAnswer": "27",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which of the following is the odd number? 27, 7, 37, 19",
+        "options_en": [
+          "27",
+          "7",
+          "37",
+          "19"
+        ],
+        "explanation_en": "27 is not a prime number while all others are prime"
+      }
+    },
+    {
+      "id": "ukpsc_292895c98007",
+      "subject_id": "math",
+      "question": "146 को 23 से भाग देने पर शेषफल कितना होगा?",
+      "options": [
+        "8",
+        "11",
+        "10",
+        "15"
+      ],
+      "correctIndex": 0,
+      "answer": "8",
+      "explanation": "146 ÷ 23 = 6 शेष 8।",
+      "correctAnswer": "8",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What will be the remainder if 146 is divided by 23?",
+        "options_en": [
+          "8",
+          "11",
+          "10",
+          "15"
+        ],
+        "explanation_en": "146 ÷ 23 = 6 remainder 8"
+      }
+    },
+    {
+      "id": "ukpsc_apt_dice_10",
+      "subject_id": "reasoning",
+      "question": "एक मानक पासे (Standard Dice) में यदि ऊपरी फलक पर अंक 6 है, तो उसके ठीक विपरीत (निचले) फलक पर कौन सा अंक होगा?",
+      "options": [
+        "5",
+        "2",
+        "4",
+        "1"
+      ],
+      "correctIndex": 3,
+      "answer": "1",
+      "explanation": "एक मानक पासे में किन्हीं भी दो विपरीत फलकों के अंकों का योग सदैव 7 होता है। अतः 6 के विपरीत फलक का अंक = 7 - 6 = 1 होगा।",
+      "correctAnswer": "1",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In a standard dice, if the number on the upper face is 6, then which number will be on the immediately opposite (lower) face?",
+        "options_en": [
+          "5",
+          "2",
+          "4",
+          "1"
+        ],
+        "explanation_en": "In a standard dice the sum of the numbers on any two opposite faces is always 7."
+      }
+    },
+    {
+      "id": "ukpsc_apt_pl_28",
+      "subject_id": "math",
+      "question": "एक वस्तु को 1725 रुपये में बेचने पर एक दुकानदार को 15% का लाभ होता है। उस वस्तु का क्रय मूल्य (लागत मूल्य) क्या है?",
+      "options": [
+        "1500 रुपये",
+        "1600 रुपये",
+        "1400 रुपये",
+        "1450 रुपये"
+      ],
+      "correctIndex": 0,
+      "answer": "1500 रुपये",
+      "explanation": "क्रय मूल्य (CP) = (विक्रय मूल्य × 100) / (100 + लाभ%) = (1725 × 100) / (100 + 15) = (1725 × 100) / 115 = 1500 रुपये।",
+      "correctAnswer": "1500 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A shopkeeper makes a profit of 15% by selling an article for Rs 1725. What is the purchase price (cost price) of that item?",
+        "options_en": [
+          "1500 rupees",
+          "1600 rupees",
+          "1400 rupees",
+          "Rs 1450"
+        ],
+        "explanation_en": "Purchasing Price (CP) = (Selling Price × 100) / (100 + Profit%) = (1725 × 100) / (100 + 15) = (1725 × 100) / 115 = Rs 1500"
+      }
+    },
+    {
+      "id": "ukpsc_apt_rank_33",
+      "subject_id": "reasoning",
+      "question": "छात्रों की एक पंक्ति में संजय का स्थान बाएँ छोर से 18वाँ है तथा दाएँ छोर से 11वाँ है। उस पंक्ति में कुल कितने छात्र उपस्थित हैं?",
+      "options": [
+        "28",
+        "29",
+        "30",
+        "27"
+      ],
+      "correctIndex": 0,
+      "answer": "28",
+      "explanation": "पंक्ति में कुल व्यक्तियों की संख्या = (बाएँ से स्थान + दाएँ से स्थान) - 1 = (18 + 11) - 1 = 29 - 1 = 28।",
+      "correctAnswer": "28",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In a row of students, Sanjays position is 18th from the left end and 11th from the right end. How many total students are present in that row?",
+        "options_en": [
+          "28",
+          "29",
+          "30",
+          "27"
+        ],
+        "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (18 + 11) – 1 = 29 – 1 = 28"
+      }
+    },
+    {
+      "id": "ukpsc_1e8acec78dbd",
+      "subject_id": "math",
+      "question": "एक वृत्त की त्रिज्या 14 सेमी है। इसका क्षेत्रफल कितना होगा? (π = 22/7)",
+      "options": [
+        "627 वर्ग सेमी",
+        "594 वर्ग सेमी",
+        "616 वर्ग सेमी",
+        "638 वर्ग सेमी"
+      ],
+      "correctIndex": 2,
+      "answer": "616 वर्ग सेमी",
+      "explanation": "क्षेत्रफल = πr² = (22/7) × 14² = 616 वर्ग सेमी।",
+      "correctAnswer": "616 वर्ग सेमी",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The radius of a circle is 14 cm. What will be its area? (π = 22/7)",
+        "options_en": [
+          "627 square cm",
+          "594 sq cm",
+          "616 square cm",
+          "638 square cm"
+        ],
+        "explanation_en": "Area = πr² = (22/7) × 14² = 616 sq cm"
+      }
+    },
+    {
+      "id": "ukpsc_apt_dice_18",
+      "subject_id": "reasoning",
+      "question": "एक मानक पासे (Standard Dice) में यदि ऊपरी फलक पर अंक 2 है, तो उसके ठीक विपरीत (निचले) फलक पर कौन सा अंक होगा?",
+      "options": [
+        "5",
+        "2",
+        "6",
+        "3"
+      ],
+      "correctIndex": 0,
+      "answer": "5",
+      "explanation": "एक मानक पासे में किन्हीं भी दो विपरीत फलकों के अंकों का योग सदैव 7 होता है। अतः 2 के विपरीत फलक का अंक = 7 - 2 = 5 होगा।",
+      "correctAnswer": "5",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In a standard dice, if the number on the upper face is 2, then which number will be on the immediately opposite (lower) face?",
+        "options_en": [
+          "5",
+          "2",
+          "6",
+          "3"
+        ],
+        "explanation_en": "In a standard dice the sum of the numbers on any two opposite faces is always 7."
+      }
+    },
+    {
+      "id": "ukpsc_apt_tw_6",
+      "subject_id": "math",
+      "question": "A किसी कार्य को अकेले 20 दिनों में तथा B उसी कार्य को अकेले 30 दिनों में पूरा कर सकता है। यदि दोनों एक साथ मिलकर कार्य करें, तो वह कार्य कितने दिनों में समाप्त होगा?",
+      "options": [
+        "14 दिन",
+        "12 दिन",
+        "15 दिन",
+        "13 दिन"
+      ],
+      "correctIndex": 1,
+      "answer": "12 दिन",
+      "explanation": "A का 1 दिन का कार्य = 1/20, B का 1 दिन का कार्य = 1/30। दोनों का 1 दिन का कार्य = 1/20 + 1/30 = (3 + 2)/60 = 5/60 = 1/12। अतः दोनों मिलकर कार्य को 12 दिनों में पूरा करेंगे।",
+      "correctAnswer": "12 दिन",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A alone can complete a work in 20 days and B alone can complete the same work in 30 days. If both work together, in how many days will the work be completed?",
+        "options_en": [
+          "14 days",
+          "12 days",
+          "15 days",
+          "13 days"
+        ],
+        "explanation_en": "As 1 day work = 1/20, Bs 1 day work = 1/30"
+      }
+    },
+    {
+      "id": "ukpsc_5f2d6f2c7f2e",
+      "subject_id": "reasoning",
+      "question": "एक व्यक्ति पूर्व की ओर 8 किमी चलता है, फिर दाएँ मुड़कर 6 किमी चलता है। वह प्रारंभिक बिंदु से किस दिशा में है?",
+      "options": [
+        "दक्षिण",
+        "पूर्व",
+        "दक्षिण-पूर्व",
+        "पश्चिम"
+      ],
+      "correctIndex": 2,
+      "answer": "दक्षिण-पूर्व",
+      "explanation": "पूर्व में 8 किमी और दाएँ (दक्षिण) में 6 किमी चलने पर वह दक्षिण-पूर्व दिशा में होगा।",
+      "correctAnswer": "दक्षिण-पूर्व",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A person walks 8 km towards east, then turns right and walks 6 km. In which direction is he from the starting point?",
+        "options_en": [
+          "South",
+          "East",
+          "south-east",
+          "West"
+        ],
+        "explanation_en": "If he walks 8 km to the east and 6 km to the right (south), he will be in the south-east direction."
+      }
+    },
+    {
+      "id": "ukpsc_apt_age_10",
+      "subject_id": "math",
+      "question": "पिता की वर्तमान आयु पुत्र की वर्तमान आयु की 3 गुनी है। 5 वर्ष बाद दोनों की आयु का योग 70 वर्ष होगा। पुत्र की वर्तमान आयु क्या है?",
+      "options": [
+        "13 वर्ष",
+        "17 वर्ष",
+        "15 वर्ष",
+        "19 वर्ष"
+      ],
+      "correctIndex": 2,
+      "answer": "15 वर्ष",
+      "explanation": "माना पुत्र की वर्तमान आयु = x वर्ष, तो पिता की आयु = 3x वर्ष। 5 वर्ष बाद: (3x + 5) + (x + 5) = 70 => 4x + 10 = 70 => 4x = 60 => x = 15 वर्ष। अतः पुत्र की वर्तमान आयु 15 वर्ष है।",
+      "correctAnswer": "15 वर्ष",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "The present age of the father is 3 times the present age of the son. After 5 years the sum of their ages will be 70 years. What is the present age of the son?",
+        "options_en": [
+          "13 years",
+          "17 years",
+          "15 years",
+          "19 years"
+        ],
+        "explanation_en": "Let the present age of the son = x years, then the age of the father = 3x years"
+      }
+    },
+    {
+      "id": "ukpsc_ed482617e248",
+      "subject_id": "reasoning",
+      "question": "एक तस्वीर की ओर इशारा करते हुए एक महिला ने कहा, \"उसके भाई का पिता, मेरे दादाजी का इकलौता पुत्र है।\" महिला का तस्वीर वाले व्यक्ति से क्या संबंध है?",
+      "options": [
+        "बहन",
+        "माता",
+        "चाची",
+        "पुत्री"
+      ],
+      "correctIndex": 0,
+      "answer": "बहन",
+      "explanation": "महिला के दादाजी का इकलौता पुत्र महिला का पिता होगा। तस्वीर वाले व्यक्ति के भाई का पिता भी महिला का पिता ही है। अतः तस्वीर वाला व्यक्ति और महिला आपस में भाई-बहन हैं। महिला उसकी बहन है।",
+      "correctAnswer": "बहन",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Pointing to a photograph, a woman said, \"His brothers father is the only son of my grandfather.\" How is the woman related to the person in the photograph?",
+        "options_en": [
+          "Sister",
+          "Mother",
+          "Aunt",
+          "Daughter"
+        ],
+        "explanation_en": "The only son of the womans grandfather will be the father of the woman"
+      }
+    },
+    {
+      "id": "ukpsc_c61563513efb",
+      "subject_id": "math",
+      "question": "एक थैले में 2 लाल और 5 नीली गेंदें हैं। एक गेंद निकालने पर लाल गेंद निकलने की प्रायिकता क्या है?",
+      "options": [
+        "5/9",
+        "4/5",
+        "6/7",
+        "2/7"
+      ],
+      "correctIndex": 3,
+      "answer": "2/7",
+      "explanation": "कुल गेंदें = 7। लाल गेंदें = 2। प्रायिकता = 2/7 = 2/7।",
+      "correctAnswer": "2/7",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "There are 2 red and 5 blue balls in a bag. What is the probability of getting a red ball when one ball is drawn?",
+        "options_en": [
+          "5/9",
+          "4/5",
+          "6/7",
+          "2/7"
+        ],
+        "explanation_en": "Total balls = 7"
+      }
+    },
+    {
+      "id": "ukpsc_1adf74aae0a4",
+      "subject_id": "reasoning",
+      "question": "अक्षर श्रृंखला में अगला अक्षर ज्ञात करें: H, J, L, N, P, ?",
+      "options": [
+        "S",
+        "Q",
+        "T",
+        "R"
+      ],
+      "correctIndex": 3,
+      "answer": "R",
+      "explanation": "प्रत्येक अक्षर में 2 स्थान का अंतर है। अगला = R।",
+      "correctAnswer": "R",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Find the next letter in the letter series: H, J, L, N, P, ?",
+        "options_en": [
+          "S",
+          "Q",
+          "T",
+          "R"
+        ],
+        "explanation_en": "There is a difference of 2 spaces in each letter"
+      }
+    },
+    {
+      "id": "ukpsc_55dbc67d792f",
+      "subject_id": "math",
+      "question": "एक वस्तु को 25% हानि पर 480 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+      "options": [
+        "690 रुपये",
+        "740 रुपये",
+        "665 रुपये",
+        "640 रुपये"
+      ],
+      "correctIndex": 3,
+      "answer": "640 रुपये",
+      "explanation": "SP = CP × (100-हानि%)/100 → 480 = CP × 75/100 → CP = 640 रुपये।",
+      "correctAnswer": "640 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "An article was sold for Rs 480 at a loss of 25%. What was the purchase price?",
+        "options_en": [
+          "Rs 690",
+          "740 rupees",
+          "665 rupees",
+          "640 rupees"
+        ],
+        "explanation_en": "SP = CP × (100-loss%)/100 → 480 = CP × 75/100 → CP = Rs 640"
+      }
+    },
+    {
+      "id": "ukpsc_cc7c415542ff",
+      "subject_id": "reasoning",
+      "question": "एक पंक्ति में 15 छात्र हैं। राम बाएँ से 10वें स्थान पर है। दाएँ से उसका स्थान क्या होगा?",
+      "options": [
+        "5वाँ",
+        "6वाँ",
+        "7वाँ",
+        "8वाँ"
+      ],
+      "correctIndex": 1,
+      "answer": "6वाँ",
+      "explanation": "दाएँ से स्थान = कुल - बाएँ से + 1 = 15 - 10 + 1 = 6।",
+      "correctAnswer": "6वाँ",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "There are 15 students in a row. Ram is 10th from the left. What will be his position from the right?",
+        "options_en": [
+          "5th",
+          "6th",
+          "7th",
+          "8th"
+        ],
+        "explanation_en": "Places from right = Total – From left + 1 = 15 – 10 + 1 = 6"
+      }
+    },
+    {
+      "id": "ukpsc_257d0b95fbd7",
+      "subject_id": "math",
+      "question": "100 और 128 का HCF (महत्तम समापवर्तक) कितना होगा?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "3"
+      ],
+      "correctIndex": 1,
+      "answer": "4",
+      "explanation": "HCF(100, 128) = 4।",
+      "correctAnswer": "4",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What will be the HCF (Highest Common Factor) of 100 and 128?",
+        "options_en": [
+          "6",
+          "4",
+          "8",
+          "3"
+        ],
+        "explanation_en": "HCF(100, 128) = 4"
+      }
+    },
+    {
+      "id": "ukpsc_5eb70f90be64",
+      "subject_id": "reasoning",
+      "question": "यदि '-' का अर्थ '×' और '×' का अर्थ '-' हो, तो 4 - 6 × 6 = ?",
+      "options": [
+        "24",
+        "16",
+        "12",
+        "18"
+      ],
+      "correctIndex": 3,
+      "answer": "18",
+      "explanation": "'-' → '×', '×' → '-'। 4 × 6 - 6 = 18।",
+      "correctAnswer": "18",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "If '-' means '×' and '×' means '-', then 4 - 6 × 6 = ?",
+        "options_en": [
+          "24",
+          "16",
+          "12",
+          "18"
+        ],
+        "explanation_en": "'-' → '×', '×' → '-'"
+      }
+    },
+    {
+      "id": "ukpsc_apt_pl_15",
+      "subject_id": "math",
+      "question": "एक वस्तु को 1200 रुपये में बेचने पर एक दुकानदार को 20% का लाभ होता है। उस वस्तु का क्रय मूल्य (लागत मूल्य) क्या है?",
+      "options": [
+        "1100 रुपये",
+        "1000 रुपये",
+        "900 रुपये",
+        "950 रुपये"
+      ],
+      "correctIndex": 1,
+      "answer": "1000 रुपये",
+      "explanation": "क्रय मूल्य (CP) = (विक्रय मूल्य × 100) / (100 + लाभ%) = (1200 × 100) / (100 + 20) = (1200 × 100) / 120 = 1000 रुपये।",
+      "correctAnswer": "1000 रुपये",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A shopkeeper makes a profit of 20% by selling an article for Rs 1200. What is the purchase price (cost price) of that item?",
+        "options_en": [
+          "1100 rupees",
+          "1000 rupees",
+          "900 rupees",
+          "950 rupees"
+        ],
+        "explanation_en": "Purchasing Price (CP) = (Selling Price × 100) / (100 + Profit%) = (1200 × 100) / (100 + 20) = (1200 × 100) / 120 = Rs 1000"
+      }
+    },
+    {
+      "id": "ukpsc_6dc69eb125da",
+      "subject_id": "reasoning",
+      "question": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 8 × 8 - 9 = ?",
+      "options": [
+        "9",
+        "0",
+        "25",
+        "-9"
+      ],
+      "correctIndex": 1,
+      "answer": "0",
+      "explanation": "'×' → '-', '-' → '×'। 8 - 8 × 9 = 0।",
+      "correctAnswer": "0",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "If '×' means '-' and '-' means '×', then 8 × 8 - 9 = ?",
+        "options_en": [
+          "9",
+          "0",
+          "25",
+          "-9"
+        ],
+        "explanation_en": "'×' → '-', '-' → '×'"
+      }
+    },
+    {
+      "id": "ukpsc_6461aa4cbd85",
+      "subject_id": "math",
+      "question": "A एक काम को 25 दिनों में और B 27 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "options": [
+        "12.0 दिन",
+        "15.0 दिन",
+        "14.0 दिन",
+        "13.0 दिन"
+      ],
+      "correctIndex": 3,
+      "answer": "13.0 दिन",
+      "explanation": "A की क्षमता = 1/25, B की = 1/27। कुल = (25+27)/(25×27)। समय = (25×27)/(25+27) = 13.0 दिन।",
+      "correctAnswer": "13.0 दिन",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A can do a piece of work in 25 days and B in 27 days. In how many days will both of them together do it?",
+        "options_en": [
+          "12.0 days",
+          "15.0 days",
+          "14.0 days",
+          "13.0 days"
+        ],
+        "explanation_en": "Capacity of A = 1/25, of B = 1/27"
+      }
+    },
+    {
+      "id": "ukpsc_apt_syll_3",
+      "subject_id": "reasoning",
+      "question": "कथन:\n1. सभी गाड़ियाँ बस हैं।\n2. कोई बस ट्रेन नहीं है।\nनिष्कर्ष:\nI. कोई गाड़ी ट्रेन नहीं है।\nII. कोई ट्रेन बस नहीं है।",
+      "options": [
+        "कोई निष्कर्ष नहीं निकलता",
+        "केवल निष्कर्ष II निकलता है",
+        "दोनों निष्कर्ष I और II निकलते हैं",
+        "केवल निष्कर्ष I निकलता है"
+      ],
+      "correctIndex": 2,
+      "answer": "दोनों निष्कर्ष I और II निकलते हैं",
+      "explanation": "गाड़ियाँ बस के अंदर हैं, और बस का ट्रेन से कोई संबंध नहीं है। अतः कोई गाड़ी ट्रेन नहीं है (I सत्य) तथा कोई ट्रेन बस नहीं है (II सत्य)।",
+      "correctAnswer": "दोनों निष्कर्ष I और II निकलते हैं",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Statement:\n1. All cars are buses.\n2. No bus is train.\nConclusion:\nI. No car is train.\nII. No train is bus.",
+        "options_en": [
+          "no conclusion",
+          "Only conclusion II follows",
+          "Both conclusions I and II follow",
+          "Only conclusion I follows"
+        ],
+        "explanation_en": "The trains are inside the bus, and the bus has no connection with the train."
+      }
+    },
+    {
+      "id": "ukpsc_0cbe9b956baa",
+      "subject_id": "math",
+      "question": "A एक काम को 12 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "options": [
+        "6.5 दिन",
+        "5.5 दिन",
+        "7.5 दिन",
+        "8.5 दिन"
+      ],
+      "correctIndex": 0,
+      "answer": "6.5 दिन",
+      "explanation": "A की क्षमता = 1/12, B की = 1/14। कुल = (12+14)/(12×14)। समय = (12×14)/(12+14) = 6.5 दिन।",
+      "correctAnswer": "6.5 दिन",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "A can do a piece of work in 12 days and B in 14 days. In how many days will both of them together do it?",
+        "options_en": [
+          "6.5 days",
+          "5.5 days",
+          "7.5 days",
+          "8.5 days"
+        ],
+        "explanation_en": "Capacity of A = 1/12, of B = 1/14"
+      }
+    },
+    {
+      "id": "ukpsc_1d9281b06966",
+      "subject_id": "reasoning",
+      "question": "निम्नलिखित में से कौन पूर्ण वर्ग संख्या नहीं है? 25, 196, 64, 6",
+      "options": [
+        "25",
+        "196",
+        "64",
+        "6"
+      ],
+      "correctIndex": 3,
+      "answer": "6",
+      "explanation": "6 पूर्ण वर्ग संख्या नहीं है।",
+      "correctAnswer": "6",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which of the following is not a perfect square number? 25, 196, 64, 6",
+        "options_en": [
+          "25",
+          "196",
+          "64",
+          "6"
+        ],
+        "explanation_en": "6 is not a perfect square number"
+      }
+    },
+    {
+      "id": "ukpsc_c5a4ebf2e9e5",
+      "subject_id": "reasoning",
+      "question": "निम्नलिखित में से कौन पूर्ण वर्ग संख्या नहीं है? 174, 196, 9, 4",
+      "options": [
+        "174",
+        "196",
+        "9",
+        "4"
+      ],
+      "correctIndex": 0,
+      "answer": "174",
+      "explanation": "174 पूर्ण वर्ग संख्या नहीं है।",
+      "correctAnswer": "174",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which of the following is not a perfect square number? 174, 196, 9, 4",
+        "options_en": [
+          "174",
+          "196",
+          "9",
+          "4"
+        ],
+        "explanation_en": "174 is not a perfect square number"
+      }
+    },
+    {
+      "id": "ukpsc_6b5fa781e1c5",
+      "subject_id": "reasoning",
+      "question": "श्रृंखला में अगली संख्या ज्ञात करें: 1, 4, 9, 16, 25, ?",
+      "options": [
+        "41",
+        "36",
+        "49",
+        "35"
+      ],
+      "correctIndex": 1,
+      "answer": "36",
+      "explanation": "यह वर्ग श्रृंखला है: 1², 2²,... अगला = 6² = 36।",
+      "correctAnswer": "36",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Find the next number in the series: 1, 4, 9, 16, 25, ?",
+        "options_en": [
+          "41",
+          "36",
+          "49",
+          "35"
+        ],
+        "explanation_en": "This square series is: 1², 2²,... Next = 6² = 36"
+      }
+    },
+    {
+      "id": "ukpsc_3c07d4374959",
+      "subject_id": "reasoning",
+      "question": "श्रृंखला में अगली संख्या ज्ञात करें: 7, 9, 13, 19, 27, ?",
+      "options": [
+        "37",
+        "39",
+        "35",
+        "41"
+      ],
+      "correctIndex": 0,
+      "answer": "37",
+      "explanation": "अंतर बढ़ता जा रहा है: +2, +4, +6,... अगली = 37।",
+      "correctAnswer": "37",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Find the next number in the series: 7, 9, 13, 19, 27, ?",
+        "options_en": [
+          "37",
+          "39",
+          "35",
+          "41"
+        ],
+        "explanation_en": "The difference is increasing: +2, +4, +6,... Next = 37"
+      }
+    },
+    {
+      "id": "ukpsc_68a97e775bbf",
+      "subject_id": "reasoning",
+      "question": "श्रृंखला में अगली संख्या ज्ञात करें: 19, 32, 45, 58, 71, ?",
+      "options": [
+        "84",
+        "71",
+        "97",
+        "83"
+      ],
+      "correctIndex": 0,
+      "answer": "84",
+      "explanation": "प्रत्येक संख्या में 13 जोड़ा गया है। अगली = 71 + 13 = 84।",
+      "correctAnswer": "84",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Find the next number in the series: 19, 32, 45, 58, 71, ?",
+        "options_en": [
+          "84",
+          "71",
+          "97",
+          "83"
+        ],
+        "explanation_en": "13 is added to each number"
+      }
+    },
+    {
+      "id": "ukpsc_apt_count_1",
+      "subject_id": "reasoning",
+      "question": "एक वर्ग के अंदर दोनों विकर्ण खींचे जाने पर बनने वाले कुल त्रिभुजों की संख्या क्या होगी?",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "10"
+      ],
+      "correctIndex": 1,
+      "answer": "8",
+      "explanation": "जब एक वर्ग में दोनों विकर्ण प्रतिच्छेद करते हैं, तो 4 छोटे त्रिभुज बनते हैं। कुल त्रिभुज = 4 × 2 = 8।",
+      "correctAnswer": "8",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "What will be the total number of triangles formed when both the diagonals are drawn inside a square?",
+        "options_en": [
+          "4",
+          "8",
+          "6",
+          "10"
+        ],
+        "explanation_en": "When both diagonals intersect in a square, 4 small triangles are formed"
+      }
+    },
+    {
+      "id": "ukpsc_91b5c7b81f59",
+      "subject_id": "reasoning",
+      "question": "अक्षर श्रृंखला में अगला अक्षर ज्ञात करें: M, O, Q, S, U, ?",
+      "options": [
+        "X",
+        "W",
+        "V",
+        "Y"
+      ],
+      "correctIndex": 1,
+      "answer": "W",
+      "explanation": "प्रत्येक अक्षर में 2 स्थान का अंतर है। अगला = W।",
+      "correctAnswer": "W",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Find the next letter in the letter series: M, O, Q, S, U, ?",
+        "options_en": [
+          "X",
+          "W",
+          "v",
+          "Y"
+        ],
+        "explanation_en": "There is a difference of 2 spaces in each letter"
+      }
+    },
+    {
+      "id": "ukpsc_apt_rank_24",
+      "subject_id": "reasoning",
+      "question": "छात्रों की एक पंक्ति में मनोज का स्थान बाएँ छोर से 22वाँ है तथा दाएँ छोर से 9वाँ है। उस पंक्ति में कुल कितने छात्र उपस्थित हैं?",
+      "options": [
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "correctIndex": 1,
+      "answer": "30",
+      "explanation": "पंक्ति में कुल व्यक्तियों की संख्या = (बाएँ से स्थान + दाएँ से स्थान) - 1 = (22 + 9) - 1 = 31 - 1 = 30।",
+      "correctAnswer": "30",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "In a row of students, Manojs position is 22nd from the left end and 9th from the right end. How many total students are present in that row?",
+        "options_en": [
+          "29",
+          "30",
+          "31",
+          "32"
+        ],
+        "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (22 + 9) – 1 = 31 – 1 = 30"
+      }
+    },
+    {
+      "id": "ukpsc_d13f16ff5c9a",
+      "subject_id": "reasoning",
+      "question": "निम्नलिखित में से विषम (भिन्न) कौन है? 6, 22, 3, 12",
+      "options": [
+        "6",
+        "22",
+        "3",
+        "12"
+      ],
+      "correctIndex": 2,
+      "answer": "3",
+      "explanation": "3 विषम (odd) संख्या है जबकि बाकी सभी सम (even) हैं।",
+      "correctAnswer": "3",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "Which of the following is odd? 6, 22, 3, 12",
+        "options_en": [
+          "6",
+          "22",
+          "3",
+          "12"
+        ],
+        "explanation_en": "3 is an odd number while all the rest are even"
+      }
+    },
+    {
+      "id": "ukpsc_cf8e32d42878",
+      "subject_id": "reasoning",
+      "question": "यदि '+' का अर्थ '-' और '-' का अर्थ '+' हो, तो 4 + 8 - 10 = ?",
+      "options": [
+        "-4",
+        "6",
+        "16",
+        "22"
+      ],
+      "correctIndex": 1,
+      "answer": "6",
+      "explanation": "'+' → '-', '-' → '+'। 4 - 8 + 10 = 6।",
+      "correctAnswer": "6",
+      "extra_data": {
+        "exam": "UKPSC State Exam",
+        "question_en": "If '+' means '-' and '-' means '+', then 4 + 8 - 10 = ?",
+        "options_en": [
+          "-4",
+          "6",
+          "16",
+          "22"
+        ],
+        "explanation_en": "'+' → '-', '-' → '+'"
+      }
+    }
+  ],
+  "paperNumber": 19,
+  "titleHi": "UKPSC आयोग ब्लूप्रिंट ऑल-इयर्स रियल मॉक टेस्ट - 01",
+  "titleEn": "UKPSC All-Years Commission Blueprint Real Mock Test - 01",
+  "yearBadge": "मॉक 01",
+  "total_questions": 150,
+  "duration_minutes": 120,
+  "yearsCovered": "2002-2024",
+  "isProOnly": true,
+  "isBookletOnly": true
+}

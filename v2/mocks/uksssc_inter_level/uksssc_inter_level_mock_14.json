@@ -1,0 +1,3434 @@
+{
+  "id": "uksssc_inter_level_mock_14",
+  "paper_number": 219,
+  "year_badge": "2026",
+  "title_hi": "UKSSSC कनिष्ठ सहायक/इंटर स्तरीय रिवीजन मॉक #14",
+  "title_en": "UKSSSC Inter Level Revision Mock #14",
+  "title": "UKSSSC कनिष्ठ सहायक / इंटर स्तरीय — रिवीजन मॉक 14",
+  "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + सामान्य अध्ययन (40) + उत्तराखण्ड GK (40)",
+  "years_covered": "2026",
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0.25,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य ज्ञान एवं सामान्य अध्ययन",
+      "range": "21-60",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "61-100",
+      "questionsCount": 40
+    }
+  ],
+  "questions": [
+    {
+      "subject_id": "general_hindi",
+      "question": "'महा + ईश' का शुद्ध रूप कौन-सा है?",
+      "options": [
+        "महाईश",
+        "महीश",
+        "महेश",
+        "महोश"
+      ],
+      "correctIndex": 2,
+      "explanation": "महा + ईश = महेश। 'आ' और 'ई' मिलकर गुण स्वर 'ए' बनाते हैं, इसलिए यह गुण संधि है।",
+      "subCategory": "संधि",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0006-1a2b-3c4d-5e6f-000000000006",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the correct form of 'महा + ईश'?",
+        "options_en": [
+          "Mahaish",
+          "Mahish",
+          "Mahesh",
+          "Mahosh"
+        ],
+        "explanation_en": "Maha + isha = Mahesha; 'aa' plus 'ee' becomes the guna vowel 'e'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'देव + इंद्र' में कौन-सी संधि है?",
+      "options": [
+        "यण् संधि",
+        "दीर्घ संधि",
+        "गुण संधि",
+        "वृद्धि संधि"
+      ],
+      "correctIndex": 2,
+      "explanation": "देव + इंद्र = देवेंद्र। 'अ' और 'इ' मिलकर गुण स्वर 'ए' बनाते हैं, इसलिए यह गुण संधि है।",
+      "subCategory": "संधि",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0005-1a2b-3c4d-5e6f-000000000005",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which sandhi is used in 'देव + इंद्र'?",
+        "options_en": [
+          "Yan sandhi",
+          "Dirgha sandhi",
+          "Guna sandhi",
+          "Vriddhi sandhi"
+        ],
+        "explanation_en": "Deva + indra = Devendra, where 'a' plus 'i' becomes the guna vowel 'e'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'जो बहुत अधिक बोलता हो' के लिए एक शब्द क्या है?",
+      "options": [
+        "मितभाषी",
+        "मौन",
+        "वाचाल",
+        "कर्णप्रिय"
+      ],
+      "correctIndex": 2,
+      "explanation": "'जो बहुत अधिक बोलता हो' उसे वाचाल कहते हैं। मितभाषी का अर्थ है थोड़ा बोलने वाला।",
+      "subCategory": "अनेक शब्दों के लिए एक शब्द",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0106-1a2b-3c4d-5e6f-000000000106",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the one-word substitute for 'जो बहुत अधिक बोलता हो'?",
+        "options_en": [
+          "मितभाषी",
+          "मौन",
+          "वाचाल",
+          "कर्णप्रिय"
+        ],
+        "explanation_en": "One who talks excessively is called vachala."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'जो सबको समान दृष्टि से देखे' के लिए एक शब्द क्या है?",
+      "options": [
+        "दयालु",
+        "स्वार्थी",
+        "सर्वज्ञ",
+        "समदर्शी"
+      ],
+      "correctIndex": 3,
+      "explanation": "'जो सबको समान दृष्टि से देखे' उसे समदर्शी कहते हैं। यह समानता और निष्पक्षता का भाव दर्शाता है।",
+      "subCategory": "अनेक शब्दों के लिए एक शब्द",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0105-1a2b-3c4d-5e6f-000000000105",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the one-word substitute for 'जो सबको समान दृष्टि से देखे'?",
+        "options_en": [
+          "दयालु",
+          "स्वार्थी",
+          "सर्वज्ञ",
+          "समदर्शी"
+        ],
+        "explanation_en": "One who looks upon all equally is called samadarshi."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'गागर में सागर भरना' मुहावरे का अर्थ क्या है?",
+      "options": [
+        "बहुत पानी भरना",
+        "व्यर्थ कार्य करना",
+        "थोड़े शब्दों में बड़ी बात कहना",
+        "बड़ी वस्तु छोटी करना"
+      ],
+      "correctIndex": 2,
+      "explanation": "'गागर में सागर भरना' का अर्थ है थोड़े शब्दों में बड़ी बात कह देना। यह मुहावरा संक्षिप्तता में गहन अर्थ व्यक्त करने के लिए प्रयुक्त होता है।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0086-1a2b-3c4d-5e6f-000000000086",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What does the idiom 'गागर में सागर भरना' mean?",
+        "options_en": [
+          "To fill a lot of water",
+          "To do useless work",
+          "To express a great thought in a few words",
+          "To make a big thing small"
+        ],
+        "explanation_en": "The idiom means to express something profound in very few words."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'पंचवटी' में कौन-सा समास है?",
+      "options": [
+        "द्वंद्व",
+        "तत्पुरुष",
+        "द्विगु",
+        "बहुव्रीहि"
+      ],
+      "correctIndex": 2,
+      "explanation": "पंचवटी का विग्रह है 'पाँच वटों का समूह'। पूर्वपद संख्यावाचक है और समूह का बोध होता है, इसलिए यह द्विगु समास है।",
+      "subCategory": "समास",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0026-1a2b-3c4d-5e6f-000000000026",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which samasa is 'पंचवटी'?",
+        "options_en": [
+          "Dvandva",
+          "Tatpurusha",
+          "Dvigu",
+          "Bahuvrihi"
+        ],
+        "explanation_en": "Panchavati means 'a group of five banyan trees'; the first member is numerical, so it is dvigu."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'पुष्प' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        "सरिता",
+        "तरु",
+        "सुमन",
+        "गिरि"
+      ],
+      "correctIndex": 2,
+      "explanation": "पुष्प के पर्यायवाची हैं सुमन, कुसुम, फूल, प्रसून। सरिता नदी, तरु वृक्ष और गिरि पर्वत का पर्यायवाची है।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0066-1a2b-3c4d-5e6f-000000000066",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is a synonym of 'पुष्प'?",
+        "options_en": [
+          "सरिता",
+          "तरु",
+          "सुमन",
+          "गिरि"
+        ],
+        "explanation_en": "Sumana, kusuma, phula and prasuna are synonyms of a flower."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'जल' का पर्यायवाची शब्द कौन-सा है?",
+      "options": [
+        "सुमन",
+        "समीर",
+        "गिरि",
+        "नीर"
+      ],
+      "correctIndex": 3,
+      "explanation": "जल के पर्यायवाची हैं नीर, वारि, पानी, उदक, अंबु। समीर वायु, गिरि पर्वत और सुमन पुष्प का पर्यायवाची है।",
+      "subCategory": "पर्यायवाची",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0065-1a2b-3c4d-5e6f-000000000065",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is a synonym of 'जल'?",
+        "options_en": [
+          "सुमन",
+          "समीर",
+          "गिरि",
+          "नीर"
+        ],
+        "explanation_en": "Nira, vari, pani, udaka and ambu are synonyms of water."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'कनक-कनक ते सौ गुनी मादकता अधिकाय' में कौन-सा अलंकार है?",
+      "options": [
+        "रूपक",
+        "अनुप्रास",
+        "उपमा",
+        "यमक"
+      ],
+      "correctIndex": 3,
+      "explanation": "यहाँ 'कनक' शब्द दो बार आया है, परंतु दोनों बार उसका अर्थ भिन्न है (सोना और धतूरा), इसलिए यमक अलंकार है।",
+      "subCategory": "अलंकार",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0185-1a2b-3c4d-5e6f-000000000185",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which figure of speech is used in 'कनक-कनक ते सौ गुनी मादकता अधिकाय'?",
+        "options_en": [
+          "Metaphor",
+          "Alliteration",
+          "Simile",
+          "Pun (yamak)"
+        ],
+        "explanation_en": "'Kanak' is repeated with different meanings (gold and dhatura), so it is yamak."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'सोना' (धातु) कौन-सी संज्ञा है?",
+      "options": [
+        "व्यक्तिवाचक संज्ञा",
+        "भाववाचक संज्ञा",
+        "समूहवाचक संज्ञा",
+        "द्रव्यवाचक संज्ञा"
+      ],
+      "correctIndex": 3,
+      "explanation": "'सोना' पदार्थ या द्रव्य का बोध कराता है, इसलिए यह द्रव्यवाचक संज्ञा है। द्रव्यवाचक संज्ञा का बहुवचन सामान्यतः नहीं होता।",
+      "subCategory": "संज्ञा",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0165-1a2b-3c4d-5e6f-000000000165",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What type of noun is 'सोना' (metal)?",
+        "options_en": [
+          "Proper noun",
+          "Abstract noun",
+          "Collective noun",
+          "Material noun"
+        ],
+        "explanation_en": "'Sona' denotes a substance, so it is a material noun."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'पराजय' शब्द में उपसर्ग कौन-सा है?",
+      "options": [
+        "परा",
+        "पर",
+        "जय",
+        "पा"
+      ],
+      "correctIndex": 0,
+      "explanation": "पराजय = परा + जय। 'परा' उपसर्ग का अर्थ 'उलटा' या 'बुरी तरह' होता है।",
+      "subCategory": "उपसर्ग",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0045-1a2b-3c4d-5e6f-000000000045",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the prefix in 'पराजय'?",
+        "options_en": [
+          "परा",
+          "पर",
+          "जय",
+          "पा"
+        ],
+        "explanation_en": "Parajaya = para + jaya, where 'para' means 'reverse' or 'badly'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'माता-पिता' में कौन-सा समास है?",
+      "options": [
+        "द्वंद्व",
+        "तत्पुरुष",
+        "द्विगु",
+        "कर्मधारय"
+      ],
+      "correctIndex": 0,
+      "explanation": "माता-पिता का विग्रह है 'माता और पिता'। दोनों पद प्रधान हैं और 'और' का लोप है, इसलिए यह द्वंद्व समास है।",
+      "subCategory": "समास",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0025-1a2b-3c4d-5e6f-000000000025",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which samasa is 'माता-पिता'?",
+        "options_en": [
+          "Dvandva",
+          "Tatpurusha",
+          "Dvigu",
+          "Karmadharaya"
+        ],
+        "explanation_en": "Mata-pita means 'mother and father'; both members are equally important, so it is dvandva."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'वह अपने मित्र से मिलने गए।' में कौन-सी अशुद्धि है?",
+      "options": [
+        "एकवचन कर्ता के साथ बहुवचन क्रिया",
+        "काल की अशुद्धि",
+        "कारक की अशुद्धि",
+        "लिंग की अशुद्धि"
+      ],
+      "correctIndex": 0,
+      "explanation": "'वह' एकवचन कर्ता है, इसलिए क्रिया 'गया' होगी। अतः शुद्ध वाक्य है 'वह अपने मित्र से मिलने गया।'",
+      "subCategory": "वाक्य शुद्धि",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0145-1a2b-3c4d-5e6f-000000000145",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is wrong in 'वह अपने मित्र से मिलने गए।'?",
+        "options_en": [
+          "Plural verb with a singular subject",
+          "Tense error",
+          "Case error",
+          "Gender error"
+        ],
+        "explanation_en": "The singular subject 'vah' requires the singular verb 'gaya'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'रात्रि' का तद्भव रूप कौन-सा है?",
+      "options": [
+        "रात",
+        "राती",
+        "रैन",
+        "रात्रा"
+      ],
+      "correctIndex": 0,
+      "explanation": "'रात्रि' का तद्भव रूप 'रात' है। 'रैन' भी रात का ही रूप है, परंतु मानक तद्भव 'रात' है।",
+      "subCategory": "तत्सम-तद्भव",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0125-1a2b-3c4d-5e6f-000000000125",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the tadbhava form of 'रात्रि'?",
+        "options_en": [
+          "रात",
+          "राती",
+          "रैन",
+          "रात्रा"
+        ],
+        "explanation_en": "The tadbhava form of 'ratri' is 'raat'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'कान भरना' मुहावरे का अर्थ क्या है?",
+      "options": [
+        "चुगली करना",
+        "कान साफ करना",
+        "धीरे बोलना",
+        "सुनाई न देना"
+      ],
+      "correctIndex": 0,
+      "explanation": "'कान भरना' का अर्थ है किसी के विरुद्ध चुगली या शिकायत करना। जैसे उसने अधिकारी के कान भर दिए।",
+      "subCategory": "मुहावरे",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0085-1a2b-3c4d-5e6f-000000000085",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What does the idiom 'कान भरना' mean?",
+        "options_en": [
+          "To backbite or complain",
+          "To clean the ear",
+          "To speak softly",
+          "To not hear"
+        ],
+        "explanation_en": "The idiom means to backbite or make a complaint against someone."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'कर्पूर' का तद्भव रूप कौन-सा है?",
+      "options": [
+        "कर्पूरी",
+        "कर्पू",
+        "कपूर",
+        "कापूर"
+      ],
+      "correctIndex": 2,
+      "explanation": "'कर्पूर' का तद्भव रूप 'कपूर' है। इसमें 'र' ध्वनि का लोप होकर सरल रूप बन गया है।",
+      "subCategory": "तत्सम-तद्भव",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0126-1a2b-3c4d-5e6f-000000000126",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the tadbhava form of 'कर्पूर'?",
+        "options_en": [
+          "कर्पूरी",
+          "कर्पू",
+          "कपूर",
+          "कापूर"
+        ],
+        "explanation_en": "The tadbhava form of 'karpura' is 'kapoor'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'मैं' कौन-सा पुरुषवाचक सर्वनाम है?",
+      "options": [
+        "मध्यम पुरुष",
+        "अन्य पुरुष",
+        "उत्तम पुरुष",
+        "प्रश्नवाचक"
+      ],
+      "correctIndex": 2,
+      "explanation": "'मैं' उत्तम पुरुष सर्वनाम है, क्योंकि इसमें बोलने वाला स्वयं को प्रकट करता है। 'तुम' मध्यम पुरुष और 'वह' अन्य पुरुष है।",
+      "subCategory": "सर्वनाम",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0166-1a2b-3c4d-5e6f-000000000166",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "'मैं' is which type of personal pronoun?",
+        "options_en": [
+          "Second person",
+          "Third person",
+          "First person",
+          "Interrogative"
+        ],
+        "explanation_en": "'Main' is a first-person pronoun because the speaker refers to himself."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'अभिमान' शब्द में कौन-सा उपसर्ग है?",
+      "options": [
+        "अ",
+        "भि",
+        "अभि",
+        "मान"
+      ],
+      "correctIndex": 2,
+      "explanation": "अभिमान = अभि + मान। 'अभि' उपसर्ग का अर्थ 'ओर' या 'विशेष रूप से' होता है।",
+      "subCategory": "उपसर्ग",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0046-1a2b-3c4d-5e6f-000000000046",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which prefix is used in 'अभिमान'?",
+        "options_en": [
+          "अ",
+          "भि",
+          "अभि",
+          "मान"
+        ],
+        "explanation_en": "Abhimana = abhi + mana, where 'abhi' is the prefix."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'रहिमन पानी राखिए' में 'पानी' शब्द के अनेक अर्थ होने से कौन-सा अलंकार है?",
+      "options": [
+        "यमक",
+        "अनुप्रास",
+        "उपमा",
+        "श्लेष"
+      ],
+      "correctIndex": 3,
+      "explanation": "'पानी' शब्द एक ही रूप में प्रयुक्त होकर जल, प्रतिष्ठा और तेज जैसे अनेक अर्थ देता है, इसलिए यह श्लेष अलंकार है।",
+      "subCategory": "अलंकार",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0186-1a2b-3c4d-5e6f-000000000186",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In 'रहिमन पानी राखिए', the multiple meanings of 'पानी' show which figure of speech?",
+        "options_en": [
+          "Yamak",
+          "Alliteration",
+          "Simile",
+          "Slesha"
+        ],
+        "explanation_en": "One word 'pani' conveys several meanings at once, so it is slesha."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'कृपया प्रवेश करने की कृपा करें।' वाक्य में कौन-सी अशुद्धि है?",
+      "options": [
+        "वचन",
+        "कारक",
+        "काल",
+        "पुनरुक्ति (कृपया और कृपा"
+      ],
+      "correctIndex": 3,
+      "explanation": "इस वाक्य में 'कृपया' और 'कृपा' दोनों से एक ही भाव व्यक्त हो रहा है, अतः पुनरुक्ति है। शुद्ध वाक्य होगा 'कृपया प्रवेश करें।'",
+      "subCategory": "वाक्य शुद्धि",
+      "questionType": "mcq",
+      "uuid": "m03-hin-0146-1a2b-3c4d-5e6f-000000000146",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What error is there in 'कृपया प्रवेश करने की कृपा करें।'?",
+        "options_en": [
+          "Number",
+          "Case",
+          "Tense",
+          "Repetition (कृपया and कृपा)"
+        ],
+        "explanation_en": "The sentence repeats the same idea through 'kripya' and 'kripa'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "भारतीय रिजर्व बैंक (RBI) की स्थापना कब हुई थी?",
+      "options": [
+        "1935",
+        "1949",
+        "1921",
+        "1955"
+      ],
+      "correctIndex": 0,
+      "explanation": "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई और इसका मुख्यालय मुंबई में है। 1 जनवरी 1949 को इसका राष्ट्रीयकरण किया गया। RBI देश की मौद्रिक नीति और बैंकिंग व्यवस्था का नियामक है।",
+      "subCategory": "बैंकिंग व आरबीआई मौद्रिक नीति",
+      "questionType": "mcq",
+      "uuid": "m03-eco-0001-7d4e-1f6a-445566778801",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "When was the Reserve Bank of India (RBI) established?",
+        "options_en": [
+          "1935",
+          "1949",
+          "1921",
+          "1955"
+        ],
+        "explanation_en": "The RBI was established on 1 April 1935 with its headquarters in Mumbai and was nationalised on 1 January 1949."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "सिंधु घाटी सभ्यता के किस स्थल से 'जुते हुए खेत' के प्राचीनतम साक्ष्य प्राप्त हुए हैं?",
+      "options": [
+        "कालीबंगा",
+        "मोहनजोदड़ो",
+        "धौलावीरा",
+        "बनावली"
+      ],
+      "correctIndex": 0,
+      "explanation": "राजस्थान के हनुमानगढ़ जिले में घग्गर नदी के तट पर स्थित कालीबंगा से प्राक्-हड़प्पा कालीन जुते हुए खेत के साक्ष्य मिले हैं, जहाँ एक साथ दो फसलें उगाने के प्रमाण हैं। यहाँ से अग्निकुंड और अलंकृत ईंटों के साक्ष्य भी प्राप्त हुए हैं।",
+      "subCategory": "प्राचीन भारत (सिंधु व वैदिक काल)",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0013-4a1b-9c3d-112233445513",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "From which site of the Indus Valley Civilization has the earliest evidence of a 'ploughed field' been found?",
+        "options_en": [
+          "Kalibangan",
+          "Mohenjo-daro",
+          "Dholavira",
+          "Banawali"
+        ],
+        "explanation_en": "Evidence of a pre-Harappan ploughed field with furrows for growing two crops simultaneously was found at Kalibangan on the banks of the Ghaggar River in Hanumangarh district, Rajasthan. Fire altars and decorated bricks were also found here."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारतीय संविधान में 'राष्ट्रपति' के चुनाव की प्रक्रिया किस अनुच्छेद में दी गई है?",
+      "options": [
+        "अनुच्छेद 52",
+        "अनुच्छेद 72",
+        "अनुच्छेद 61",
+        "अनुच्छेद 54"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुच्छेद 54 के अनुसार राष्ट्रपति निर्वाचन मंडल में संसद के दोनों सदनों के निर्वाचित सदस्य और राज्यों की विधानसभाओं के निर्वाचित सदस्य शामिल होते हैं। अनुच्छेद 52 भारत के राष्ट्रपति के पद की व्यवस्था करता है।",
+      "subCategory": "संसद व राष्ट्रपति",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0010-5b2c-8d4e-223344556610",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Under which Article is the procedure for the election of the President of India given?",
+        "options_en": [
+          "Article 52",
+          "Article 72",
+          "Article 61",
+          "Article 54"
+        ],
+        "explanation_en": "Article 54 provides for the electoral college for the President's election, comprising elected members of both Houses of Parliament and elected members of state legislative assemblies."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "भारत में सर्वाधिक वर्षा वाला स्थान कौन-सा है?",
+      "options": [
+        "चेरापूंजी",
+        "अगुम्बे",
+        "महाबलेश्वर",
+        "मौसिनराम"
+      ],
+      "correctIndex": 3,
+      "explanation": "मेघालय के पूर्वी खासी पहाड़ियों में स्थित मौसिनराम में औसतन 11,872 मिमी वर्षा होती है और यह विश्व का सबसे अधिक वर्षा वाला स्थान माना जाता है। चेरापूंजी में भी अत्यधिक वर्षा होती है।",
+      "subCategory": "मानसून व अपवाह तंत्र (नदियां)",
+      "questionType": "mcq",
+      "uuid": "m03-geo-0010-6c3d-9e5f-334455667710",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which place receives the highest rainfall in India?",
+        "options_en": [
+          "Cherrapunji",
+          "Agumbe",
+          "Mahabaleshwar",
+          "Mawsynram"
+        ],
+        "explanation_en": "Mawsynram in the East Khasi Hills of Meghalaya receives an average of about 11,872 mm rainfall, making it the wettest place on earth."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "संविधान के अनुच्छेद 81 के अनुसार लोकसभा की अधिकतम सदस्य संख्या कितनी हो सकती है?",
+      "options": [
+        "545",
+        "552",
+        "550",
+        "555"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 81 के अनुसार लोकसभा की अधिकतम सदस्य संख्या 552 हो सकती है, जिसमें 530 राज्यों से, 20 केंद्रशासित प्रदेशों से तथा 2 एंग्लो-इंडियन सदस्य शामिल थे। 104वें संविधान संशोधन (2020) के बाद एंग्लो-इंडियन नामांकन समाप्त हो जाने से व्यवहार में अधिकतम सदस्य संख्या 550 है।",
+      "subCategory": "संसद व राष्ट्रपति",
+      "questionType": "mcq",
+      "uuid": "m03-pol-0018-2b3c-4d5e-112233445518",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "As per Article 81, what is the maximum strength of the Lok Sabha?",
+        "options_en": [
+          "545",
+          "552",
+          "550",
+          "555"
+        ],
+        "explanation_en": "Article 81 permits a maximum of 552 members: 530 from states, 20 from UTs and 2 nominated Anglo-Indians. After the 104th Amendment (2020) abolished Anglo-Indian nomination, the effective maximum is 550."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "प्लॉटर किस प्रकार का डिवाइस है?",
+      "options": [
+        "प्रोसेसिंग",
+        "इनपुट",
+        "भंडारण",
+        "आउटपुट"
+      ],
+      "correctIndex": 3,
+      "explanation": "प्लॉटर एक आउटपुट डिवाइस है, जो बड़े आकार के ग्राफ, मानचित्र और इंजीनियरिंग ड्रॉइंग छापने के लिए प्रयोग होता है। यह प्रिंटर से भिन्न होता है।",
+      "subCategory": "इनपुट व आउटपुट डिवाइस",
+      "questionType": "mcq",
+      "uuid": "m03-comp-0012-4d5e-6f70-112233445512",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Plotter is which type of device?",
+        "options_en": [
+          "Processing",
+          "Input",
+          "Storage",
+          "Output"
+        ],
+        "explanation_en": "A plotter is an output device used for large graphs, maps and engineering drawings."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "2026 एशियाई खेलों की महिला हॉकी में भारत ने किस देश को हराकर स्वर्ण जीता?",
+      "options": [
+        "जापान",
+        "चीन",
+        "दक्षिण अफ्रीका",
+        "मलेशिया"
+      ],
+      "correctIndex": 1,
+      "explanation": "भारत ने 2026 एशियाई खेलों की महिला हॉकी स्पर्धा के फाइनल में मौजूदा चैंपियन चीन को 1-0 से हराकर स्वर्ण जीता। लालरेमसियामी ने निर्णायक गोल किया और भारत ने 44 वर्ष बाद यह खिताब जीता।",
+      "subCategory": "खेल",
+      "questionType": "mcq",
+      "uuid": "m03-ca-0038-6f70-8192-334455667738",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which country did India defeat to win women's hockey gold at the 2026 Asian Games?",
+        "options_en": [
+          "Japan",
+          "China",
+          "South Africa",
+          "Malaysia"
+        ],
+        "explanation_en": "India beat China 1-0 in the final, with Lalremsiami scoring the decisive goal."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "'बिग डेटा' के तीन प्रमुख V कौन-से माने जाते हैं?",
+      "options": [
+        "वॉल्यूम, वैराइटी और वेलोसिटी",
+        "वेब, वैल्यू और वीडियो",
+        "वॉइस, वीडियो और वॉल्यूम",
+        "वर्चुअल, वायरलेस और वेब"
+      ],
+      "correctIndex": 0,
+      "explanation": "बिग डेटा की विशेषताएँ वॉल्यूम यानी मात्रा, वैराइटी यानी विविधता और वेलोसिटी यानी गति से बताई जाती हैं। इनके साथ वेरेसिटी और वैल्यू भी जोड़े जाते हैं।",
+      "subCategory": "क्लाउड व आधुनिक तकनीक",
+      "questionType": "mcq",
+      "uuid": "m03-comp-0097-4d5e-6f70-112233445597",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which are considered the three main Vs of big data?",
+        "options_en": [
+          "Volume, Variety and Velocity",
+          "Web, Value and Video",
+          "Voice, Video and Volume",
+          "Virtual, Wireless and Web"
+        ],
+        "explanation_en": "Big data is described by volume, variety and velocity."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "'भारत छोड़ो' आंदोलन के समय 'कांग्रेस रेडियो' किसने स्थापित किया था?",
+      "options": [
+        "उषा मेहता",
+        "जवाहरलाल नेहरू",
+        "राममनोहर लोहिया",
+        "जयप्रकाश नारायण"
+      ],
+      "correctIndex": 0,
+      "explanation": "भूमिगत रेडियो 'कांग्रेस रेडियो' का संचालन उषा मेहता ने किया, जिससे 1942 के आंदोलन के दौरान गांधीजी और नेताओं के संदेश प्रसारित होते थे। इस कार्य के लिए उन्हें 'भारतीय रेडियो की जननी' कहा जाता है।",
+      "subCategory": "भारतीय राष्ट्रीय आंदोलन व गांधी युग",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0085-4a1b-9c3d-112233445585",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who set up the 'Congress Radio' during the Quit India Movement?",
+        "options_en": [
+          "Usha Mehta",
+          "Jawaharlal Nehru",
+          "Ram Manohar Lohia",
+          "Jayaprakash Narayan"
+        ],
+        "explanation_en": "Usha Mehta operated the underground 'Congress Radio', broadcasting messages of Gandhi and other leaders during the 1942 movement. She is known as the 'Mother of Indian Radio'."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "क्षेत्रीय ग्रामीण बैंक (RRB) की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1969",
+        "1975",
+        "1982",
+        "1985"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 अक्टूबर 1975 को नरसिंहम कार्यसमूह (1975) की सिफारिश पर क्षेत्रीय ग्रामीण बैंकों की स्थापना की गई, जिसका उद्देश्य ग्रामीण क्षेत्रों में बैंकिंग सेवाएं पहुँचाना था। पहला RRB प्रथमा बैंक 1975 में स्थापित हुआ।",
+      "subCategory": "बैंकिंग व आरबीआई मौद्रिक नीति",
+      "questionType": "mcq",
+      "uuid": "m03-eco-0014-7d4e-1f6a-445566778814",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In which year were Regional Rural Banks (RRBs) established?",
+        "options_en": [
+          "1969",
+          "1975",
+          "1982",
+          "1985"
+        ],
+        "explanation_en": "Regional Rural Banks were set up on 2 October 1975 on the recommendation of the Narasimham Working Group (1975), with Prathama Bank as the first RRB."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "अंग्रेजी वर्णमाला में बाएँ से 15वाँ अक्षर कौन-सा है?",
+      "options": [
+        "M",
+        "N",
+        "P",
+        "O"
+      ],
+      "correctIndex": 3,
+      "explanation": "अंग्रेजी वर्णमाला में बाएँ से 15वाँ अक्षर O है, क्योंकि A से गिनने पर O 15वें स्थान पर आता है।",
+      "subCategory": "अक्षर स्थान",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0040-5e6f-7081-223344556640",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the 15th letter from the left in the English alphabet?",
+        "options_en": [
+          "M",
+          "N",
+          "P",
+          "O"
+        ],
+        "explanation_en": "Counting from A, the 15th letter is O."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "science",
+      "question": "तमिलनाडु के नेवेली में कौन-सा खनिज मंगल ग्रह के वातावरण के पार्थिव समकक्ष के रूप में पहचाना गया?",
+      "options": [
+        "कीसेराइट",
+        "जारोसाइट",
+        "अलुनाइट",
+        "मेलेंटेराइट"
+      ],
+      "correctIndex": 3,
+      "explanation": "नेवेली, तमिलनाडु में मेलेंटेराइट खनिज की पहचान हुई, जिसे मंगल ग्रह के वातावरण का पार्थिव समकक्ष माना गया है। यह शोध मंगल पर खनिज प्रक्रियाओं को समझने में सहायक है।",
+      "subCategory": "विज्ञान व तकनीक",
+      "questionType": "mcq",
+      "uuid": "m03-ca-0024-6f70-8192-334455667724",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which mineral in Neyveli, Tamil Nadu, was identified as a terrestrial analogue for Martian environments?",
+        "options_en": [
+          "Kieserite",
+          "Jarosite",
+          "Alunite",
+          "Melanterite"
+        ],
+        "explanation_en": "Melanterite from Neyveli was identified as a terrestrial analogue for Martian environments."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "फ्रैंको बारेसी का निधन हुआ, वे किस खेल से जुड़े थे?",
+      "options": [
+        "वॉलीबॉल",
+        "बास्केटबॉल",
+        "बैडमिंटन",
+        "फुटबॉल"
+      ],
+      "correctIndex": 3,
+      "explanation": "इटली और एसी मिलान के महान फुटबॉलर फ्रैंको बारेसी का 31 जुलाई 2026 को 66 वर्ष की आयु में निधन हो गया। उन्होंने अपने 20 वर्षीय करियर में एसी मिलान के लिए 719 मैच खेले और छह सीरी ए खिताब जीते।",
+      "subCategory": "खेल",
+      "questionType": "mcq",
+      "uuid": "m03-ca-0012-6f70-8192-334455667712",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Franco Baresi, who passed away recently, was associated with which sport?",
+        "options_en": [
+          "Volleyball",
+          "Basketball",
+          "Badminton",
+          "Football"
+        ],
+        "explanation_en": "Franco Baresi was an Italy and AC Milan football legend who died on 31 July 2026 aged 66."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "math",
+      "question": "निम्नलिखित में से भिन्न शब्द चुनें: सेब, केला, गाजर, आम",
+      "options": [
+        "सेब",
+        "गाजर",
+        "केला",
+        "आम"
+      ],
+      "correctIndex": 1,
+      "explanation": "सेब, केला और आम फल हैं, जबकि गाजर एक सब्जी है। इसलिए गाजर भिन्न है।",
+      "subCategory": "भिन्न पद",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0022-5e6f-7081-223344556622",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Choose the odd word: Apple, Banana, Carrot, Mango",
+        "options_en": [
+          "Apple",
+          "Carrot",
+          "Banana",
+          "Mango"
+        ],
+        "explanation_en": "Apple, banana and mango are fruits, while carrot is a vegetable."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "निवेशक शिक्षा और प्रतिभूति बाजार धोखाधड़ी रोकने के लिए 'प्रोजेक्ट जागरूक' किस संस्था ने शुरू किया?",
+      "options": [
+        "पेंशन निधि नियामक",
+        "भारतीय रिजर्व बैंक",
+        "बीमा नियामक और विकास प्राधिकरण",
+        "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)"
+      ],
+      "correctIndex": 3,
+      "explanation": "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) ने निवेशक शिक्षा को मजबूत करने और प्रतिभूति बाजार में धोखाधड़ी रोकने के लिए प्रोजेक्ट जागरूक शुरू किया। यह पहल निवेशकों में जागरूकता बढ़ाने पर केंद्रित है।",
+      "subCategory": "अर्थव्यवस्था व बाजार",
+      "questionType": "mcq",
+      "uuid": "m03-ca-0044-6f70-8192-334455667744",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which regulator launched Project Jagrook for investor education and prevention of securities market fraud?",
+        "options_en": [
+          "PFRDA",
+          "RBI",
+          "IRDAI",
+          "SEBI"
+        ],
+        "explanation_en": "SEBI launched Project Jagrook."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "मुगल बादशाह शाहजहाँ के शासनकाल में संगीतज्ञ और कवि 'जगन्नाथ पंडित' ने किस ग्रंथ की रचना की थी?",
+      "options": [
+        "गीत गोविंद",
+        "राग तरंगिणी",
+        "संगीत रत्नाकर",
+        "तानसेन की रचनाएं"
+      ],
+      "correctIndex": 1,
+      "explanation": "शाहजहाँ के दरबारी संगीतज्ञ जगन्नाथ पंडित ने 'राग तरंगिणी' ग्रंथ की रचना की, जो हिंदू और मुस्लिम संगीत परंपराओं के समन्वय का उदाहरण है। 'संगीत रत्नाकर' शारंगदेव ने और 'गीत गोविंद' जयदेव ने लिखा था।",
+      "subCategory": "मध्यकालीन भारत व मुगल काल",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0054-4a1b-9c3d-112233445554",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "During the reign of Shah Jahan, the musician and poet Jagannath Pandit composed which work?",
+        "options_en": [
+          "Gita Govinda",
+          "Raga Tarangini",
+          "Sangeet Ratnakara",
+          "Works of Tansen"
+        ],
+        "explanation_en": "Jagannath Pandit, a court musician of Shah Jahan, composed 'Raga Tarangini', which reflects the synthesis of Hindu and Muslim musical traditions. 'Sangeet Ratnakara' was written by Sharangadeva and 'Gita Govinda' by Jayadeva."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "'भारतीय रुपया' का अवमूल्यन (Devaluation) किस प्रकार किया जाता है?",
+      "options": [
+        "आयात बढ़ाकर",
+        "बाजार शक्तियों द्वारा",
+        "सरकार/केंद्रीय बैंक द्वारा विनिमय दर घटाकर",
+        "कर बढ़ाकर"
+      ],
+      "correctIndex": 2,
+      "explanation": "अवमूल्यन में केंद्रीय बैंक (RBI) या सरकार द्वारा निश्चित विनिमय दर व्यवस्था के तहत मुद्रा का मूल्य कम किया जाता है। इससे निर्यात सस्ता और आयात महंगा होता है। बाजार आधारित गिरावट को 'मूल्यह्रास' (Depreciation) कहा जाता है।",
+      "subCategory": "मुद्रास्फीति व विदेश व्यापार",
+      "questionType": "mcq",
+      "uuid": "m03-eco-0059-7d4e-1f6a-445566778859",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "How is the devaluation of the Indian rupee carried out?",
+        "options_en": [
+          "By increasing imports",
+          "By market forces",
+          "By the government/central bank lowering the exchange rate",
+          "By raising taxes"
+        ],
+        "explanation_en": "Devaluation is an official lowering of the currency's value under a fixed exchange rate regime, making exports cheaper and imports costlier."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "संसद के किस सदन को 'स्थायी सदन' (Permanent House) कहा जाता है?",
+      "options": [
+        "लोकसभा",
+        "विधान परिषद",
+        "दोनों",
+        "राज्यसभा"
+      ],
+      "correctIndex": 3,
+      "explanation": "राज्यसभा को स्थायी सदन कहा जाता है, क्योंकि इसे भंग नहीं किया जा सकता। इसके एक-तिहाई सदस्य प्रत्येक दो वर्षों में सेवानिवृत्त होते हैं और प्रत्येक सदस्य का कार्यकाल 6 वर्ष होता है।",
+      "subCategory": "संसद व राष्ट्रपति",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0016-5b2c-8d4e-223344556616",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which House of Parliament is called the 'Permanent House'?",
+        "options_en": [
+          "Lok Sabha",
+          "Legislative Council",
+          "Both",
+          "Rajya Sabha"
+        ],
+        "explanation_en": "The Rajya Sabha is called the Permanent House as it cannot be dissolved; one-third of its members retire every two years, each serving a six-year term."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "पोन्नानियार बाँध किस राज्य में स्थित है?",
+      "options": [
+        "तमिलनाडु",
+        "कर्नाटक",
+        "केरल",
+        "आंध्र प्रदेश"
+      ],
+      "correctIndex": 0,
+      "explanation": "पोन्नानियार बाँध तमिलनाडु के तिरुचिरापल्ली जिले के मनप्पारई तालुक में स्थित है। राज्य सरकार ने कावेरी के अतिरिक्त जल को इस बाँध तक लाने के लिए सौर ऊर्जा आधारित जल-उठान सिंचाई परियोजना के पुनर्डिजाइन का निर्देश दिया है।",
+      "subCategory": "अवसंरचना",
+      "questionType": "mcq",
+      "uuid": "m03-ca-0017-6f70-8192-334455667717",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Ponnaniyar Dam is located in which state?",
+        "options_en": [
+          "Tamil Nadu",
+          "Karnataka",
+          "Kerala",
+          "Andhra Pradesh"
+        ],
+        "explanation_en": "Ponnaniyar Dam is in Tiruchirappalli district, Tamil Nadu."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "'झूम कृषि' (Shifting Cultivation) भारत के किस क्षेत्र में प्रचलित है?",
+      "options": [
+        "पूर्वोत्तर पहाड़ियाँ",
+        "गंगा का मैदान",
+        "दक्कन का पठार",
+        "राजस्थान का रेगिस्तान"
+      ],
+      "correctIndex": 0,
+      "explanation": "झूम कृषि पूर्वोत्तर भारत की पहाड़ियों में प्रचलित है, जिसे असम में 'जूम', मेघालय में 'लादू', नागालैंड में 'जालिंग' और मिजोरम में 'तुंग्या' कहा जाता है। इसमें वन काटकर खेती की जाती है।",
+      "subCategory": "मृदा व कृषि भूगोल",
+      "questionType": "mcq",
+      "uuid": "m03-geo-0029-6c3d-9e5f-334455667729",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In which region of India is 'Jhum cultivation' practised?",
+        "options_en": [
+          "Northeastern hills",
+          "Ganga plain",
+          "Deccan plateau",
+          "Rajasthan desert"
+        ],
+        "explanation_en": "Jhum (shifting cultivation) is practised in the northeastern hills, known by local names such as Ladou in Meghalaya and Jaling in Nagaland."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "'पेंशन क्षेत्र का नियामक' कौन है?",
+      "options": [
+        "IRDAI",
+        "PFRDA",
+        "SEBI",
+        "RBI"
+      ],
+      "correctIndex": 1,
+      "explanation": "पेंशन निधि नियामक और विकास प्राधिकरण (PFRDA) पेंशन क्षेत्र का नियामक है, जिसकी स्थापना 2003 में हुई। यह राष्ट्रीय पेंशन प्रणाली (NPS) और अटल पेंशन योजना का संचालन करता है।",
+      "subCategory": "बैंकिंग व आरबीआई मौद्रिक नीति",
+      "questionType": "mcq",
+      "uuid": "m03-eco-0094-7d4e-1f6a-445566778894",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who is the regulator of the pension sector?",
+        "options_en": [
+          "IRDAI",
+          "PFRDA",
+          "SEBI",
+          "RBI"
+        ],
+        "explanation_en": "PFRDA, established in 2003, regulates the pension sector and administers NPS and Atal Pension Yojana."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "भारत में 'मानसून की वापसी' (Retreat) कब शुरू होती है?",
+      "options": [
+        "जून",
+        "जनवरी",
+        "नवंबर",
+        "सितंबर"
+      ],
+      "correctIndex": 3,
+      "explanation": "दक्षिण-पश्चिम मानसून सितंबर के प्रारंभ में राजस्थान से वापस होना शुरू होता है और अक्टूबर-नवंबर तक पूरे भारत से हट जाता है। इस दौरान तमिलनाडु में उत्तर-पूर्वी मानसून से वर्षा होती है।",
+      "subCategory": "मानसून व अपवाह तंत्र (नदियां)",
+      "questionType": "mcq",
+      "uuid": "m03-geo-0008-6c3d-9e5f-334455667708",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "When does the retreat of the monsoon begin in India?",
+        "options_en": [
+          "June",
+          "January",
+          "November",
+          "September"
+        ],
+        "explanation_en": "The southwest monsoon begins withdrawing from Rajasthan in early September and leaves India by October-November, when the northeast monsoon brings rain to Tamil Nadu."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "'पिछड़ा वर्ग आयोग' की सिफारिश के लिए किस अनुच्छेद में व्यवस्था है?",
+      "options": [
+        "अनुच्छेद 340",
+        "अनुच्छेद 341",
+        "अनुच्छेद 342",
+        "अनुच्छेद 343"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 340 के तहत राष्ट्रपति सामाजिक और शैक्षिक रूप से पिछड़े वर्गों की स्थिति जाँचने के लिए आयोग नियुक्त कर सकते हैं। 1953 में काका कालेलकर आयोग और 1979 में मंडल आयोग इसी अनुच्छेद के तहत गठित हुए।",
+      "subCategory": "संविधान संशोधन व आयोग",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0097-5b2c-8d4e-223344556697",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which Article provides for a commission to investigate backward classes?",
+        "options_en": [
+          "Article 340",
+          "Article 341",
+          "Article 342",
+          "Article 343"
+        ],
+        "explanation_en": "Article 340 empowers the President to appoint a commission for socially and educationally backward classes; the Kaka Kalelkar and Mandal Commissions were constituted under it."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "शुंग वंश के संस्थापक पुष्यमित्र शुंग किस मौर्य सम्राट की सेना के सेनापति थे?",
+      "options": [
+        "बृहद्रथ",
+        "अशोक",
+        "बिंदुसार",
+        "कुणाल"
+      ],
+      "correctIndex": 0,
+      "explanation": "मौर्य सम्राट बृहद्रथ की सेना के सेनापति पुष्यमित्र शुंग ने 185 ईसा पूर्व में उनकी हत्या कर शुंग वंश की स्थापना की। कालिदास के नाटक 'मालविकाग्निमित्र' में पुष्यमित्र और अग्निमित्र का वर्णन मिलता है।",
+      "subCategory": "मौर्य व गुप्त साम्राज्य",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0041-4a1b-9c3d-112233445541",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Pushyamitra Shunga, the founder of the Shunga dynasty, was the army commander of which Mauryan emperor?",
+        "options_en": [
+          "Brihadratha",
+          "Ashoka",
+          "Bindusara",
+          "Kunala"
+        ],
+        "explanation_en": "Pushyamitra Shunga, commander of Emperor Brihadratha's army, assassinated him in 185 BCE and founded the Shunga dynasty. Kalidasa's play 'Malavikagnimitra' describes Pushyamitra and his son Agnimitra."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "अलाउद्दीन खिलजी के दक्षिण भारत अभियानों का नेतृत्व किस सेनापति ने किया था?",
+      "options": [
+        "मलिक काफूर",
+        "खिज्र खान",
+        "जलालुद्दीन फिरोज",
+        "अल्तुनिया"
+      ],
+      "correctIndex": 0,
+      "explanation": "अलाउद्दीन खिलजी के सेनापति मलिक काफूर ने 1307 से 1311 ई. के बीच देवगिरि, वारंगल, द्वारसमुद्र और मदुरै तक अभियानों का नेतृत्व किया और दक्षिण में खिलजी सत्ता का विस्तार किया।",
+      "subCategory": "मध्यकालीन भारत व मुगल काल",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0049-4a1b-9c3d-112233445549",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which general led the South India campaigns of Alauddin Khilji?",
+        "options_en": [
+          "Malik Kafur",
+          "Khizr Khan",
+          "Jalaluddin Firuz",
+          "Altunia"
+        ],
+        "explanation_en": "Malik Kafur led the southern campaigns of Alauddin Khilji between 1307 and 1311 CE, extending Khilji power up to Madurai."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "स्विच का प्रयोग मुख्य रूप से किस लिए होता है?",
+      "options": [
+        "एक स्थानीय नेटवर्क में कई डिवाइसों को जोड़ने के लिए",
+        "इंटरनेट से जोड़ने के लिए",
+        "फाइल प्रिंट करने के लिए",
+        "बैटरी चार्ज करने के लिए"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्विच का प्रयोग लैन में कई कंप्यूटरों और डिवाइसों को जोड़ने के लिए होता है और यह डेटा को सही डिवाइस तक भेजता है। हब की तुलना में स्विच अधिक कुशल है।",
+      "subCategory": "नेटवर्किंग",
+      "questionType": "mcq",
+      "uuid": "m03-comp-0089-4d5e-6f70-112233445589",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "A switch is mainly used for what?",
+        "options_en": [
+          "Connecting multiple devices in a LAN",
+          "Connecting to the internet",
+          "Printing files",
+          "Charging a battery"
+        ],
+        "explanation_en": "A switch connects multiple devices within a LAN and forwards data to the right device."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "भारत में पूर्णतः बहने वाली सबसे लंबी नदी कौन-सी है?",
+      "options": [
+        "गोदावरी",
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "नर्मदा"
+      ],
+      "correctIndex": 1,
+      "explanation": "गंगा भारत में पूर्णतः बहने वाली सबसे लंबी नदी है, जिसकी लंबाई भारत में लगभग 2525 किमी है। यह गंगोत्री हिमनद से निकलकर उत्तर प्रदेश, बिहार, झारखंड और पश्चिम बंगाल से होकर बंगाल की खाड़ी में मिलती है।",
+      "subCategory": "मानसून व अपवाह तंत्र (नदियां)",
+      "questionType": "mcq",
+      "uuid": "m03-geo-0002-6c3d-9e5f-334455667702",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the longest river flowing entirely within India?",
+        "options_en": [
+          "Godavari",
+          "Ganga",
+          "Brahmaputra",
+          "Narmada"
+        ],
+        "explanation_en": "The Ganga, about 2,525 km within India, is the longest river flowing entirely within the country, draining into the Bay of Bengal."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "A, C, E, G, ? -- अगला अक्षर क्या है?",
+      "options": [
+        "J",
+        "H",
+        "I",
+        "K"
+      ],
+      "correctIndex": 2,
+      "explanation": "श्रृंखला में प्रत्येक अक्षर के बाद एक अक्षर छोड़ा जा रहा है, इसलिए G के बाद I आएगा। यह विषम स्थानों के अक्षरों का क्रम है।",
+      "subCategory": "अक्षर श्रृंखला",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0015-5e6f-7081-223344556615",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the next letter in A, C, E, G, ?",
+        "options_en": [
+          "J",
+          "H",
+          "I",
+          "K"
+        ],
+        "explanation_en": "One letter is skipped each time, so after G comes I."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "'राजमन्नार समिति' ने किस विषय पर रिपोर्ट दी थी?",
+      "options": [
+        "शिक्षा सुधार",
+        "पंचायती राज",
+        "केंद्र-राज्य संबंध",
+        "वित्तीय सुधार"
+      ],
+      "correctIndex": 2,
+      "explanation": "तमिलनाडु सरकार द्वारा गठित राजमन्नार समिति (1969) ने केंद्र-राज्य संबंधों पर रिपोर्ट दी और राज्यों को अधिक स्वायत्तता देने की सिफारिश की। इसने राज्यों के अधिकारों के संरक्षण पर जोर दिया।",
+      "subCategory": "संविधान संशोधन व आयोग",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0103-5b2c-8d4e-223344556703",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "On which subject did the Rajamannar Committee submit its report?",
+        "options_en": [
+          "Educational reform",
+          "Panchayati Raj",
+          "Centre-state relations",
+          "Financial reform"
+        ],
+        "explanation_en": "The Rajamannar Committee, appointed by Tamil Nadu in 1969, reported on centre-state relations and recommended greater autonomy for states."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "economics",
+      "question": "'क्षेत्रीय ग्रामीण बैंक' के शेयरधारक कौन होते हैं?",
+      "options": [
+        "केवल ग्राम पंचायत",
+        "केवल निजी निवेशक",
+        "केवल विदेशी बैंक",
+        "केंद्र सरकार, राज्य सरकार और प्रायोजक बैंक"
+      ],
+      "correctIndex": 3,
+      "explanation": "RRB में केंद्र सरकार के 50%, राज्य सरकार के 15% और प्रायोजक बैंक के 35% शेयर होते हैं। ये बैंक ग्रामीण क्षेत्रों में कृषि और लघु उद्योगों को ऋण देते हैं।",
+      "subCategory": "बैंकिंग व आरबीआई मौद्रिक नीति",
+      "questionType": "mcq",
+      "uuid": "m03-eco-0052-7d4e-1f6a-445566778852",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who are the shareholders of a Regional Rural Bank?",
+        "options_en": [
+          "Only gram panchayats",
+          "Only private investors",
+          "Only foreign banks",
+          "Central government, state government and sponsor bank"
+        ],
+        "explanation_en": "An RRB is owned 50% by the Centre, 15% by the state and 35% by the sponsor bank."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "1, 1, 2, 3, 5, 8, ? -- अगली संख्या क्या है?",
+      "options": [
+        "11",
+        "13",
+        "12",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "यह फिबोनाची श्रृंखला है, जिसमें प्रत्येक पद पिछले दो पदों का योग होता है। 5 और 8 का योग 13 है, इसलिए अगला पद 13 होगा।",
+      "subCategory": "संख्या श्रृंखला",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0006-5e6f-7081-223344556606",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the next number in 1, 1, 2, 3, 5, 8, ?",
+        "options_en": [
+          "11",
+          "13",
+          "12",
+          "15"
+        ],
+        "explanation_en": "This is the Fibonacci series; 5 + 8 = 13."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "भारत में न्यायिक समीक्षा के तहत 'बेसिक स्ट्रक्चर' सिद्धांत किस मामले में स्थापित हुआ?",
+      "options": [
+        "गोलकनाथ मामला",
+        "मेनका गांधी मामला",
+        "मिनर्वा मिल्स मामला",
+        "केशवानंद भारती मामला"
+      ],
+      "correctIndex": 3,
+      "explanation": "1973 के केशवानंद भारती मामले में सर्वोच्च न्यायालय ने 'बेसिक स्ट्रक्चर' सिद्धांत स्थापित किया, जिसके अनुसार संविधान के मूल ढांचे को संसद संशोधन द्वारा नष्ट नहीं कर सकती।",
+      "subCategory": "सर्वोच्च व उच्च न्यायालय",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0040-5b2c-8d4e-223344556640",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In which case was the 'Basic Structure' doctrine established under judicial review in India?",
+        "options_en": [
+          "Golaknath case",
+          "Menaka Gandhi case",
+          "Minerva Mills case",
+          "Kesavananda Bharati case"
+        ],
+        "explanation_en": "The Supreme Court established the Basic Structure doctrine in the Kesavananda Bharati case of 1973, holding that Parliament cannot destroy the Constitution's essential features."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "सामान्य वर्ष में विषम दिनों की संख्या कितनी होती है?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "सामान्य वर्ष में 365 दिन होते हैं, जिसे 7 से भाग देने पर 1 शेष बचता है, इसलिए 1 विषम दिन होता है। लीप वर्ष में 2 विषम दिन होते हैं।",
+      "subCategory": "कैलेंडर",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0082-5e6f-7081-223344556682",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "How many odd days are there in an ordinary year?",
+        "options_en": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ],
+        "explanation_en": "365 days leave a remainder of 1 when divided by 7."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "सम्राट अशोक के ब्राह्मी लिपि में लिखे गए शिलालेखों को सर्वप्रथम किसने पढ़ा था?",
+      "options": [
+        "अलेक्जेंडर कनिंघम",
+        "विलियम जोन्स",
+        "जॉन मार्शल",
+        "जेम्स प्रिंसेप"
+      ],
+      "correctIndex": 3,
+      "explanation": "अशोक के शिलालेखों को पढ़ने में सबसे पहली सफलता 1837 ई. में ईस्ट इंडिया कंपनी के अधिकारी और पुरातत्वविद् जेम्स प्रिंसेप को मिली थी। अशोक के अभिलेखों की खोज सर्वप्रथम 1750 ई. में टी. फैंथेलर ने की थी।",
+      "subCategory": "मौर्य व गुप्त साम्राज्य",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0004-4a1b-9c3d-112233445504",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who first deciphered Emperor Ashoka's inscriptions written in the Brahmi script?",
+        "options_en": [
+          "Alexander Cunningham",
+          "William Jones",
+          "John Marshall",
+          "James Prinsep"
+        ],
+        "explanation_en": "James Prinsep, an official of the East India Company, first deciphered Ashoka's Brahmi script inscriptions in 1837. The inscriptions were first discovered in 1750 by T. Fanthaler."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "भारतीय राष्ट्रीय कांग्रेस के प्रथम मुस्लिम अध्यक्ष कौन थे?",
+      "options": [
+        "डब्ल्यू. सी. बोनर्जी",
+        "बदरुद्दीन तैयबजी",
+        "रहीमतुल्ला सयानी",
+        "मुहम्मद अली जिन्ना"
+      ],
+      "correctIndex": 1,
+      "explanation": "कांग्रेस के प्रथम मुस्लिम अध्यक्ष बदरुद्दीन तैयबजी थे, जो 1887 के मद्रास अधिवेशन के अध्यक्ष बने थे। वे कांग्रेस के संस्थापक सदस्यों में भी शामिल थे।",
+      "subCategory": "भारतीय राष्ट्रीय आंदोलन व गांधी युग",
+      "questionType": "mcq",
+      "uuid": "m03-hist-0094-4a1b-9c3d-112233445594",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who was the first Muslim President of the Indian National Congress?",
+        "options_en": [
+          "W. C. Bonnerjee",
+          "Badruddin Tyabji",
+          "Rahamatullah Sayani",
+          "Muhammad Ali Jinnah"
+        ],
+        "explanation_en": "Badruddin Tyabji became the first Muslim President of the Congress at the Madras session of 1887. He was also a founding member of the party."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "फ्लोचार्ट में हीरे (diamond) का प्रतीक किसके लिए प्रयोग होता है?",
+      "options": [
+        "इनपुट",
+        "प्रारंभ",
+        "निर्णय",
+        "प्रिंट"
+      ],
+      "correctIndex": 2,
+      "explanation": "फ्लोचार्ट में हीरे का प्रतीक निर्णय (decision) दर्शाता है, जहाँ हाँ या नहीं के आधार पर शाखा बनती है। अंडाकार आकार प्रारंभ और अंत के लिए प्रयोग होता है।",
+      "subCategory": "प्रोग्रामिंग अवधारणाएँ",
+      "questionType": "mcq",
+      "uuid": "m03-comp-0039-4d5e-6f70-112233445539",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In a flowchart, the diamond symbol is used for what?",
+        "options_en": [
+          "Input",
+          "Start",
+          "Decision",
+          "Print"
+        ],
+        "explanation_en": "The diamond symbol in a flowchart represents a decision."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_hindi",
+      "question": "'COMPUTER' शब्द के अक्षरों को उल्टे क्रम में लिखने पर पहला अक्षर कौन-सा होगा?",
+      "options": [
+        "C",
+        "R",
+        "E",
+        "T"
+      ],
+      "correctIndex": 1,
+      "explanation": "COMPUTER को उल्टा लिखने पर RETUPMOC बनता है, जिसका पहला अक्षर R है।",
+      "subCategory": "शब्द विश्लेषण",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0046-5e6f-7081-223344556646",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "If the letters of COMPUTER are written in reverse order, which letter comes first?",
+        "options_en": [
+          "C",
+          "R",
+          "E",
+          "T"
+        ],
+        "explanation_en": "Reversed, it reads RETUPMOC, starting with R."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "computer",
+      "question": "सॉफ्टवेयर का वह भाग जो उपयोगकर्ता को सीधे दिखता है, क्या कहलाता है?",
+      "options": [
+        "फ्रंट एंड",
+        "बैक एंड",
+        "हार्डवेयर",
+        "फर्मवेयर"
+      ],
+      "correctIndex": 0,
+      "explanation": "सॉफ्टवेयर का वह भाग जो उपयोगकर्ता को सीधे दिखाई देता है और जिससे वह काम करता है, फ्रंट एंड कहलाता है। सर्वर और डेटाबेस से जुड़ा भाग बैक एंड कहलाता है।",
+      "subCategory": "सॉफ्टवेयर व भाषाएँ",
+      "questionType": "mcq",
+      "uuid": "m03-comp-0049-4d5e-6f70-112233445549",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The part of software that the user directly sees is called what?",
+        "options_en": [
+          "Front end",
+          "Back end",
+          "Hardware",
+          "Firmware"
+        ],
+        "explanation_en": "The user-facing part of software is called the front end."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "दक्षिण की ओर मुँह करके लगातार दो बार दाएँ मुड़ने पर कौन-सी दिशा आती है?",
+      "options": [
+        "पूर्व",
+        "उत्तर",
+        "पश्चिम",
+        "दक्षिण"
+      ],
+      "correctIndex": 1,
+      "explanation": "दक्षिण से एक दाएँ मुड़ने पर पश्चिम और दोबारा दाएँ मुड़ने पर उत्तर आता है। इसलिए दो दाएँ मोड़ों के बाद दिशा उत्तर होगी।",
+      "subCategory": "दिशा ज्ञान",
+      "questionType": "mcq",
+      "uuid": "m03-reason-0066-5e6f-7081-223344556666",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Facing south and turning right twice, which direction do you face?",
+        "options_en": [
+          "East",
+          "North",
+          "West",
+          "South"
+        ],
+        "explanation_en": "The first right turn gives west and the second gives north."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "अनुच्छेद 243 के तहत पंचायतों के संदर्भ में 'ग्राम सभा' की परिभाषा किस संशोधन में दी गई?",
+      "options": [
+        "74वाँ संशोधन",
+        "73वाँ संशोधन",
+        "65वाँ संशोधन",
+        "42वाँ संशोधन"
+      ],
+      "correctIndex": 1,
+      "explanation": "73वें संशोधन द्वारा संविधान में भाग IX जोड़ा गया और अनुच्छेद 243 में ग्राम सभा, ग्राम पंचायत व अन्य स्तरों की परिभाषा दी गई।",
+      "subCategory": "पंचायती राज",
+      "questionType": "mcq",
+      "uuid": "m03-polity-0058-5b2c-8d4e-223344556658",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Under Article 243, in which amendment was the definition of Gram Sabha given for panchayats?",
+        "options_en": [
+          "74th Amendment",
+          "73rd Amendment",
+          "65th Amendment",
+          "42nd Amendment"
+        ],
+        "explanation_en": "The 73rd Amendment inserted Part IX, and Article 243 defines Gram Sabha, Gram Panchayat and other tiers."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "उत्तराखंड लोक सेवा आयोग ने पीसीएस 2026 के लिए कितने पदों की अधिसूचना जारी की?",
+      "options": [
+        "67 पद",
+        "50 पद",
+        "77 पद",
+        "100 पद"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तराखंड लोक सेवा आयोग ने 9 सितंबर 2026 को पीसीएस 2026 की अधिसूचना जारी की, जिसमें 67 पद शामिल थे। इससे राज्य के प्रतियोगी परीक्षा अभ्यर्थियों को नए अवसर मिले।",
+      "subCategory": "सम्मेलन व कार्यक्रम",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0037-3c4d-5e6f-990011223337",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "How many posts did UKPSC notify for PCS 2026?",
+        "options_en": [
+          "67 posts",
+          "50 posts",
+          "77 posts",
+          "100 posts"
+        ],
+        "explanation_en": "UKPSC notified 67 posts for PCS 2026 on 9 September 2026."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "अक्टूबर 2026 में उत्तराखंड कैबिनेट ने 'मुख्यमंत्री उच्च शिक्षा कौशल संवर्धन योजना 2026' के लिए कितनी राशि स्वीकृत की?",
+      "options": [
+        "100 करोड़ रुपये",
+        "लगभग 200 करोड़ रुपये",
+        "300 करोड़ रुपये",
+        "500 करोड़ रुपये"
+      ],
+      "correctIndex": 1,
+      "explanation": "अक्टूबर 2026 में मंजूर मुख्यमंत्री उच्च शिक्षा कौशल संवर्धन योजना 2026 के तहत लगभग 200 करोड़ रुपये की लागत से लगभग 1.19 लाख विद्यार्थियों को रोजगार और उद्यमशीलता कौशल दिया जाएगा।",
+      "subCategory": "योजनाएँ व नीतियाँ",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0006-3c4d-5e6f-990011223306",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "How much did the Uttarakhand Cabinet approve for the CM Higher Education Skill Enhancement Scheme 2026?",
+        "options_en": [
+          "100 crore",
+          "About 200 crore rupees",
+          "300 crore",
+          "500 crore"
+        ],
+        "explanation_en": "The October 2026 scheme involves about 200 crore rupees and covers about 1.19 lakh students."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में राज्य सूचना आयोग का गठन किस अधिनियम के तहत हुआ?",
+      "options": [
+        "लोक सेवा अधिनियम",
+        "सूचना का अधिकार अधिनियम, 2005",
+        "पंचायती राज अधिनियम",
+        "उपभोक्ता संरक्षण अधिनियम"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखंड राज्य सूचना आयोग का गठन सूचना का अधिकार अधिनियम 2005 के तहत हुआ, जो नागरिकों को सार्वजनिक सूचना प्राप्त करने का अधिकार देता है।",
+      "subCategory": "आयोग व संस्थाएँ",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0026-9f2a-3b4c-667788990926",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Under which Act was the Uttarakhand State Information Commission constituted?",
+        "options_en": [
+          "Public Service Act",
+          "Right to Information Act 2005",
+          "Panchayati Raj Act",
+          "Consumer Protection Act"
+        ],
+        "explanation_en": "The State Information Commission was constituted under the Right to Information Act, 2005."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "पंच प्रयागों में सबसे पहला (सबसे ऊपरी) प्रयाग कौन है?",
+      "options": [
+        "विष्णुप्रयाग",
+        "देवप्रयाग",
+        "रुद्रप्रयाग",
+        "कर्णप्रयाग"
+      ],
+      "correctIndex": 0,
+      "explanation": "अलकनंदा पर स्थित पंच प्रयागों में सबसे ऊपरी विष्णुप्रयाग है, जहाँ धौलीगंगा अलकनंदा में मिलती है। इसके बाद नंदप्रयाग, कर्णप्रयाग, रुद्रप्रयाग और अंत में देवप्रयाग आते हैं।",
+      "subCategory": "नदियाँ व ग्लेशियर",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0013-1a2b-3c4d-778899001113",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the first (highest) of the Panch Prayags?",
+        "options_en": [
+          "Vishnuprayag",
+          "Devprayag",
+          "Rudraprayag",
+          "Karnaprayag"
+        ],
+        "explanation_en": "Vishnuprayag is the highest of the five Prayags on the Alaknanda."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "agriculture",
+      "question": "उत्तराखंड में 'वन पंचायत' से ग्रामीणों को क्या आर्थिक लाभ मिलता है?",
+      "options": [
+        "केवल ऋण",
+        "केवल वेतन",
+        "वनोपज पर सामुदायिक अधिकार",
+        "केवल पर्यटन सब्सिडी"
+      ],
+      "correctIndex": 2,
+      "explanation": "वन पंचायत के माध्यम से ग्रामीणों को घास, लकड़ी और वनोपज पर सामुदायिक अधिकार मिलता है, जिससे उनकी आजीविका और आय में सहायता होती है। यह सामुदायिक वन प्रबंधन का उदाहरण है।",
+      "subCategory": "कृषि व उद्यान",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0035-2b3c-4d5e-889900112235",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What economic benefit do villagers get from Van Panchayats in Uttarakhand?",
+        "options_en": [
+          "Only loans",
+          "Only wages",
+          "Community rights over forest produce",
+          "Only tourism subsidy"
+        ],
+        "explanation_en": "Van Panchayats give villagers community rights over grass, wood and forest produce."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'ब्रह्मपुर' के शासक किस वंश के थे?",
+      "options": [
+        "यादव",
+        "मौखरी",
+        "कुणिंद",
+        "सूर्यवंशी पौरव"
+      ],
+      "correctIndex": 3,
+      "explanation": "ब्रह्मपुर के शासक सूर्यवंशी पौरव कुल के थे, जिनका उल्लेख तालेश्वर ताम्रपत्र में मिलता है। ये शासक कुमाऊं क्षेत्र में शक्तिशाली थे।",
+      "subCategory": "प्राचीन उत्तराखंड",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0032-8e1f-2a3b-556677889932",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The rulers of Brahmapura belonged to which dynasty?",
+        "options_en": [
+          "Yadava",
+          "Maukhari",
+          "Kuninda",
+          "Suryavanshi Paurava"
+        ],
+        "explanation_en": "The rulers of Brahmapura belonged to the Suryavanshi Paurava lineage, as recorded in the Taleshwar copper plate."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'अल्मोड़ा लखौरी मिर्च' को किस दर्जे से जोड़ा जाता है?",
+      "options": [
+        "केवल बीज प्रमाणन",
+        "केवल स्थानीय उपनाम",
+        "केवल निर्यात लाइसेंस",
+        "भौगोलिक संकेत (GI) टैग"
+      ],
+      "correctIndex": 3,
+      "explanation": "अल्मोड़ा लखौरी मिर्च को भौगोलिक संकेत यानी जीआई टैग प्राप्त है, जिससे इसकी विशिष्ट पहचान सुरक्षित होती है। जीआई टैग से स्थानीय उत्पादकों को बाजार में लाभ मिलता है।",
+      "subCategory": "उद्योग व विनिर्माण",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0024-2b3c-4d5e-889900112224",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What status is associated with Almora Lakhori Mirch in Uttarakhand?",
+        "options_en": [
+          "Only seed certification",
+          "Only a local nickname",
+          "Only an export licence",
+          "Geographical Indication (GI) tag"
+        ],
+        "explanation_en": "Almora Lakhori Mirch has a GI tag protecting its unique identity."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "जुलाई 2026 में देहरादून में आयोजित छठे लोक संवर्धन पर्व में किस केंद्रीय मंत्री ने भाग लिया?",
+      "options": [
+        "अमित शाह",
+        "किरेन रिजिजू",
+        "नितिन गडकरी",
+        "धर्मेंद्र प्रधान"
+      ],
+      "correctIndex": 1,
+      "explanation": "15 जुलाई 2026 को देहरादून में आयोजित छठे लोक संवर्धन पर्व में केंद्रीय मंत्री किरेन रिजिजू ने भाग लिया। इस अवसर पर उत्तराखंड को पीएम विकास के तहत राज्य स्तरीय साझेदारी का पहला राज्य बताया गया।",
+      "subCategory": "सम्मेलन व कार्यक्रम",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0026-3c4d-5e6f-990011223326",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which Union Minister attended the sixth Lok Samvardhan Parv in Dehradun in July 2026?",
+        "options_en": [
+          "Amit Shah",
+          "Kiren Rijiju",
+          "Nitin Gadkari",
+          "Dharmendra Pradhan"
+        ],
+        "explanation_en": "Kiren Rijiju attended the sixth Lok Samvardhan Parv held in Dehradun on 15 July 2026."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "'श्रीनगर जल विद्युत परियोजना' किस नदी पर है?",
+      "options": [
+        "अलकनंदा",
+        "भागीरथी",
+        "रामगंगा",
+        "टोंस"
+      ],
+      "correctIndex": 0,
+      "explanation": "श्रीनगर जल विद्युत परियोजना अलकनंदा नदी पर पौड़ी गढ़वाल जिले में स्थित है और इसकी क्षमता लगभग 330 मेगावाट है। यह राज्य की बड़ी जल विद्युत परियोजनाओं में गिनी जाती है।",
+      "subCategory": "जल विद्युत व परियोजनाएँ",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0065-1a2b-3c4d-778899001165",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Srinagar hydro project is on which river?",
+        "options_en": [
+          "Alaknanda",
+          "Bhagirathi",
+          "Ramganga",
+          "Tons"
+        ],
+        "explanation_en": "The Srinagar project on the Alaknanda has about 330 MW capacity."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "agriculture",
+      "question": "उत्तराखंड में 'जड़ी-बूटी' आधारित उद्योग के विकास में कौन-सी संस्था सहायक है?",
+      "options": [
+        "केवल पुलिस विभाग",
+        "केवल वन विभाग",
+        "केवल नगर निगम",
+        "उत्तराखंड आयुर्वेदिक औषधि उत्पादक सहकारी संघ जैसी सहकारी संस्थाएँ"
+      ],
+      "correctIndex": 3,
+      "explanation": "जड़ी-बूटी और आयुर्वेदिक उत्पादों के विपणन में सहकारी संस्थाएँ और स्थानीय उद्यम सहायक हैं, जो किसानों से कच्चा माल खरीदकर उत्पाद तैयार करते हैं। इससे पहाड़ी क्षेत्रों में रोजगार बढ़ता है।",
+      "subCategory": "कृषि व उद्यान",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0036-2b3c-4d5e-889900112236",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which institutions help develop the herb-based industry in Uttarakhand?",
+        "options_en": [
+          "Only the police department",
+          "Only the forest department",
+          "Only the municipal corporation",
+          "Cooperative bodies like the Ayurvedic herbal producers' cooperative"
+        ],
+        "explanation_en": "Cooperative bodies and local enterprises help market herbs and Ayurvedic products."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखंड राज्य में अनुसूचित जाति के लिए विधानसभा सीटों का आरक्षण संविधान के किस अनुच्छेद से संबंधित है?",
+      "options": [
+        "अनुच्छेद 330",
+        "अनुच्छेद 332",
+        "अनुच्छेद 243",
+        "अनुच्छेद 334"
+      ],
+      "correctIndex": 1,
+      "explanation": "राज्य विधानसभाओं में अनुसूचित जाति और जनजाति के लिए सीटों का आरक्षण अनुच्छेद 332 के तहत किया जाता है। लोकसभा में आरक्षण अनुच्छेद 330 से संबंधित है।",
+      "subCategory": "विधानसभा व चुनाव",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0058-9f2a-3b4c-667788990958",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Reservation of Assembly seats for Scheduled Castes in Uttarakhand relates to which Article?",
+        "options_en": [
+          "Article 330",
+          "Article 332",
+          "Article 243",
+          "Article 334"
+        ],
+        "explanation_en": "Reservation of seats for SCs and STs in state assemblies is provided under Article 332."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखंड में राज्यपाल के अभिभाषण का संबंध किस अवसर से होता है?",
+      "options": [
+        "हर चुनाव के बाद केवल राज्यपाल चुनाव",
+        "प्रत्येक बजट सत्र",
+        "प्रत्येक मानसून सत्र",
+        "विधानसभा के प्रथम सत्र के प्रारंभ"
+      ],
+      "correctIndex": 3,
+      "explanation": "राज्यपाल विधानसभा के प्रथम सत्र के प्रारंभ पर अभिभाषण देते हैं, जिसमें सरकार की नीतियों और कार्यक्रमों का उल्लेख होता है। यह अनुच्छेद 176 से संबंधित है।",
+      "subCategory": "राज्यपाल व संवैधानिक पद",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0068-9f2a-3b4c-667788990968",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Governor's address in Uttarakhand is associated with which occasion?",
+        "options_en": [
+          "Only after a Governor's election",
+          "Every budget session",
+          "Every monsoon session",
+          "Beginning of the first session of the Assembly"
+        ],
+        "explanation_en": "Under Article 176 the Governor addresses the first session of the Assembly after each general election."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "हेमकुंड साहिब झील किस जिले में है?",
+      "options": [
+        "टिहरी",
+        "उत्तरकाशी",
+        "चमोली",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 2,
+      "explanation": "हेमकुंड साहिब झील चमोली जिले में स्थित है और सिख धर्म का प्रमुख तीर्थ है। यह लोकपाल और घाटी के निकट समुद्र तल से लगभग 4,329 मीटर ऊँचाई पर है।",
+      "subCategory": "झीलें व दर्रे",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0027-1a2b-3c4d-778899001127",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Hemkund Sahib lake is in which district?",
+        "options_en": [
+          "Tehri",
+          "Uttarkashi",
+          "Chamoli",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Hemkund Sahib lies in Chamoli district at about 4,329 m and is a major Sikh pilgrimage."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "उत्तराखंड में सेब की खेती के लिए प्रसिद्ध स्थान कौन-सा है?",
+      "options": [
+        "मसूरी",
+        "लैंसडाउन",
+        "रामगढ़ (नैनीताल)",
+        "अल्मोड़ा नगर"
+      ],
+      "correctIndex": 2,
+      "explanation": "रामगढ़ (नैनीताल जिला) फल उत्पादन के लिए प्रसिद्ध है, जहाँ सेब और अन्य शीतोष्ण फल उगते हैं। राज्य में सेब की खेती उत्तरकाशी और चमोली के कुछ क्षेत्रों में भी होती है।",
+      "subCategory": "कृषि व खनिज",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0055-1a2b-3c4d-778899001155",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which place in Uttarakhand is famous for apple cultivation?",
+        "options_en": [
+          "Mussoorie",
+          "Lansdowne",
+          "Ramgarh (Nainital)",
+          "Almora town"
+        ],
+        "explanation_en": "Ramgarh in Nainital district is known for temperate fruits including apples."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड के वर्तमान मुख्यमंत्री कौन हैं?",
+      "options": [
+        "त्रिवेंद्र सिंह रावत",
+        "पुष्कर सिंह धामी",
+        "हरीश रावत",
+        "यशपाल आर्य"
+      ],
+      "correctIndex": 1,
+      "explanation": "पुष्कर सिंह धामी 2021 से उत्तराखंड के मुख्यमंत्री हैं और लगातार दूसरी बार 2022 में मुख्यमंत्री बने। उनका संबंध खटीमा (उधम सिंह नगर) से है।",
+      "subCategory": "राज्य की प्रमुख नीतियाँ",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0018-9f2a-3b4c-667788990918",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who is the current Chief Minister of Uttarakhand?",
+        "options_en": [
+          "Trivendra Singh Rawat",
+          "Pushkar Singh Dhami",
+          "Harish Rawat",
+          "Yashpal Arya"
+        ],
+        "explanation_en": "Pushkar Singh Dhami has been Chief Minister since 2021 and was sworn in again in 2022."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "गोरीगंगा नदी का उद्गम मिलम ग्लेशियर से होता है और यह किस नदी में मिलती है?",
+      "options": [
+        "अलकनंदा में",
+        "काली नदी में",
+        "धौलीगंगा में",
+        "रामगंगा में"
+      ],
+      "correctIndex": 1,
+      "explanation": "गोरीगंगा मिलम ग्लेशियर से निकलकर काली नदी में मिलती है, जो भारत-नेपाल सीमा बनाती है। यह पिथौरागढ़ जिले की प्रमुख नदी है।",
+      "subCategory": "नदियाँ व ग्लेशियर",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0022-1a2b-3c4d-778899001122",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Goriganga, rising at Milam glacier, joins which river?",
+        "options_en": [
+          "Alaknanda",
+          "Kali river",
+          "Dhauliganga",
+          "Ramganga"
+        ],
+        "explanation_en": "The Goriganga joins the Kali river, which forms the India-Nepal border."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "'थाली नृत्य' मुख्य रूप से किस अवसर पर किया जाता है?",
+      "options": [
+        "केवल शोक में",
+        "केवल खेल प्रतियोगिता में",
+        "धार्मिक और मांगलिक अवसरों पर",
+        "केवल राजनीतिक सभा में"
+      ],
+      "correctIndex": 2,
+      "explanation": "थाली नृत्य उत्तराखंड की लोक परंपरा है, जिसमें महिलाएं थाली बजाकर गीत गाती और नृत्य करती हैं। यह मांगलिक और धार्मिक अवसरों पर किया जाता है।",
+      "subCategory": "संस्कृति व परंपरा",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0075-8e1f-2a3b-556677889975",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Thali dance is mainly performed on which occasion?",
+        "options_en": [
+          "Only mourning",
+          "Only sports events",
+          "Religious and auspicious occasions",
+          "Only political rallies"
+        ],
+        "explanation_en": "Thali dance is performed by women with plates on religious and auspicious occasions in Uttarakhand."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "मिलम ग्लेशियर किस जिले में स्थित है?",
+      "options": [
+        "पिथौरागढ़",
+        "बागेश्वर",
+        "चमोली",
+        "टिहरी"
+      ],
+      "correctIndex": 0,
+      "explanation": "मिलम ग्लेशियर पिथौरागढ़ जिले में स्थित है और गोरीगंगा नदी का उद्गम है। यह कुमाऊं हिमालय का प्रमुख ग्लेशियर है।",
+      "subCategory": "नदियाँ व ग्लेशियर",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0021-1a2b-3c4d-778899001121",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Milam glacier is located in which district?",
+        "options_en": [
+          "Pithoragarh",
+          "Bageshwar",
+          "Chamoli",
+          "Tehri"
+        ],
+        "explanation_en": "The Milam glacier in Pithoragarh feeds the Goriganga."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'वन पंचायत' व्यवस्था का संबंध किससे है?",
+      "options": [
+        "स्थानीय समुदाय द्वारा वनों का प्रबंधन",
+        "सरकारी वन विभाग",
+        "निजी वन",
+        "सैन्य क्षेत्र"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तराखंड में वन पंचायत व्यवस्था के तहत स्थानीय ग्राम समुदाय अपने निकट के वनों का प्रबंधन और उपयोग करते हैं। यह पारंपरिक सामुदायिक वन प्रबंधन का उदाहरण है।",
+      "subCategory": "आधुनिक उत्तराखंड व आंदोलन",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0065-8e1f-2a3b-556677889965",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Van Panchayat system in Uttarakhand relates to what?",
+        "options_en": [
+          "Community management of forests",
+          "Government forest department",
+          "Private forests",
+          "Military areas"
+        ],
+        "explanation_en": "Van Panchayats allow local village communities in Uttarakhand to manage and use nearby forests."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "जून 2026 में उत्तराखंड मंत्रिमंडल ने किस नियमावली को मंजूरी दी?",
+      "options": [
+        "उत्तराखंड पंचायत नियमावली 2026",
+        "उत्तराखंड वन नियमावली 2026",
+        "उत्तराखंड संस्कृत शिक्षा संशोधन नियमावली 2026",
+        "उत्तराखंड कर नियमावली 2026"
+      ],
+      "correctIndex": 2,
+      "explanation": "जून 2026 में उत्तराखंड मंत्रिमंडल ने उत्तराखंड संस्कृत शिक्षा संशोधन नियमावली 2026 को मंजूरी दी, जिससे संस्कृत विद्यालयों की मान्यता, पाठ्यक्रम और परीक्षा संचालन में सुधार होगा।",
+      "subCategory": "सरकारी निर्णय",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0075-3c4d-5e6f-990011223375",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which regulations did the Uttarakhand Cabinet approve in June 2026?",
+        "options_en": [
+          "Panchayat Regulations 2026",
+          "Forest Regulations 2026",
+          "Uttarakhand Sanskrit Education Amendment Regulations 2026",
+          "Tax Regulations 2026"
+        ],
+        "explanation_en": "The Cabinet approved the Uttarakhand Sanskrit Education Amendment Regulations 2026."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में राज्य प्रशासनिक सेवा के अधिकारियों की भर्ती कौन करता है?",
+      "options": [
+        "उत्तराखंड लोक सेवा आयोग",
+        "राज्य सचिवालय",
+        "राज्यपाल का कार्यालय",
+        "संघ लोक सेवा आयोग"
+      ],
+      "correctIndex": 0,
+      "explanation": "राज्य प्रशासनिक सेवा और अन्य राज्य सेवाओं के अधिकारियों की भर्ती उत्तराखंड लोक सेवा आयोग करता है। संघ लोक सेवा आयोग केंद्र स्तर की सेवाओं की भर्ती करता है।",
+      "subCategory": "आयोग व संस्थाएँ",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0077-9f2a-3b4c-667788990977",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who recruits officers of the Uttarakhand state administrative service?",
+        "options_en": [
+          "Uttarakhand Public Service Commission",
+          "State Secretariat",
+          "Governor's office",
+          "Union Public Service Commission"
+        ],
+        "explanation_en": "UKPSC recruits officers for state services including the state administrative service."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "current_affairs",
+      "question": "'उत्तराखंड गौरव सम्मान 2026' के लिए आवेदन की अंतिम तिथि क्या थी?",
+      "options": [
+        "30 जून 2026",
+        "30 जुलाई 2026",
+        "30 सितंबर 2026",
+        "30 अगस्त 2026"
+      ],
+      "correctIndex": 3,
+      "explanation": "उत्तराखंड गौरव सम्मान 2026 के लिए आवेदन की अंतिम तिथि 30 अगस्त 2026 निर्धारित की गई थी। यह सम्मान समाज, शिक्षा, स्वास्थ्य, विज्ञान, खेल, साहित्य, कला और पर्यावरण आदि क्षेत्रों में उत्कृष्ट योगदान के लिए दिया जाता है।",
+      "subCategory": "नियुक्ति व सम्मान",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0044-3c4d-5e6f-990011223344",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What was the last date for applications for the Uttarakhand Gaurav Samman 2026?",
+        "options_en": [
+          "30 June 2026",
+          "30 July 2026",
+          "30 September 2026",
+          "30 August 2026"
+        ],
+        "explanation_en": "Applications for the Uttarakhand Gaurav Samman 2026 were invited till 30 August 2026."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखंड राज्य में जनसंख्या की दृष्टि से सबसे बड़ा जिला कौन-सा है?",
+      "options": [
+        "उधम सिंह नगर",
+        "देहरादून",
+        "हरिद्वार",
+        "नैनीताल"
+      ],
+      "correctIndex": 2,
+      "explanation": "2011 की जनगणना के अनुसार जनसंख्या की दृष्टि से सबसे बड़ा जिला हरिद्वार है, जबकि जनसंख्या घनत्व भी हरिद्वार में सर्वाधिक है। देहरादून दूसरे स्थान पर है।",
+      "subCategory": "जिला प्रशासन",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0075-9f2a-3b4c-667788990975",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the most populous district of Uttarakhand?",
+        "options_en": [
+          "Udham Singh Nagar",
+          "Dehradun",
+          "Haridwar",
+          "Nainital"
+        ],
+        "explanation_en": "As per the 2011 census, Haridwar is the most populous district of Uttarakhand."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड में 'एक जिला एक उत्पाद' का उद्देश्य क्या है?",
+      "options": [
+        "केवल पर्यटन सर्किट",
+        "केवल औद्योगिक निवेश",
+        "प्रत्येक जिले के विशिष्ट उत्पाद को बढ़ावा",
+        "केवल कृषि यंत्र"
+      ],
+      "correctIndex": 2,
+      "explanation": "एक जिला एक उत्पाद योजना के तहत प्रत्येक जिले के विशिष्ट उत्पाद को पहचानकर उत्पादन और विपणन को बढ़ावा दिया जाता है। इससे स्थानीय शिल्प, कृषि और उद्योग को बाजार मिलता है।",
+      "subCategory": "उद्योग व विनिर्माण",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0071-2b3c-4d5e-889900112271",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the objective of One District One Product in Uttarakhand?",
+        "options_en": [
+          "Only tourism circuits",
+          "Only industrial investment",
+          "Promoting the distinctive product of each district",
+          "Only farm machinery"
+        ],
+        "explanation_en": "ODOP identifies and promotes a signature product of each district."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "agriculture",
+      "question": "उत्तराखंड में 'फूलों की खेती' का आर्थिक महत्व किस कारण बढ़ा है?",
+      "options": [
+        "केवल ईंधन के लिए",
+        "फ्लोरीकल्चर और पर्यटन से माँग",
+        "केवल चारे के लिए",
+        "केवल दवा के लिए"
+      ],
+      "correctIndex": 1,
+      "explanation": "फूलों की खेती का महत्व फ्लोरीकल्चर, धार्मिक स्थलों की माँग और पर्यटन के कारण बढ़ा है। मंदिरों और होटलों में फूलों की नियमित माँग किसानों को बाजार देती है।",
+      "subCategory": "कृषि व उद्यान",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0062-2b3c-4d5e-889900112262",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Why has floriculture gained economic importance in Uttarakhand?",
+        "options_en": [
+          "Only for fuel",
+          "Demand from floriculture and tourism",
+          "Only for fodder",
+          "Only for medicine"
+        ],
+        "explanation_en": "Floriculture benefits from temple and hotel demand and tourism."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "जून 2026 में उत्तराखंड मंत्रिमंडल ने किस अंतरराष्ट्रीय आयोजन को मंजूरी दी?",
+      "options": [
+        "अंतरराष्ट्रीय फिल्म महोत्सव",
+        "अंतरराष्ट्रीय हिमालयन कार रैली",
+        "अंतरराष्ट्रीय योग महोत्सव",
+        "अंतरराष्ट्रीय खाद्य मेला"
+      ],
+      "correctIndex": 1,
+      "explanation": "जून 2026 में उत्तराखंड मंत्रिमंडल ने पर्यटन को वैश्विक पहचान देने के लिए अंतरराष्ट्रीय हिमालयन कार रैली के आयोजन को मंजूरी दी। इसके साथ संस्कृत शिक्षा संशोधन नियमावली 2026 को भी स्वीकृति दी गई।",
+      "subCategory": "सम्मेलन व कार्यक्रम",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0066-3c4d-5e6f-990011223366",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In June 2026, the Uttarakhand Cabinet approved which international event?",
+        "options_en": [
+          "International Film Festival",
+          "International Himalayan Car Rally",
+          "International Yoga Festival",
+          "International Food Fair"
+        ],
+        "explanation_en": "The Cabinet approved holding an International Himalayan Car Rally."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "उत्तराखंड का 'ब्रिटिश गढ़वाल' क्षेत्र 1815 के बाद किस प्रशासनिक इकाई का भाग बना?",
+      "options": [
+        "ब्रिटिश भारत का गढ़वाल जिला",
+        "टिहरी रियासत",
+        "नेपाल",
+        "स्वतंत्र रियासत"
+      ],
+      "correctIndex": 0,
+      "explanation": "1815 के बाद गढ़वाल का पूर्वी भाग ब्रिटिश भारत में शामिल होकर गढ़वाल जिला बना, जबकि टिहरी रियासत अलग रही। बाद में यह संयुक्त प्रांत का भाग बना।",
+      "subCategory": "गोरखा शासन व अंग्रेज युग",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0077-8e1f-2a3b-556677889977",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "After 1815, the British Garhwal region became part of which administrative unit?",
+        "options_en": [
+          "Garhwal district of British India",
+          "Tehri princely state",
+          "Nepal",
+          "An independent princely state"
+        ],
+        "explanation_en": "After 1815 eastern Garhwal became the British Garhwal district, while Tehri remained a separate princely state."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड विधानसभा में 2026 में पेश 'सिंचाई एवं जल निकासी विधेयक' किस पुराने कानून का स्थान लेगा?",
+      "options": [
+        "1894 के वन कानून",
+        "1956 के राज्य पुनर्गठन कानून",
+        "1873 के सिंचाई कानून",
+        "1927 के वन कानून"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तराखंड सिंचाई एवं जल निकासी विधेयक 2026 कोलोनियल काल के 1873 के सिंचाई कानून का स्थान लेगा और राज्य की भौगोलिक परिस्थितियों को ध्यान में रखकर बनाया गया है।",
+      "subCategory": "सरकारी निर्णय",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0015-3c4d-5e6f-990011223315",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "The Irrigation and Water Drainage Bill introduced in Uttarakhand in 2026 will replace which old law?",
+        "options_en": [
+          "The Forest Act of 1894",
+          "The States Reorganisation Act of 1956",
+          "The Irrigation Act of 1873",
+          "The Forest Act of 1927"
+        ],
+        "explanation_en": "The 2026 Bill replaces the colonial-era Irrigation Act of 1873."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखंड के प्रथम राज्यपाल कौन थे?",
+      "options": [
+        "सुरजीत सिंह बरनाला",
+        "अजीज कुरैशी",
+        "बनवारी लाल जोशी",
+        "सुदर्शन अग्रवाल"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तराखंड के प्रथम राज्यपाल सुरजीत सिंह बरनाला थे, जिन्होंने 2000 में राज्य निर्माण के साथ पदभार संभाला। उनके बाद सुदर्शन अग्रवाल राज्यपाल बने।",
+      "subCategory": "राज्यपाल व संवैधानिक पद",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0033-9f2a-3b4c-667788990933",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who was the first Governor of Uttarakhand?",
+        "options_en": [
+          "Surjit Singh Barnala",
+          "Aziz Qureshi",
+          "Banwari Lal Joshi",
+          "Sudarshan Agarwal"
+        ],
+        "explanation_en": "Surjit Singh Barnala was the first Governor of Uttarakhand from 2000."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "agriculture",
+      "question": "उत्तराखंड में 'पशुधन' का आर्थिक महत्व किस रूप में है?",
+      "options": [
+        "केवल वन उत्पाद",
+        "केवल पर्यटन",
+        "दूध, ऊन और मांस उत्पादन",
+        "केवल खनन"
+      ],
+      "correctIndex": 2,
+      "explanation": "पशुधन से दूध, ऊन और मांस के साथ खाद भी प्राप्त होती है, जिससे पहाड़ी परिवारों की आय और कृषि दोनों को सहारा मिलता है। भेड़-बकरी पालन ऊन और मांस के लिए महत्वपूर्ण है।",
+      "subCategory": "कृषि व उद्यान",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0075-2b3c-4d5e-889900112275",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the economic importance of livestock in Uttarakhand?",
+        "options_en": [
+          "Only forest produce",
+          "Only tourism",
+          "Milk, wool and meat production",
+          "Only mining"
+        ],
+        "explanation_en": "Livestock provides milk, wool, meat and manure, supporting hill households and farms."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "टिहरी रियासत में 'प्रजामंडल आंदोलन' का मुख्य उद्देश्य क्या था?",
+      "options": [
+        "रियासत में लोकतांत्रिक अधिकार और जनप्रतिनिधित्व",
+        "भूमि कर में वृद्धि",
+        "धार्मिक सुधार",
+        "सैन्य विस्तार"
+      ],
+      "correctIndex": 0,
+      "explanation": "टिहरी रियासत में 1939 के आसपास प्रजामंडल आंदोलन शुरू हुआ, जिसका उद्देश्य राजा के निरंकुश शासन के विरुद्ध लोकतांत्रिक अधिकार और जनप्रतिनिधित्व प्राप्त करना था। इसका नेतृत्व श्रीदेव सुमन जैसे कार्यकर्ताओं ने किया।",
+      "subCategory": "स्वतंत्रता आंदोलन व उत्तराखंड",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0045-8e1f-2a3b-556677889945",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What was the main objective of the Praja Mandal movement in Tehri state?",
+        "options_en": [
+          "Democratic rights and representation",
+          "Increase in land tax",
+          "Religious reform",
+          "Military expansion"
+        ],
+        "explanation_en": "The Tehri Praja Mandal movement around 1939 demanded democratic rights and popular representation against autocratic rule."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "यादव वंश के शासकों की जानकारी का प्रमुख स्रोत कौन-सा अभिलेख है?",
+      "options": [
+        "तालेश्वर ताम्रपत्र",
+        "लखामंडल का अभिलेख",
+        "पांडुकेश्वर अभिलेख",
+        "बांसवाड़ा अभिलेख"
+      ],
+      "correctIndex": 1,
+      "explanation": "यादव वंश के शासकों की जानकारी का सबसे महत्वपूर्ण स्रोत राजकुमारी ईश्वरा का लखामंडल अभिलेख है, जिसमें 11 पीढ़ियों के 12 शासकों का उल्लेख है।",
+      "subCategory": "प्राचीन उत्तराखंड",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0034-8e1f-2a3b-556677889934",
+      "difficulty": "hard",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which inscription is the main source of information about the Yadava rulers?",
+        "options_en": [
+          "Taleshwar copper plate",
+          "Lakhamandal inscription",
+          "Pandukeshwar inscription",
+          "Banswara inscription"
+        ],
+        "explanation_en": "The Lakhamandal inscription of Princess Ishvara mentions 12 rulers of 11 generations of the Yadava dynasty."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "'कुमाऊंनी' और 'गढ़वाली' भाषाएँ मुख्य रूप से किस भाषा परिवार से संबंधित हैं?",
+      "options": [
+        "तिब्बती-बर्मी",
+        "द्रविड़",
+        "भारतीय आर्य",
+        "ऑस्ट्रो-एशियाई"
+      ],
+      "correctIndex": 2,
+      "explanation": "कुमाऊंनी और गढ़वाली भाषाएँ भारतीय आर्य भाषा परिवार की पहाड़ी शाखा में आती हैं। ये मध्य पहाड़ी भाषाओं के रूप में जानी जाती हैं।",
+      "subCategory": "प्राचीन उत्तराखंड",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0023-8e1f-2a3b-556677889923",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Kumaoni and Garhwali languages mainly belong to which language family?",
+        "options_en": [
+          "Tibeto-Burman",
+          "Dravidian",
+          "Indo-Aryan",
+          "Austro-Asiatic"
+        ],
+        "explanation_en": "Kumaoni and Garhwali belong to the Pahari branch of the Indo-Aryan language family."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "reasoning",
+      "question": "2026 में उत्तराखंड अपना कौन-सा स्थापना दिवस मना रहा है?",
+      "options": [
+        "27वाँ",
+        "25वाँ",
+        "26वाँ",
+        "24वाँ"
+      ],
+      "correctIndex": 2,
+      "explanation": "9 नवंबर 2000 को राज्य बना था, इसलिए 2025 में 25वाँ और 2026 में 26वाँ स्थापना दिवस मनाया जा रहा है। 2025 में रजत जयंती के रूप में 25 वर्ष पूरे होने पर विशेष कार्यक्रम हुए।",
+      "subCategory": "सम्मेलन व कार्यक्रम",
+      "questionType": "mcq",
+      "uuid": "m03-ukca-0071-3c4d-5e6f-990011223371",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which foundation day is Uttarakhand celebrating in 2026?",
+        "options_en": [
+          "27th",
+          "25th",
+          "26th",
+          "24th"
+        ],
+        "explanation_en": "Uttarakhand is marking its 26th foundation day in 2026."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "general_studies",
+      "question": "ऋषिकेश-कर्णप्रयाग रेल परियोजना का उद्देश्य क्या है?",
+      "options": [
+        "केवल माल परिवहन",
+        "पहाड़ी क्षेत्रों तक रेल संपर्क",
+        "केवल पर्यटन होटल",
+        "केवल सिंचाई"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऋषिकेश-कर्णप्रयाग रेल परियोजना का उद्देश्य पहाड़ी क्षेत्रों तक रेल संपर्क पहुँचाना है, जिससे यात्रा सुगम और आर्थिक गतिविधियाँ तेज होंगी। यह चार धाम रेल संपर्क का महत्वपूर्ण हिस्सा मानी जाती है।",
+      "subCategory": "अवसंरचना व परिवहन",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0042-2b3c-4d5e-889900112242",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "What is the objective of the Rishikesh-Karnaprayag rail project?",
+        "options_en": [
+          "Only freight transport",
+          "Rail connectivity to hill areas",
+          "Only tourism hotels",
+          "Only irrigation"
+        ],
+        "explanation_en": "The Rishikesh-Karnaprayag line aims to bring rail connectivity to the hills."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "uttarakhand_gk",
+      "question": "उत्तराखंड का पहला टाइगर रिजर्व कौन-सा है?",
+      "options": [
+        "नंदा देवी",
+        "राजाजी टाइगर रिजर्व",
+        "कॉर्बेट टाइगर रिजर्व",
+        "बिनसर"
+      ],
+      "correctIndex": 2,
+      "explanation": "कॉर्बेट टाइगर रिजर्व उत्तराखंड का पहला टाइगर रिजर्व है, जिसे 1973 में प्रोजेक्ट टाइगर के तहत शामिल किया गया। राजाजी को 2015 में टाइगर रिजर्व बनाया गया।",
+      "subCategory": "संरक्षित क्षेत्र",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0043-1a2b-3c4d-778899001143",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Which is the first tiger reserve of Uttarakhand?",
+        "options_en": [
+          "Nanda Devi",
+          "Rajaji Tiger Reserve",
+          "Corbett Tiger Reserve",
+          "Binsar"
+        ],
+        "explanation_en": "Corbett became Uttarakhand's first tiger reserve under Project Tiger in 1973; Rajaji was added in 2015."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "geography",
+      "question": "'केदारनाथ' का संबंध किस नदी घाटी से है?",
+      "options": [
+        "धौलीगंगा",
+        "अलकनंदा",
+        "भागीरथी",
+        "मंदाकिनी"
+      ],
+      "correctIndex": 3,
+      "explanation": "केदारनाथ मंदाकिनी नदी घाटी में स्थित है और मंदाकिनी चोराबाड़ी ग्लेशियर क्षेत्र से निकलकर रुद्रप्रयाग में अलकनंदा में मिलती है। मंदाकिनी घाटी में केदारनाथ और तुंगनाथ जैसे मंदिर हैं।",
+      "subCategory": "नदियाँ व ग्लेशियर",
+      "questionType": "mcq",
+      "uuid": "m03-ukgeo-0076-1a2b-3c4d-778899001176",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Kedarnath is associated with which river valley?",
+        "options_en": [
+          "Dhauliganga",
+          "Alaknanda",
+          "Bhagirathi",
+          "Mandakini"
+        ],
+        "explanation_en": "Kedarnath lies in the Mandakini valley, which meets the Alaknanda at Rudraprayag."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "polity",
+      "question": "उत्तराखंड में विधानसभा का विघटन कौन कर सकता है?",
+      "options": [
+        "राष्ट्रपति",
+        "अध्यक्ष",
+        "मुख्यमंत्री",
+        "राज्यपाल"
+      ],
+      "correctIndex": 3,
+      "explanation": "विधानसभा का विघटन राज्यपाल करते हैं, जो मंत्रिपरिषद की सलाह पर होता है। विघटन के बाद नए चुनाव की प्रक्रिया शुरू होती है।",
+      "subCategory": "विधानसभा व चुनाव",
+      "questionType": "mcq",
+      "uuid": "m03-ukpol-0040-9f2a-3b4c-667788990940",
+      "difficulty": "medium",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Who can dissolve the Uttarakhand Legislative Assembly?",
+        "options_en": [
+          "President",
+          "Speaker",
+          "Chief Minister",
+          "Governor"
+        ],
+        "explanation_en": "The Governor dissolves the Assembly, normally on the advice of the Council of Ministers."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "history",
+      "question": "गोरखों ने कुमाऊं की राजधानी अल्मोड़ा पर अधिकार किस वर्ष किया था?",
+      "options": [
+        "1791",
+        "1796",
+        "1804",
+        "1815"
+      ],
+      "correctIndex": 1,
+      "explanation": "गोरखों ने 1791 में कुमाऊं पर पहला आक्रमण किया और 1796 में अल्मोड़ा पर अधिकार कर लिया, जिससे कुमाऊं में गोरखा शासन स्थापित हुआ। इसके बाद 1804 तक गोरखों ने गढ़वाल पर भी नियंत्रण कर लिया।",
+      "subCategory": "गोरखा शासन व अंग्रेज युग",
+      "questionType": "mcq",
+      "uuid": "m03-ukhist-0026-8e1f-2a3b-556677889926",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "In which year did the Gorkhas capture Almora, the capital of Kumaon?",
+        "options_en": [
+          "1791",
+          "1796",
+          "1804",
+          "1815"
+        ],
+        "explanation_en": "The Gorkhas first attacked Kumaon in 1791 and captured Almora in 1796, establishing Gorkha rule there."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    },
+    {
+      "subject_id": "agriculture",
+      "question": "उत्तराखंड में 'माल्टा' किस फल से संबंधित है?",
+      "options": [
+        "आम",
+        "संतरा प्रजाति का फल",
+        "सेब",
+        "अमरूद"
+      ],
+      "correctIndex": 1,
+      "explanation": "माल्टा संतरे की प्रजाति का फल है, जो कुमाऊं में उगाया जाता है और अपने रस तथा स्वाद के लिए प्रसिद्ध है। यह राज्य के उद्यान उत्पादन का महत्वपूर्ण हिस्सा है।",
+      "subCategory": "कृषि व उद्यान",
+      "questionType": "mcq",
+      "uuid": "m03-ukecon-0030-2b3c-4d5e-889900112230",
+      "difficulty": "easy",
+      "tags": [
+        "UK-EXAM-PRO",
+        "Mock-03"
+      ],
+      "extra_data": {
+        "question_en": "Malta in Uttarakhand relates to which fruit?",
+        "options_en": [
+          "Mango",
+          "A citrus fruit",
+          "Apple",
+          "Guava"
+        ],
+        "explanation_en": "Malta is a citrus fruit grown in Kumaon and known for its juice."
+      },
+      "postId": "uksssc_inter_level",
+      "examId": "uksssc_inter_level",
+      "post_id": "uksssc_inter_level",
+      "exam_id": "uksssc_inter_level"
+    }
+  ]
+}
