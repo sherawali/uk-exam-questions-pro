@@ -3993,24 +3993,24 @@
       "subject_id": "reasoning",
       "question": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 17 × 2 - 3 = ?",
       "options": [
-        "48",
+        "11",
         "45",
         "47",
         "22"
       ],
-      "correctIndex": 1,
-      "answer": "45",
-      "explanation": "'×' → '-', '-' → '×'। 17 - 2 × 3 = 45।",
-      "correctAnswer": "45",
+      "correctIndex": 0,
+      "answer": "11",
+      "explanation": "चिह्न बदलने पर: 17 - 2 × 3 = 17 - 6 = 11 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "11",
       "extra_data": {
         "question_en": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 17 × 2 - 3 = ?",
         "options_en": [
-          "48",
+          "11",
           "45",
           "47",
           "22"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'",
+        "explanation_en": "Replacing the symbols: 17 - 2 × 3 = 17 - 6 = 11 (BODMAS: multiplication before subtraction).",
         "exam": "UKPSC State Exam"
       }
     },

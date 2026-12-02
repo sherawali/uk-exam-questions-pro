@@ -3629,25 +3629,25 @@
       "subject_id": "reasoning",
       "question": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 5 × 3 - 4 = ?",
       "options": [
-        "12",
+        "-7",
         "8",
         "11",
         "4"
       ],
-      "correctIndex": 1,
-      "answer": "8",
-      "explanation": "'×' → '-', '-' → '×'। 5 - 3 × 4 = 8।",
-      "correctAnswer": "8",
+      "correctIndex": 0,
+      "answer": "-7",
+      "explanation": "चिह्न बदलने पर: 5 - 3 × 4 = 5 - 12 = -7 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "-7",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "If '×' means '-' and '-' means '×', then 5 × 3 - 4 = ?",
         "options_en": [
-          "12",
+          "-7",
           "8",
           "11",
           "4"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'"
+        "explanation_en": "Replacing the symbols: 5 - 3 × 4 = 5 - 12 = -7 (BODMAS: multiplication before subtraction)."
       }
     },
     {

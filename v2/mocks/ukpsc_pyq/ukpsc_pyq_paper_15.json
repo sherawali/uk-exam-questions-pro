@@ -3839,22 +3839,22 @@
       "options": [
         "60",
         "70",
-        "17",
+        "52",
         "55"
       ],
-      "correctIndex": 0,
-      "answer": "60",
-      "explanation": "'×' → '+', '+' → '×'। 2 + 10 × 5 = 60।",
-      "correctAnswer": "60",
+      "correctIndex": 2,
+      "answer": "52",
+      "explanation": "चिह्न बदलने पर: 2 + 10 × 5 = 2 + 50 = 52 (BODMAS: पहले गुणा, फिर जोड़)।",
+      "correctAnswer": "52",
       "extra_data": {
         "question_en": "यदि '×' का अर्थ '+' और '+' का अर्थ '×' हो, तो 2 × 10 + 5 = ?",
         "options_en": [
           "60",
           "70",
-          "17",
+          "52",
           "55"
         ],
-        "explanation_en": "'×' → '+', '+' → '×'",
+        "explanation_en": "Replacing the symbols: 2 + 10 × 5 = 2 + 50 = 52 (BODMAS: multiplication before addition).",
         "exam": "UKPSC State Exam"
       }
     },

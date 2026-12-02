@@ -4359,23 +4359,23 @@
       "options": [
         "21",
         "14",
-        "24",
+        "-58",
         "7"
       ],
-      "correctIndex": 1,
-      "answer": "14",
-      "explanation": "'×' → '-', '-' → '×'। 12 - 10 × 7 = 14।",
-      "correctAnswer": "14",
+      "correctIndex": 2,
+      "answer": "-58",
+      "explanation": "चिह्न बदलने पर: 12 - 10 × 7 = 12 - 70 = -58 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "-58",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "If '×' means '-' and '-' means '×', then 12 × 10 - 7 = ?",
         "options_en": [
           "21",
           "14",
-          "24",
+          "-58",
           "7"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'"
+        "explanation_en": "Replacing the symbols: 12 - 10 × 7 = 12 - 70 = -58 (BODMAS: multiplication before subtraction)."
       }
     },
     {

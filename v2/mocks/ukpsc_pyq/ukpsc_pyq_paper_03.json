@@ -4099,22 +4099,22 @@
       "options": [
         "117",
         "126",
-        "135",
+        "78",
         "23"
       ],
-      "correctIndex": 1,
-      "answer": "126",
-      "explanation": "'×' → '+', '+' → '×'। 6 + 8 × 9 = 126।",
-      "correctAnswer": "126",
+      "correctIndex": 2,
+      "answer": "78",
+      "explanation": "चिह्न बदलने पर: 6 + 8 × 9 = 6 + 72 = 78 (BODMAS: पहले गुणा, फिर जोड़)।",
+      "correctAnswer": "78",
       "extra_data": {
         "question_en": "If '×' means '+' and '+' means '×', then 6 × 8 + 9 = ?",
         "options_en": [
           "117",
           "126",
-          "135",
+          "78",
           "23"
         ],
-        "explanation_en": "'×' → '+', '+' → '×'",
+        "explanation_en": "Replacing the symbols: 6 + 8 × 9 = 6 + 72 = 78 (BODMAS: multiplication before addition).",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4201,24 +4201,24 @@
       "subject_id": "reasoning",
       "question": "यदि '÷' का अर्थ '+' और '+' का अर्थ '÷' हो, तो 2 ÷ 4 + 6 = ?",
       "options": [
-        "12",
+        "8/3",
         "5",
         "7",
         "1"
       ],
-      "correctIndex": 3,
-      "answer": "1",
-      "explanation": "'÷' → '+', '+' → '÷'। 2 + 4 ÷ 6 = 1।",
-      "correctAnswer": "1",
+      "correctIndex": 0,
+      "answer": "8/3",
+      "explanation": "चिह्न बदलने पर: 2 + 4 ÷ 6 = 2 + 2/3 = 8/3 (BODMAS: पहले भाग, फिर जोड़)।",
+      "correctAnswer": "8/3",
       "extra_data": {
         "question_en": "If '÷' means '+' and '+' means '÷', then 2 ÷ 4 + 6 = ?",
         "options_en": [
-          "12",
+          "8/3",
           "5",
           "7",
           "1"
         ],
-        "explanation_en": "'÷' → '+', '+' → '÷'",
+        "explanation_en": "Replacing the symbols: 2 + 4 ÷ 6 = 2 + 2/3 = 8/3 (BODMAS: division before addition).",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4333,22 +4333,22 @@
       "options": [
         "32",
         "50",
-        "54",
+        "-27",
         "45"
       ],
-      "correctIndex": 3,
-      "answer": "45",
-      "explanation": "'×' → '-', '-' → '×'। 18 - 9 × 5 = 45।",
-      "correctAnswer": "45",
+      "correctIndex": 2,
+      "answer": "-27",
+      "explanation": "चिह्न बदलने पर: 18 - 9 × 5 = 18 - 45 = -27 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "-27",
       "extra_data": {
         "question_en": "If '×' means '-' and '-' means '×', then 18 × 9 - 5 = ?",
         "options_en": [
           "32",
           "50",
-          "54",
+          "-27",
           "45"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'",
+        "explanation_en": "Replacing the symbols: 18 - 9 × 5 = 18 - 45 = -27 (BODMAS: multiplication before subtraction).",
         "exam": "UKPSC State Exam"
       }
     },

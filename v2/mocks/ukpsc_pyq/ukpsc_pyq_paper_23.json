@@ -3579,23 +3579,23 @@
       "options": [
         "66",
         "72",
-        "74",
+        "-29",
         "33"
       ],
-      "correctIndex": 0,
-      "answer": "66",
-      "explanation": "'×' → '-', '-' → '×'। 19 - 8 × 6 = 66।",
-      "correctAnswer": "66",
+      "correctIndex": 2,
+      "answer": "-29",
+      "explanation": "चिह्न बदलने पर: 19 - 8 × 6 = 19 - 48 = -29 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "-29",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "If '×' means '-' and '-' means '×', then 19 × 8 - 6 = ?",
         "options_en": [
           "66",
           "72",
-          "74",
+          "-29",
           "33"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'"
+        "explanation_en": "Replacing the symbols: 19 - 8 × 6 = 19 - 48 = -29 (BODMAS: multiplication before subtraction)."
       }
     },
     {
