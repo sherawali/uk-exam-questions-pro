@@ -3523,26 +3523,26 @@
     {
       "id": "ukpsc_4554fa5bf230",
       "subject_id": "reasoning",
-      "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+      "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
       "options": [
-        "1697",
-        "1605",
-        "1701",
-        "1601"
+        "46",
+        "41",
+        "42",
+        "22"
       ],
-      "correctIndex": 3,
-      "answer": "1601",
-      "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
-      "correctAnswer": "1601",
+      "correctIndex": 2,
+      "answer": "42",
+      "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
+      "correctAnswer": "42",
       "extra_data": {
-        "question_en": "?",
+        "question_en": "If PIPE is written as 46, how will TAPE be written?",
         "options_en": [
-          "'1'6'9'7'",
-          "'1'6'0'5'",
-          "'1'7'0'1'",
-          "'1'6'0'1'"
+          "46",
+          "41",
+          "42",
+          "22"
         ],
-        "explanation_en": "'P'('1'6')'×'1'0' '+' 'I'('9')'×'?' '+' 'P'('1'6')'×'?' '+' 'E'('5')' '=' '1'6'+'9'+'1'6'+'5' '=' '4'6',' 'n'o't' '1'6'9'5'",
+        "explanation_en": "The code is the sum of the alphabet positions of the letters: P(16) + I(9) + P(16) + E(5) = 46. Hence T(20) + A(1) + P(16) + E(5) = 42.",
         "exam": "UKPSC State Exam"
       }
     },
