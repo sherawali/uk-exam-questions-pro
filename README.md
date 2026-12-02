@@ -3,9 +3,11 @@ Premium Question Bank & Cloud Synchronization Engine for Devbhoomi Guru App (UKP
 
 ---
 
-## 🏛️ Comprehensive Audit Reports (2026-11-16)
+## 🏛️ Audit Reports
 
-The application and question repository have undergone a deep 360-degree architectural, security, database, and UI/UX audit:
+- 📚 **[Question-bank content audit (2026-12-02)](./audit-reports/06_QUESTION_CONTENT_AUDIT.md)** — factual corrections, source checks, coverage, and limitations.
+
+The application also underwent a 360-degree architectural, security, database, and UI/UX audit on 2026-11-16:
 
 - 📊 **[Master 360° Deep Architectural Audit Report](./audit-reports/MASTER_360_AUDIT_REPORT.md)**
 - 💾 **[Pillar 1: Database, SQLite & Sync Engine Audit](./audit-reports/01_DATABASE_AND_SYNC_AUDIT.md)**
