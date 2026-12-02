@@ -4047,23 +4047,23 @@
       "options": [
         "9",
         "0",
-        "25",
+        "-64",
         "-9"
       ],
-      "correctIndex": 1,
-      "answer": "0",
-      "explanation": "'×' → '-', '-' → '×'। 8 - 8 × 9 = 0।",
-      "correctAnswer": "0",
+      "correctIndex": 2,
+      "answer": "-64",
+      "explanation": "चिह्न बदलने पर: 8 - 8 × 9 = 8 - 72 = -64 (BODMAS: पहले गुणा, फिर घटाव)।",
+      "correctAnswer": "-64",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "If '×' means '-' and '-' means '×', then 8 × 8 - 9 = ?",
         "options_en": [
           "9",
           "0",
-          "25",
+          "-64",
           "-9"
         ],
-        "explanation_en": "'×' → '-', '-' → '×'"
+        "explanation_en": "Replacing the symbols: 8 - 8 × 9 = 8 - 72 = -64 (BODMAS: multiplication before subtraction)."
       }
     },
     {

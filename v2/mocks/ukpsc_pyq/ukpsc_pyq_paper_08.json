@@ -4176,23 +4176,23 @@
       "question": "यदि '÷' का अर्थ '+' और '+' का अर्थ '÷' हो, तो 16 ÷ 4 + 10 = ?",
       "options": [
         "6",
-        "-8",
+        "16.4",
         "2",
         "12"
       ],
-      "correctIndex": 2,
-      "answer": "2",
-      "explanation": "'÷' → '+', '+' → '÷'। 16 + 4 ÷ 10 = 2।",
-      "correctAnswer": "2",
+      "correctIndex": 1,
+      "answer": "16.4",
+      "explanation": "चिह्न बदलने पर: 16 + 4 ÷ 10 = 16 + 0.4 = 16.4 (BODMAS: पहले भाग, फिर जोड़)।",
+      "correctAnswer": "16.4",
       "extra_data": {
         "question_en": "If '÷' means '+' and '+' means '÷', then 16 ÷ 4 + 10 = ?",
         "options_en": [
           "6",
-          "-8",
+          "16.4",
           "2",
           "12"
         ],
-        "explanation_en": "'÷' → '+', '+' → '÷'",
+        "explanation_en": "Replacing the symbols: 16 + 4 ÷ 10 = 16 + 0.4 = 16.4 (BODMAS: division before addition).",
         "exam": "UKPSC State Exam"
       }
     },

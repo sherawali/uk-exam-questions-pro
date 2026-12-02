@@ -8270,11 +8270,11 @@
       "options": [
         "66",
         "72",
-        "74",
+        "-29",
         "33"
       ],
-      "correctIndex": 0,
-      "explanation": "'×' → '-', '-' → '×'। 19 - 8 × 6 = 66।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 19 - 8 × 6 = 19 - 48 = -29 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8288,13 +8288,13 @@
     {
       "question": "यदि '÷' का अर्थ '+' और '+' का अर्थ '÷' हो, तो 2 ÷ 4 + 6 = ?",
       "options": [
-        "12",
+        "8/3",
         "5",
         "7",
         "1"
       ],
-      "correctIndex": 3,
-      "explanation": "'÷' → '+', '+' → '÷'। 2 + 4 ÷ 6 = 1।",
+      "correctIndex": 0,
+      "explanation": "चिह्न बदलने पर: 2 + 4 ÷ 6 = 2 + 2/3 = 8/3 (BODMAS: पहले भाग, फिर जोड़)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8310,11 +8310,11 @@
       "options": [
         "21",
         "14",
-        "24",
+        "-58",
         "7"
       ],
-      "correctIndex": 1,
-      "explanation": "'×' → '-', '-' → '×'। 12 - 10 × 7 = 14।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 12 - 10 × 7 = 12 - 70 = -58 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8348,13 +8348,13 @@
     {
       "question": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 17 × 2 - 3 = ?",
       "options": [
-        "48",
+        "11",
         "45",
         "47",
         "22"
       ],
-      "correctIndex": 1,
-      "explanation": "'×' → '-', '-' → '×'। 17 - 2 × 3 = 45।",
+      "correctIndex": 0,
+      "explanation": "चिह्न बदलने पर: 17 - 2 × 3 = 17 - 6 = 11 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8368,13 +8368,13 @@
     {
       "question": "यदि '×' का अर्थ '-' और '-' का अर्थ '×' हो, तो 5 × 3 - 4 = ?",
       "options": [
-        "12",
+        "-7",
         "8",
         "11",
         "4"
       ],
-      "correctIndex": 1,
-      "explanation": "'×' → '-', '-' → '×'। 5 - 3 × 4 = 8।",
+      "correctIndex": 0,
+      "explanation": "चिह्न बदलने पर: 5 - 3 × 4 = 5 - 12 = -7 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8389,12 +8389,12 @@
       "question": "यदि '÷' का अर्थ '+' और '+' का अर्थ '÷' हो, तो 16 ÷ 4 + 10 = ?",
       "options": [
         "6",
-        "-8",
+        "16.4",
         "2",
         "12"
       ],
-      "correctIndex": 2,
-      "explanation": "'÷' → '+', '+' → '÷'। 16 + 4 ÷ 10 = 2।",
+      "correctIndex": 1,
+      "explanation": "चिह्न बदलने पर: 16 + 4 ÷ 10 = 16 + 0.4 = 16.4 (BODMAS: पहले भाग, फिर जोड़)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8470,11 +8470,11 @@
       "options": [
         "117",
         "126",
-        "135",
+        "78",
         "23"
       ],
-      "correctIndex": 1,
-      "explanation": "'×' → '+', '+' → '×'। 6 + 8 × 9 = 126।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 6 + 8 × 9 = 6 + 72 = 78 (BODMAS: पहले गुणा, फिर जोड़)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8530,11 +8530,11 @@
       "options": [
         "32",
         "50",
-        "54",
+        "-27",
         "45"
       ],
-      "correctIndex": 3,
-      "explanation": "'×' → '-', '-' → '×'। 18 - 9 × 5 = 45।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 18 - 9 × 5 = 18 - 45 = -27 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8650,11 +8650,11 @@
       "options": [
         "60",
         "70",
-        "17",
+        "52",
         "55"
       ],
-      "correctIndex": 0,
-      "explanation": "'×' → '+', '+' → '×'। 2 + 10 × 5 = 60।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 2 + 10 × 5 = 2 + 50 = 52 (BODMAS: पहले गुणा, फिर जोड़)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -8690,11 +8690,11 @@
       "options": [
         "9",
         "0",
-        "25",
+        "-64",
         "-9"
       ],
-      "correctIndex": 1,
-      "explanation": "'×' → '-', '-' → '×'। 8 - 8 × 9 = 0।",
+      "correctIndex": 2,
+      "explanation": "चिह्न बदलने पर: 8 - 8 × 9 = 8 - 72 = -64 (BODMAS: पहले गुणा, फिर घटाव)।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
