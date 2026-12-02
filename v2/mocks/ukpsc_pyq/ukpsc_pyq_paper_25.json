@@ -3998,10 +3998,10 @@
         "शनिवार",
         "मंगलवार"
       ],
-      "correctIndex": 0,
-      "answer": "रविवार",
-      "explanation": "कल शुक्रवार है, तो आज गुरुवार है, परसों रविवार होगा।",
-      "correctAnswer": "रविवार",
+      "correctIndex": 2,
+      "answer": "शनिवार",
+      "explanation": "कल शुक्रवार है, तो आज गुरुवार है और परसों शनिवार होगा।",
+      "correctAnswer": "शनिवार",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "If tomorrow is Friday, what day will it be the day after tomorrow?",
@@ -4011,7 +4011,7 @@
           "Saturday",
           "Tuesday"
         ],
-        "explanation_en": "Tomorrow is Friday, today is Thursday, the day after tomorrow will be Sunday"
+        "explanation_en": "Tomorrow is Friday, today is Thursday, so the day after tomorrow will be Saturday."
       }
     },
     {

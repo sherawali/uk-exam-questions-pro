@@ -1,35 +1,35 @@
 {
   "questions": [
     {
-      "question": "पाँच मित्र A, B, C, D और E की लंबाइयाँ भिन्न हैं। C, A से लंबा है लेकिन D से छोटा है। E सबसे लंबा नहीं है तथा D, B से लंबा है। यदि B सबसे छोटा है, तो इनमें सबसे छोटा व्यक्ति कौन है?",
+      "question": "पाँच मित्र A, B, C, D और E की लंबाइयाँ भिन्न हैं। C, A से लंबा है लेकिन D से छोटा है। E सबसे लंबा नहीं है तथा D, B से लंबा है। यदि B सबसे छोटा है, तो इनमें सबसे लंबा व्यक्ति कौन है?",
       "options": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "correctIndex": 1,
-      "explanation": "दी गई शर्तों के अनुसार: D > C > A तथा D > B। प्रश्न की स्पष्ट शर्त अनुसार B की लंबाई सबसे कम है। अतः दिए गए समूह में सबसे छोटा व्यक्ति B है (विकल्प B सही है)।",
+      "correctIndex": 3,
+      "explanation": "शर्तों से D > C > A तथा D > B। E सबसे लंबा नहीं है, इसलिए सबसे लंबा व्यक्ति D है।",
       "subCategory": "तार्किक क्रम एवं व्यवस्था परीक्षण",
       "difficulty": "easy",
       "examTarget": [
         "both"
       ],
       "questionType": "mcq",
-      "uuid": "21bd1c62-15c8-53a2-8646-466998eb4268",
+      "uuid": "8ea06369-6fb6-51e6-80d4-06fd2f9e2b96",
       "tags": [
         "UK-EXAM-PRO",
         "Reasoning"
       ],
       "extra_data": {
-        "question_en": "Five friends A, B, C, D, and E have different heights. C is taller than A but shorter than D. E is not the tallest and D is taller than B. If B is the shortest, who among them is the shortest person?",
+        "question_en": "Five friends A, B, C, D, and E have different heights. C is taller than A but shorter than D. E is not the tallest and D is taller than B. If B is the shortest, who among them is the tallest?",
         "options_en": [
           "A",
           "B",
           "C",
           "D"
         ],
-        "explanation_en": "Based on the given conditions, B is determined to be the shortest person. Hence Option B is correct.",
+        "explanation_en": "From the conditions, D > C > A and D > B. Since E is not the tallest, D is the tallest.",
         "raw_topic": "तार्किक क्रम एवं व्यवस्था परीक्षण"
       },
       "topic": "क्रम व्यवस्था, बैठक व्यवस्था व पहेली"
@@ -1869,15 +1869,15 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+      "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
       "options": [
-        "1697",
-        "1605",
-        "1701",
-        "1601"
+        "46",
+        "41",
+        "42",
+        "22"
       ],
-      "correctIndex": 3,
-      "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
+      "correctIndex": 2,
+      "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
       "category": "Reasoning",
       "subCategory": "Coding Decoding",
       "difficulty": "easy",
@@ -1885,7 +1885,7 @@
       "examTarget": [
         "both"
       ],
-      "uuid": "94a31804-5472-5dd3-b43c-c759366476ba",
+      "uuid": "7b5f669b-e19d-5033-96c6-1ed4d5f0a127",
       "tags": [
         "UK-EXAM-PRO",
         "Reasoning"
@@ -2031,8 +2031,8 @@
         "1.5",
         "1.8"
       ],
-      "correctIndex": 0,
-      "explanation": "54 ÷ 45 = 1 (शून्य के साथ) = 1।",
+      "correctIndex": 1,
+      "explanation": "54 ÷ 45 = 54/45 = 6/5 = 1.2।",
       "category": "Reasoning",
       "subCategory": "Mathematical Operations",
       "difficulty": "easy",
