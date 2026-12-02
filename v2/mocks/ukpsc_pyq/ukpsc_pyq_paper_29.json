@@ -3464,8 +3464,8 @@
         "शनिवार",
         "मंगलवार"
       ],
-      "correctIndex": 0,
-      "explanation": "कल शुक्रवार है, तो आज गुरुवार है, परसों रविवार होगा।",
+      "correctIndex": 2,
+      "explanation": "कल शुक्रवार है, तो आज गुरुवार है और परसों शनिवार होगा।",
       "subCategory": "कैलेंडर",
       "difficulty": "easy",
       "questionType": "reasoning",
@@ -3483,7 +3483,7 @@
           "Tuesday"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "Tomorrow is Friday, today is Thursday, the day after tomorrow will be Sunday"
+        "explanation_en": "Tomorrow is Friday, today is Thursday, so the day after tomorrow will be Saturday."
       }
     },
     {
@@ -4225,15 +4225,15 @@
     {
       "subject_id": "reasoning",
       "uuid": "b6926b99-89f7-4915-90e7-715961a94935",
-      "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+      "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
       "options": [
-        "1697",
-        "1605",
-        "1701",
-        "1601"
+        "46",
+        "41",
+        "42",
+        "22"
       ],
-      "correctIndex": 3,
-      "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
+      "correctIndex": 2,
+      "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
       "subCategory": "Coding Decoding",
       "difficulty": "easy",
       "questionType": "reasoning",
@@ -4243,15 +4243,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "If PIPE is written as 1695 then what will TAPE be written as?",
+        "question_en": "If PIPE is written as 46, how will TAPE be written?",
         "options_en": [
-          "1697",
-          "1605",
-          "1701",
-          "1601"
+          "46",
+          "41",
+          "42",
+          "22"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "P(16)×10 + I(9)×? +P(16)×? + E(5) = 16+9+16+5 = 46, not 1695"
+        "explanation_en": "The code is the sum of the alphabet positions of the letters: P(16) + I(9) + P(16) + E(5) = 46. Hence T(20) + A(1) + P(16) + E(5) = 42."
       }
     },
     {
@@ -4616,8 +4616,8 @@
         "1.5",
         "1.8"
       ],
-      "correctIndex": 0,
-      "explanation": "54 ÷ 45 = 1 (शून्य के साथ) = 1।",
+      "correctIndex": 1,
+      "explanation": "54 ÷ 45 = 54/45 = 6/5 = 1.2।",
       "subCategory": "Mathematical Operations",
       "difficulty": "easy",
       "questionType": "reasoning",
@@ -4635,7 +4635,7 @@
           "1.8"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "54 ÷ 45 = 1 (with zeros) = 1"
+        "explanation_en": "54 ÷ 45 = 54/45 = 6/5 = 1.2."
       }
     },
     {

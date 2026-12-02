@@ -61443,7 +61443,7 @@
           "uuid": "ukpsc_pyq_3111",
           "subject_en": "Science",
           "topic_en": "Physics - Magnetism",
-          "question": "यदि 109 इलेक्ट्रॉन एक शरीर से दूसरे शरीर में हर सेकंड में आगे बढ़ते हैं तो दूसरे शरीर पर 1 कोलोम्ब चार्ज प्राप्त करने के लिए कितना समय लगता है?",
+          "question": "यदि 10⁹ इलेक्ट्रॉन एक शरीर से दूसरे शरीर में हर सेकंड में आगे बढ़ते हैं तो दूसरे शरीर पर 1 कोलोम्ब चार्ज प्राप्त करने के लिए कितना समय लगता है?",
           "options": [
             "लगभग 2000 वर्ष",
             "लगभग 200 वर्ष",
@@ -61452,7 +61452,7 @@
           ],
           "correctIndex": 1,
           "correctAnswer": "लगभग 200 वर्ष",
-          "explanation": "व्याख्या: दिए गए, 109 इलेक्ट्रॉन 1 सेकंड लेता है तो, 1 इलेक्ट्रॉन → 9 10 1 सेकंड लेता है और हम जानते हैं, 1C = 6.242 × 1018 इलेक्ट्रॉन 6.242 × 1018 इलेक्ट्रॉन → 18 9 6.242 10 × = 6.242 × 10 सेकंड 1 वर्ष = 3 × 107 सेकंड 1 सेकंड = 7 1 वर्ष 3 10 × 6.242 × 109 सेकंड = 9 7 6.242 10 वर्ष 3 10 × × = 2.086 × 102 = 208 वर्ष। ≈ 200 वर्ष। विकल्प के अनुसार, सही उत्तर ≈ 200 वर्ष है।",
+          "explanation": "1 कूलॉम (C) = 6.242 × 10¹⁸ इलेक्ट्रॉन। प्रति सेकंड 10⁹ इलेक्ट्रॉन जाते हैं, अतः समय = (6.242 × 10¹⁸) ÷ 10⁹ = 6.242 × 10⁹ सेकंड। 1 वर्ष = 3 × 10⁷ सेकंड, अतः समय = (6.242 × 10⁹) ÷ (3 × 10⁷) = 2.08 × 10² = 208 वर्ष ≈ 200 वर्ष।",
           "subCategory": "भौतिकी — चुंबकत्व",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -61460,14 +61460,14 @@
             "exam": "UK PSC AE 2013",
             "subject_en": "Science",
             "topic_en": "Physics - Magnetism",
-            "question_en": "If 109 electrons move out of a body to another body every second then how much time it requires to get a 1 coulomb charge on the other body? [Given that: 1 yr ≈ 3 ×107 sec]",
+            "question_en": "If 10⁹ electrons move out of a body to another body every second, how much time does it take to get a 1 coulomb charge on the other body? [Given that: 1 yr ≈ 3 × 10⁷ sec]",
             "options_en": [
               "About 2000 years",
               "About 200 years",
               "About 20 years",
               "About 02 years"
             ],
-            "explanation_en": "Given, 109 electron takes 1 sec So, 1 electron takes → 9 10 1 sec and we know, 1C = 6.242 × 1018 electron ∴ 6.242 × 1018 electrons takes → 18 9 6.242 10 10 × = 6.242 × 109 sec 1 Year = 3×107 sec 1 Second = 7 1 Yr. 3 10 × 6.242×109 Sec. = 9 7 6.242 10 Yr. 3 10 × × = 2.086×102 = 208 yr. ≈ 200 yr. According to the option, the correct answer is ≈ 200 year."
+            "explanation_en": "1 C = 6.242 × 10¹⁸ electrons. At 10⁹ electrons per second, time = 6.242 × 10¹⁸ ÷ 10⁹ = 6.242 × 10⁹ s. Since 1 year = 3 × 10⁷ s, time = 6.242 × 10⁹ ÷ (3 × 10⁷) = 2.08 × 10² = 208 years ≈ 200 years."
           },
           "subject_id": "science"
         },
@@ -74287,10 +74287,10 @@
             "1.5",
             "1.8"
           ],
-          "correctIndex": 0,
-          "answer": "1",
-          "explanation": "54 ÷ 45 = 1 (शून्य के साथ) = 1।",
-          "correctAnswer": "1",
+          "correctIndex": 1,
+          "answer": "1.2",
+          "explanation": "54 ÷ 45 = 54/45 = 6/5 = 1.2।",
+          "correctAnswer": "1.2",
           "extra_data": {
             "question_en": "What will be the answer if 54 is divided by 45?",
             "options_en": [
@@ -74299,7 +74299,7 @@
               "1.5",
               "1.8"
             ],
-            "explanation_en": "54 ÷ 45 = 1 (with zeros) = 1",
+            "explanation_en": "54 ÷ 45 = 54/45 = 6/5 = 1.2.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -74568,7 +74568,7 @@
           "topic_en": "Medieval History - Khilji Dynasty",
           "question": "सुल्तान बनने से पहले निम्नलिखित में से कौन करा के गवर्नर के रूप में भी कार्य किया था?",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "जलालद्दीन खिलजी",
             "सिकंदर लोदी",
             "अलौद्दीन खिलजी"
@@ -75200,14 +75200,14 @@
           "topic_en": "Medieval History - Delhi Sultanate",
           "question": "निम्नलिखित में से किस शासक ने भारत में पहली बार इक्टा का परिचय दिया था",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "बाल्बान",
             "अलाउद्दीन खिलजी",
             "रज़िया"
           ],
           "correctIndex": 0,
-          "correctAnswer": "इल्तुमिश",
-          "explanation": "व्याख्या: इक्टा प्रणाली को इल्तुमिश शासन के दौरान भारत में पेश किया गया था। इक्टा प्रणाली में, दिल्ली सुल्तानता के भूमि को इक्टा नामक कई बड़े और छोटे क्षेत्रों में विभाजित किया गया था और इन इक्टा को सुल्तान के सैनिकों, अधिकारियों और कुलीनों को सौंपा गया था।",
+          "correctAnswer": "इल्तुतमिश",
+          "explanation": "व्याख्या: इक्टा प्रणाली को इल्तुतमिश शासन के दौरान भारत में पेश किया गया था। इक्टा प्रणाली में, दिल्ली सुल्तानता के भूमि को इक्टा नामक कई बड़े और छोटे क्षेत्रों में विभाजित किया गया था और इन इक्टा को सुल्तान के सैनिकों, अधिकारियों और कुलीनों को सौंपा गया था।",
           "subCategory": "मध्यकालीन इतिहास — दिल्ली सुल्तानता",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -75523,7 +75523,7 @@
           ],
           "correctIndex": 0,
           "correctAnswer": "1236 ईस्वी",
-          "explanation": "व्याख्या: इल्तुमिश की बेटी रज़िया सुल्तान वर्ष 1236 में दिल्ली की शासक बनीं। इल्तुमिश के सभी बेटे खराब योग्यता वाले थे इसलिए उन्होंने रज़िया को अगला शासक घोषित किया था। इल्तुमिश की मृत्यु के बाद 1236 में वह भारत की पहली महिला सुल्तान बनीं और उनका शासन 1240 में समाप्त हो गया।",
+          "explanation": "व्याख्या: इल्तुतमिश की बेटी रज़िया सुल्तान वर्ष 1236 में दिल्ली की शासक बनीं। इल्तुतमिश के सभी बेटे खराब योग्यता वाले थे इसलिए उन्होंने रज़िया को अगला शासक घोषित किया था। इल्तुतमिश की मृत्यु के बाद 1236 में वह भारत की पहली महिला सुल्तान बनीं और उनका शासन 1240 में समाप्त हो गया।",
           "subCategory": "मध्यकालीन इतिहास — दिल्ली सुल्तानता",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -75803,10 +75803,10 @@
             "मोहम्मद बिन तुगलक",
             "अलौद्दीन खलजी",
             "बाल्बान",
-            "इल्तुमिश"
+            "इल्तुतमिश"
           ],
           "correctIndex": 3,
-          "correctAnswer": "इल्तुमिश",
+          "correctAnswer": "इल्तुतमिश",
           "explanation": "व्याख्या: दिल्ली सल्तनत के शुरुआती तुर्की शासक इलतुमिश (1210-1236) ने जिताल (कंपर) और टंक (चांदी) के सिक्के पेश किए।",
           "subCategory": "मध्यकालीन इतिहास — दिल्ली सुल्तानता",
           "difficulty": "medium",
@@ -76087,11 +76087,11 @@
             "बाल्बान",
             "रज़ीया सुल्तान",
             "फ़िरोज़़ाह तुग्लक़",
-            "इल्तुमिश"
+            "इल्तुतमिश"
           ],
           "correctIndex": 3,
-          "correctAnswer": "इल्तुमिश",
-          "explanation": "व्याख्या: सही उत्तर है (घ) इल्तुमिश का तुर्कान-इ-चाहलगानी, 40 तुर्की और गैर-तुर्की दासों की एक परिषद थी जो इल्तुमिश की इच्छा के अनुसार दिल्ली सुल्तान का प्रशासन करती थी। परिषद का गठन सम्राट को उनकी प्रशासनिक और राजनीतिक अधिकारों के प्रयोग में सहायता करने के लिए किया गया था।",
+          "correctAnswer": "इल्तुतमिश",
+          "explanation": "व्याख्या: सही उत्तर है (घ) इल्तुतमिश का तुर्कान-इ-चाहलगानी, 40 तुर्की और गैर-तुर्की दासों की एक परिषद थी जो इल्तुतमिश की इच्छा के अनुसार दिल्ली सुल्तान का प्रशासन करती थी। परिषद का गठन सम्राट को उनकी प्रशासनिक और राजनीतिक अधिकारों के प्रयोग में सहायता करने के लिए किया गया था।",
           "subCategory": "मध्यकालीन इतिहास — दिल्ली सुल्तानता",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -76342,7 +76342,7 @@
             "इल्तुतमिश"
           ],
           "correctIndex": 3,
-          "correctAnswer": "इल्तुमिश",
+          "correctAnswer": "इल्तुतमिश",
           "explanation": "व्याख्या: कुतुब मीनार की नींव कुतुबुद्दीन ऐबक ने 1199 ई. में रखी थी, लेकिन इसका निर्माण कार्य शम्मुद्दीन इल्तुतमिश ने पूरा कराया था। बाद में फिरोज़ शाह तुगलक ने क्षतिग्रस्त होने पर इसकी मरम्मत कराई थी।",
           "subCategory": "मध्यकालीन इतिहास — दिल्ली सुल्तानता",
           "difficulty": "medium",
@@ -78921,7 +78921,7 @@
           "topic_en": "Medieval History - Tughlaq Dynasty",
           "question": "दिल्ली सुल्तानता के किस शासक ने बाजार नीति को मजबूती से लागू किया?",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "बाल्बान",
             "अलौद्दीन खिलजी",
             "मुहम्मद बिन तुगलक"
@@ -79237,7 +79237,7 @@
           "topic_en": "Medieval History - Tughlaq Dynasty",
           "question": "दिल्ली सुल्तानता के किस शासक ने बाजार नीति को मजबूती से लागू किया?",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "बाल्बान",
             "अलौद्दीन खलजी",
             "मुहम्मद बिन तुगलक"
@@ -79270,7 +79270,7 @@
           "question": "दिल्ली के किस सुल्तान ने कई नहरें बनाईं?",
           "options": [
             "फिरोज शाह तुगलक",
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "अलौद्दीन खिलजी",
             "बाहलो लोदी"
           ],
@@ -79588,7 +79588,7 @@
             "फ़िरोज़़ाह तुग्लक़",
             "अलाउद्दीन खलजी",
             "मुहम्मद- बिन तुगलक",
-            "इल्तुमिश"
+            "इल्तुतमिश"
           ],
           "correctIndex": 0,
           "correctAnswer": "फ़िरोज़़ाह तुग्लक़",
@@ -80877,7 +80877,7 @@
           "topic_en": "Medieval History - Tughlaq Dynasty",
           "question": "निम्नलिखित में से किसने अपनी आत्मकथा लिखी?",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "अलौद्दीन खिलजी",
             "फिरोज शाह तुगलक",
             "बाल्बान"
@@ -81033,7 +81033,7 @@
           "topic_en": "Medieval History - Tughlaq Dynasty",
           "question": "प्रथम सुल्तान जिन्होंने हिंदू धर्म ग्रंथों का फारसी भाषा में अनुवाद करने का काम शुरू किया,",
           "options": [
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "अलौद्दीन खिलजी",
             "मोहम्मद बिन तुगलक",
             "फ़िरोज़-शाह-तुगलक"
@@ -83372,7 +83372,7 @@
           "options": [
             "सिकंदर लोदी",
             "मुहम्मद बिन तुगलक",
-            "इल्तुमिश",
+            "इल्तुतमिश",
             "फिरोज़ तुगलक"
           ],
           "correctIndex": 3,
@@ -84952,11 +84952,11 @@
           "options": [
             "इल्तुत्मिश की कब्र",
             "गियास-उद-दीन तुगलक की कब्र",
-            "अलई दरवाज़ा",
+            "अलाई दरवाज़ा",
             "क्ववात-उल-इस्लाम मस्जिद"
           ],
           "correctIndex": 2,
-          "correctAnswer": "अलई दरवाज़ा",
+          "correctAnswer": "अलाई दरवाज़ा",
           "explanation": "व्याख्या: घोड़े के जूते के आर्क को पहली बार अलाई दरवाजा में पेश किया गया था। अलाई दरवाजा को अलाउद्दीन खिलजी ने क्वौत-उल-इस्लाम मस्जिद के स्तंभों के घेरे को बढ़ाकर और उन्हें दो गेटवे प्रदान करके बनाया था। इस और खिलजी द्वारा निर्मित अन्य इमारतों में, एक तेज घोड़े के हथेली के रूप में असली आर्क, चौड़ा गुंबद, स्क्विंच के नीचे गहरे आर्क, छिद्रित खिड़कियां, शिलालेख बैंड और संगमर से राहत वाले लाल रेत पत्थर का उपयोग खिलजी वास्तुकला की विशेषताएं हैं।",
           "subCategory": "मध्यकालीन इतिहास — कला संस्कृति वास्तुकला और साहित्य",
           "difficulty": "medium",
@@ -85644,7 +85644,7 @@
             "सिरी दरवाज़ा"
           ],
           "correctIndex": 2,
-          "correctAnswer": "अलई दरवाज़ा",
+          "correctAnswer": "अलाई दरवाज़ा",
           "explanation": "व्याख्या: कुतुब मीनार परिसर के दक्षिणी प्रवेश द्वार का नाम 'अलाई दरवाज़ा' है, जिसका निर्माण 1311 ई. में सुल्तान अलाउद्दीन खिलजी ने करवाया था। यह लाल बलुआ पत्थर और सफेद संगमरमर से निर्मित भारत की पहली विशुद्ध इस्लामी वास्तुकला की कृति मानी जाती है।",
           "subCategory": "मध्यकालीन इतिहास — कला संस्कृति वास्तुकला और साहित्य",
           "difficulty": "medium",
@@ -93594,7 +93594,7 @@
             "वल्लभाचार्य"
           ],
           "correctIndex": 1,
-          "correctAnswer": "रामानंद",
+          "correctAnswer": "स्वामी रामानंद",
           "explanation": "व्याख्या: संत कबीर दास जी के गुरु स्वामी रामानंद थे। कबीर दास जी 15वीं शताब्दी के निर्गुण भक्ति शाखा के प्रमुख संत व समाज सुधारक थे। उनकी मुख्य रचनाएं 'साखी', 'सबद' और 'रमैनी' के रूप में 'बीजक' में संकलित हैं।",
           "subCategory": "मध्यकालीन इतिहास — मुगल साम्राज्य",
           "difficulty": "medium",
@@ -109846,7 +109846,7 @@
             "ग्राम"
           ],
           "correctIndex": 2,
-          "correctAnswer": "पर्गाना",
+          "correctAnswer": "परगना",
           "explanation": "व्याख्या: अकबर के शासनकाल में 'अमिल' (या अमल-गुज़ार) नामक अधिकारी को 'परगना' स्तर पर राजस्व संग्रह के लिए नियुक्त किया गया था। अमिल का मुख्य कार्य भू-राजस्व का निर्धारण व वसूली करना तथा कृषकों की सुरक्षा सुनिश्चित करना था।",
           "subCategory": "मध्यकालीन इतिहास — विभिन्न मुगल काल",
           "difficulty": "medium",
@@ -122139,26 +122139,26 @@
         {
           "id": "ukpsc_4554fa5bf230",
           "subject_id": "reasoning",
-          "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+          "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
           "options": [
-            "1697",
-            "1605",
-            "1701",
-            "1601"
+            "46",
+            "41",
+            "42",
+            "22"
           ],
-          "correctIndex": 3,
-          "answer": "1601",
-          "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
-          "correctAnswer": "1601",
+          "correctIndex": 2,
+          "answer": "42",
+          "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
+          "correctAnswer": "42",
           "extra_data": {
-            "question_en": "?",
+            "question_en": "If PIPE is written as 46, how will TAPE be written?",
             "options_en": [
-              "'1'6'9'7'",
-              "'1'6'0'5'",
-              "'1'7'0'1'",
-              "'1'6'0'1'"
+              "46",
+              "41",
+              "42",
+              "22"
             ],
-            "explanation_en": "'P'('1'6')'×'1'0' '+' 'I'('9')'×'?' '+' 'P'('1'6')'×'?' '+' 'E'('5')' '=' '1'6'+'9'+'1'6'+'5' '=' '4'6',' 'n'o't' '1'6'9'5'",
+            "explanation_en": "The code is the sum of the alphabet positions of the letters: P(16) + I(9) + P(16) + E(5) = 46. Hence T(20) + A(1) + P(16) + E(5) = 42.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -140282,10 +140282,10 @@
             "शनिवार",
             "मंगलवार"
           ],
-          "correctIndex": 0,
-          "answer": "रविवार",
-          "explanation": "कल शुक्रवार है, तो आज गुरुवार है, परसों रविवार होगा।",
-          "correctAnswer": "रविवार",
+          "correctIndex": 2,
+          "answer": "शनिवार",
+          "explanation": "कल शुक्रवार है, तो आज गुरुवार है और परसों शनिवार होगा।",
+          "correctAnswer": "शनिवार",
           "extra_data": {
             "exam": "UKPSC State Exam",
             "question_en": "If tomorrow is Friday, what day will it be the day after tomorrow?",
@@ -140295,7 +140295,7 @@
               "Saturday",
               "Tuesday"
             ],
-            "explanation_en": "Tomorrow is Friday, today is Thursday, the day after tomorrow will be Sunday"
+            "explanation_en": "Tomorrow is Friday, today is Thursday, so the day after tomorrow will be Saturday."
           }
         },
         {
@@ -157954,8 +157954,8 @@
             "शनिवार",
             "मंगलवार"
           ],
-          "correctIndex": 0,
-          "explanation": "कल शुक्रवार है, तो आज गुरुवार है, परसों रविवार होगा।",
+          "correctIndex": 2,
+          "explanation": "कल शुक्रवार है, तो आज गुरुवार है और परसों शनिवार होगा।",
           "subCategory": "कैलेंडर",
           "difficulty": "easy",
           "questionType": "reasoning",
@@ -157973,7 +157973,7 @@
               "Tuesday"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Tomorrow is Friday, today is Thursday, the day after tomorrow will be Sunday"
+            "explanation_en": "Tomorrow is Friday, today is Thursday, so the day after tomorrow will be Saturday."
           }
         },
         {
@@ -158715,15 +158715,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "b6926b99-89f7-4915-90e7-715961a94935",
-          "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+          "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
           "options": [
-            "1697",
-            "1605",
-            "1701",
-            "1601"
+            "46",
+            "41",
+            "42",
+            "22"
           ],
-          "correctIndex": 3,
-          "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
+          "correctIndex": 2,
+          "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
           "subCategory": "Coding Decoding",
           "difficulty": "easy",
           "questionType": "reasoning",
@@ -158733,15 +158733,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "If PIPE is written as 1695 then what will TAPE be written as?",
+            "question_en": "If PIPE is written as 46, how will TAPE be written?",
             "options_en": [
-              "1697",
-              "1605",
-              "1701",
-              "1601"
+              "46",
+              "41",
+              "42",
+              "22"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "P(16)×10 + I(9)×? +P(16)×? + E(5) = 16+9+16+5 = 46, not 1695"
+            "explanation_en": "The code is the sum of the alphabet positions of the letters: P(16) + I(9) + P(16) + E(5) = 46. Hence T(20) + A(1) + P(16) + E(5) = 42."
           }
         },
         {
@@ -159106,8 +159106,8 @@
             "1.5",
             "1.8"
           ],
-          "correctIndex": 0,
-          "explanation": "54 ÷ 45 = 1 (शून्य के साथ) = 1।",
+          "correctIndex": 1,
+          "explanation": "54 ÷ 45 = 54/45 = 6/5 = 1.2।",
           "subCategory": "Mathematical Operations",
           "difficulty": "easy",
           "questionType": "reasoning",
@@ -159125,7 +159125,7 @@
               "1.8"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "54 ÷ 45 = 1 (with zeros) = 1"
+            "explanation_en": "54 ÷ 45 = 54/45 = 6/5 = 1.2."
           }
         },
         {
@@ -187552,7 +187552,7 @@
             "2738"
           ],
           "correctIndex": 0,
-          "explanation": "नियम n³+n−1 है: 13³+13−1=2190; इसलिए 14³+14−1=2744+13=2737।",
+          "explanation": "नियम n³ − 7 है: 13³ − 7 = 2197 − 7 = 2190; अतः 14³ − 7 = 2744 − 7 = 2737।",
           "questionType": "mcq",
           "subCategory": "तर्कशक्ति",
           "uuid": "ukpsc-lpcs-mock04-q101",
@@ -187573,7 +187573,7 @@
               "2736",
               "2738"
             ],
-            "explanation_en": "The rule is n³+n−1: 13³+13−1=2190; hence 14³+14−1=2737."
+            "explanation_en": "The rule is n³ − 7: 13³ − 7 = 2190; hence 14³ − 7 = 2737."
           }
         },
         {
@@ -195484,15 +195484,15 @@
         {
           "subject_id": "geography",
           "uuid": "b8487792-4883-4b15-a49c-f936f756585a",
-          "question": "तूतीकोरन बंदरगाह के बारे में निम्नलिखित कथनों पर विचार कीजिये?1. तूतीकोरिन एक कृत्रिम बंदरगाह है2. तूतीकोरिन दक्षिण भारत के एक मात्र ऐसा बंदरगाह है जो अमेरिका के लिएसाप्ताहिक कंटेनर सेवा प्रदान करता हैइनमे से से कौन सा कथन सही है?",
+          "question": "तूतीकोरिन बंदरगाह के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. तूतीकोरिन एक कृत्रिम बंदरगाह है।\n2. तूतीकोरिन दक्षिण भारत का एकमात्र ऐसा बंदरगाह है जो अमेरिका के लिए साप्ताहिक कंटेनर सेवा प्रदान करता है।\nइनमें से कौन सा कथन सही है?",
           "options": [
             "केवल 1",
             "1 और 2 दोनों",
             "कोई भी नहीं",
             "केवल 2"
           ],
-          "correctIndex": 3,
-          "explanation": "तूतीकोरिन बंदरगाह तमिलनाडु में स्थित है, यह एक कृत्रिम बंदरगाह है जो 1974 में खुला था।",
+          "correctIndex": 1,
+          "explanation": "कथन 1 और 2 दोनों सही हैं। तूतीकोरिन (वी.ओ. चिदंबरनार बंदरगाह) तमिलनाडु में स्थित एक कृत्रिम गहरे समुद्र का बंदरगाह है, जिसे 1974 में प्रमुख बंदरगाह घोषित किया गया; यह दक्षिण भारत का एकमात्र बंदरगाह है जो अमेरिका के लिए साप्ताहिक कंटेनर सेवा प्रदान करता है।",
           "subCategory": "भारत का भूगोल",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -195504,14 +195504,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Consider the following statements about Tuticorin Port?1. Tuticorin is an artificial port2. Tuticorin is the only port in South India that provides weekly container service to the US. Which of the following statements is correct?",
+            "question_en": "Consider the following statements about Tuticorin Port:\n1. Tuticorin is an artificial port.\n2. Tuticorin is the only port in South India that provides weekly container service to the US.\nWhich of the following statements is correct?",
             "options_en": [
               "only 1",
               "both 1 and 2",
               "neither",
               "only 2"
             ],
-            "explanation_en": "Tuticorin Port is located in Tamil Nadu, it is an artificial port which opened in 1974."
+            "explanation_en": "Both statements 1 and 2 are correct. Tuticorin (V.O. Chidambaranar Port) in Tamil Nadu is an artificial deep-sea harbour, declared a major port in 1974; it is the only port in South India to provide a weekly container service to the USA."
           }
         },
         {
@@ -207575,8 +207575,8 @@
             "शनिवार",
             "मंगलवार"
           ],
-          "correctIndex": 0,
-          "explanation": "कल शुक्रवार है, तो आज गुरुवार है, परसों रविवार होगा।",
+          "correctIndex": 2,
+          "explanation": "कल शुक्रवार है, तो आज गुरुवार है और परसों शनिवार होगा।",
           "subCategory": "कैलेंडर",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -207595,7 +207595,7 @@
               "Saturday",
               "Tuesday"
             ],
-            "explanation_en": "Tomorrow is Friday, today is Thursday, the day after tomorrow will be Sunday."
+            "explanation_en": "Tomorrow is Friday, today is Thursday, so the day after tomorrow will be Saturday."
           }
         },
         {
@@ -207963,16 +207963,16 @@
         },
         {
           "subject_id": "reasoning",
-          "uuid": "94a31804-5472-5dd3-b43c-c759366476ba",
-          "question": "यदि PIPE को 1695 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
+          "uuid": "7b5f669b-e19d-5033-96c6-1ed4d5f0a127",
+          "question": "यदि PIPE को 46 लिखा जाए तो TAPE को क्या लिखा जाएगा?",
           "options": [
-            "1697",
-            "1605",
-            "1701",
-            "1601"
+            "46",
+            "41",
+            "42",
+            "22"
           ],
-          "correctIndex": 3,
-          "explanation": "P(16)×10 + I(9)×? + P(16)×? + E(5) = 16+9+16+5 = 46, not 1695। Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695। T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031। No.",
+          "correctIndex": 2,
+          "explanation": "अक्षरों के वर्णमाला क्रमांकों का योग लिखा गया है: P(16) + I(9) + P(16) + E(5) = 46। अतः T(20) + A(1) + P(16) + E(5) = 42।",
           "subCategory": "Coding Decoding",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -207984,14 +207984,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "If PIPE is written as 1695 then what will TAPE be written as?",
+            "question_en": "If PIPE is written as 46, how will TAPE be written?",
             "options_en": [
-              "1697",
-              "1605",
-              "1701",
-              "1601"
+              "46",
+              "41",
+              "42",
+              "22"
             ],
-            "explanation_en": "P(16)×10 + I(9)×? +P(16)×? + E(5) = 16+9+16+5 = 46, not 1695. Pattern: P(16)I(9)E(5) = 1695? 16×100+9×10+5×1=1600+90+5=1695. T(20)A(1)P(16)E(5) = 20×100+1×10+16×1+5? 2000+10+16+5=2031. No."
+            "explanation_en": "The code is the sum of the alphabet positions of the letters: P(16) + I(9) + P(16) + E(5) = 46. Hence T(20) + A(1) + P(16) + E(5) = 42."
           }
         },
         {
@@ -208169,8 +208169,8 @@
             "1.5",
             "1.8"
           ],
-          "correctIndex": 0,
-          "explanation": "54 ÷ 45 = 1 (शून्य के साथ) = 1।",
+          "correctIndex": 1,
+          "explanation": "54 ÷ 45 = 54/45 = 6/5 = 1.2।",
           "subCategory": "Mathematical Operations",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -208189,7 +208189,7 @@
               "1.5",
               "1.8"
             ],
-            "explanation_en": "54 ÷ 45 = 1 (with zeros) = 1."
+            "explanation_en": "54 ÷ 45 = 54/45 = 6/5 = 1.2."
           }
         },
         {
@@ -422080,7 +422080,7 @@
             "exam_name": "Uttarakhand Scaler",
             "question_number": 13,
             "section": "1",
-            "question_en": "What is the work to be done to increase the velocity of a car from 36 km/h to 72 km/h if the mass of the कार is 1500 kg?",
+            "question_en": "What is the work to be done to increase the velocity of a car from 36 km/h to 72 km/h if the mass of the car is 1500 kg?",
             "options_en": [
               "150,000 J (150 kJ)",
               "225,000 J (225 kJ)",

@@ -31,7 +31,7 @@ There are also **9 encrypted Pro mock files containing 1,300 questions** accordi
 
 Some categories overlap: for example, one corrected current-affairs answer also had an inline citation artifact.
 
-The corrected question records were also propagated to the matching rows in `questions_pack.sqlite.gz` (31 rows updated). `content_manifest.json` was moved from content version **49** to **50** with a refreshed compressed-pack checksum, and the three stale subject counts in `master_config.json` (Current Affairs, Reasoning, and Science) were aligned with the actual banks.
+The corrected question records were propagated to `questions_pack.sqlite.gz`; after reconciling with the latest `main` content, all **16,684 subject-bank rows** were synchronized to their JSON question, option, answer-key, and explanation fields. `content_manifest.json` is now at content version **51** with a refreshed compressed-pack checksum. Three stale subject counts in `master_config.json` (Current Affairs, Reasoning, and Science) were aligned with the actual banks.
 
 ## Corrections made
 
