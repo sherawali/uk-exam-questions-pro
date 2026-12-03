@@ -1,0 +1,3342 @@
+{
+  "id": "uksssc_scaler_mock_16",
+  "paper_number": 316,
+  "exam_id": "uksssc_scaler",
+  "post_id": "uksssc_scaler",
+  "commission": "uksssc",
+  "title_hi": "UKSSSC स्केलर (वन विकास निगम) — मॉक 16",
+  "title_en": "UKSSSC Scaler (Forest Development Corporation) - Mock 16",
+  "subtitle": "100 प्रश्न • सामान्य विज्ञान (50) + सामान्य गणित (50) • 120 मिनट • पूर्णांक: 100",
+  "year_badge": "नवीनतम पैटर्न 2026",
+  "years_covered": "2026",
+  "pattern": "UKSSSC Scaler (Advt. 82/2026) Official Pattern",
+  "total_questions": 100,
+  "questions_present": 100,
+  "duration_minutes": 120,
+  "max_marks": 100,
+  "negative_marking": 0.25,
+  "is_free": false,
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "access_tier": "pro",
+  "is_new": true,
+  "is_draft": false,
+  "status": "content-complete",
+  "qa_status": "passed",
+  "qa_checked_on": "2026-12-03",
+  "qa_notes": "100 Q verified (50 Science + 50 Math, 9 continuous sections); programmatic math verification passed; HI/EN 1-to-1 paired options & numeric parity passed; key balance 25/25/25/25; difficulty 81 easy / 15 medium / 4 hard; 0 duplicates vs Scaler Mock 01-09 (900 prior Qs).",
+  "sections": [
+    {
+      "id": "Science-Chemistry",
+      "name": "सामान्य विज्ञान — रसायन विज्ञान",
+      "name_hi": "सामान्य विज्ञान — रसायन विज्ञान",
+      "question_count": 15,
+      "questionsCount": 15,
+      "start_qId": 1,
+      "end_qId": 15,
+      "start_q": 1,
+      "end_q": 15,
+      "range": "1-15"
+    },
+    {
+      "id": "Science-Physics",
+      "name": "सामान्य विज्ञान — भौतिक विज्ञान",
+      "name_hi": "सामान्य विज्ञान — भौतिक विज्ञान",
+      "question_count": 17,
+      "questionsCount": 17,
+      "start_qId": 16,
+      "end_qId": 32,
+      "start_q": 16,
+      "end_q": 32,
+      "range": "16-32"
+    },
+    {
+      "id": "Science-Biology-Env",
+      "name": "सामान्य विज्ञान — जीव विज्ञान, पर्यावरण एवं वानिकी",
+      "name_hi": "सामान्य विज्ञान — जीव विज्ञान, पर्यावरण एवं वानिकी",
+      "question_count": 18,
+      "questionsCount": 18,
+      "start_qId": 33,
+      "end_qId": 50,
+      "start_q": 33,
+      "end_q": 50,
+      "range": "33-50"
+    },
+    {
+      "id": "Math-Algebra",
+      "name": "सामान्य गणित — संख्या पद्धति एवं बीजगणित",
+      "name_hi": "सामान्य गणित — संख्या पद्धति एवं बीजगणित",
+      "question_count": 12,
+      "questionsCount": 12,
+      "start_qId": 51,
+      "end_qId": 62,
+      "start_q": 51,
+      "end_q": 62,
+      "range": "51-62"
+    },
+    {
+      "id": "Math-Geometry-Coord",
+      "name": "सामान्य गणित — ज्यामिति एवं निर्देशांक ज्यामिति",
+      "name_hi": "सामान्य गणित — ज्यामिति एवं निर्देशांक ज्यामिति",
+      "question_count": 10,
+      "questionsCount": 10,
+      "start_qId": 63,
+      "end_qId": 72,
+      "start_q": 63,
+      "end_q": 72,
+      "range": "63-72"
+    },
+    {
+      "id": "Math-Trigonometry",
+      "name": "सामान्य गणित — त्रिकोणमिति एवं ऊँचाई-दूरी",
+      "name_hi": "सामान्य गणित — त्रिकोणमिति एवं ऊँचाई-दूरी",
+      "question_count": 6,
+      "questionsCount": 6,
+      "start_qId": 73,
+      "end_qId": 78,
+      "start_q": 73,
+      "end_q": 78,
+      "range": "73-78"
+    },
+    {
+      "id": "Math-Mensuration",
+      "name": "सामान्य गणित — क्षेत्रमिति (2D एवं 3D)",
+      "name_hi": "सामान्य गणित — क्षेत्रमिति (2D एवं 3D)",
+      "question_count": 8,
+      "questionsCount": 8,
+      "start_qId": 79,
+      "end_qId": 86,
+      "start_q": 79,
+      "end_q": 86,
+      "range": "79-86"
+    },
+    {
+      "id": "Math-Arithmetic",
+      "name": "सामान्य गणित — अंकगणित",
+      "name_hi": "सामान्य गणित — अंकगणित",
+      "question_count": 10,
+      "questionsCount": 10,
+      "start_qId": 87,
+      "end_qId": 96,
+      "start_q": 87,
+      "end_q": 96,
+      "range": "87-96"
+    },
+    {
+      "id": "Math-Stats-Prob",
+      "name": "सामान्य गणित — सांख्यिकी एवं प्रायिकता",
+      "name_hi": "सामान्य गणित — सांख्यिकी एवं प्रायिकता",
+      "question_count": 4,
+      "questionsCount": 4,
+      "start_qId": 97,
+      "end_qId": 100,
+      "start_q": 97,
+      "end_q": 100,
+      "range": "97-100"
+    }
+  ],
+  "questions": [
+    {
+      "qId": 1,
+      "subject_id": "science",
+      "subCategory": "रसायन — विसरण एवं तापमान",
+      "difficulty": "easy",
+      "question": "गरमा-गरम पके खाने की गंध कई मीटर दूर से ही आसानी से पहुँच जाती है, जबकि ठंडे खाने की महक लेने हेतु पास जाना पड़ता है; क्यों?",
+      "options": [
+        "गर्म हवा में कणों का द्रव्यमान शून्य हो जाता है",
+        "गर्म खाने की गंध केवल गुरुत्वाकर्षण के कारण फैलती है",
+        "उच्च तापमान पर कणों की गतिज ऊर्जा अधिक होने से विसरण (Diffusion) की दर तेज हो जाती है",
+        "ठंडे खाने में कोई रासायनिक कण नहीं होते"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "उच्च तापमान पर कणों की गतिज ऊर्जा अधिक होने से विसरण (Diffusion) की दर तेज हो जाती है",
+      "explanation": "तापमान बढ़ने से पदार्थ के कणों की गतिज ऊर्जा बढ़ जाती है, जिससे वायु में गैसीय कणों के विसरण (Diffusion) की दर अत्यंत तीव्र हो जाती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q001",
+      "extra_data": {
+        "question_en": "Why does the smell of hot sizzling food reach several metres away quickly, whereas one must go close to smell cold food?",
+        "options_en": [
+          "Mass of particles becomes zero in hot air",
+          "Smell of hot food spreads solely due to gravity",
+          "Higher kinetic energy of particles at higher temperature increases the rate of diffusion",
+          "Cold food contains no chemical particles"
+        ],
+        "explanation_en": "Increasing temperature increases the kinetic energy of particles, making the rate of diffusion of aroma particles in air much faster.",
+        "source_name": "NCERT Class 9 Science — Matter in Our Surroundings",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=1-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 2,
+      "subject_id": "science",
+      "subCategory": "रसायन — निलंबन (Suspension)",
+      "difficulty": "easy",
+      "question": "जल में चॉक पाउडर का विषमांगी मिश्रण, जिसके कण नग्न आँखों से दिखते हैं और शांत छोड़ने पर नीचे बैठ जाते हैं, क्या कहलाता है?",
+      "options": [
+        "निलंबन (Suspension)",
+        "वास्तविक विलयन (True Solution)",
+        "मिश्रातु (Alloy)",
+        "कोलाइडल पायस (Colloidal Emulsion)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "निलंबन (Suspension)",
+      "explanation": "निलंबन एक विषमांगी अस्थायी मिश्रण है जिसमें विलेय के कण घुलते नहीं बल्कि निलंबित रहते हैं और छानन विधि से अलग किए जा सकते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q002",
+      "extra_data": {
+        "question_en": "A heterogeneous mixture of chalk powder in water, whose particles are visible to the naked eye and settle down on standing, is called:",
+        "options_en": [
+          "Suspension",
+          "True Solution",
+          "Alloy",
+          "Colloidal Emulsion"
+        ],
+        "explanation_en": "A suspension is an unstable heterogeneous mixture whose particles remain suspended, settle on standing, and can be separated by filtration.",
+        "source_name": "NCERT Class 9 Science — Is Matter Around Us Pure?",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=2-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 3,
+      "subject_id": "science",
+      "subCategory": "रसायन — सूत्र इकाई द्रव्यमान (संख्यात्मक)",
+      "difficulty": "easy",
+      "question": "कैल्सियम क्लोराइड (CaCl₂) का सूत्र इकाई द्रव्यमान (Formula Unit Mass) कितना होगा? (Ca = 40 u, Cl = 35.5 u)",
+      "options": [
+        "115.5 u",
+        "105 u",
+        "111 u",
+        "75.5 u"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "111 u",
+      "explanation": "CaCl₂ का सूत्र इकाई द्रव्यमान = 40 + (2 × 35.5) = 40 + 71 = 111 u।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q003",
+      "extra_data": {
+        "question_en": "What is the formula unit mass of Calcium Chloride (CaCl₂)? (Atomic masses: Ca = 40 u, Cl = 35.5 u)",
+        "options_en": [
+          "115.5 u",
+          "105 u",
+          "111 u",
+          "75.5 u"
+        ],
+        "explanation_en": "Formula unit mass of CaCl₂ = 40 + (2 × 35.5) = 40 + 71 = 111 u.",
+        "source_name": "NCERT Class 9 Science — Atoms and Molecules",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=3-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 4,
+      "subject_id": "science",
+      "subCategory": "रसायन — अक्रिय गैसें व संयोजकता",
+      "difficulty": "easy",
+      "question": "निऑन (Ne, Z = 10) और आर्गन (Ar, Z = 18) जैसी अक्रिय गैसों की रासायनिक संयोजकता (Valency) शून्य क्यों होती है?",
+      "options": [
+        "उनके परमाणुओं में प्रोटॉन नहीं होते",
+        "उनके बाह्यतम कोश पूर्णतः भरे (स्थायी अष्टक — 8 इलेक्ट्रॉन) होते हैं",
+        "वे केवल ठोस अवस्था में पाई जाती हैं",
+        "उनके पास कोई इलेक्ट्रॉन नहीं होता"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "उनके बाह्यतम कोश पूर्णतः भरे (स्थायी अष्टक — 8 इलेक्ट्रॉन) होते हैं",
+      "explanation": "अक्रिय गैसों के संयोजी कोश में 8 इलेक्ट्रॉन (हीलियम में 2) पूर्ण होते हैं, जिससे वे न तो इलेक्ट्रॉन त्यागती हैं और न ग्रहण करती हैं; अतः संयोजकता शून्य है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q004",
+      "extra_data": {
+        "question_en": "Why do noble gases like Neon (Z = 10) and Argon (Z = 18) have zero chemical valency?",
+        "options_en": [
+          "Their atoms contain no protons",
+          "Their outermost electron shells are completely filled (stable octet of 8 electrons)",
+          "They exist only in the solid state",
+          "They possess no electrons"
+        ],
+        "explanation_en": "Noble gases have completely filled valence shells (octet of 8 electrons; 2 for helium), giving them little tendency to react and zero valency.",
+        "source_name": "NCERT Class 9 Science — Structure of the Atom",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=4-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 5,
+      "subject_id": "science",
+      "subCategory": "रसायन — लेड नाइट्रेट का ऊष्मीय वियोजन",
+      "difficulty": "medium",
+      "question": "क्वथन नली में लेड नाइट्रेट [Pb(NO₃)₂] के चूर्ण को गर्म करने पर निकलने वाला भूरे रंग का धुआँ किस गैस का होता है?",
+      "options": [
+        "सल्फर डाइऑक्साइड (SO₂)",
+        "कार्बन मोनोऑक्साइड (CO)",
+        "नाइट्रोजन डाइऑक्साइड (NO₂)",
+        "नाइट्रोजन (N₂)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "नाइट्रोजन डाइऑक्साइड (NO₂)",
+      "explanation": "2Pb(NO₃)₂(s) —(ऊष्मा)→ 2PbO(s) + 4NO₂(g) + O₂(g)। इस वियोजन में भूरे रंग का धुआँ नाइट्रोजन डाइऑक्साइड (NO₂) गैस का होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q005",
+      "extra_data": {
+        "question_en": "When lead nitrate [Pb(NO₃)₂] powder is heated in a boiling tube, the brown fumes emitted belong to which gas?",
+        "options_en": [
+          "Sulphur dioxide (SO₂)",
+          "Carbon monoxide (CO)",
+          "Nitrogen dioxide (NO₂)",
+          "Nitrogen (N₂)"
+        ],
+        "explanation_en": "2Pb(NO₃)₂ —(heat)→ 2PbO + 4NO₂ + O₂. The brown fumes observed are nitrogen dioxide (NO₂) gas.",
+        "source_name": "NCERT Class 10 Science — Chemical Reactions and Equations",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=1-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 6,
+      "subject_id": "science",
+      "subCategory": "रसायन — लोहे पर जंग लगना",
+      "difficulty": "easy",
+      "question": "लोहे की वस्तुओं में जंग (Rusting) लगने के लिए किन दो कारकों की एक साथ उपस्थिति अनिवार्य होती है?",
+      "options": [
+        "केवल उबला हुआ आसुत जल (बिना घुली ऑक्सीजन)",
+        "वायु (ऑक्सीजन) तथा जल (नमी) दोनों",
+        "केवल शुष्क वायु (बिना नमी)",
+        "केवल नाइट्रोजन गैस और तेल"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "वायु (ऑक्सीजन) तथा जल (नमी) दोनों",
+      "explanation": "लोहे में जंग (जलयोजित फेरिक ऑक्साइड) लगने हेतु ऑक्सीजन और नमी (जल) दोनों की एक साथ उपस्थिति आवश्यक है; शुष्क वायु या ऑक्सीजन-रहित जल में जंग नहीं लगती।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q006",
+      "extra_data": {
+        "question_en": "The simultaneous presence of which two factors is essential for the rusting of iron articles?",
+        "options_en": [
+          "Only boiled distilled water without dissolved oxygen",
+          "Both air (oxygen) and water (moisture)",
+          "Only dry air without moisture",
+          "Only nitrogen gas and oil"
+        ],
+        "explanation_en": "Rusting requires both oxygen and water/moisture together; iron does not rust in completely dry air or boiled oxygen-free water.",
+        "source_name": "NCERT Class 10 Science — Metals and Non-metals",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 7,
+      "subject_id": "science",
+      "subCategory": "रसायन — प्राकृतिक अम्ल (बिच्छू घास / नेटल)",
+      "difficulty": "easy",
+      "question": "पहाड़ी वनों में पाए जाने वाले नेटल (बिच्छू घास / कंडाली) के डंक वाले बाल त्वचा में कौन-सा अम्ल छोड़ते हैं जिससे जलन होती है?",
+      "options": [
+        "मेथेनॉइक अम्ल (फॉर्मिक अम्ल — HCOOH)",
+        "टार्टरिक अम्ल (Tartaric acid)",
+        "ऑक्सैलिक अम्ल (Oxalic acid)",
+        "लैक्टिक अम्ल (Lactic acid)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "मेथेनॉइक अम्ल (फॉर्मिक अम्ल — HCOOH)",
+      "explanation": "नेटल के पत्तों के डंक में मेथेनॉइक अम्ल (HCOOH) होता है। पारंपरिक उपचार में पास ही उगने वाले क्षारकीय 'डॉक' (Dock) पौधे की पत्ती रगड़कर इसे उदासीन किया जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q007",
+      "extra_data": {
+        "question_en": "The stinging hairs of wild nettle leaves (Bichhu Ghas / Kandali) inject which acid into the skin causing burning pain?",
+        "options_en": [
+          "Methanoic acid (Formic acid — HCOOH)",
+          "Tartaric acid",
+          "Oxalic acid",
+          "Lactic acid"
+        ],
+        "explanation_en": "Nettle leaf stings inject methanoic acid (HCOOH), traditionally neutralised by rubbing leaves of the basic dock plant growing nearby.",
+        "source_name": "NCERT Class 10 Science — Acids, Bases and Salts",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=2-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 8,
+      "subject_id": "science",
+      "subCategory": "रसायन — धोने का सोडा",
+      "difficulty": "easy",
+      "question": "जल की स्थायी कठोरता (Permanent Hardness of Water) को दूर करने हेतु किस सोडियम यौगिक का उपयोग किया जाता है?",
+      "options": [
+        "साधारण नमक (NaCl)",
+        "सोडियम सल्फेट (Na₂SO₄)",
+        "सोडियम नाइट्रेट (NaNO₃)",
+        "धोने का सोडा (Na₂CO₃·10H₂O)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "धोने का सोडा (Na₂CO₃·10H₂O)",
+      "explanation": "धोने का सोडा (सोडियम कार्बोनेट डेकाहाइड्रेट) का उपयोग काँच, साबुन व कागज उद्योग तथा जल की स्थायी कठोरता हटाने में किया जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q008",
+      "extra_data": {
+        "question_en": "Which sodium compound is used for removing the permanent hardness of water?",
+        "options_en": [
+          "Common salt (NaCl)",
+          "Sodium sulphate (Na₂SO₄)",
+          "Sodium nitrate (NaNO₃)",
+          "Washing soda (Na₂CO₃·10H₂O)"
+        ],
+        "explanation_en": "Washing soda (Na₂CO₃·10H₂O) is used in glass, soap, and paper industries as well as for softening permanently hard water.",
+        "source_name": "NCERT Class 10 Science — Acids, Bases and Salts",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=2-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 9,
+      "subject_id": "science",
+      "subCategory": "रसायन — धात्विक ऑक्साइड की प्रकृति",
+      "difficulty": "easy",
+      "question": "मैग्नीशियम रिबन को वायु में जलाने पर बनी सफेद राख (MgO) को जल में घोलकर लिटमस परीक्षण करने पर क्या परिणाम प्राप्त होगा?",
+      "options": [
+        "लाल लिटमस नीला हो जाएगा (क्षारकीय प्रकृति)",
+        "नीला लिटमस लाल हो जाएगा (अम्लीय प्रकृति)",
+        "लिटमस के रंग में कोई परिवर्तन नहीं होगा",
+        "लिटमस पत्र रंगहीन हो जाएगा"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "लाल लिटमस नीला हो जाएगा (क्षारकीय प्रकृति)",
+      "explanation": "MgO + H₂O → Mg(OH)₂। धात्विक ऑक्साइड जल में घुलकर क्षारक बनाते हैं, इसलिए विलयन लाल लिटमस को नीला कर देता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q009",
+      "extra_data": {
+        "question_en": "Dissolving the white ash (MgO) formed by burning magnesium ribbon in water and testing it with litmus gives which result?",
+        "options_en": [
+          "Red litmus turns blue (basic nature)",
+          "Blue litmus turns red (acidic nature)",
+          "No change in litmus colour",
+          "Litmus paper becomes colourless"
+        ],
+        "explanation_en": "MgO dissolves in water to form basic magnesium hydroxide [Mg(OH)₂], turning red litmus blue.",
+        "source_name": "NCERT Class 10 Science — Metals and Non-metals",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 10,
+      "subject_id": "science",
+      "subCategory": "रसायन — उच्च अभिक्रियाशील धातु निष्कर्षण",
+      "difficulty": "medium",
+      "question": "सोडियम, मैग्नीशियम और ऐलुमिनियम जैसी उच्च अभिक्रियाशील धातुओं को उनके ऑक्साइडों से कार्बन द्वारा अपचयित क्यों नहीं किया जा सकता?",
+      "options": [
+        "इनके ऑक्साइड कमरे के ताप पर गैस होते हैं",
+        "ये धातुएँ कार्बन के साथ मिलकर जल बना लेती हैं",
+        "इन धातुओं की बंधुता कार्बन की अपेक्षा ऑक्सीजन के प्रति अधिक होती है; इन्हें विद्युत अपघटन से प्राप्त करते हैं",
+        "कार्बन इन धातुओं से अधिक क्रियाशील है"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "इन धातुओं की बंधुता कार्बन की अपेक्षा ऑक्सीजन के प्रति अधिक होती है; इन्हें विद्युत अपघटन से प्राप्त करते हैं",
+      "explanation": "सक्रियता श्रेणी में सबसे ऊपर स्थित धातुएँ (Na, Mg, Ca, Al) कार्बन से अधिक ऑक्सीजन-प्रिय होती हैं, इसलिए इनका निष्कर्षण गलित लवणों के विद्युत अपघटन से किया जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q010",
+      "extra_data": {
+        "question_en": "Why can highly reactive metals like sodium, magnesium, and aluminium NOT be obtained from their oxides by heating with carbon?",
+        "options_en": [
+          "Their oxides are gases at room temperature",
+          "These metals react with carbon to form water",
+          "These metals have greater affinity for oxygen than carbon; they are extracted by electrolytic reduction",
+          "Carbon is more reactive than these metals"
+        ],
+        "explanation_en": "Metals high in the reactivity series have stronger affinity for oxygen than carbon, so they are extracted via electrolytic reduction of molten salts/oxides.",
+        "source_name": "NCERT Class 10 Science — Metals and Non-metals",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 11,
+      "subject_id": "science",
+      "subCategory": "रसायन — स्टेनलेस इस्पात (Stainless Steel)",
+      "difficulty": "easy",
+      "question": "लोहे को कठोर व जंग-रहित 'स्टेनलेस इस्पात' (Stainless Steel) बनाने के लिए उसमें किन दो प्रमुख धातुओं को मिलाया जाता है?",
+      "options": [
+        "ताँबा (Cu) और जस्ता (Zn)",
+        "चाँदी (Ag) और पारा (Hg)",
+        "निकेल (Ni) और क्रोमियम (Cr)",
+        "सीसा (Pb) और टिन (Sn)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "निकेल (Ni) और क्रोमियम (Cr)",
+      "explanation": "लोहे में निकेल (Ni) और क्रोमियम (Cr) मिलाने पर स्टेनलेस इस्पात प्राप्त होता है, जो अत्यंत कठोर होता है और उसमें जंग नहीं लगती।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q011",
+      "extra_data": {
+        "question_en": "Which two main metals are mixed with iron to manufacture hard, rust-free 'Stainless Steel'?",
+        "options_en": [
+          "Copper (Cu) and Zinc (Zn)",
+          "Silver (Ag) and Mercury (Hg)",
+          "Nickel (Ni) and Chromium (Cr)",
+          "Lead (Pb) and Tin (Sn)"
+        ],
+        "explanation_en": "Alloying iron with nickel (Ni) and chromium (Cr) yields stainless steel, which is hard and does not rust.",
+        "source_name": "NCERT Class 10 Science — Metals and Non-metals",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 12,
+      "subject_id": "science",
+      "subCategory": "रसायन — हीरे की कठोरता",
+      "difficulty": "easy",
+      "question": "कार्बन का अपरूप 'हीरा' (Diamond) प्रकृति में ज्ञात सर्वाधिक कठोर पदार्थ क्यों होता है?",
+      "options": [
+        "हीरे में कार्बन परतें एक-दूसरे पर फिसलती हैं",
+        "हीरा लोहे और कार्बन की मिश्रातु है",
+        "हीरे में केवल दुर्बल वांडर वाल्स बल होते हैं",
+        "प्रत्येक कार्बन परमाणु 4 अन्य कार्बन परमाणुओं से जुड़कर दृढ़ त्रिआयामी चतुष्फलकीय संरचना बनाता है"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "प्रत्येक कार्बन परमाणु 4 अन्य कार्बन परमाणुओं से जुड़कर दृढ़ त्रिआयामी चतुष्फलकीय संरचना बनाता है",
+      "explanation": "हीरे में प्रत्येक कार्बन चार अन्य कार्बन परमाणुओं से प्रबल सहसंयोजी बंध द्वारा जुड़कर कठोर त्रिआयामी (3D) जालक बनाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q012",
+      "extra_data": {
+        "question_en": "Why is 'Diamond', an allotrope of carbon, the hardest known natural substance?",
+        "options_en": [
+          "Carbon layers slide smoothly over one another in diamond",
+          "Diamond is an alloy of iron and carbon",
+          "Diamond has only weak intermolecular forces",
+          "Each carbon atom is bonded to 4 other carbon atoms forming a rigid three-dimensional tetrahedral network"
+        ],
+        "explanation_en": "In diamond, every carbon atom forms four strong covalent bonds in a rigid three-dimensional tetrahedral lattice.",
+        "source_name": "NCERT Class 10 Science — Carbon and its Compounds",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=4-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 13,
+      "subject_id": "science",
+      "subCategory": "रसायन — एथेनॉल व एथेनॉइक अम्ल में अंतर",
+      "difficulty": "medium",
+      "question": "एथेनॉल और एथेनॉइक अम्ल में रासायनिक अंतर करने हेतु सोडियम बाइकार्बोनेट (NaHCO₃) मिलाने पर कौन-सा यौगिक CO₂ की तेज बुदबुदाहट देगा?",
+      "options": [
+        "केवल एथेनॉइक अम्ल (CH₃COOH)",
+        "दोनों कोई अभिक्रिया नहीं करते",
+        "दोनों समान बुदबुदाहट देते हैं",
+        "केवल एथेनॉल (C₂H₅OH)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "केवल एथेनॉइक अम्ल (CH₃COOH)",
+      "explanation": "एथेनॉइक अम्ल NaHCO₃ से क्रिया कर सोडियम एथेनोएट, जल व CO₂ की तेज बुदबुदाहट देता है, जबकि एथेनॉल NaHCO₃ से कोई अभिक्रिया नहीं करता।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q013",
+      "extra_data": {
+        "question_en": "To distinguish chemically between ethanol and ethanoic acid using sodium hydrogencarbonate (NaHCO₃), which compound gives brisk effervescence of CO₂?",
+        "options_en": [
+          "Only Ethanoic acid (CH₃COOH)",
+          "Neither reacts with NaHCO₃",
+          "Both give identical effervescence",
+          "Only Ethanol (C₂H₅OH)"
+        ],
+        "explanation_en": "Ethanoic acid reacts with NaHCO₃ releasing brisk CO₂ effervescence, whereas ethanol shows no reaction with NaHCO₃.",
+        "source_name": "NCERT Class 10 Science — Carbon and its Compounds",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=4-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 14,
+      "subject_id": "science",
+      "subCategory": "रसायन — साबुन और मिसेल संरचना",
+      "difficulty": "medium",
+      "question": "कपड़ों से तैलीय मैल साफ करते समय जल में बने साबुन के 'मिसेल' (Micelle) में अणुओं के दोनों सिरों की व्यवस्था कैसी होती है?",
+      "options": [
+        "आयनिक सिरा अंदर (तेल की ओर) तथा हाइड्रोकार्बन पूँछ बाहर (जल की ओर)",
+        "दोनों सिरे केवल वायु की ओर होते हैं",
+        "साबुन के अणु जल में मिसेल नहीं बनाते",
+        "जलविरागी हाइड्रोकार्बन पूँछ अंदर (तेल की ओर) तथा जलरागी आयनिक सिरा बाहर (जल की ओर)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "जलविरागी हाइड्रोकार्बन पूँछ अंदर (तेल की ओर) तथा जलरागी आयनिक सिरा बाहर (जल की ओर)",
+      "explanation": "साबुन की जलविरागी (Hydrophobic) कार्बन पूँछ तेल की बूँद के अंदर और जलरागी (Hydrophilic) आयनिक सिरा बाहर जल की ओर रहकर मिसेल बनाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q014",
+      "extra_data": {
+        "question_en": "In a soap 'Micelle' formed in water while cleaning oily dirt, how are the two ends of soap molecules oriented?",
+        "options_en": [
+          "Ionic head inward (toward oil) and hydrocarbon tail outward (toward water)",
+          "Both ends face only toward air",
+          "Soap molecules do not form micelles in water",
+          "Hydrophobic hydrocarbon tail inward (toward oil) and hydrophilic ionic head outward (toward water)"
+        ],
+        "explanation_en": "The hydrophobic hydrocarbon tails point inward into the oily droplet while the hydrophilic ionic heads point outward toward water, forming a micelle.",
+        "source_name": "NCERT Class 10 Science — Carbon and its Compounds",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=4-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 15,
+      "subject_id": "science",
+      "subCategory": "रसायन — ज्वलन ताप (Ignition Temperature)",
+      "difficulty": "easy",
+      "question": "जल से भरे कागज के कप को मोमबत्ती की ज्वाला पर गर्म करने पर पानी उबलने लगता है, परंतु कागज का कप क्यों नहीं जलता?",
+      "options": [
+        "ऊष्मा चालन द्वारा जल में चली जाती है, जिससे कागज अपने ज्वलन ताप (Ignition Temperature) तक नहीं पहुँचता",
+        "मोमबत्ती की लौ में ऑक्सीजन नहीं होती",
+        "कागज एक अज्वलनशील पदार्थ है",
+        "जल कागज को धातु में बदल देता है"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "ऊष्मा चालन द्वारा जल में चली जाती है, जिससे कागज अपने ज्वलन ताप (Ignition Temperature) तक नहीं पहुँचता",
+      "explanation": "कागज के कप को दी गई ऊष्मा चालन द्वारा जल में स्थानांतरित हो जाती है; जल की उपस्थिति में कागज का ताप उसके ज्वलन ताप तक नहीं पहुँच पाता।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q015",
+      "extra_data": {
+        "question_en": "When a paper cup containing water is heated over a candle flame, the water boils but the paper cup does not catch fire. Why?",
+        "options_en": [
+          "Heat transfers to water by conduction, so the paper never reaches its ignition temperature",
+          "Candle flame contains no oxygen",
+          "Paper is a non-combustible substance",
+          "Water converts paper into metal"
+        ],
+        "explanation_en": "Heat supplied to the paper cup is transferred to water by conduction, preventing the paper from reaching its ignition temperature.",
+        "source_name": "NCERT Class 8 Science — Combustion and Flame",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=4-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Chemistry"
+      }
+    },
+    {
+      "qId": 16,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — दूरी-समय ग्राफ",
+      "difficulty": "easy",
+      "question": "असमान चाल (Non-uniform Speed) से गतिमान किसी वस्तु के लिए दूरी-समय (Distance-Time) ग्राफ की आकृति कैसी होती है?",
+      "options": [
+        "समय-अक्ष के समानांतर सीधी रेखा",
+        "एकसमान ढाल वाली सरल रेखा",
+        "दूरी-अक्ष के समानांतर ऊर्ध्वाधर रेखा",
+        "वक्र रेखा (Curved Line)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "वक्र रेखा (Curved Line)",
+      "explanation": "एकसमान चाल का दूरी-समय ग्राफ सरल रेखा होता है, विराम का समय-अक्ष के समानांतर, जबकि असमान चाल का ग्राफ वक्र रेखा (Curved line) होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q016",
+      "extra_data": {
+        "question_en": "What is the shape of the distance-time graph for an object moving with non-uniform speed?",
+        "options_en": [
+          "Straight line parallel to the time axis",
+          "Straight inclined line with constant slope",
+          "Vertical line parallel to the distance axis",
+          "Curved Line"
+        ],
+        "explanation_en": "Uniform speed gives a straight inclined line, rest gives a horizontal line, and non-uniform speed gives a curved distance-time graph.",
+        "source_name": "NCERT Class 9 Science — Motion",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=7-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 17,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — ऊर्ध्वाधर प्रक्षेपण (संख्यात्मक)",
+      "difficulty": "medium",
+      "question": "एक पत्थर को 30 मी/से से ऊर्ध्वाधर ऊपर फेंका जाता है। पुनः हाथ में लौटने में कुल कितना समय लगेगा? (g = 10 मी/से²)",
+      "options": [
+        "6 सेकंड",
+        "3 सेकंड",
+        "9 सेकंड",
+        "4.5 सेकंड"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "6 सेकंड",
+      "explanation": "ऊपर जाने का समय t = u/g = 30/10 = 3 सेकंड। कुल उड्डयन काल (जाना + आना) T = 2t = 6 सेकंड।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q017",
+      "extra_data": {
+        "question_en": "A stone is thrown vertically upward with an initial velocity of 30 m/s. What total time will it take to return to the thrower's hand? (g = 10 m/s²)",
+        "options_en": [
+          "6 seconds",
+          "3 seconds",
+          "9 seconds",
+          "4.5 seconds"
+        ],
+        "explanation_en": "Time to reach maximum height = u/g = 30/10 = 3 s. Total time of flight (up + down) = 2 × 3 = 6 seconds.",
+        "source_name": "NCERT Class 9 Science — Gravitation",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=9-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 18,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — गति का जड़त्व",
+      "difficulty": "easy",
+      "question": "तेज चलती कार में अचानक ब्रेक लगने पर यात्री आगे की ओर क्यों झुक जाते हैं (जिससे बचाव हेतु सीट बेल्ट लगाई जाती है)?",
+      "options": [
+        "गति के जड़त्व (Inertia of Motion) के कारण",
+        "चुंबकीय आकर्षण के कारण",
+        "विराम के जड़त्व (Inertia of Rest) के कारण",
+        "वायु के उत्प्लावन बल के कारण"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "गति के जड़त्व (Inertia of Motion) के कारण",
+      "explanation": "ब्रेक लगने पर कार व निचला शरीर रुक जाता है, किंतु शरीर का ऊपरी भाग गति के जड़त्व के कारण आगे की गति जारी रखना चाहता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q018",
+      "extra_data": {
+        "question_en": "Why do passengers fall forward when brakes are applied suddenly in a fast-moving car (making seat belts necessary)?",
+        "options_en": [
+          "Due to Inertia of Motion",
+          "Due to magnetic attraction",
+          "Due to Inertia of Rest",
+          "Due to buoyant force of air"
+        ],
+        "explanation_en": "When the car stops suddenly, the upper body tends to stay in motion due to inertia of motion, pitching passengers forward.",
+        "source_name": "NCERT Class 9 Science — Force and Laws of Motion",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=8-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 19,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — द्रव्यमान बनाम भार",
+      "difficulty": "easy",
+      "question": "यदि किसी अंतरिक्ष यात्री का पृथ्वी पर द्रव्यमान (Mass) 60 किग्रा है, तो चंद्रमा की सतह पर उसका द्रव्यमान कितना होगा?",
+      "options": [
+        "0 किग्रा",
+        "60 किग्रा (अपरिवर्तित)",
+        "10 किग्रा",
+        "360 किग्रा"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "60 किग्रा (अपरिवर्तित)",
+      "explanation": "किसी वस्तु का द्रव्यमान (Mass) ब्रह्मांड में हर स्थान पर नियत रहता है (60 किग्रा); केवल गुरुत्वीय भार (Weight) चंद्रमा पर 1/6 हो जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q019",
+      "extra_data": {
+        "question_en": "If an astronaut has a mass of 60 kg on Earth, what will be her mass on the surface of the Moon?",
+        "options_en": [
+          "0 kg",
+          "60 kg (Unchanged)",
+          "10 kg",
+          "360 kg"
+        ],
+        "explanation_en": "Mass is constant everywhere in the universe (60 kg); only weight changes to 1/6th on the Moon.",
+        "source_name": "NCERT Class 9 Science — Gravitation",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=9-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 20,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — घनत्व एवं प्लवन (संख्यात्मक)",
+      "difficulty": "easy",
+      "question": "एक ठोस लकड़ी के गुटके का द्रव्यमान 400 ग्राम और आयतन 500 घन सेमी है। इसका घनत्व क्या होगा और यह जल (1 ग्राम/सेमी³) में तैरेगा या डूबेगा?",
+      "options": [
+        "1.25 ग्राम/सेमी³ — यह जल में डूब जाएगा",
+        "0.8 ग्राम/सेमी³ — यह जल में डूब जाएगा",
+        "1.25 ग्राम/सेमी³ — यह जल में तैरेगा",
+        "0.8 ग्राम/सेमी³ — यह जल में तैरेगा"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "0.8 ग्राम/सेमी³ — यह जल में तैरेगा",
+      "explanation": "घनत्व = 400 / 500 = 0.8 ग्राम/सेमी³। चूँकि यह जल के घनत्व (1 ग्राम/सेमी³) से कम है, अतः गुटका जल पर तैरेगा।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q020",
+      "extra_data": {
+        "question_en": "A solid wooden block has mass 400 g and volume 500 cm³. What is its density, and will it float or sink in water (1 g/cm³)?",
+        "options_en": [
+          "1.25 g/cm³ — it will sink in water",
+          "0.8 g/cm³ — it will sink in water",
+          "1.25 g/cm³ — it will float in water",
+          "0.8 g/cm³ — it will float in water"
+        ],
+        "explanation_en": "Density = 400 / 500 = 0.8 g/cm³. Because it is less dense than water (1 g/cm³), the block will float.",
+        "source_name": "NCERT Class 9 Science — Gravitation",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=9-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 21,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — ऊर्जा रूपांतरण",
+      "difficulty": "easy",
+      "question": "जलविद्युत संयंत्र (Hydroelectric Power Plant) में बाँध में संचित जल से बिजली उत्पादन में ऊर्जा का सही रूपांतरण क्रम क्या होता है?",
+      "options": [
+        "प्रकाश ऊर्जा → गतिज ऊर्जा → स्थितिज ऊर्जा",
+        "स्थितिज ऊर्जा → गतिज ऊर्जा → विद्युत ऊर्जा",
+        "रासायनिक ऊर्जा → ऊष्मीय ऊर्जा → विद्युत ऊर्जा",
+        "नाभिकीय ऊर्जा → ध्वनि ऊर्जा → विद्युत ऊर्जा"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "स्थितिज ऊर्जा → गतिज ऊर्जा → विद्युत ऊर्जा",
+      "explanation": "ऊँचाई पर बाँध में संचित जल की स्थितिज ऊर्जा नीचे गिरते समय गतिज ऊर्जा में बदलती है, जो टरबाइन व जनित्र घुमाकर विद्युत ऊर्जा उत्पन्न करती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q021",
+      "extra_data": {
+        "question_en": "What is the correct sequence of energy transformations in generating electricity from water stored behind a dam in a hydroelectric plant?",
+        "options_en": [
+          "Light Energy → Kinetic Energy → Potential Energy",
+          "Potential Energy → Kinetic Energy → Electrical Energy",
+          "Chemical Energy → Heat Energy → Electrical Energy",
+          "Nuclear Energy → Sound Energy → Electrical Energy"
+        ],
+        "explanation_en": "Water stored at height has potential energy, which converts to kinetic energy as it falls to spin turbines and generate electrical energy.",
+        "source_name": "NCERT Class 9 Science — Work and Energy",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=10-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 22,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — शक्ति (संख्यात्मक)",
+      "difficulty": "medium",
+      "question": "एक विद्युत मोटर 200 किग्रा भार को 20 सेकंड में 10 मीटर की ऊँचाई तक उठाती है। मोटर की शक्ति कितनी होगी? (g = 10 मी/से²)",
+      "options": [
+        "500 W (0.5 kW)",
+        "2,000 W (2 kW)",
+        "1,000 W (1 kW)",
+        "4,000 W (4 kW)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "1,000 W (1 kW)",
+      "explanation": "शक्ति P = mgh / t = (200 × 10 × 10) / 20 = 20,000 / 20 = 1,000 W = 1 kW।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q022",
+      "extra_data": {
+        "question_en": "An electric motor lifts a 200 kg load vertically to a height of 10 m in 20 seconds. What is the power of the motor? (g = 10 m/s²)",
+        "options_en": [
+          "500 W (0.5 kW)",
+          "2,000 W (2 kW)",
+          "1,000 W (1 kW)",
+          "4,000 W (4 kW)"
+        ],
+        "explanation_en": "Power P = mgh / t = (200 × 10 × 10) / 20 = 1,000 W (1 kW).",
+        "source_name": "NCERT Class 9 Science — Work and Energy",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=10-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 23,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — सोनार गहराई (संख्यात्मक)",
+      "difficulty": "hard",
+      "question": "जहाज से भेजी पराध्वनि समुद्र तल से परावर्तित हो 3.4 सेकंड बाद लौटती है। जल में चाल 1,500 मी/से हो, तो गहराई क्या है?",
+      "options": [
+        "1,275 मीटर",
+        "2,550 मीटर",
+        "3,400 मीटर",
+        "5,100 मीटर"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2,550 मीटर",
+      "explanation": "2d = v × t ⇒ गहराई d = (1,500 × 3.4) / 2 = 750 × 3.4 = 2,550 मीटर।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q023",
+      "extra_data": {
+        "question_en": "An ultrasound pulse from a ship returns from the seabed after 3.4 seconds. If sound speed in seawater is 1,500 m/s, what is the sea depth?",
+        "options_en": [
+          "1,275 metres",
+          "2,550 metres",
+          "3,400 metres",
+          "5,100 metres"
+        ],
+        "explanation_en": "2d = v × t ⇒ depth d = (1,500 × 3.4) / 2 = 2,550 metres.",
+        "source_name": "NCERT Class 9 Science — Sound",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=11-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 24,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — उत्तल दर्पण प्रतिबिंब प्रकृति",
+      "difficulty": "easy",
+      "question": "उत्तल दर्पण (Convex Mirror) के सामने वस्तु को किसी भी परिमित दूरी पर रखने पर बना प्रतिबिंब सदैव कैसा होता है?",
+      "options": [
+        "आभासी, सीधा तथा वस्तु से छोटा (ध्रुव P और फोकस F के बीच)",
+        "वास्तविक, उल्टा तथा आवर्धित",
+        "वास्तविक, सीधा तथा समान आकार का",
+        "आभासी, उल्टा तथा अनंत पर"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "आभासी, सीधा तथा वस्तु से छोटा (ध्रुव P और फोकस F के बीच)",
+      "explanation": "उत्तल दर्पण किसी भी परिमित दूरी पर रखी वस्तु का सदैव ध्रुव (P) व फोकस (F) के बीच आभासी, सीधा और छोटा प्रतिबिंब बनाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q024",
+      "extra_data": {
+        "question_en": "For any finite object distance in front of a convex mirror, the image formed is ALWAYS:",
+        "options_en": [
+          "Virtual, erect, and diminished (between Pole P and Focus F)",
+          "Real, inverted, and magnified",
+          "Real, erect, and same-sized",
+          "Virtual, inverted, and at infinity"
+        ],
+        "explanation_en": "A convex mirror always forms a virtual, erect, and diminished image located between its pole P and focus F.",
+        "source_name": "NCERT Class 10 Science — Light: Reflection and Refraction",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 25,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — प्रिज्म से अपवर्तन",
+      "difficulty": "easy",
+      "question": "काँच के त्रिभुजाकार प्रिज्म से गुजरने वाली आपतित किरण की दिशा और निर्गत किरण की दिशा के बीच बने कोण को क्या कहते हैं?",
+      "options": [
+        "संपूरक कोण (Supplementary Angle)",
+        "विचलन कोण (Angle of Deviation)",
+        "क्रांतिक कोण (Critical Angle)",
+        "ध्रुवण कोण (Angle of Polarisation)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "विचलन कोण (Angle of Deviation)",
+      "explanation": "प्रिज्म की विशिष्ट आकृति के कारण निर्गत किरण आपतित किरण की दिशा से एक कोण पर मुड़ जाती है, जिसे विचलन कोण (∠D) कहते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q025",
+      "extra_data": {
+        "question_en": "What is the angle between the direction of the incident ray and the emergent ray passing through a triangular glass prism called?",
+        "options_en": [
+          "Supplementary Angle",
+          "Angle of Deviation",
+          "Critical Angle",
+          "Angle of Polarisation"
+        ],
+        "explanation_en": "The angle through which the emergent ray bends relative to the incident ray's direction through a prism is the Angle of Deviation.",
+        "source_name": "NCERT Class 10 Science — The Human Eye and the Colourful World",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=10-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 26,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — सर्वाधिक अपवर्तनांक",
+      "difficulty": "easy",
+      "question": "NCERT सारणी के अनुसार निम्नलिखित प्राकृतिक माध्यमों में किसका अपवर्तनांक सर्वाधिक (2.42) है, अर्थात उसमें प्रकाश की चाल सबसे कम है?",
+      "options": [
+        "हीरा (Diamond)",
+        "बर्फ (Ice)",
+        "क्राउन काँच (Crown Glass)",
+        "जल (Water)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "हीरा (Diamond)",
+      "explanation": "हीरे का निरपेक्ष अपवर्तनांक सर्वाधिक (2.42) होता है (जबकि जल = 1.33, बर्फ = 1.31, क्राउन काँच = 1.52), अतः हीरे में प्रकाश की चाल सबसे कम होती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q026",
+      "extra_data": {
+        "question_en": "According to NCERT data, which of the following natural media has the highest refractive index (2.42), meaning light travels slowest in it?",
+        "options_en": [
+          "Diamond",
+          "Ice",
+          "Crown Glass",
+          "Water"
+        ],
+        "explanation_en": "Diamond has the highest refractive index (2.42) compared to water (1.33), ice (1.31), and crown glass (1.52), so light travels slowest in diamond.",
+        "source_name": "NCERT Class 10 Science — Light: Reflection and Refraction",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 27,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — अंतरिक्ष में आकाश का रंग",
+      "difficulty": "easy",
+      "question": "अंतरिक्ष यात्रियों को अत्यधिक ऊँचाई पर आकाश नीले की बजाय काला (Dark) क्यों दिखाई देता है?",
+      "options": [
+        "पृथ्वी की छाया पूरे अंतरिक्ष को ढक लेती है",
+        "अंतरिक्ष में सूर्य का प्रकाश नहीं पहुँचता",
+        "अंतरिक्ष में वायुमंडल न होने के कारण सूर्य के प्रकाश का प्रकीर्णन (Scattering) नहीं होता",
+        "अंतरिक्ष में केवल लाल प्रकाश का प्रकीर्णन होता है"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अंतरिक्ष में वायुमंडल न होने के कारण सूर्य के प्रकाश का प्रकीर्णन (Scattering) नहीं होता",
+      "explanation": "वायुमंडल के सूक्ष्म कणों द्वारा नीले प्रकाश के प्रकीर्णन से आकाश नीला दिखता है; अंतरिक्ष में वायुमंडल के अभाव से प्रकीर्णन नहीं होता और आकाश काला दिखता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q027",
+      "extra_data": {
+        "question_en": "Why does the sky appear dark (black) instead of blue to an astronaut in outer space?",
+        "options_en": [
+          "Because Earth's shadow covers all of space",
+          "Because sunlight does not reach outer space",
+          "Because there is no atmosphere in space, so no scattering of sunlight occurs",
+          "Because only red light scatters in space"
+        ],
+        "explanation_en": "Without an atmosphere in outer space, there are no air molecules to scatter sunlight, making the sky appear completely dark.",
+        "source_name": "NCERT Class 10 Science — The Human Eye and the Colourful World",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=10-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 28,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — सर्वोत्तम विद्युत चालक",
+      "difficulty": "easy",
+      "question": "20°C ताप पर निम्नलिखित धातुओं में से किसकी विद्युत प्रतिरोधकता सबसे कम (1.60 × 10⁻⁸ Ω·m) है, जो इसे विद्युत का सर्वोत्तम चालक बनाती है?",
+      "options": [
+        "ताँबा (Copper — Cu)",
+        "चाँदी (Silver — Ag)",
+        "ऐलुमिनियम (Aluminium — Al)",
+        "लोहा (Iron — Fe)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "चाँदी (Silver — Ag)",
+      "explanation": "चाँदी की प्रतिरोधकता न्यूनतम (1.60 × 10⁻⁸ Ω·m) होती है, उसके बाद ताँबा (1.62 × 10⁻⁸ Ω·m) आता है; इसी कारण चाँदी सर्वोत्तम सुचालक है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q028",
+      "extra_data": {
+        "question_en": "At 20°C, which metal has the lowest electrical resistivity (1.60 × 10⁻⁸ Ω·m), making it the best conductor of electricity?",
+        "options_en": [
+          "Copper (Cu)",
+          "Silver (Ag)",
+          "Aluminium (Al)",
+          "Iron (Fe)"
+        ],
+        "explanation_en": "Silver has the lowest electrical resistivity (1.60 × 10⁻⁸ Ω·m), followed closely by copper (1.62 × 10⁻⁸ Ω·m), making silver the best conductor.",
+        "source_name": "NCERT Class 10 Science — Electricity",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 29,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — तार विभाजन व समांतर संयोजन (संख्यात्मक)",
+      "difficulty": "hard",
+      "question": "12 Ω प्रतिरोध वाले एक समान तार को 3 बराबर टुकड़ों में काटकर तीनों को समांतर क्रम में जोड़ा गया है। संयोजन का तुल्य प्रतिरोध क्या होगा?",
+      "options": [
+        "4 Ω (4.00 Ω)",
+        "12 Ω (12.00 Ω)",
+        "4/3 Ω (1.33 Ω)",
+        "36 Ω (36.00 Ω)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "4/3 Ω (1.33 Ω)",
+      "explanation": "प्रत्येक टुकड़े का प्रतिरोध = 12/3 = 4 Ω। तीन 4 Ω समांतर क्रम में: 1/Rp = 1/4 + 1/4 + 1/4 = 3/4 ⇒ Rp = 4/3 Ω (1.33 Ω)।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q029",
+      "extra_data": {
+        "question_en": "A uniform wire of resistance 12 Ω is cut into 3 equal pieces and connected in parallel. What is the equivalent resistance of the combination?",
+        "options_en": [
+          "4 Ω (4.00 Ω)",
+          "12 Ω (12.00 Ω)",
+          "4/3 Ω (1.33 Ω)",
+          "36 Ω (36.00 Ω)"
+        ],
+        "explanation_en": "Each of the 3 pieces has resistance 12/3 = 4 Ω. Connected in parallel, Rp = 4/3 Ω (1.33 Ω).",
+        "source_name": "NCERT Class 10 Science — Electricity",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 30,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — विद्युत बिल गणना (संख्यात्मक)",
+      "difficulty": "medium",
+      "question": "500 W का एक रेफ्रिजरेटर प्रतिदिन 8 घंटे चलता है। ₹5 प्रति kWh (यूनिट) की दर से इसे 30 दिनों तक चलाने का कुल विद्युत खर्च कितना होगा?",
+      "options": [
+        "₹750",
+        "₹480",
+        "₹300",
+        "₹600"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "₹600",
+      "explanation": "कुल ऊर्जा = (500 × 8 × 30) / 1000 = 120 kWh (यूनिट)। कुल खर्च = 120 × ₹5 = ₹600।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q030",
+      "extra_data": {
+        "question_en": "A 500 W refrigerator operates 8 hours per day. At ₹5 per kWh (unit), what is the total electricity cost for running it for 30 days?",
+        "options_en": [
+          "₹750",
+          "₹480",
+          "₹300",
+          "₹600"
+        ],
+        "explanation_en": "Total energy = (500 × 8 × 30)/1000 = 120 kWh. Total cost = 120 × ₹5 = ₹600.",
+        "source_name": "NCERT Class 10 Science — Electricity",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 31,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — फ्लेमिंग का दक्षिण-हस्त नियम",
+      "difficulty": "easy",
+      "question": "चुंबकीय क्षेत्र में गतिमान चालक के भीतर उत्पन्न 'प्रेरित विद्युत धारा' (Induced Current) की दिशा ज्ञात करने का नियम कौन-सा है?",
+      "options": [
+        "फ्लेमिंग का दक्षिण-हस्त नियम (Fleming's Right-Hand Rule)",
+        "आर्किमिडीज सिद्धांत (Archimedes' Principle)",
+        "पास्कल का नियम (Pascal's Law)",
+        "फ्लेमिंग का वामहस्त नियम (Fleming's Left-Hand Rule)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "फ्लेमिंग का दक्षिण-हस्त नियम (Fleming's Right-Hand Rule)",
+      "explanation": "फ्लेमिंग के दक्षिण-हस्त नियम (जनित्र नियम) में अंगूठा चालक की गति, तर्जनी चुंबकीय क्षेत्र तथा मध्यमा प्रेरित धारा की दिशा बताती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q031",
+      "extra_data": {
+        "question_en": "Which rule is used to determine the direction of 'induced electric current' in a conductor moving in a magnetic field?",
+        "options_en": [
+          "Fleming's Right-Hand Rule",
+          "Archimedes' Principle",
+          "Pascal's Law",
+          "Fleming's Left-Hand Rule"
+        ],
+        "explanation_en": "In Fleming's Right-Hand Rule (generator rule), the thumb gives motion, forefinger gives magnetic field, and middle finger gives induced current.",
+        "source_name": "NCERT Class 10 Science — Magnetic Effects of Electric Current",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=12-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 32,
+      "subject_id": "science",
+      "subCategory": "भौतिकी — घरेलू परिपथ (अतिभारण)",
+      "difficulty": "easy",
+      "question": "एक ही घरेलू सॉकेट से गीजर, हीटर और एसी जैसे अनेक उच्च-शक्ति उपकरण एक साथ जोड़ने पर कौन-सी खतरनाक स्थिति उत्पन्न हो सकती है?",
+      "options": [
+        "भू-चुंबकत्व (Geomagnetism)",
+        "अतिभारण (Overloading)",
+        "विद्युत लेपन (Electroplating)",
+        "विद्युत अपघटन (Electrolysis)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "अतिभारण (Overloading)",
+      "explanation": "एक ही सॉकेट में अधिक शक्ति के उपकरण जोड़ने से सुरक्षित सीमा से अधिक धारा खिंचने लगती है, जिसे अतिभारण (Overloading) कहते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q032",
+      "extra_data": {
+        "question_en": "Connecting too many high-power appliances (geyser, heater, AC) to a single domestic socket can cause which hazardous condition?",
+        "options_en": [
+          "Geomagnetism",
+          "Overloading",
+          "Electroplating",
+          "Electrolysis"
+        ],
+        "explanation_en": "Drawing current beyond the safe capacity of a single socket by plugging in too many appliances causes overloading.",
+        "source_name": "NCERT Class 10 Science — Magnetic Effects of Electric Current",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=12-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Physics"
+      }
+    },
+    {
+      "qId": 33,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — केंद्रक एवं गुणसूत्र",
+      "difficulty": "easy",
+      "question": "कोशिका विभाजन के समय केंद्रक में दिखने वाली DNA व प्रोटीन की छड़ाकार संरचनाएँ, जो आनुवंशिक सूचना ले जाती हैं, क्या कहलाती हैं?",
+      "options": [
+        "लाइसोसोम (Lysosomes)",
+        "गुणसूत्र (Chromosomes)",
+        "रसधानियाँ (Vacuoles)",
+        "राइबोसोम (Ribosomes)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "गुणसूत्र (Chromosomes)",
+      "explanation": "कोशिका विभाजन के समय क्रोमैटिन पदार्थ संगठित होकर छड़ाकार गुणसूत्र (Chromosomes) बनाता है, जिन पर DNA के क्रियात्मक खंड 'जीन' स्थित होते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q033",
+      "extra_data": {
+        "question_en": "Rod-shaped structures inside the nucleus composed of DNA and protein that carry hereditary information and appear during cell division are:",
+        "options_en": [
+          "Lysosomes",
+          "Chromosomes",
+          "Vacuoles",
+          "Ribosomes"
+        ],
+        "explanation_en": "Chromosomes are rod-shaped structures of DNA and protein visible during cell division that carry hereditary genes.",
+        "source_name": "NCERT Class 9 Science — The Fundamental Unit of Life",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=5-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 34,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — लवक (Plastids)",
+      "difficulty": "easy",
+      "question": "पादप कोशिकाओं में पाए जाने वाले किस प्रकार के लवक (Plastid) रंगहीन होते हैं और मुख्यतः स्टार्च, तेल व प्रोटीन का संचय करते हैं?",
+      "options": [
+        "माइटोकॉन्ड्रिया (Mitochondria)",
+        "क्रोमोप्लास्ट / वर्णी लवक (Chromoplast)",
+        "क्लोरोप्लास्ट / हरितलवक (Chloroplast)",
+        "ल्यूकोप्लास्ट / अवर्णी लवक (Leucoplast)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "ल्यूकोप्लास्ट / अवर्णी लवक (Leucoplast)",
+      "explanation": "ल्यूकोप्लास्ट (अवर्णी लवक) प्राथमिक रूप से ऐसे अंगक हैं जिनमें स्टार्च, तेल तथा प्रोटीन कणिकाओं का संचयन होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q034",
+      "extra_data": {
+        "question_en": "Which type of plastid found in plant cells is colourless/white and primarily stores starch, oils, and protein granules?",
+        "options_en": [
+          "Mitochondria",
+          "Chromoplast",
+          "Chloroplast",
+          "Leucoplast"
+        ],
+        "explanation_en": "Leucoplasts are colourless plastids specialised for storing materials such as starch, oils, and protein granules.",
+        "source_name": "NCERT Class 9 Science — The Fundamental Unit of Life",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=5-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 35,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — तंत्रिका ऊतक",
+      "difficulty": "easy",
+      "question": "मानव शरीर की सबसे लंबी कोशिका (जो 1 मीटर तक लंबी हो सकती है) कौन-सी है जो विद्युत आवेगों को तीव्र गति से संचरित करती है?",
+      "options": [
+        "तंत्रिका कोशिका (Neuron)",
+        "यकृत कोशिका (Hepatocyte)",
+        "लाल रक्त कोशिका (RBC)",
+        "अस्थि कोशिका (Osteocyte)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "तंत्रिका कोशिका (Neuron)",
+      "explanation": "तंत्रिका कोशिका (न्यूरॉन) में कोशिकाकाय, द्रुमिका (डेंड्राइट) व लंबा तंत्रिकाक्ष (एक्सॉन) होता है; यह 1 मीटर तक लंबी हो सकती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q035",
+      "extra_data": {
+        "question_en": "Which is the longest cell in the human body (up to 1 metre long) that rapidly transmits electrical nerve impulses?",
+        "options_en": [
+          "Neuron",
+          "Hepatocyte",
+          "Red Blood Cell (RBC)",
+          "Osteocyte"
+        ],
+        "explanation_en": "A neuron consists of a cell body, dendrites, and a long axon (up to 1 metre long) that transmits electrical impulses rapidly.",
+        "source_name": "NCERT Class 9 Science — Tissues",
+        "source_url": "https://ncert.nic.in/textbook.php?iesc1=6-12",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 36,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — अमाशय में HCl की भूमिका",
+      "difficulty": "easy",
+      "question": "मानव अमाशय की जठर ग्रंथियों से स्रावित हाइड्रोक्लोरिक अम्ल (HCl) किस प्रोटीन-पाचक एंजाइम की क्रिया हेतु अम्लीय माध्यम तैयार करता है?",
+      "options": [
+        "ट्रिप्सिन (Trypsin)",
+        "लाइपेज (Lipase)",
+        "पेप्सिन (Pepsin)",
+        "एमाइलेज (Amylase)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "पेप्सिन (Pepsin)",
+      "explanation": "अमाशय में HCl जीवाणुओं को नष्ट करता है तथा अम्लीय माध्यम बनाता है जो प्रोटीन पाचक एंजाइम 'पेप्सिन' को सक्रिय करने हेतु आवश्यक है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q036",
+      "extra_data": {
+        "question_en": "Hydrochloric acid (HCl) secreted by gastric glands in the human stomach creates an acidic medium to activate which protein-digesting enzyme?",
+        "options_en": [
+          "Trypsin",
+          "Lipase",
+          "Pepsin",
+          "Amylase"
+        ],
+        "explanation_en": "Stomach HCl kills ingested microbes and creates the acidic medium needed for the protein-digesting enzyme pepsin to function.",
+        "source_name": "NCERT Class 10 Science — Life Processes",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=5-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 37,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — ऊँचे वृक्षों में जल परिवहन",
+      "difficulty": "medium",
+      "question": "दिन के समय जब रंध्र खुले होते हैं, तो ऊँचे वन वृक्षों में जाइलम द्वारा जल को शीर्ष तक खींचने वाला प्रमुख प्रेरक बल कौन-सा होता है?",
+      "options": [
+        "केवल गुरुत्वाकर्षण बल",
+        "जड़ों का प्रकाश संश्लेषण",
+        "फ्लोएम द्वारा शर्करा संचय",
+        "वाष्पोत्सर्जन कर्षण (Transpiration Pull)"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "वाष्पोत्सर्जन कर्षण (Transpiration Pull)",
+      "explanation": "पत्तियों से जल के वाष्पीकरण (वाष्पोत्सर्जन) से एक चूषण दाब (वाष्पोत्सर्जन कर्षण) बनता है जो दिन में ऊँचे वृक्षों में जल ऊपर खींचता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q037",
+      "extra_data": {
+        "question_en": "During daytime when stomata are open, what is the major driving force pulling water upward through xylem to the top of tall forest trees?",
+        "options_en": [
+          "Only gravitational force",
+          "Photosynthesis in roots",
+          "Sugar storage by phloem",
+          "Transpiration Pull"
+        ],
+        "explanation_en": "Evaporation of water from leaf cells creates a suction force (transpiration pull) that pulls water upward through xylem in tall trees.",
+        "source_name": "NCERT Class 10 Science — Life Processes",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=5-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 38,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — चार-कोष्ठीय हृदय का लाभ",
+      "difficulty": "medium",
+      "question": "पक्षियों और स्तनधारियों में ऑक्सीजनित व विऑक्सीजनित रक्त को अलग रखने हेतु 4-कोष्ठीय हृदय (Four-Chambered Heart) होना क्यों आवश्यक है?",
+      "options": [
+        "क्योंकि वे केवल जल में रहते हैं",
+        "रक्त के थक्के बनने से रोकने हेतु",
+        "शरीर का ताप नियत रखने हेतु उच्च ऊर्जा के लिए अत्यधिक दक्ष ऑक्सीजन आपूर्ति सुनिश्चित करने हेतु",
+        "क्योंकि उनके शरीर का तापमान पर्यावरण के साथ बदलता है"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "शरीर का ताप नियत रखने हेतु उच्च ऊर्जा के लिए अत्यधिक दक्ष ऑक्सीजन आपूर्ति सुनिश्चित करने हेतु",
+      "explanation": "स्तनधारी और पक्षी नियततापी (Warm-blooded) होते हैं जिन्हें शरीर का ताप बनाए रखने हेतु निरंतर उच्च ऊर्जा व कुशल ऑक्सीजन आपूर्ति चाहिए।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q038",
+      "extra_data": {
+        "question_en": "Why is it necessary to have a four-chambered heart separating oxygenated and deoxygenated blood in mammals and birds?",
+        "options_en": [
+          "Because they live exclusively in water",
+          "To prevent blood clotting",
+          "To ensure highly efficient oxygen supply for high energy needed to maintain constant body temperature",
+          "Because their body temperature changes with the environment"
+        ],
+        "explanation_en": "Warm-blooded mammals and birds have high energy demands to maintain constant body temperature, requiring efficient separation of oxygenated blood.",
+        "source_name": "NCERT Class 10 Science — Life Processes",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=5-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 39,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — तंत्रिका संचरण (सिनेप्स)",
+      "difficulty": "easy",
+      "question": "दो तंत्रिका कोशिकाओं (न्यूरॉन) के मध्य स्थित सूक्ष्म रिक्त स्थान, जहाँ विद्युत आवेग रासायनिक संकेत में बदलकर आगे बढ़ता है, क्या कहलाता है?",
+      "options": [
+        "कूपिका (Alveolus)",
+        "तंत्रिकाक्ष (Axon)",
+        "सिनेप्स / अंतर्ग्रथन (Synapse)",
+        "द्रुमिका (Dendrite)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "सिनेप्स / अंतर्ग्रथन (Synapse)",
+      "explanation": "दो न्यूरॉनों के बीच के सूक्ष्म रिक्त स्थान को सिनेप्स (अंतर्ग्रथन) कहते हैं; यहाँ न्यूरोट्रांसमीटर रसायन आवेग को अगले न्यूरॉन की द्रुमिका तक पहुँचाते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q039",
+      "extra_data": {
+        "question_en": "What is the microscopic gap between two neurons where an electrical impulse converts into a chemical signal to cross over called?",
+        "options_en": [
+          "Alveolus",
+          "Axon",
+          "Synapse",
+          "Dendrite"
+        ],
+        "explanation_en": "A synapse is the microscopic junction between two neurons where chemical neurotransmitters transmit the signal across the gap.",
+        "source_name": "NCERT Class 10 Science — Control and Coordination",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=6-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 40,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — मानव जनन (निषेचन स्थल)",
+      "difficulty": "easy",
+      "question": "मानव मादा जनन तंत्र में शुक्राणु द्वारा अंडाणु का निषेचन (Fertilisation) सामान्यतः किस अंग में होता है?",
+      "options": [
+        "अंडवाहिका / फैलोपियन ट्यूब (Fallopian Tube)",
+        "गर्भाशय (Uterus)",
+        "अंडाशय (Ovary)",
+        "ग्रीवा (Cervix)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "अंडवाहिका / फैलोपियन ट्यूब (Fallopian Tube)",
+      "explanation": "मानव में अंडाणु और शुक्राणु का संलयन (निषेचन) अंडवाहिका (फैलोपियन ट्यूब) में होता है, जिसके बाद युग्मनज गर्भाशय में रोपित होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q040",
+      "extra_data": {
+        "question_en": "In the human female reproductive system, where does fertilisation of the egg by a sperm normally occur?",
+        "options_en": [
+          "Fallopian Tube (Oviduct)",
+          "Uterus",
+          "Ovary",
+          "Cervix"
+        ],
+        "explanation_en": "Fertilisation takes place inside the fallopian tube (oviduct), after which the dividing zygote implants in the uterus.",
+        "source_name": "NCERT Class 10 Science — How do Organisms Reproduce?",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=7-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 41,
+      "subject_id": "science",
+      "subCategory": "जीव विज्ञान — मानव गुणसूत्र संरचना",
+      "difficulty": "easy",
+      "question": "सामान्य मानव कोशिका में उपस्थित 23 जोड़े (46) गुणसूत्रों में अलिंग गुणसूत्र (Autosomes) और लिंग गुणसूत्र के कितने जोड़े होते हैं?",
+      "options": [
+        "20 जोड़े अलिंग गुणसूत्र + 3 जोड़े लिंग गुणसूत्र",
+        "23 जोड़े केवल लिंग गुणसूत्र",
+        "22 जोड़े अलिंग गुणसूत्र + 1 जोड़ा लिंग गुणसूत्र",
+        "21 जोड़े अलिंग गुणसूत्र + 2 जोड़े लिंग गुणसूत्र"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "22 जोड़े अलिंग गुणसूत्र + 1 जोड़ा लिंग गुणसूत्र",
+      "explanation": "मनुष्य में कुल 23 जोड़े गुणसूत्र होते हैं, जिनमें 22 जोड़े पूर्ण समजात अलिंग गुणसूत्र (Autosomes) और 1 जोड़ा लिंग गुणसूत्र (XX या XY) होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q041",
+      "extra_data": {
+        "question_en": "Out of the 23 pairs (46) of chromosomes in a normal human cell, how many pairs are autosomes and how many are sex chromosomes?",
+        "options_en": [
+          "20 pairs of autosomes + 3 pairs of sex chromosomes",
+          "23 pairs of sex chromosomes only",
+          "22 pairs of autosomes + 1 pair of sex chromosomes",
+          "21 pairs of autosomes + 2 pairs of sex chromosomes"
+        ],
+        "explanation_en": "Humans have 23 pairs of chromosomes: 22 pairs of autosomes and 1 pair of sex chromosomes (XX in females, XY in males).",
+        "source_name": "NCERT Class 10 Science — Heredity",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=8-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 42,
+      "subject_id": "science",
+      "subCategory": "पर्यावरण — अपघटकों की भूमिका",
+      "difficulty": "easy",
+      "question": "यदि किसी वन पारितंत्र से सभी अपघटक (जीवाणु व कवक) पूरी तरह समाप्त हो जाएँ, तो इसका सबसे सीधा परिणाम क्या होगा?",
+      "options": [
+        "पौधों में प्रकाश संश्लेषण तेज हो जाएगा",
+        "मृत जैव कचरे का ढेर लग जाएगा और मृदा में पोषक तत्वों का प्राकृतिक पुनः चक्रण रुक जाएगा",
+        "वन मृदा की उर्वरता दोगुनी हो जाएगी",
+        "वायुमंडल में ऑक्सीजन 100% हो जाएगी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "मृत जैव कचरे का ढेर लग जाएगा और मृदा में पोषक तत्वों का प्राकृतिक पुनः चक्रण रुक जाएगा",
+      "explanation": "अपघटक जटिल जैव अपशिष्ट को सरल अकार्बनिक पदार्थों में बदलकर मृदा को पुनः पोषक तत्व लौटाते हैं; इनके बिना पोषण चक्र अवरुद्ध हो जाएगा।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q042",
+      "extra_data": {
+        "question_en": "If all decomposers (bacteria and fungi) were completely removed from a forest ecosystem, what would be the most direct consequence?",
+        "options_en": [
+          "Photosynthesis in plants would accelerate",
+          "Dead organic waste would accumulate and natural recycling of soil nutrients would stop",
+          "Forest soil fertility would double",
+          "Atmospheric oxygen would reach 100%"
+        ],
+        "explanation_en": "Decomposers break down dead organic matter into inorganic nutrients for soil replenishment; without them, nutrient cycling ceases.",
+        "source_name": "NCERT Class 10 Science — Our Environment",
+        "source_url": "https://ncert.nic.in/textbook.php?jesc1=13-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 43,
+      "subject_id": "science",
+      "subCategory": "कृषि विज्ञान — फसल कटाई मशीन",
+      "difficulty": "easy",
+      "question": "बड़े खेतों में पकी हुई फसल की कटाई (Harvesting) और दानों को भूसे से अलग करने (Threshing) का कार्य एक साथ कौन-सी मशीन करती है?",
+      "options": [
+        "हँसिया (Sickle)",
+        "कम्बाइन (Combine)",
+        "कल्टीवेटर (Cultivator)",
+        "सीड ड्रिल (Seed Drill)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "कम्बाइन (Combine)",
+      "explanation": "कम्बाइन मशीन वास्तव में हार्वेस्टर (कटाई) और थ्रेशर (दाने अलग करना) दोनों का संयुक्त रूप है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q043",
+      "extra_data": {
+        "question_en": "Which modern agricultural machine performs both harvesting of crops and threshing of grains simultaneously?",
+        "options_en": [
+          "Sickle",
+          "Combine",
+          "Cultivator",
+          "Seed Drill"
+        ],
+        "explanation_en": "A Combine is a machine that combines the functions of both a harvester and a thresher.",
+        "source_name": "NCERT Class 8 Science — Crop Production and Management",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=1-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 44,
+      "subject_id": "science",
+      "subCategory": "कृषि एवं सूक्ष्मजीव — पादप रोग",
+      "difficulty": "medium",
+      "question": "नींबू का कैंकर (Citrus Canker) तथा गेहूँ की रस्ट (Rust of Wheat) नामक पादप रोग क्रमशः किन दो सूक्ष्मजीवों द्वारा होते हैं?",
+      "options": [
+        "कवक (Fungi) तथा जीवाणु (Bacteria)",
+        "जीवाणु (Bacteria) तथा कवक (Fungi)",
+        "दोनों केवल विषाणु द्वारा होते हैं",
+        "विषाणु (Virus) तथा प्रोटोजोआ (Protozoa)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "जीवाणु (Bacteria) तथा कवक (Fungi)",
+      "explanation": "नींबू कैंकर जीवाणु (वायु संचरित) से, गेहूँ की रस्ट कवक (वायु व बीज संचरित) से तथा भिंडी की पीत (Yellow vein mosaic) विषाणु (कीट संचरित) से होती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q044",
+      "extra_data": {
+        "question_en": "The plant diseases 'Citrus Canker' and 'Rust of Wheat' are caused respectively by which two types of microorganisms?",
+        "options_en": [
+          "Fungi and Bacteria",
+          "Bacteria and Fungi",
+          "Both are caused only by viruses",
+          "Virus and Protozoa"
+        ],
+        "explanation_en": "Citrus canker is caused by bacteria, rust of wheat by fungi, and yellow vein mosaic of bhindi by a virus.",
+        "source_name": "NCERT Class 8 Science — Microorganisms: Friend and Foe",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=2-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 45,
+      "subject_id": "science",
+      "subCategory": "वानिकी एवं वन्यजीव — प्रवासन",
+      "difficulty": "easy",
+      "question": "साइबेरियन क्रेन जैसे प्रवासी पक्षी प्रत्येक शीत ऋतु में हजारों किलोमीटर उड़कर भारत की आर्द्रभूमियों में क्यों आते हैं?",
+      "options": [
+        "समुद्री लवणता बढ़ाने के लिए",
+        "केवल पृथ्वी के चुंबकत्व को बदलने के लिए",
+        "मूल आवास की अत्यधिक ठंड से बचने तथा प्रजनन हेतु अनुकूल जलवायु व भोजन पाने के लिए",
+        "स्थानीय वनों को नष्ट करने के लिए"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मूल आवास की अत्यधिक ठंड से बचने तथा प्रजनन हेतु अनुकूल जलवायु व भोजन पाने के लिए",
+      "explanation": "मूल आवास में अत्यधिक ठंड व प्रतिकूल जलवायु होने पर प्रवासी पक्षी अंडे देने व भोजन हेतु दूरस्थ अनुकूल क्षेत्रों में प्रवास करते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q045",
+      "extra_data": {
+        "question_en": "Why do migratory birds like Siberian Cranes fly thousands of kilometres every winter to wetlands in India?",
+        "options_en": [
+          "To increase ocean salinity",
+          "To alter Earth's magnetism",
+          "To escape extreme winter cold in their native habitat and find favourable climate and food for breeding",
+          "To destroy local forests"
+        ],
+        "explanation_en": "Migratory birds travel long distances to escape inhospitable cold climates and find suitable conditions for laying eggs and feeding.",
+        "source_name": "NCERT Class 8 Science — Conservation of Plants and Animals",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=5-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 46,
+      "subject_id": "science",
+      "subCategory": "वानिकी — वन एवं बाढ़ नियंत्रण",
+      "difficulty": "easy",
+      "question": "सघन पर्वतीय वन भारी मानसूनी वर्षा के दौरान प्राकृतिक रूप से बाढ़ (Floods) को रोकने में किस प्रकार सहायता करते हैं?",
+      "options": [
+        "पेड़ों की पत्तियाँ नदियों का बहाव दोगुना तेज कर देती हैं",
+        "वितान वर्षा बूँदों का वेग घटाता है और जड़ें मृदा को सरंध्र रखकर जल को धीरे-धीरे भूमि में रिसने देती हैं",
+        "वन की मिट्टी को पक्के सीमेंट जैसा कठोर बना देते हैं",
+        "वृक्ष वर्षा की सारी बूँदों को वापस अंतरिक्ष में भेज देते हैं"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "वितान वर्षा बूँदों का वेग घटाता है और जड़ें मृदा को सरंध्र रखकर जल को धीरे-धीरे भूमि में रिसने देती हैं",
+      "explanation": "वन वर्षा जल के प्राकृतिक अवशोषक होते हैं; वितान (Canopy) व ह्यूमस युक्त मृदा जल का वेग घटाकर उसे भूमि में रिसने देते हैं, जिससे बाढ़ नहीं आती।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q046",
+      "extra_data": {
+        "question_en": "How do dense mountain forests naturally help prevent floods during heavy monsoon rainfall?",
+        "options_en": [
+          "Tree leaves double the speed of surface runoff",
+          "The canopy cushions raindrops and roots keep soil porous so rainwater seeps slowly into the ground",
+          "Forests turn soil as impermeable as concrete",
+          "Trees send all raindrops back into space"
+        ],
+        "explanation_en": "Forests act as natural absorbers of rainwater; the canopy breaks raindrop impact and roots/humus allow slow percolation, preventing flash floods.",
+        "source_name": "NCERT Class 7 Science — Forests: Our Lifeline",
+        "source_url": "https://ncert.nic.in/textbook.php?gesc1=12-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 47,
+      "subject_id": "science",
+      "subCategory": "रेशे एवं प्लास्टिक — थर्मोप्लास्टिक",
+      "difficulty": "easy",
+      "question": "पॉलिथीन (Polythene) और पीवीसी (PVC), जो गर्म करने पर आसानी से मुलायम होकर बार-बार मुड़ जाते हैं, किस श्रेणी के प्लास्टिक हैं?",
+      "options": [
+        "थर्मोसेटिंग प्लास्टिक (Thermosetting Plastics)",
+        "थर्मोप्लास्टिक (Thermoplastics)",
+        "प्राकृतिक बहुलक (Natural Polymers)",
+        "जैव निम्नीकरणीय रेशे (Biodegradable Fibres)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "थर्मोप्लास्टिक (Thermoplastics)",
+      "explanation": "थर्मोप्लास्टिक (जैसे पॉलिथीन, PVC) गर्म करने पर आसानी से विकृत हो जाते हैं और खिलौने, कंघियाँ व पात्र बनाने में प्रयुक्त होते हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q047",
+      "extra_data": {
+        "question_en": "Polythene and PVC, which deform easily on heating and can be bent or remoulded repeatedly, belong to which category of plastics?",
+        "options_en": [
+          "Thermosetting Plastics",
+          "Thermoplastics",
+          "Natural Polymers",
+          "Biodegradable Fibres"
+        ],
+        "explanation_en": "Thermoplastics (like polythene and PVC) soften easily on heating and can be remoulded, unlike thermosetting plastics (bakelite, melamine).",
+        "source_name": "NCERT Class 8 Science — Synthetic Fibres and Plastics",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 48,
+      "subject_id": "science",
+      "subCategory": "जल संसाधन — विश्व जल दिवस",
+      "difficulty": "easy",
+      "question": "स्वच्छ जल के संरक्षण के महत्व के प्रति जागरूकता फैलाने हेतु प्रतिवर्ष 'विश्व जल दिवस' (World Water Day) कब मनाया जाता है?",
+      "options": [
+        "22 अप्रैल",
+        "16 सितंबर",
+        "5 जून",
+        "22 मार्च"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "22 मार्च",
+      "explanation": "प्रतिवर्ष 22 मार्च को विश्व जल दिवस (22 अप्रैल को पृथ्वी दिवस, 5 जून को विश्व पर्यावरण दिवस व 16 सितंबर को ओजोन दिवस) मनाया जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q048",
+      "extra_data": {
+        "question_en": "On which date is 'World Water Day' celebrated globally every year to highlight the importance of conserving freshwater?",
+        "options_en": [
+          "22 April",
+          "16 September",
+          "5 June",
+          "22 March"
+        ],
+        "explanation_en": "World Water Day is observed annually on 22 March (Earth Day is 22 April, World Environment Day is 5 June, Ozone Day is 16 September).",
+        "source_name": "NCERT Class 7 Science — Water: A Precious Resource",
+        "source_url": "https://ncert.nic.in/textbook.php?gesc1=16-18",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 49,
+      "subject_id": "science",
+      "subCategory": "प्राकृतिक परिघटनाएँ — भूकंप मापन",
+      "difficulty": "easy",
+      "question": "किसी भूकंप (Earthquake) की विनाशकारी ऊर्जा का परिमाण (Magnitude) किस लघुगणकीय पैमाने पर व्यक्त किया जाता है?",
+      "options": [
+        "रिक्टर पैमाना (Richter Scale)",
+        "मोह्स पैमाना (Mohs Scale)",
+        "डेसीबल पैमाना (Decibel Scale)",
+        "केल्विन पैमाना (Kelvin Scale)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "रिक्टर पैमाना (Richter Scale)",
+      "explanation": "भूकंप की शक्ति के परिमाण को रिक्टर पैमाने (Richter Scale) पर व्यक्त किया जाता है (7 से अधिक परिमाण अत्यंत विनाशकारी होता है), जबकि तरंगें भूकंपलेखी (Seismograph) से रिकॉर्ड होती हैं।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q049",
+      "extra_data": {
+        "question_en": "The magnitude (power) of an earthquake is expressed on which logarithmic scale?",
+        "options_en": [
+          "Richter Scale",
+          "Mohs Scale",
+          "Decibel Scale",
+          "Kelvin Scale"
+        ],
+        "explanation_en": "Earthquake magnitude is measured on the Richter scale (magnitudes > 7 are highly destructive), while seismic waves are recorded by a seismograph.",
+        "source_name": "NCERT Class 8 Science — Some Natural Phenomena",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=12-13",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 50,
+      "subject_id": "science",
+      "subCategory": "जल शोधन — क्लोरीनीकरण",
+      "difficulty": "easy",
+      "question": "पेयजल को रोगजनक जीवाणुओं से मुक्त कर पीने योग्य (Potable Water) बनाने की सामान्य रासायनिक विधि 'क्लोरीनीकरण' में क्या मिलाया जाता है?",
+      "options": [
+        "सल्फ्यूरिक अम्ल",
+        "साधारण नमक या चीनी",
+        "केरोसिन तेल",
+        "क्लोरीन की गोलियाँ या विरंजक चूर्ण"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "क्लोरीन की गोलियाँ या विरंजक चूर्ण",
+      "explanation": "जल में निर्धारित मात्रा में क्लोरीन की गोलियाँ या विरंजक चूर्ण मिलाने से हानिकारक जीवाणु नष्ट हो जाते हैं और जल पीने योग्य बन जाता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q050",
+      "extra_data": {
+        "question_en": "What is added to water in 'Chlorination', a common chemical method to kill germs and make water safe for drinking (potable)?",
+        "options_en": [
+          "Sulphuric acid",
+          "Common salt or sugar",
+          "Kerosene oil",
+          "Chlorine tablets or bleaching powder"
+        ],
+        "explanation_en": "Adding specified amounts of chlorine tablets or bleaching powder kills harmful bacteria, rendering water safe and potable.",
+        "source_name": "NCERT Class 8 Science — Pollution of Air and Water",
+        "source_url": "https://ncert.nic.in/textbook.php?hesc1=18-18",
+        "source_date": "2026-04-01",
+        "section": "Science-Biology-Env"
+      }
+    },
+    {
+      "qId": 51,
+      "subject_id": "math",
+      "subCategory": "संख्या पद्धति — सह-अभाज्य संख्याओं का LCM",
+      "difficulty": "easy",
+      "question": "यदि p और q दो सह-अभाज्य (Co-prime) प्राकृत संख्याएँ हैं, तो उनका लघुतम समापवर्त्य (LCM) किसके बराबर होगा?",
+      "options": [
+        "p / q",
+        "p + q",
+        "p × q",
+        "1"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "p × q",
+      "explanation": "सह-अभाज्य संख्याओं का HCF = 1 होता है। चूँकि HCF × LCM = p × q, अतः LCM = p × q।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q051",
+      "extra_data": {
+        "question_en": "If p and q are two co-prime natural numbers, what is their Least Common Multiple (LCM) equal to?",
+        "options_en": [
+          "p / q",
+          "p + q",
+          "p × q",
+          "1"
+        ],
+        "explanation_en": "For co-prime numbers, HCF = 1. Since HCF × LCM = p × q, their LCM equals p × q.",
+        "source_name": "NCERT Class 10 Mathematics — Real Numbers",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=1-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 52,
+      "subject_id": "math",
+      "subCategory": "संख्या पद्धति — घनमूल",
+      "difficulty": "easy",
+      "question": "ऋणात्मक पूर्णांक −216 का घनमूल (Cube Root, ∛(−216)) कितना होगा?",
+      "options": [
+        "6",
+        "−8",
+        "−6",
+        "−12"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "−6",
+      "explanation": "(−6) × (−6) × (−6) = −216। अतः ∛(−216) = −6।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q052",
+      "extra_data": {
+        "question_en": "What is the cube root of the negative integer −216, i.e., ∛(−216)?",
+        "options_en": [
+          "6",
+          "−8",
+          "−6",
+          "−12"
+        ],
+        "explanation_en": "(−6)³ = −216; therefore, ∛(−216) = −6.",
+        "source_name": "NCERT Class 8 Mathematics — Cubes and Cube Roots",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=6-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 53,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — गुणनखंड प्रमेय",
+      "difficulty": "easy",
+      "question": "बहुपद (x³ + 3x² + 3x + 1) को (x + 1) से भाग देने पर शेषफल कितना प्राप्त होगा?",
+      "options": [
+        "0",
+        "−1",
+        "1",
+        "8"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "0",
+      "explanation": "x = −1 रखने पर: (−1)³ + 3(−1)² + 3(−1) + 1 = −1 + 3 − 3 + 1 = 0 (क्योंकि यह (x + 1)³ है)।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q053",
+      "extra_data": {
+        "question_en": "What is the remainder when the polynomial (x³ + 3x² + 3x + 1) is divided by (x + 1)?",
+        "options_en": [
+          "0",
+          "−1",
+          "1",
+          "8"
+        ],
+        "explanation_en": "Substituting x = −1 gives (−1)³ + 3(−1)² + 3(−1) + 1 = 0 (since the polynomial is (x + 1)³).",
+        "source_name": "NCERT Class 9 Mathematics — Polynomials",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=2-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 54,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — दो चरों की शब्द समस्या",
+      "difficulty": "easy",
+      "question": "दो संख्याओं का अंतर 26 है और एक संख्या दूसरी संख्या की तीन गुनी है। इनमें से बड़ी संख्या कौन-सी है?",
+      "options": [
+        "39",
+        "42",
+        "26",
+        "13"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "39",
+      "explanation": "माना छोटी संख्या y और बड़ी 3y है। 3y − y = 26 ⇒ 2y = 26 ⇒ y = 13। अतः बड़ी संख्या = 3 × 13 = 39।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q054",
+      "extra_data": {
+        "question_en": "The difference between two numbers is 26 and one number is three times the other. What is the larger number?",
+        "options_en": [
+          "39",
+          "42",
+          "26",
+          "13"
+        ],
+        "explanation_en": "Let the numbers be 3y and y. Then 3y − y = 26 ⇒ y = 13, so the larger number is 3 × 13 = 39.",
+        "source_name": "NCERT Class 10 Mathematics — Pair of Linear Equations",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=3-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 55,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — रैखिक समीकरण हल",
+      "difficulty": "easy",
+      "question": "समीकरण (2x + 1) / 3 = (x − 2) / 2 को हल करने पर x का मान कितना होगा?",
+      "options": [
+        "−8",
+        "−4",
+        "8",
+        "4"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "−8",
+      "explanation": "वज्र गुणन से: 2(2x + 1) = 3(x − 2) ⇒ 4x + 2 = 3x − 6 ⇒ x = −8।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q055",
+      "extra_data": {
+        "question_en": "Solving the equation (2x + 1) / 3 = (x − 2) / 2 yields what value of x?",
+        "options_en": [
+          "−8",
+          "−4",
+          "8",
+          "4"
+        ],
+        "explanation_en": "Cross-multiplying gives 4x + 2 = 3x − 6 ⇒ x = −8.",
+        "source_name": "NCERT Class 8 Mathematics — Linear Equations",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=2-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 56,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — द्विघात मूल से k का मान",
+      "difficulty": "easy",
+      "question": "यदि x = 3 द्विघात समीकरण x² − 2kx − 6 = 0 का एक मूल है, तो k का मान कितना होगा?",
+      "options": [
+        "3/2",
+        "2",
+        "−1/2",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "1/2",
+      "explanation": "x = 3 रखने पर: 3² − 2k(3) − 6 = 0 ⇒ 9 − 6k − 6 = 0 ⇒ 6k = 3 ⇒ k = 1/2।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q056",
+      "extra_data": {
+        "question_en": "If x = 3 is one root of the quadratic equation x² − 2kx − 6 = 0, what is the value of k?",
+        "options_en": [
+          "3/2",
+          "2",
+          "−1/2",
+          "1/2"
+        ],
+        "explanation_en": "Substituting x = 3: 9 − 6k − 6 = 0 ⇒ 6k = 3 ⇒ k = 1/2.",
+        "source_name": "NCERT Class 10 Mathematics — Quadratic Equations",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=4-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 57,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — मूलों के वर्गों का योग",
+      "difficulty": "medium",
+      "question": "यदि α और β द्विघात बहुपद x² − 5x + 6 के शून्यक हैं, तो (α² + β²) का मान कितना होगा?",
+      "options": [
+        "37",
+        "19",
+        "25",
+        "13"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "13",
+      "explanation": "α + β = 5 तथा αβ = 6। अतः α² + β² = (α + β)² − 2αβ = 25 − 12 = 13।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q057",
+      "extra_data": {
+        "question_en": "If α and β are the zeroes of the quadratic polynomial x² − 5x + 6, what is the value of (α² + β²)?",
+        "options_en": [
+          "37",
+          "19",
+          "25",
+          "13"
+        ],
+        "explanation_en": "α + β = 5 and αβ = 6. Hence α² + β² = (α + β)² − 2αβ = 25 − 12 = 13.",
+        "source_name": "NCERT Class 10 Mathematics — Polynomials",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=2-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 58,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — समांतर श्रेणी का nवाँ पद",
+      "difficulty": "easy",
+      "question": "समांतर श्रेणी (AP) −5, −2, 1, 4, ... का 12वाँ पद कौन-सा होगा?",
+      "options": [
+        "34",
+        "31",
+        "28",
+        "25"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "28",
+      "explanation": "a = −5, d = 3। 12वाँ पद a₁₂ = −5 + (12 − 1) × 3 = −5 + 33 = 28।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q058",
+      "extra_data": {
+        "question_en": "What is the 12th term of the Arithmetic Progression (AP) −5, −2, 1, 4, ...?",
+        "options_en": [
+          "34",
+          "31",
+          "28",
+          "25"
+        ],
+        "explanation_en": "With a = −5 and d = 3, the 12th term is −5 + 11 × 3 = 28.",
+        "source_name": "NCERT Class 10 Mathematics — Arithmetic Progressions",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=5-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 59,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — सम संख्याओं का योग",
+      "difficulty": "easy",
+      "question": "प्रथम 15 सम प्राकृत संख्याओं (2 + 4 + 6 + ... + 30) का योगफल कितना होगा?",
+      "options": [
+        "240",
+        "225",
+        "210",
+        "255"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "240",
+      "explanation": "प्रथम n सम प्राकृत संख्याओं का योग = n(n + 1) = 15 × 16 = 240।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q059",
+      "extra_data": {
+        "question_en": "What is the sum of the first 15 even natural numbers (2 + 4 + 6 + ... + 30)?",
+        "options_en": [
+          "240",
+          "225",
+          "210",
+          "255"
+        ],
+        "explanation_en": "Sum of first n even natural numbers = n(n + 1) = 15 × 16 = 240.",
+        "source_name": "NCERT Class 10 Mathematics — Arithmetic Progressions",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=5-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 60,
+      "subject_id": "math",
+      "subCategory": "बीजगणित — वर्गों के अंतर की सर्वसमिका",
+      "difficulty": "easy",
+      "question": "बीजीय सर्वसमिका (a² − b²) का उपयोग कर [(104)² − (96)²] का सटीक मान कितना होगा?",
+      "options": [
+        "800",
+        "1,200",
+        "1,600",
+        "2,000"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "1,600",
+      "explanation": "(104)² − (96)² = (104 + 96)(104 − 96) = 200 × 8 = 1,600।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q060",
+      "extra_data": {
+        "question_en": "Using the algebraic identity (a² − b²), what is the exact value of [(104)² − (96)²]?",
+        "options_en": [
+          "800",
+          "1,200",
+          "1,600",
+          "2,000"
+        ],
+        "explanation_en": "(104)² − (96)² = (104 + 96)(104 − 96) = 200 × 8 = 1,600.",
+        "source_name": "NCERT Class 9 Mathematics — Polynomials",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=2-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 61,
+      "subject_id": "math",
+      "subCategory": "संख्या पद्धति — मानक वैज्ञानिक रूप",
+      "difficulty": "easy",
+      "question": "अति लघु दशमलव संख्या 0.000045 को मानक वैज्ञानिक रूप (Standard Form) में कैसे लिखा जाएगा?",
+      "options": [
+        "4.5 × 10⁻⁶",
+        "45 × 10⁻⁵",
+        "4.5 × 10⁻⁴",
+        "4.5 × 10⁻⁵"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "4.5 × 10⁻⁵",
+      "explanation": "दशमलव बिंदु को दाईं ओर 5 स्थान खिसकाने पर 0.000045 = 4.5 × 10⁻⁵ प्राप्त होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q061",
+      "extra_data": {
+        "question_en": "How is the small decimal number 0.000045 written in standard scientific form?",
+        "options_en": [
+          "4.5 × 10⁻⁶",
+          "45 × 10⁻⁵",
+          "4.5 × 10⁻⁴",
+          "4.5 × 10⁻⁵"
+        ],
+        "explanation_en": "Shifting the decimal 5 places to the right yields 4.5 × 10⁻⁵.",
+        "source_name": "NCERT Class 8 Mathematics — Exponents and Powers",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=10-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 62,
+      "subject_id": "math",
+      "subCategory": "संख्या पद्धति — गुणनखंडों की कुल संख्या",
+      "difficulty": "medium",
+      "question": "संख्या 36 के कुल कितने धनात्मक गुणनखंड (Positive Divisors / Factors) होते हैं?",
+      "options": [
+        "6",
+        "12",
+        "8",
+        "9"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "9",
+      "explanation": "36 = 2² × 3²। गुणनखंडों की कुल संख्या = (2 + 1)(2 + 1) = 9 (ये हैं: 1, 2, 3, 4, 6, 9, 12, 18, 36)।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q062",
+      "extra_data": {
+        "question_en": "How many total positive factors (divisors) does the number 36 have?",
+        "options_en": [
+          "6",
+          "12",
+          "8",
+          "9"
+        ],
+        "explanation_en": "36 = 2² × 3². Total factors = (2 + 1)(2 + 1) = 9 (1, 2, 3, 4, 6, 9, 12, 18, 36).",
+        "source_name": "UKSSSC Group C Quantitative Aptitude Standard",
+        "source_url": "https://ncert.nic.in/textbook.php?femh1=3-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Algebra"
+      }
+    },
+    {
+      "qId": 63,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — शीर्षाभिमुख कोण",
+      "difficulty": "easy",
+      "question": "जब दो सरल रेखाएँ एक बिंदु पर परस्पर प्रतिच्छेद करती हैं और उनमें से एक कोण 115° है, तो उसका शीर्षाभिमुख कोण कितना होगा?",
+      "options": [
+        "90°",
+        "115°",
+        "65°",
+        "245°"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "115°",
+      "explanation": "प्रतिच्छेदी रेखाओं के शीर्षाभिमुख कोण (Vertically Opposite Angles) सदैव बराबर होते हैं, अतः मान = 115°।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q063",
+      "extra_data": {
+        "question_en": "Two straight lines intersect at a point. If one angle formed is 115°, what is the measure of its vertically opposite angle?",
+        "options_en": [
+          "90°",
+          "115°",
+          "65°",
+          "245°"
+        ],
+        "explanation_en": "Vertically opposite angles formed by intersecting lines are always equal; hence 115°.",
+        "source_name": "NCERT Class 9 Mathematics — Lines and Angles",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=6-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 64,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — समद्विबाहु त्रिभुज",
+      "difficulty": "easy",
+      "question": "एक समद्विबाहु त्रिभुज ΔPQR में भुजा PQ = PR तथा शीर्ष कोण ∠P = 40° है। आधार कोण ∠Q की माप कितनी होगी?",
+      "options": [
+        "80°",
+        "50°",
+        "40°",
+        "70°"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "70°",
+      "explanation": "PQ = PR ⇒ ∠Q = ∠R। अतः 40° + 2∠Q = 180° ⇒ 2∠Q = 140° ⇒ ∠Q = 70°।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q064",
+      "extra_data": {
+        "question_en": "In an isosceles triangle ΔPQR, PQ = PR and the vertex angle ∠P = 40°. What is the measure of base angle ∠Q?",
+        "options_en": [
+          "80°",
+          "50°",
+          "40°",
+          "70°"
+        ],
+        "explanation_en": "Since PQ = PR, ∠Q = ∠R. Thus 40° + 2∠Q = 180° ⇒ ∠Q = 70°.",
+        "source_name": "NCERT Class 9 Mathematics — Triangles",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=7-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 65,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — समरूप त्रिभुज शीर्षलंब अनुपात",
+      "difficulty": "easy",
+      "question": "दो समरूप त्रिभुजों की संगत भुजाओं का अनुपात 3 : 5 है। उनके संगत शीर्षलंबों (Altitudes) का अनुपात क्या होगा?",
+      "options": [
+        "27 : 125",
+        "3 : 5",
+        "5 : 3",
+        "9 : 25"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "3 : 5",
+      "explanation": "दो समरूप त्रिभुजों के संगत शीर्षलंबों, माध्यिकाओं और परिमापों का अनुपात उनकी संगत भुजाओं के अनुपात (3 : 5) के बराबर होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q065",
+      "extra_data": {
+        "question_en": "The corresponding sides of two similar triangles are in the ratio 3 : 5. What is the ratio of their corresponding altitudes?",
+        "options_en": [
+          "27 : 125",
+          "3 : 5",
+          "5 : 3",
+          "9 : 25"
+        ],
+        "explanation_en": "In similar triangles, the ratio of corresponding altitudes equals the ratio of their corresponding sides (3 : 5).",
+        "source_name": "NCERT Class 10 Mathematics — Triangles",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=6-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 66,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — चतुर्भुजों के विकर्ण गुणधर्म",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से किस चतुर्भुज के दोनों विकर्ण सदैव लंबाई में बराबर होते हैं तथा परस्पर 90° (समकोण) पर समद्विभाजित करते हैं?",
+      "options": [
+        "वर्ग (Square)",
+        "आयत (Rectangle)",
+        "समचतुर्भुज (Rhombus)",
+        "समांतर चतुर्भुज (Parallelogram)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "वर्ग (Square)",
+      "explanation": "वर्ग के विकर्ण लंबाई में बराबर होते हैं और एक-दूसरे को समकोण (90°) पर समद्विभाजित करते हैं (आयत के विकर्ण 90° पर नहीं काटते; समचतुर्भुज के विकर्ण बराबर नहीं होते)।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q066",
+      "extra_data": {
+        "question_en": "In which of the following quadrilaterals are both diagonals ALWAYS equal in length and bisect each other at 90°?",
+        "options_en": [
+          "Square",
+          "Rectangle",
+          "Rhombus",
+          "Parallelogram"
+        ],
+        "explanation_en": "Only a square has diagonals that are both equal in length and perpendicular bisectors of each other.",
+        "source_name": "NCERT Class 8 Mathematics — Understanding Quadrilaterals",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 67,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — वृत्त की छेदक रेखा",
+      "difficulty": "easy",
+      "question": "किसी वृत्त को दो भिन्न बिंदुओं पर प्रतिच्छेद करने वाली सरल रेखा को क्या कहा जाता है?",
+      "options": [
+        "छेदक रेखा (Secant)",
+        "चाप (Arc)",
+        "त्रिज्या (Radius)",
+        "स्पर्श रेखा (Tangent)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "छेदक रेखा (Secant)",
+      "explanation": "वृत्त को एक बिंदु पर छूने वाली रेखा स्पर्श रेखा (Tangent) और दो भिन्न बिंदुओं पर काटने वाली रेखा छेदक रेखा (Secant) कहलाती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q067",
+      "extra_data": {
+        "question_en": "What is a straight line that intersects a circle at two distinct points called?",
+        "options_en": [
+          "Secant",
+          "Arc",
+          "Radius",
+          "Tangent"
+        ],
+        "explanation_en": "A line intersecting a circle at two distinct points is called a Secant, while one touching at a single point is a Tangent.",
+        "source_name": "NCERT Class 10 Mathematics — Circles",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=10-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 68,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — बाह्य बिंदु से स्पर्श रेखाएँ",
+      "difficulty": "easy",
+      "question": "बाह्य बिंदु P से वृत्त पर खींची गई दो स्पर्श रेखाओं की लंबाइयाँ PA = (3x − 2) सेमी तथा PB = (x + 8) सेमी हैं। x का मान क्या है?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "3"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "5",
+      "explanation": "बाह्य बिंदु से खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं: 3x − 2 = x + 8 ⇒ 2x = 10 ⇒ x = 5।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q068",
+      "extra_data": {
+        "question_en": "Two tangents drawn from an external point P to a circle have lengths PA = (3x − 2) cm and PB = (x + 8) cm. Find x:",
+        "options_en": [
+          "5",
+          "6",
+          "4",
+          "3"
+        ],
+        "explanation_en": "Tangents from an external point are equal: 3x − 2 = x + 8 ⇒ 2x = 10 ⇒ x = 5.",
+        "source_name": "NCERT Class 10 Mathematics — Circles",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=10-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 69,
+      "subject_id": "math",
+      "subCategory": "ज्यामिति — बहुभुज बहिष्कोण योग",
+      "difficulty": "easy",
+      "question": "किसी उत्तल दशभुज (10 भुजाओं वाले बहुभुज) के सभी बहिष्कोणों (Exterior Angles) की मापों का योगफल कितना होता है?",
+      "options": [
+        "1,800°",
+        "1,440°",
+        "720°",
+        "360°"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "360°",
+      "explanation": "किसी भी उत्तल बहुभुज (चाहे उसकी भुजाओं की संख्या कुछ भी हो) के सभी बहिष्कोणों का योग सदैव 360° होता है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q069",
+      "extra_data": {
+        "question_en": "What is the sum of the measures of all exterior angles of a convex decagon (10-sided polygon)?",
+        "options_en": [
+          "1,800°",
+          "1,440°",
+          "720°",
+          "360°"
+        ],
+        "explanation_en": "The sum of the exterior angles of any convex polygon, regardless of the number of sides, is always 360°.",
+        "source_name": "NCERT Class 8 Mathematics — Understanding Quadrilaterals",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 70,
+      "subject_id": "math",
+      "subCategory": "निर्देशांक ज्यामिति — बीजीय दूरी सूत्र",
+      "difficulty": "medium",
+      "question": "कार्तीय तल में बिंदुओं (a, b) और (−a, −b) के बीच की दूरी निम्नलिखित में से क्या होगी?",
+      "options": [
+        "√(a² + b²)",
+        "2√(a² + b²)",
+        "4(a² + b²)",
+        "0"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2√(a² + b²)",
+      "explanation": "दूरी = √((−a − a)² + (−b − b)²) = √(4a² + 4b²) = 2√(a² + b²)।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q070",
+      "extra_data": {
+        "question_en": "What is the distance between the points (a, b) and (−a, −b) in the Cartesian plane?",
+        "options_en": [
+          "√(a² + b²)",
+          "2√(a² + b²)",
+          "4(a² + b²)",
+          "0"
+        ],
+        "explanation_en": "Distance = √((−2a)² + (−2b)²) = √(4a² + 4b²) = 2√(a² + b²).",
+        "source_name": "NCERT Class 10 Mathematics — Coordinate Geometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=7-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 71,
+      "subject_id": "math",
+      "subCategory": "निर्देशांक ज्यामिति — x-अक्ष प्रतिच्छेद बिंदु",
+      "difficulty": "easy",
+      "question": "रैखिक समीकरण 2x + 5y = 10 का आलेख (Graph) x-अक्ष को किस बिंदु पर प्रतिच्छेद करेगा?",
+      "options": [
+        "(0, 2)",
+        "(5, 0)",
+        "(0, 5)",
+        "(2, 0)"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "(5, 0)",
+      "explanation": "x-अक्ष पर y = 0 होता है। समीकरण में y = 0 रखने पर 2x = 10 ⇒ x = 5। अतः बिंदु (5, 0) है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q071",
+      "extra_data": {
+        "question_en": "At which point does the graph of the linear equation 2x + 5y = 10 intersect the x-axis?",
+        "options_en": [
+          "(0, 2)",
+          "(5, 0)",
+          "(0, 5)",
+          "(2, 0)"
+        ],
+        "explanation_en": "On the x-axis, y = 0. Substituting y = 0 gives 2x = 10 ⇒ x = 5; hence point (5, 0).",
+        "source_name": "NCERT Class 9 Mathematics — Linear Equations in Two Variables",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=4-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 72,
+      "subject_id": "math",
+      "subCategory": "निर्देशांक ज्यामिति — मूल बिंदु से गुजरने वाली रेखा",
+      "difficulty": "easy",
+      "question": "निम्नलिखित में से किस रैखिक समीकरण की रेखा कार्तीय तल के मूल बिंदु (0, 0) से होकर गुजरती है?",
+      "options": [
+        "y = 4",
+        "x + y = 5",
+        "y = 3x + 2",
+        "y = 3x"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "y = 3x",
+      "explanation": "y = mx रूप के समीकरण में x = 0 रखने पर y = 0 प्राप्त होता है; अतः y = 3x मूल बिंदु (0, 0) से गुजरती है।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q072",
+      "extra_data": {
+        "question_en": "The graph of which of the following linear equations passes through the origin (0, 0)?",
+        "options_en": [
+          "y = 4",
+          "x + y = 5",
+          "y = 3x + 2",
+          "y = 3x"
+        ],
+        "explanation_en": "Equations of the form y = mx satisfy (0, 0); thus y = 3x passes through the origin.",
+        "source_name": "NCERT Class 9 Mathematics — Linear Equations in Two Variables",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=4-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Geometry-Coord"
+      }
+    },
+    {
+      "qId": 73,
+      "subject_id": "math",
+      "subCategory": "त्रिकोणमिति — मानक कोण",
+      "difficulty": "easy",
+      "question": "व्यंजक (sin² 60° + cos² 60° + tan² 45°) का सटीक मान कितना होगा?",
+      "options": [
+        "3/2",
+        "3",
+        "1",
+        "2"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "2",
+      "explanation": "sin² 60° + cos² 60° = 1 तथा tan² 45° = 1² = 1। अतः 1 + 1 = 2।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q073",
+      "extra_data": {
+        "question_en": "What is the exact value of (sin² 60° + cos² 60° + tan² 45°)?",
+        "options_en": [
+          "3/2",
+          "3",
+          "1",
+          "2"
+        ],
+        "explanation_en": "sin² 60° + cos² 60° = 1 and tan² 45° = 1. Thus 1 + 1 = 2.",
+        "source_name": "NCERT Class 10 Mathematics — Introduction to Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=8-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 74,
+      "subject_id": "math",
+      "subCategory": "त्रिकोणमिति — न्यूनकोण मान",
+      "difficulty": "easy",
+      "question": "यदि न्यूनकोण θ के लिए cos θ = 1/√2 है, तो cot θ का मान कितना होगा?",
+      "options": [
+        "0",
+        "1/√3",
+        "√3",
+        "1"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "1",
+      "explanation": "cos θ = 1/√2 ⇒ θ = 45°। अतः cot 45° = 1।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q074",
+      "extra_data": {
+        "question_en": "If cos θ = 1/√2 for an acute angle θ, what is the value of cot θ?",
+        "options_en": [
+          "0",
+          "1/√3",
+          "√3",
+          "1"
+        ],
+        "explanation_en": "cos θ = 1/√2 ⇒ θ = 45°, so cot 45° = 1.",
+        "source_name": "NCERT Class 10 Mathematics — Introduction to Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=8-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 75,
+      "subject_id": "math",
+      "subCategory": "त्रिकोणमिति — पाइथागोरस त्रिक",
+      "difficulty": "easy",
+      "question": "यदि न्यूनकोण θ के लिए tan θ = 8/15 है, तो sec θ का मान कितना होगा?",
+      "options": [
+        "17/8",
+        "8/17",
+        "17/15",
+        "15/17"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "17/15",
+      "explanation": "लंब = 8, आधार = 15 ⇒ कर्ण = √(8² + 15²) = 17। अतः sec θ = कर्ण / आधार = 17/15।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q075",
+      "extra_data": {
+        "question_en": "If tan θ = 8/15 for an acute angle θ, what is the value of sec θ?",
+        "options_en": [
+          "17/8",
+          "8/17",
+          "17/15",
+          "15/17"
+        ],
+        "explanation_en": "Perpendicular = 8, Base = 15 ⇒ Hypotenuse = 17. Hence sec θ = 17/15.",
+        "source_name": "NCERT Class 10 Mathematics — Introduction to Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=8-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 76,
+      "subject_id": "math",
+      "subCategory": "त्रिकोणमिति — पूरक कोण",
+      "difficulty": "easy",
+      "question": "व्यंजक [(sin 18° / cos 72°) + (tan 26° / cot 64°)] का मान कितना होगा?",
+      "options": [
+        "3",
+        "0",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "2",
+      "explanation": "sin 18° = cos 72° तथा tan 26° = cot 64°। अतः मान = 1 + 1 = 2।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q076",
+      "extra_data": {
+        "question_en": "What is the value of [(sin 18° / cos 72°) + (tan 26° / cot 64°)]?",
+        "options_en": [
+          "3",
+          "0",
+          "2",
+          "1"
+        ],
+        "explanation_en": "Since sin 18° = cos 72° and tan 26° = cot 64°, the sum equals 1 + 1 = 2.",
+        "source_name": "NCERT Class 10 Mathematics — Introduction to Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=8-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 77,
+      "subject_id": "math",
+      "subCategory": "ऊँचाई एवं दूरी — वृक्ष की ऊँचाई",
+      "difficulty": "easy",
+      "question": "एक सीधे खड़े वृक्ष के पाद से 12 मीटर दूर भूमि के एक बिंदु से वृक्ष के शिखर का उन्नयन कोण 45° है। वृक्ष की ऊँचाई कितनी है?",
+      "options": [
+        "6 मीटर",
+        "24 मीटर",
+        "12 मीटर",
+        "12√3 मीटर"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "12 मीटर",
+      "explanation": "tan 45° = h / 12 ⇒ 1 = h / 12 ⇒ ऊँचाई h = 12 मीटर।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q077",
+      "extra_data": {
+        "question_en": "From a point on the ground 12 m away from the foot of a vertical tree, the angle of elevation of its top is 45°. Find the tree's height:",
+        "options_en": [
+          "6 metres",
+          "24 metres",
+          "12 metres",
+          "12√3 metres"
+        ],
+        "explanation_en": "tan 45° = h / 12 ⇒ h = 12 metres.",
+        "source_name": "NCERT Class 10 Mathematics — Applications of Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=9-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 78,
+      "subject_id": "math",
+      "subCategory": "ऊँचाई एवं दूरी — छाया की लंबाई में परिवर्तन",
+      "difficulty": "hard",
+      "question": "समतल जमीन पर खड़ी मीनार की छाया सूर्य का उन्नतांश 45° से घटकर 30° होने पर 40 मीटर बढ़ जाती है। मीनार की ऊँचाई क्या है?",
+      "options": [
+        "40(√3 + 1) मीटर",
+        "20(√3 − 1) मीटर",
+        "40√3 मीटर",
+        "20(√3 + 1) मीटर"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "20(√3 + 1) मीटर",
+      "explanation": "h(cot 30° − cot 45°) = 40 ⇒ h(√3 − 1) = 40 ⇒ h = 40 / (√3 − 1) = 20(√3 + 1) मीटर।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q078",
+      "extra_data": {
+        "question_en": "The shadow of a tower on level ground increases by 40 m when the Sun's altitude drops from 45° to 30°. What is the height of the tower?",
+        "options_en": [
+          "40(√3 + 1) metres",
+          "20(√3 − 1) metres",
+          "40√3 metres",
+          "20(√3 + 1) metres"
+        ],
+        "explanation_en": "h(√3 − 1) = 40 ⇒ h = 40(√3 + 1) / (3 − 1) = 20(√3 + 1) metres.",
+        "source_name": "NCERT Class 10 Mathematics — Applications of Trigonometry",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=9-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Trigonometry"
+      }
+    },
+    {
+      "qId": 79,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 2D — आयत का परिमाप",
+      "difficulty": "easy",
+      "question": "एक आयताकार बगीचे का क्षेत्रफल 180 वर्ग मीटर और लंबाई 15 मीटर है। इस बगीचे का परिमाप (Perimeter) कितना होगा?",
+      "options": [
+        "27 मीटर",
+        "60 मीटर",
+        "54 मीटर",
+        "48 मीटर"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "54 मीटर",
+      "explanation": "चौड़ाई b = 180 / 15 = 12 मीटर। परिमाप = 2(15 + 12) = 2 × 27 = 54 मीटर।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q079",
+      "extra_data": {
+        "question_en": "The area of a rectangular garden is 180 m² and its length is 15 m. What is its perimeter?",
+        "options_en": [
+          "27 metres",
+          "60 metres",
+          "54 metres",
+          "48 metres"
+        ],
+        "explanation_en": "Breadth b = 180 / 15 = 12 m. Perimeter = 2(15 + 12) = 54 metres.",
+        "source_name": "NCERT Class 7 Mathematics — Perimeter and Area",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 80,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 2D — वृत्त क्षेत्रफल से त्रिज्या",
+      "difficulty": "easy",
+      "question": "यदि किसी वृत्ताकार तालाब का क्षेत्रफल 616 वर्ग मीटर है, तो उस तालाब की त्रिज्या कितनी होगी? (π = 22/7)",
+      "options": [
+        "21 मीटर",
+        "14 मीटर",
+        "28 मीटर",
+        "7 मीटर"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "14 मीटर",
+      "explanation": "(22/7)r² = 616 ⇒ r² = 28 × 7 = 196 ⇒ त्रिज्या r = 14 मीटर।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q080",
+      "extra_data": {
+        "question_en": "If the area of a circular pond is 616 m², what is the radius of the pond? (Take π = 22/7)",
+        "options_en": [
+          "21 metres",
+          "14 metres",
+          "28 metres",
+          "7 metres"
+        ],
+        "explanation_en": "(22/7)r² = 616 ⇒ r² = 196 ⇒ r = 14 metres.",
+        "source_name": "NCERT Class 7 Mathematics — Perimeter and Area",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 81,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 2D — त्रिभुज की ऊँचाई",
+      "difficulty": "easy",
+      "question": "यदि किसी त्रिभुज का क्षेत्रफल 84 वर्ग सेमी और आधार 14 सेमी है, तो उसके संगत शीर्षलंब (ऊँचाई) की लंबाई कितनी होगी?",
+      "options": [
+        "16 सेमी",
+        "12 सेमी",
+        "6 सेमी",
+        "14 सेमी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "12 सेमी",
+      "explanation": "½ × 14 × h = 84 ⇒ 7h = 84 ⇒ ऊँचाई h = 12 सेमी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q081",
+      "extra_data": {
+        "question_en": "If the area of a triangle is 84 cm² and its base is 14 cm, what is its corresponding altitude (height)?",
+        "options_en": [
+          "16 cm",
+          "12 cm",
+          "6 cm",
+          "14 cm"
+        ],
+        "explanation_en": "½ × 14 × h = 84 ⇒ 7h = 84 ⇒ h = 12 cm.",
+        "source_name": "NCERT Class 7 Mathematics — Perimeter and Area",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 82,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 3D — घन पृष्ठीय क्षेत्रफल से आयतन",
+      "difficulty": "medium",
+      "question": "यदि किसी ठोस घन का कुल पृष्ठीय क्षेत्रफल 150 वर्ग सेमी है, तो उस घन का आयतन (Volume) कितना होगा?",
+      "options": [
+        "64 घन सेमी",
+        "216 घन सेमी",
+        "125 घन सेमी",
+        "100 घन सेमी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "125 घन सेमी",
+      "explanation": "6a² = 150 ⇒ a² = 25 ⇒ भुजा a = 5 सेमी। आयतन = 5³ = 125 घन सेमी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q082",
+      "extra_data": {
+        "question_en": "If the total surface area of a solid cube is 150 cm², what is its volume?",
+        "options_en": [
+          "64 cm³",
+          "216 cm³",
+          "125 cm³",
+          "100 cm³"
+        ],
+        "explanation_en": "6a² = 150 ⇒ a = 5 cm. Volume = a³ = 125 cm³.",
+        "source_name": "NCERT Class 8 Mathematics — Mensuration",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 83,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 3D — बेलन का कुल पृष्ठीय क्षेत्रफल",
+      "difficulty": "easy",
+      "question": "7 सेमी त्रिज्या और 3 सेमी ऊँचाई वाले एक बंद लंब वृत्तीय बेलन का कुल पृष्ठीय क्षेत्रफल कितना होगा? (π = 22/7)",
+      "options": [
+        "132 वर्ग सेमी",
+        "440 वर्ग सेमी",
+        "308 वर्ग सेमी",
+        "462 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "440 वर्ग सेमी",
+      "explanation": "TSA = 2πr(r + h) = 2 × (22/7) × 7 × (7 + 3) = 44 × 10 = 440 वर्ग सेमी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q083",
+      "extra_data": {
+        "question_en": "What is the total surface area of a closed right circular cylinder of radius 7 cm and height 3 cm? (Take π = 22/7)",
+        "options_en": [
+          "132 cm²",
+          "440 cm²",
+          "308 cm²",
+          "462 cm²"
+        ],
+        "explanation_en": "Total surface area = 2πr(r + h) = 2 × (22/7) × 7 × 10 = 440 cm².",
+        "source_name": "NCERT Class 8 Mathematics — Mensuration",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 84,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 3D — शंकु की आधार त्रिज्या",
+      "difficulty": "easy",
+      "question": "एक शंकु का वक्र पृष्ठीय क्षेत्रफल 308 वर्ग सेमी और तिर्यक ऊँचाई 14 सेमी है। इसके आधार की त्रिज्या कितनी होगी? (π = 22/7)",
+      "options": [
+        "14 सेमी",
+        "10.5 सेमी",
+        "7 सेमी",
+        "3.5 सेमी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "7 सेमी",
+      "explanation": "πrl = 308 ⇒ (22/7) × r × 14 = 308 ⇒ 44r = 308 ⇒ त्रिज्या r = 7 सेमी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q084",
+      "extra_data": {
+        "question_en": "The curved surface area of a cone is 308 cm² and its slant height is 14 cm. What is its base radius? (Take π = 22/7)",
+        "options_en": [
+          "14 cm",
+          "10.5 cm",
+          "7 cm",
+          "3.5 cm"
+        ],
+        "explanation_en": "πrl = 308 ⇒ (22/7) × r × 14 = 308 ⇒ 44r = 308 ⇒ r = 7 cm.",
+        "source_name": "NCERT Class 9 Mathematics — Surface Areas and Volumes",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 85,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 3D — अर्धगोले का वक्रपृष्ठ",
+      "difficulty": "easy",
+      "question": "7 सेमी त्रिज्या वाले एक अर्धगोलाकार कटोरे (Hemispherical Bowl) का वक्र पृष्ठीय क्षेत्रफल कितना होगा? (π = 22/7)",
+      "options": [
+        "462 वर्ग सेमी",
+        "308 वर्ग सेमी",
+        "616 वर्ग सेमी",
+        "154 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "308 वर्ग सेमी",
+      "explanation": "अर्धगोले का वक्रपृष्ठ = 2πr² = 2 × (22/7) × 7 × 7 = 44 × 7 = 308 वर्ग सेमी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q085",
+      "extra_data": {
+        "question_en": "What is the curved surface area of a hemispherical bowl of radius 7 cm? (Take π = 22/7)",
+        "options_en": [
+          "462 cm²",
+          "308 cm²",
+          "616 cm²",
+          "154 cm²"
+        ],
+        "explanation_en": "Curved surface area of hemisphere = 2πr² = 2 × (22/7) × 49 = 308 cm².",
+        "source_name": "NCERT Class 9 Mathematics — Surface Areas and Volumes",
+        "source_url": "https://ncert.nic.in/textbook.php?iemh1=11-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 86,
+      "subject_id": "math",
+      "subCategory": "क्षेत्रमिति 3D — दीवार में ईंटों की संख्या",
+      "difficulty": "medium",
+      "question": "4 मीटर लंबी, 2 मीटर ऊँची और 25 सेमी मोटी दीवार बनाने हेतु 20 सेमी × 10 सेमी × 5 सेमी माप की कितनी ईंटें लगेंगी?",
+      "options": [
+        "2,000 ईंटें",
+        "2,500 ईंटें",
+        "4,000 ईंटें",
+        "1,000 ईंटें"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "2,000 ईंटें",
+      "explanation": "ईंटों की संख्या = (400 × 200 × 25) / (20 × 10 × 5) = 20 × 20 × 5 = 2,000 ईंटें।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q086",
+      "extra_data": {
+        "question_en": "How many bricks of size 20 cm × 10 cm × 5 cm are required to construct a wall 4 m long, 2 m high, and 25 cm thick?",
+        "options_en": [
+          "2,000 bricks",
+          "2,500 bricks",
+          "4,000 bricks",
+          "1,000 bricks"
+        ],
+        "explanation_en": "Number of bricks = (400 × 200 × 25) / (20 × 10 × 5) = 2,000 bricks.",
+        "source_name": "NCERT Class 8 Mathematics — Mensuration",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=9-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Mensuration"
+      }
+    },
+    {
+      "qId": 87,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — अनुपात से प्रतिशत",
+      "difficulty": "easy",
+      "question": "अनुपात 3 : 8 को प्रतिशत (Percentage) में परिवर्तित करने पर क्या मान प्राप्त होगा?",
+      "options": [
+        "37.5%",
+        "32.5%",
+        "42.5%",
+        "38.0%"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "37.5%",
+      "explanation": "(3 / 8) × 100% = 300 / 8 = 37.5%।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q087",
+      "extra_data": {
+        "question_en": "What is obtained on converting the ratio 3 : 8 into a percentage?",
+        "options_en": [
+          "37.5%",
+          "32.5%",
+          "42.5%",
+          "38.0%"
+        ],
+        "explanation_en": "(3 / 8) × 100% = 37.5%.",
+        "source_name": "NCERT Class 8 Mathematics — Comparing Quantities",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=7-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 88,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — क्रय मूल्य ज्ञात करना",
+      "difficulty": "easy",
+      "question": "एक मेज को 15% लाभ पर ₹1,380 में बेचा गया। उस मेज का क्रय मूल्य (Cost Price) कितना था?",
+      "options": [
+        "₹1,200",
+        "₹1,250",
+        "₹1,180",
+        "₹1,150"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "₹1,200",
+      "explanation": "115% = ₹1,380 ⇒ क्रय मूल्य (100%) = (1,380 / 115) × 100 = 12 × 100 = ₹1,200।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q088",
+      "extra_data": {
+        "question_en": "A table is sold for ₹1,380 at a profit of 15%. What was its cost price?",
+        "options_en": [
+          "₹1,200",
+          "₹1,250",
+          "₹1,180",
+          "₹1,150"
+        ],
+        "explanation_en": "115% of CP = ₹1,380 ⇒ CP = (1,380 / 115) × 100 = ₹1,200.",
+        "source_name": "NCERT Class 8 Mathematics — Comparing Quantities",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=7-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 89,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — समानुपात (मासिक आय)",
+      "difficulty": "easy",
+      "question": "दो मित्रों की मासिक आय का अनुपात 4 : 5 है। यदि पहले मित्र की मासिक आय ₹16,000 है, तो दूसरे मित्र की आय कितनी होगी?",
+      "options": [
+        "₹19,200",
+        "₹18,000",
+        "₹24,000",
+        "₹20,000"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "₹20,000",
+      "explanation": "4 इकाई = ₹16,000 ⇒ 1 इकाई = ₹4,000। अतः दूसरे मित्र की आय = 5 × 4,000 = ₹20,000।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q089",
+      "extra_data": {
+        "question_en": "The monthly incomes of two friends are in the ratio 4 : 5. If the first friend earns ₹16,000, what is the second friend's income?",
+        "options_en": [
+          "₹19,200",
+          "₹18,000",
+          "₹24,000",
+          "₹20,000"
+        ],
+        "explanation_en": "4 parts = ₹16,000 ⇒ 1 part = ₹4,000. Second friend's income = 5 × 4,000 = ₹20,000.",
+        "source_name": "NCERT Class 6 Mathematics — Ratio and Proportion",
+        "source_url": "https://ncert.nic.in/textbook.php?femh1=12-12",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 90,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — आयु संबंधी प्रश्न",
+      "difficulty": "hard",
+      "question": "पिता और पुत्र की वर्तमान आयु का योग 50 वर्ष है। 5 वर्ष पूर्व पिता की आयु पुत्र की आयु की 7 गुनी थी। पुत्र की वर्तमान आयु कितनी है?",
+      "options": [
+        "12 वर्ष",
+        "8 वर्ष",
+        "15 वर्ष",
+        "10 वर्ष"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "10 वर्ष",
+      "explanation": "5 वर्ष पूर्व दोनों की आयु का योग = 50 − 10 = 40 वर्ष। अनुपात 7 : 1 ⇒ 8 इकाई = 40 ⇒ पुत्र (5 वर्ष पूर्व) = 5 वर्ष ⇒ वर्तमान आयु = 10 वर्ष।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q090",
+      "extra_data": {
+        "question_en": "The sum of the present ages of a father and son is 50 years. Five years ago, the father was 7 times as old as the son. Find the son's present age:",
+        "options_en": [
+          "12 years",
+          "8 years",
+          "15 years",
+          "10 years"
+        ],
+        "explanation_en": "Sum of ages 5 years ago = 40 years in ratio 7 : 1 ⇒ son was 5 years old then ⇒ present age = 10 years.",
+        "source_name": "NCERT Class 10 Mathematics — Pair of Linear Equations",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=3-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 91,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — साधारण ब्याज दर",
+      "difficulty": "easy",
+      "question": "₹5,000 की धनराशि साधारण ब्याज पर 4 वर्षों में बढ़कर ₹6,200 हो जाती है। ब्याज की वार्षिक दर कितनी है?",
+      "options": [
+        "8%",
+        "7.5%",
+        "6%",
+        "5%"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "6%",
+      "explanation": "ब्याज SI = 6,200 − 5,000 = ₹1,200। दर R = (1,200 × 100) / (5,000 × 4) = 6% वार्षिक।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q091",
+      "extra_data": {
+        "question_en": "A principal of ₹5,000 amounts to ₹6,200 in 4 years at simple interest. What is the annual rate of interest?",
+        "options_en": [
+          "8%",
+          "7.5%",
+          "6%",
+          "5%"
+        ],
+        "explanation_en": "SI = 6,200 − 5,000 = ₹1,200. Rate R = (1,200 × 100) / (5,000 × 4) = 6% per annum.",
+        "source_name": "NCERT Class 7 Mathematics — Comparing Quantities",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=7-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 92,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — चक्रवृद्धि मिश्रधन",
+      "difficulty": "easy",
+      "question": "₹2,500 की धनराशि पर 4% वार्षिक चक्रवृद्धि ब्याज की दर से 2 वर्ष बाद कुल मिश्रधन (Amount) कितना होगा?",
+      "options": [
+        "₹2,700",
+        "₹2,604",
+        "₹2,740",
+        "₹2,704"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "₹2,704",
+      "explanation": "मिश्रधन A = 2,500 × (1.04)² = 2,500 × 1.0816 = ₹2,704।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q092",
+      "extra_data": {
+        "question_en": "What will be the total amount on ₹2,500 after 2 years at 4% per annum compounded annually?",
+        "options_en": [
+          "₹2,700",
+          "₹2,604",
+          "₹2,740",
+          "₹2,704"
+        ],
+        "explanation_en": "Amount A = 2,500 × (1.04)² = ₹2,704.",
+        "source_name": "NCERT Class 8 Mathematics — Comparing Quantities",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=7-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 93,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — शेष कार्य का भिन्न",
+      "difficulty": "easy",
+      "question": "A किसी कार्य को अकेला 20 दिनों में पूरा कर सकता है। उसने 5 दिन कार्य करके छोड़ दिया। कार्य का कितना भाग शेष बचा है?",
+      "options": [
+        "1/4",
+        "4/5",
+        "3/4",
+        "2/3"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "3/4",
+      "explanation": "5 दिनों में पूरा कार्य = 5/20 = 1/4। शेष कार्य = 1 − 1/4 = 3/4।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q093",
+      "extra_data": {
+        "question_en": "A can complete a job alone in 20 days. He works for 5 days and leaves. What fraction of the work remains unfinished?",
+        "options_en": [
+          "1/4",
+          "4/5",
+          "3/4",
+          "2/3"
+        ],
+        "explanation_en": "Work done in 5 days = 5/20 = 1/4. Remaining work = 1 − 1/4 = 3/4.",
+        "source_name": "UKSSSC Group C Quantitative Aptitude Standard",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 94,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — पाइप एवं टंकी",
+      "difficulty": "easy",
+      "question": "नल A एक टंकी को 4 घंटे में और नल B उसे 12 घंटे में भरता है। दोनों नलों को एक साथ खोलने पर टंकी कितने घंटे में भर जाएगी?",
+      "options": [
+        "6 घंटे",
+        "2.5 घंटे",
+        "8 घंटे",
+        "3 घंटे"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "3 घंटे",
+      "explanation": "संयुक्त दर = 1/4 + 1/12 = (3 + 1)/12 = 4/12 = 1/3। अतः टंकी 3 घंटे में भर जाएगी।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q094",
+      "extra_data": {
+        "question_en": "Tap A fills a tank in 4 hours and Tap B fills it in 12 hours. If both are opened together, in how many hours will the tank fill?",
+        "options_en": [
+          "6 hours",
+          "2.5 hours",
+          "8 hours",
+          "3 hours"
+        ],
+        "explanation_en": "Combined rate = 1/4 + 1/12 = 4/12 = 1/3 tank/hr ⇒ fills in 3 hours.",
+        "source_name": "UKSSSC Group C Quantitative Aptitude Standard",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 95,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — रेलगाड़ी व प्लेटफॉर्म",
+      "difficulty": "easy",
+      "question": "72 किमी/घं की चाल से चलती 150 मीटर लंबी रेलगाड़ी 250 मीटर लंबे प्लेटफॉर्म को कितने सेकंड में पार करेगी?",
+      "options": [
+        "12.5 सेकंड",
+        "25 सेकंड",
+        "15 सेकंड",
+        "20 सेकंड"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "20 सेकंड",
+      "explanation": "कुल दूरी = 150 + 250 = 400 मीटर; चाल = 72 × 5/18 = 20 मी/से। समय = 400 / 20 = 20 सेकंड।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q095",
+      "extra_data": {
+        "question_en": "A 150 m long train running at 72 km/h crosses a 250 m long platform in how many seconds?",
+        "options_en": [
+          "12.5 seconds",
+          "25 seconds",
+          "15 seconds",
+          "20 seconds"
+        ],
+        "explanation_en": "Total distance = 400 m; speed = 20 m/s. Time = 400 / 20 = 20 seconds.",
+        "source_name": "UKSSSC Group C Quantitative Aptitude Standard",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=11-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 96,
+      "subject_id": "math",
+      "subCategory": "अंकगणित — संयुक्त औसत",
+      "difficulty": "easy",
+      "question": "वर्ग A के 30 छात्रों के औसत अंक 60 हैं तथा वर्ग B के 20 छात्रों के औसत अंक 70 हैं। दोनों वर्गों का संयुक्त औसत क्या होगा?",
+      "options": [
+        "64",
+        "65",
+        "66",
+        "62"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "64",
+      "explanation": "कुल अंक = (30 × 60) + (20 × 70) = 1,800 + 1,400 = 3,200। संयुक्त औसत = 3,200 / 50 = 64।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q096",
+      "extra_data": {
+        "question_en": "Section A has 30 students averaging 60 marks and Section B has 20 students averaging 70 marks. What is the combined average?",
+        "options_en": [
+          "64",
+          "65",
+          "66",
+          "62"
+        ],
+        "explanation_en": "Total marks = 1,800 + 1,400 = 3,200. Combined average = 3,200 / 50 = 64.",
+        "source_name": "UKSSSC Group C Quantitative Aptitude Standard",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Arithmetic"
+      }
+    },
+    {
+      "qId": 97,
+      "subject_id": "math",
+      "subCategory": "सांख्यिकी — परिसर (Range)",
+      "difficulty": "easy",
+      "question": "किसी सप्ताह के 7 दिनों के तापमान (°C में) 12, 18, 9, 25, 14, 21 और 16 दर्ज किए गए। इन आँकड़ों का परिसर (Range) क्या है?",
+      "options": [
+        "16°C",
+        "13°C",
+        "15°C",
+        "17°C"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "16°C",
+      "explanation": "परिसर (Range) = अधिकतम मान − न्यूनतम मान = 25 − 9 = 16°C।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q097",
+      "extra_data": {
+        "question_en": "Daily temperatures (°C) for a week were recorded as 12, 18, 9, 25, 14, 21, and 16. What is the range of this data?",
+        "options_en": [
+          "16°C",
+          "13°C",
+          "15°C",
+          "17°C"
+        ],
+        "explanation_en": "Range = Maximum value − Minimum value = 25 − 9 = 16°C.",
+        "source_name": "NCERT Class 7 Mathematics — Data Handling",
+        "source_url": "https://ncert.nic.in/textbook.php?gemh1=3-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Stats-Prob"
+      }
+    },
+    {
+      "qId": 98,
+      "subject_id": "math",
+      "subCategory": "सांख्यिकी — पाई चार्ट केंद्रीय कोण",
+      "difficulty": "easy",
+      "question": "मासिक बजट दर्शाने वाले एक पाई चार्ट (Pie Chart) में यदि किराये पर कुल आय का 25% खर्च होता है, तो उसका केंद्रीय कोण कितना होगा?",
+      "options": [
+        "100°",
+        "90°",
+        "45°",
+        "72°"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "90°",
+      "explanation": "केंद्रीय कोण = (25 / 100) × 360° = ¼ × 360° = 90°।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q098",
+      "extra_data": {
+        "question_en": "In a pie chart representing a monthly budget, if 25% of income is spent on rent, what is the central angle of the rent sector?",
+        "options_en": [
+          "100°",
+          "90°",
+          "45°",
+          "72°"
+        ],
+        "explanation_en": "Central angle = 25% of 360° = 90°.",
+        "source_name": "NCERT Class 8 Mathematics — Data Handling",
+        "source_url": "https://ncert.nic.in/textbook.php?hemh1=4-13",
+        "source_date": "2026-04-01",
+        "section": "Math-Stats-Prob"
+      }
+    },
+    {
+      "qId": 99,
+      "subject_id": "math",
+      "subCategory": "प्रायिकता — शब्द से व्यंजन चयन",
+      "difficulty": "easy",
+      "question": "अंग्रेजी शब्द 'FOREST' (6 अक्षर) से यादृच्छया एक अक्षर चुनने पर उसके व्यंजन (Consonant) होने की प्रायिकता कितनी होगी?",
+      "options": [
+        "1/2",
+        "2/3",
+        "5/6",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "2/3",
+      "explanation": "'FOREST' में कुल 6 अक्षर हैं जिनमें 4 व्यंजन (F, R, S, T) और 2 स्वर (O, E) हैं। प्रायिकता = 4 / 6 = 2/3।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q099",
+      "extra_data": {
+        "question_en": "One letter is selected at random from the word 'FOREST' (6 letters). What is the probability that it is a consonant?",
+        "options_en": [
+          "1/2",
+          "2/3",
+          "5/6",
+          "1/3"
+        ],
+        "explanation_en": "'FOREST' has 6 letters with 4 consonants (F, R, S, T). Probability = 4 / 6 = 2/3.",
+        "source_name": "NCERT Class 10 Mathematics — Probability",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=14-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Stats-Prob"
+      }
+    },
+    {
+      "qId": 100,
+      "subject_id": "math",
+      "subCategory": "प्रायिकता — दो पासों का योग 7",
+      "difficulty": "easy",
+      "question": "दो निष्पक्ष पासों को एक साथ उछालने पर दोनों पर आने वाली संख्याओं का योग 7 होने की प्रायिकता कितनी होगी?",
+      "options": [
+        "1/9",
+        "1/6",
+        "1/12",
+        "5/36"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "1/6",
+      "explanation": "कुल परिणाम = 36। योग 7 के अनुकूल परिणाम = {(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)} = 6। प्रायिकता = 6 / 36 = 1/6।",
+      "questionType": "mcq",
+      "uuid": "uksssc-scaler-mock16-q100",
+      "extra_data": {
+        "question_en": "When two fair dice are rolled together, what is the probability of getting a sum of 7?",
+        "options_en": [
+          "1/9",
+          "1/6",
+          "1/12",
+          "5/36"
+        ],
+        "explanation_en": "Total outcomes = 36. Pairs summing to 7 are 6 outcomes. Probability = 6 / 36 = 1/6.",
+        "source_name": "NCERT Class 10 Mathematics — Probability",
+        "source_url": "https://ncert.nic.in/textbook.php?jemh1=14-14",
+        "source_date": "2026-04-01",
+        "section": "Math-Stats-Prob"
+      }
+    }
+  ],
+  "added_at": "2026-12-03T17:05:00+05:30",
+  "created_at": "2026-12-03"
+}

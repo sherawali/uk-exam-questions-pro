@@ -1,6 +1,6 @@
 {
-  "version": "5.2.2",
-  "last_sync": "2026-11-29T14:10:00Z",
+  "version": "5.2.3",
+  "last_sync": "2026-12-03T11:35:00Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -144,17 +144,17 @@
     {
       "id": "news_uksssc_scaler_6_mocks_live",
       "enabled": true,
-      "title": "उत्तराखंड स्केलर: 6 फुल टेस्ट (1 फ्री) लाइव",
-      "title_en": "UKSSSC Scaler: 6 Full Tests (1 Free) Live",
-      "message": "उत्तराखंड वन विकास निगम स्केलर भर्ती हेतु 100-प्रश्नों के 6 फुल टेस्ट्स (मॉक #01: 25 अगस्त 2024 हल प्रश्न-पत्र + मॉक #02 से #06: 2026 मॉडल टेस्ट्स) लाइव कर दिए गए हैं। मॉक #01 पूरी तरह फ्री है और बाकी टेस्ट्स वीडियो ऐड देखकर आसानी से अनलॉक कर सकते हैं!",
-      "message_en": "6 Full 100-Question Tests (Mock #01: 25 August 2024 Solved Paper + Mocks #02-#06: 2026 Model Mocks) are now live for UKSSSC Scaler Exam. Mock #01 is 100% Free and Mocks #02-#06 unlock via video ads!",
-      "tag": "🔥 6 स्केलर टेस्ट्स",
-      "tag_en": "🔥 6 Scaler Tests",
+      "title": "उत्तराखंड स्केलर: 10 नए VIP प्रो मॉक (कुल 16 टेस्ट्स) लाइव",
+      "title_en": "UKSSSC Scaler: 10 New VIP Pro Mocks (16 Total) Live",
+      "message": "उत्तराखंड वन विकास निगम स्केलर भर्ती (Advt. 82/2026 पैटर्न) हेतु 10 नए 100-प्रश्नों के VIP प्रो फुल मॉक टेस्ट्स (मॉक #07 से #16) लाइव कर दिए गए हैं। अब कुल 16 स्केलर टेस्ट्स उपलब्ध हैं!",
+      "message_en": "10 brand-new 100-Question VIP Pro Full Mock Tests (Mocks #07-#16) based on the latest UKSSSC Scaler (Advt. 82/2026) pattern are now live! Total 16 Scaler tests available now.",
+      "tag": "🔥 10 नए प्रो मॉक",
+      "tag_en": "🔥 10 New Pro Mocks",
       "post_id": "uksssc_scaler",
       "action_label": "स्केलर टेस्ट दें ➔",
       "action_label_en": "Take Scaler Tests ➔",
       "action_route": "special_mocks:uksssc_scaler",
-      "date": "13 Nov 2026"
+      "date": "03 Dec 2026"
     },
     {
       "id": "news_ukpsc_lower_pcs_5_mocks_live",
@@ -361,7 +361,7 @@
       "uk_police_constable": 2,
       "ukpsc_upper_pcs": 2,
       "uksssc_graduate_level": 2,
-      "uksssc_scaler": 6
+      "uksssc_scaler": 1
     },
     "default_max_video_unlock_mock": 6,
     "exam_video_unlock_limits": {
@@ -506,7 +506,7 @@
       "title_hindi": "उत्तराखंड स्केलर",
       "title_english": "UKSSSC Scaler",
       "enabled": true,
-      "total_mocks": 6,
+      "total_mocks": 16,
       "free_mocks": 1,
       "questions": 100,
       "duration": 120,
@@ -545,7 +545,7 @@
     }
   },
   "total_questions": 16824,
-  "last_updated": "2026-11-29T14:10:00.000Z",
+  "last_updated": "2026-12-03T11:35:00.000Z",
   "ca_monthly_sets": {
     "1": {
       "title_hi": "नवंबर 2026 (भाग 1: अंतर्राष्ट्रीय व नोबेल)",
@@ -588,7 +588,18 @@
       "uksssc_graduate_level_mock_04",
       "uksssc_graduate_level_mock_05",
       "uksssc_graduate",
-      "uksssc_graduate_level"
+      "uksssc_graduate_level",
+      "uksssc_scaler",
+      "uksssc_scaler_mock_07",
+      "uksssc_scaler_mock_08",
+      "uksssc_scaler_mock_09",
+      "uksssc_scaler_mock_10",
+      "uksssc_scaler_mock_11",
+      "uksssc_scaler_mock_12",
+      "uksssc_scaler_mock_13",
+      "uksssc_scaler_mock_14",
+      "uksssc_scaler_mock_15",
+      "uksssc_scaler_mock_16"
     ],
     "badge_days_valid": 14
   }
