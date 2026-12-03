@@ -1,6 +1,6 @@
 {
-  "version": "5.2.4",
-  "last_sync": "2026-12-03T11:42:00Z",
+  "version": "5.2.5",
+  "last_sync": "2026-12-03T13:25:00Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -111,6 +111,23 @@
     }
   },
   "flash_news": [
+    {
+      "id": "news_ca_special_5_pro_mocks_dec2026_live",
+      "enabled": true,
+      "title": "🔥 करेंट अफेयर्स 2026: 5 नए स्पेशल प्रो मॉक लाइव!",
+      "title_en": "🔥 Current Affairs 2026: 5 New Special Pro Mocks Live!",
+      "message": "नवंबर–दिसंबर 2026 विशेष व मेगा करेंट अफेयर्स के 5 नए प्रो मॉक टेस्ट (कुल 650 प्रश्न: उत्तराखंड + राष्ट्रीय/अंतर्राष्ट्रीय, द्विभाषी व्याख्या सहित) 'विशेष (Special)' सेक्शन में लाइव हो गए हैं!",
+      "message_en": "5 new Current Affairs Special & Mega Pro Mock Tests (650 bilingual Qs covering Uttarakhand + National/International Nov–Dec 2026) are now live in the Special section!",
+      "type": "special",
+      "tag": "🔥 5 नए CA प्रो मॉक",
+      "tag_en": "🔥 5 New CA Pro Mocks",
+      "post_id": "current_affairs_special",
+      "is_vip": false,
+      "action_label": "विशेष मॉक देखें ➔",
+      "action_label_en": "View Special Mocks ➔",
+      "action_route": "special_mocks:current_affairs_special",
+      "date": "03 Dec 2026"
+    },
     {
       "id": "news_uksssc_scaler_10_pro_mocks_dec2026_live",
       "enabled": true,
@@ -266,6 +283,25 @@
   ],
   "special_flash": [
     {
+      "id": "special_ca_5_pro_mocks_dec2026",
+      "enabled": true,
+      "title": "🔥 करेंट अफेयर्स स्पेशल: 5 नए प्रो मॉक (650 प्रश्न)",
+      "title_en": "🔥 Current Affairs Special: 5 New Pro Mocks (650 Qs)",
+      "message": "नवंबर–दिसंबर 2026 व मेगा 2026 करेंट अफेयर्स के 5 नए VIP प्रो मॉक टेस्ट्स (100Q, 150Q व 200Q) अब 'विशेष (Special)' सेक्शन में लाइव हैं। अभी अभ्यास शुरू करें!",
+      "message_en": "5 new VIP Pro Current Affairs mocks (100Q, 150Q & 200Q) covering Nov–Dec 2026 & Mega 2026 are now live under the Special section. Start practicing now!",
+      "type": "special",
+      "tag": "👑 5 नए CA प्रो मॉक",
+      "tag_en": "👑 5 NEW CA PRO MOCKS",
+      "exam_date": "2026",
+      "post_id": "current_affairs_special",
+      "action_label": "विशेष मॉक देखें ➔",
+      "action_label_en": "View Special Mocks ➔",
+      "action_route": "special_mocks:current_affairs_special",
+      "total_questions": 650,
+      "duration_minutes": 180,
+      "is_vip": false
+    },
+    {
       "id": "special_uksssc_scaler_10_pro_mocks_dec2026",
       "enabled": true,
       "title": "🔥 UKSSSC स्केलर 2026: 10 नए प्रो मॉक लाइव!",
@@ -382,7 +418,8 @@
       "uk_police_constable": 2,
       "ukpsc_upper_pcs": 2,
       "uksssc_graduate_level": 2,
-      "uksssc_scaler": 1
+      "uksssc_scaler": 1,
+      "current_affairs_special": 0
     },
     "default_max_video_unlock_mock": 6,
     "exam_video_unlock_limits": {
@@ -392,7 +429,8 @@
       "uk_police_constable": 6,
       "ukpsc_upper_pcs": 6,
       "uksssc_graduate_level": 6,
-      "uksssc_scaler": 6
+      "uksssc_scaler": 6,
+      "current_affairs_special": 0
     },
     "exam_free_mocks": {
       "uksssc_scaler": 1
@@ -566,7 +604,7 @@
     }
   },
   "total_questions": 16824,
-  "last_updated": "2026-12-03T11:42:00.000Z",
+  "last_updated": "2026-12-03T13:25:00.000Z",
   "ca_monthly_sets": {
     "1": {
       "title_hi": "नवंबर 2026 (भाग 1: अंतर्राष्ट्रीय व नोबेल)",
@@ -620,7 +658,12 @@
       "uksssc_scaler_mock_13",
       "uksssc_scaler_mock_14",
       "uksssc_scaler_mock_15",
-      "uksssc_scaler_mock_16"
+      "uksssc_scaler_mock_16",
+      "current_affairs_nov_dec_2026_mock_01",
+      "current_affairs_nov_dec_2026_mock_02",
+      "current_affairs_nov_dec_2026_mock_03",
+      "current_affairs_2026_mega_mock_04",
+      "current_affairs_2026_mega_mock_05"
     ],
     "badge_days_valid": 14
   }
