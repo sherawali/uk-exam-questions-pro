@@ -1,6 +1,6 @@
 {
-  "version": "5.2.3",
-  "last_sync": "2026-12-03T11:35:00Z",
+  "version": "5.2.4",
+  "last_sync": "2026-12-03T11:42:00Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -112,6 +112,23 @@
   },
   "flash_news": [
     {
+      "id": "news_uksssc_scaler_10_pro_mocks_dec2026_live",
+      "enabled": true,
+      "title": "🔥 उत्तराखंड स्केलर: 10 नए VIP प्रो मॉक लाइव (कुल 16 टेस्ट)",
+      "title_en": "🔥 UKSSSC Scaler: 10 New VIP Pro Mocks Live (16 Total)",
+      "message": "उत्तराखंड वन विकास निगम स्केलर भर्ती (Advt. 82/2026 पैटर्न) के लिए 10 नए 100-प्रश्नों के VIP प्रो फुल मॉक टेस्ट (मॉक #07 से #16: 50 विज्ञान + 50 गणित) लाइव कर दिए गए हैं। अभी हल करें!",
+      "message_en": "10 brand-new 100-Question VIP Pro Full Mock Tests (Mocks #07–#16: 50 Science + 50 Maths) based on UKSSSC Scaler Advt. 82/2026 pattern are now live. Practice now!",
+      "type": "special",
+      "tag": "🔥 10 नए प्रो मॉक",
+      "tag_en": "🔥 10 New Pro Mocks",
+      "post_id": "uksssc_scaler",
+      "is_vip": true,
+      "action_label": "स्केलर टेस्ट दें ➔",
+      "action_label_en": "Take Scaler Tests ➔",
+      "action_route": "special_mocks:uksssc_scaler",
+      "date": "03 Dec 2026"
+    },
+    {
       "id": "news_ca_mock_upper_pcs_2026_live",
       "enabled": true,
       "title": "UKPSC अपर PCS 2026: 100 करेंट अफेयर्स मॉक लाइव",
@@ -140,21 +157,6 @@
       "action_label_en": "Practice Now ➔",
       "action_route": "subject:current_affairs",
       "date": "14 Nov 2026"
-    },
-    {
-      "id": "news_uksssc_scaler_6_mocks_live",
-      "enabled": true,
-      "title": "उत्तराखंड स्केलर: 10 नए VIP प्रो मॉक (कुल 16 टेस्ट्स) लाइव",
-      "title_en": "UKSSSC Scaler: 10 New VIP Pro Mocks (16 Total) Live",
-      "message": "उत्तराखंड वन विकास निगम स्केलर भर्ती (Advt. 82/2026 पैटर्न) हेतु 10 नए 100-प्रश्नों के VIP प्रो फुल मॉक टेस्ट्स (मॉक #07 से #16) लाइव कर दिए गए हैं। अब कुल 16 स्केलर टेस्ट्स उपलब्ध हैं!",
-      "message_en": "10 brand-new 100-Question VIP Pro Full Mock Tests (Mocks #07-#16) based on the latest UKSSSC Scaler (Advt. 82/2026) pattern are now live! Total 16 Scaler tests available now.",
-      "tag": "🔥 10 नए प्रो मॉक",
-      "tag_en": "🔥 10 New Pro Mocks",
-      "post_id": "uksssc_scaler",
-      "action_label": "स्केलर टेस्ट दें ➔",
-      "action_label_en": "Take Scaler Tests ➔",
-      "action_route": "special_mocks:uksssc_scaler",
-      "date": "03 Dec 2026"
     },
     {
       "id": "news_ukpsc_lower_pcs_5_mocks_live",
@@ -263,6 +265,25 @@
     }
   ],
   "special_flash": [
+    {
+      "id": "special_uksssc_scaler_10_pro_mocks_dec2026",
+      "enabled": true,
+      "title": "🔥 UKSSSC स्केलर 2026: 10 नए प्रो मॉक लाइव!",
+      "title_en": "🔥 UKSSSC Scaler 2026: 10 New Pro Mocks Live!",
+      "message": "वन विकास निगम स्केलर परीक्षा (Advt. 82/2026) हेतु 10 नए 100-प्रश्न VIP प्रो फुल टेस्ट (50 विज्ञान + 50 गणित, संपूर्ण द्विभाषी व्याख्या सहित) लाइव हो गए हैं — अब कुल 16 स्केलर मॉक उपलब्ध!",
+      "message_en": "10 brand-new 100Q VIP Pro Full Tests (50 Science + 50 Maths with complete bilingual explanations) for UKSSSC Scaler (Advt. 82/2026) are now live — 16 Scaler mocks total!",
+      "type": "special",
+      "tag": "👑 10 नए VIP प्रो मॉक",
+      "tag_en": "👑 10 NEW PRO MOCKS",
+      "exam_date": "2026",
+      "post_id": "uksssc_scaler",
+      "action_label": "स्केलर मॉक देखें ➔",
+      "action_label_en": "View Scaler Mocks ➔",
+      "action_route": "special_mocks:uksssc_scaler",
+      "total_questions": 100,
+      "duration_minutes": 120,
+      "is_vip": true
+    },
     {
       "id": "special_uksssc_2026_new_mocks_banner",
       "enabled": true,
@@ -545,7 +566,7 @@
     }
   },
   "total_questions": 16824,
-  "last_updated": "2026-12-03T11:35:00.000Z",
+  "last_updated": "2026-12-03T11:42:00.000Z",
   "ca_monthly_sets": {
     "1": {
       "title_hi": "नवंबर 2026 (भाग 1: अंतर्राष्ट्रीय व नोबेल)",
