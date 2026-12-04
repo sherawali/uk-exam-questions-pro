@@ -1,0 +1,1089 @@
+{
+  "generated_at": "2026-12-04T23:11:35Z",
+  "method": "exact = normalized-text grouping (punctuation/case-insensitive); near = char-token Jaccard >= 0.82 over question text",
+  "exact_duplicate_groups": 24,
+  "exact_duplicate_records": 52,
+  "exact_groups_needing_review": 6,
+  "near_duplicate_pairs_total": 6394,
+  "near_duplicate_pairs_jaccard_ge_090": 4255,
+  "near_duplicate_pairs_jaccard_082_to_090": 2139,
+  "exact_groups": [
+    {
+      "normalized_text": "उत्तराखंड के प्रथम मुख्यमंत्री कौन थे",
+      "ids": [
+        "7efd9011-6a77-5901-bd17-376e53c17f88",
+        "9af21cb2-f179-53b6-b0a2-272b53b6940b",
+        "07c47c5d-8069-44a5-a7fb-a4305e2c43f8"
+      ],
+      "count": 3,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड के प्रथम राज्यपाल कौन थे",
+      "ids": [
+        "d6cb556e-2147-5265-9248-f6218a3805bb",
+        "e48f3281-c3c1-5a04-b1e7-d637006bb56b",
+        "b2231c57-59e1-4567-a967-edc670c72c05"
+      ],
+      "count": 3,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड उच्च न्यायालय कहाँ स्थित है",
+      "ids": [
+        "f9ebb4e4-e9a8-5b84-8448-c3addf276f28",
+        "3812a96a-71b0-550e-90c2-6598dad20fd9",
+        "bf623265-b48e-4608-b2eb-ebc6abbd941e"
+      ],
+      "count": 3,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड में कुल कितने जिले हैं",
+      "ids": [
+        "85adfd62-3b7a-5c9d-bf17-bf3e3e5b0d47",
+        "1ed6cf6f-6101-525a-81d7-4c95516db372",
+        "ff480508-ad3f-4805-9b9a-103af4a83321"
+      ],
+      "count": 3,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "अर्बन चैलेंज फंड की घोषणा किसने की थी बजट 2025-26",
+      "ids": [
+        "3764e454-ce99-5082-b331-634d4ebee125",
+        "6ced02c0-139d-5cba-a870-58dde0292f8c"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    },
+    {
+      "normalized_text": "बक्सर का युद्ध किस वर्ष हुआ था",
+      "ids": [
+        "a3fdfb73-ecab-5bf5-bafa-b4742917ce98",
+        "55bb66fb-1a3e-4550-ba15-f5a853650a1d"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "भारत के राष्ट्रपति की संवैधानिक स्थिति सबसे ज्यादा किसके समान है",
+      "ids": [
+        "14c4ab32-2180-4bdf-9e0b-565921cd8722",
+        "9dbc181f-152f-4722-8bf0-5308bfb79c63"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड राज्य के प्रथम राज्यपाल कौन थे",
+      "ids": [
+        "d892c703-3aa8-585a-89ab-e4a2dd77a4c7",
+        "uk-polity-u3-099"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड राज्य का गठन किस अधिनियम के तहत हुआ था",
+      "ids": [
+        "271d4e74-f4c4-5c50-8d0e-6d7afd430aa8",
+        "27caf242-755a-5f14-bf22-e67527443edb"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड से लोकसभा की कितनी सीटें हैं",
+      "ids": [
+        "17092874-afd9-5cdc-bda1-49de40c403dc",
+        "3c3e508f-61be-587a-be64-c210e54129d8"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड से राज्यसभा की कितनी सीटें हैं",
+      "ids": [
+        "7dcb3e43-1270-5a80-a961-dd993ddc9913",
+        "5b8e6360-88cf-5f62-b18b-3a3aea36ce61"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "प्रशासनिक सुविधा के लिए उत्तराखंड राज्य को कुल कितने मंडलों divisions में विभाजित किया गया है",
+      "ids": [
+        "bbc2d6fc-ffab-5894-9ef2-8b67f5cea5d3",
+        "c051a789-4f48-545f-a4ed-484387bf5eaf"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "कुमाऊँ मंडल का मुख्यालय कहाँ स्थित है",
+      "ids": [
+        "aff38a8f-1d24-57c4-b864-4d7713781fb9",
+        "c78ad7c9-eb8a-5892-b7f3-1d7b2aa4f8cc"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "गढ़वाल मंडल का मुख्यालय कहाँ स्थित है",
+      "ids": [
+        "a6a48c3b-c670-5462-8127-63c5cbc983e0",
+        "1d09863c-85b1-5be5-b950-07241c0e9bc7"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड में पंचायती राज व्यवस्था कितने स्तरीय है",
+      "ids": [
+        "23c5cf0f-4776-5ee0-a168-152764e97aa0",
+        "d4fcfee8-f873-5644-a5cd-2d87c3062e1c"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड लोक सेवा आयोग ukpsc का मुख्यालय कहाँ स्थित है",
+      "ids": [
+        "588ea57e-8fdc-5362-8c36-1886ed305e42",
+        "def2155f-3830-5384-96d4-589a5efc6a93"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड में पहली बार राष्ट्रपति शासन कब लागू हुआ था",
+      "ids": [
+        "9e2b8d32-eaca-5f1d-b6ca-8ab543e84e0d",
+        "35a4a6ef-011c-5a69-bb6b-b925935f8e39"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    },
+    {
+      "normalized_text": "उत्तराखंड की पहली महिला राज्यपाल कौन थीं",
+      "ids": [
+        "330c7dce-edb4-5873-81ee-76d3aa09c0df",
+        "aeaa299c-fe72-5127-a2fb-8a577554ed92"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "भारतीय संविधान में मौलिक अधिकार किस भाग में वर्णित हैं",
+      "ids": [
+        "ed06f7a7-1470-5d68-974e-cba0938421f6",
+        "111d4a76-3331-5c4c-a4b5-3cec51753187"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "उत्तराखंड विधानसभा में कुल कितनी सीटें हैं",
+      "ids": [
+        "c08b1458-374c-57e5-b6ea-556a5034204c",
+        "329acc26-3678-44ab-a7f9-768012761cd9"
+      ],
+      "count": 2,
+      "needs_review": false,
+      "action": "safe to dedupe (identical question text); keep one ID per app decision"
+    },
+    {
+      "normalized_text": "संविधान सभा की संघ शक्ति समिति union powers committee के अध्यक्ष कौन थे",
+      "ids": [
+        "a3ffd2f2-87a6-5235-ad74-51a28d49bcdf",
+        "0a90c5fe-6071-419c-a6f7-a85755057a8c"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    },
+    {
+      "normalized_text": "गोरखा शासनकाल में न्यायाधीश को क्या कहा जाता था",
+      "ids": [
+        "127872d8-3430-5c46-b8b1-54b119c31cd6",
+        "545d413c-29c2-513c-9928-54da7ff20eb2"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    },
+    {
+      "normalized_text": "उत्तरांचल का नाम बदलकर उत्तराखंड कब किया गया",
+      "ids": [
+        "d7afd283-591f-47b5-b393-5f0686f06040",
+        "cb084c80-e625-424a-9752-7282b9d35cb4"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    },
+    {
+      "normalized_text": "डोला-पालकी आंदोलन किससे संबंधित था",
+      "ids": [
+        "7032b328-5e60-4e39-a5ae-c59ecdca2735",
+        "51be0eae-8d8d-4366-90cf-d92d26a180c2"
+      ],
+      "count": 2,
+      "needs_review": true,
+      "action": "REVIEW_KEYED_ANSWER_CONFLICT before deduping"
+    }
+  ],
+  "exact_duplicate_answer_conflicts": [
+    {
+      "group": {
+        "normalized_text": "अर्बन चैलेंज फंड की घोषणा किसने की थी बजट 2025-26",
+        "ids": [
+          "3764e454-ce99-5082-b331-634d4ebee125",
+          "6ced02c0-139d-5cba-a870-58dde0292f8c"
+        ]
+      },
+      "answers": [
+        "वित्त मंत्री budget speech 1 feb 2025",
+        "वित्त मंत्री 1 feb 2025 budget speech"
+      ]
+    },
+    {
+      "group": {
+        "normalized_text": "उत्तराखंड में पहली बार राष्ट्रपति शासन कब लागू हुआ था",
+        "ids": [
+          "9e2b8d32-eaca-5f1d-b6ca-8ab543e84e0d",
+          "35a4a6ef-011c-5a69-bb6b-b925935f8e39"
+        ]
+      },
+      "answers": [
+        "27 मार्च 2016",
+        "2016"
+      ]
+    },
+    {
+      "group": {
+        "normalized_text": "संविधान सभा की संघ शक्ति समिति union powers committee के अध्यक्ष कौन थे",
+        "ids": [
+          "a3ffd2f2-87a6-5235-ad74-51a28d49bcdf",
+          "0a90c5fe-6071-419c-a6f7-a85755057a8c"
+        ]
+      },
+      "answers": [
+        "जवाहरलाल नेहरू",
+        "पंडित जवाहरलाल नेहरू"
+      ]
+    },
+    {
+      "group": {
+        "normalized_text": "गोरखा शासनकाल में न्यायाधीश को क्या कहा जाता था",
+        "ids": [
+          "127872d8-3430-5c46-b8b1-54b119c31cd6",
+          "545d413c-29c2-513c-9928-54da7ff20eb2"
+        ]
+      },
+      "answers": [
+        "विचारी",
+        "विचारी या द्वारे"
+      ]
+    },
+    {
+      "group": {
+        "normalized_text": "उत्तरांचल का नाम बदलकर उत्तराखंड कब किया गया",
+        "ids": [
+          "d7afd283-591f-47b5-b393-5f0686f06040",
+          "cb084c80-e625-424a-9752-7282b9d35cb4"
+        ]
+      },
+      "answers": [
+        "2007",
+        "1 जनवरी 2007"
+      ]
+    },
+    {
+      "group": {
+        "normalized_text": "डोला-पालकी आंदोलन किससे संबंधित था",
+        "ids": [
+          "7032b328-5e60-4e39-a5ae-c59ecdca2735",
+          "51be0eae-8d8d-4366-90cf-d92d26a180c2"
+        ]
+      },
+      "answers": [
+        "शिल्पकार दूल्हा-दुल्हन को डोली पालकी में बैठने का अधिकार",
+        "सामाजिक समानता"
+      ]
+    }
+  ],
+  "near_duplicate_pairs_top50": [
+    {
+      "ids": [
+        "9311bd92-7559-4824-9fc6-b9a6ce546245",
+        "d71fbbba-8a89-5f78-849c-e67e8a9d4b4b"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "1857 के विद्रोह में कानपुर का नेतृत्व किसने किया?",
+        "कानपुर में 1857 के विद्रोह का नेतृत्व किसने किया?"
+      ],
+      "subjects": [
+        "history",
+        "history"
+      ]
+    },
+    {
+      "ids": [
+        "8b3241dc-c0ca-5592-b0ff-c26076bf7f44",
+        "da6f7208-c668-5a14-87d1-4887f376dc36"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "7290c8d8-9994-5c08-a8cc-4cb93bbcc5f8",
+        "d0be5b96-024c-550e-a122-c5d6708a54e0"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "349b6d34-8066-4be7-9ea9-32a3562d94ce",
+        "5567ad22-d1c7-4b68-6e55-ecc4e7ebb14a"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "प्रतिवर्ष 'विश्व आर्द्रभूमि दिवस' (World Wetlands Day) किस तिथि को मनाया जाता है?",
+        "विश्व आर्द्रभूमि दिवस (World Wetlands Day) प्रतिवर्ष किस तिथि को मनाया जाता है?"
+      ],
+      "subjects": [
+        "current_affairs",
+        "environment"
+      ]
+    },
+    {
+      "ids": [
+        "1f6f79af-4e61-5655-a589-771b463080e5",
+        "44d62b37-6b8b-5a6e-8f8d-53dcc5ec5364"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? गाय, बिल्ली, तोता, कुत्ता",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? तोता, बिल्ली, गाय, कुत्ता"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "3f269467-eb8f-5ba4-ac67-6aed1cc77578",
+        "a022c5fa-73be-5fef-8eb8-88b1164e0127"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? मेज, किताब, पलंग, कुर्सी",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? किताब, कुर्सी, मेज, पलंग"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "d0be5b96-024c-550e-a122-c5d6708a54e0",
+        "da6f7208-c668-5a14-87d1-4887f376dc36"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "3e391f28-79c0-5621-a342-98bea814c0c1",
+        "44d62b37-6b8b-5a6e-8f8d-53dcc5ec5364"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? बिल्ली, कुत्ता, गाय, तोता",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? तोता, बिल्ली, गाय, कुत्ता"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "da6f7208-c668-5a14-87d1-4887f376dc36",
+        "ece8d43e-4448-5bcc-bc31-9038f723bfa6"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "453812ff-2d47-50b9-9e31-a21bc45fe920",
+        "5d3158f1-83f5-58c2-9aad-b267aed8e194"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक पंक्ति में राम बाएँ से 19वें और दाएँ से 18वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+        "एक पंक्ति में राम बाएँ से 18वें और दाएँ से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "802e0ce9-64b7-570d-a096-f9837f38d776",
+        "b63a7ca5-6600-5521-bba0-8afca0d4fc4e"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक थैले में 5 लाल और 3 हरी गेंदें हैं। एक गेंद निकालने पर हरी गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 5 लाल और 3 हरी गेंदें हैं। एक गेंद निकालने पर लाल गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "233c629e-6d44-5d90-9aa8-24f55c360444",
+        "6c70255e-fb17-5cb9-9967-f719cbcffc7a"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "उत्तराखंड विधानसभा में कुल निर्वाचित सदस्यों की संख्या कितनी है?",
+        "उत्तराखंड विधानसभा में निर्वाचित सदस्यों की कुल संख्या कितनी है?"
+      ],
+      "subjects": [
+        "polity",
+        "uttarakhand_gk"
+      ]
+    },
+    {
+      "ids": [
+        "1d48caf5-d5e5-5953-b298-6d3c9e61d7cc",
+        "34dabc69-e041-5ecf-ab10-6ae218a8cfad"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक थैले में 4 लाल और 6 नीली गेंदें हैं। नीली गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 6 लाल और 4 नीली गेंदें हैं। नीली गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "675a5da0-14c1-4178-8669-31cd12843181",
+        "8853b986-a754-53ab-a165-d8385711037c"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "1857 के विद्रोह में लखनऊ का नेतृत्व किसने किया?",
+        "लखनऊ में 1857 के विद्रोह का नेतृत्व किसने किया?"
+      ],
+      "subjects": [
+        "history",
+        "history"
+      ]
+    },
+    {
+      "ids": [
+        "8b3241dc-c0ca-5592-b0ff-c26076bf7f44",
+        "ece8d43e-4448-5bcc-bc31-9038f723bfa6"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "8b3241dc-c0ca-5592-b0ff-c26076bf7f44",
+        "d0be5b96-024c-550e-a122-c5d6708a54e0"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "20751a68-81e8-5bb8-84f0-cf75a434f19b",
+        "b408169e-bf4c-5cb0-9b3b-d0930560ed12"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "किस चंद शासक ने अल्मोड़ा में 'मल्ला महल' का निर्माण करवाया था?",
+        "अल्मोड़ा में 'मल्ला महल' का निर्माण किस चंद शासक ने करवाया था?"
+      ],
+      "subjects": [
+        "uttarakhand_gk",
+        "uttarakhand_gk"
+      ]
+    },
+    {
+      "ids": [
+        "042d8405-8fe7-59d0-9d9e-2d134cc317d2",
+        "1cb32c8e-35b1-59b4-aa7c-e4595b63a832"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक थैले में 6 लाल और 8 नीली गेंदें हैं। एक गेंद निकालने पर लाल गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 8 लाल और 6 नीली गेंदें हैं। एक गेंद निकालने पर नीली गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "39fc5faf-805c-5fbd-9466-4df24fcfb309",
+        "e5c5b602-222a-5f85-8073-0fbcce7fa2c3"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? अंग्रेजी, उर्दू, हिंदी, भारत",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? उर्दू, भारत, अंग्रेजी, हिंदी"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "2bb8f721-ba43-490e-b6c6-be5eb8afd030",
+        "b5241b12-0083-4669-934e-b8876a585ae5"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "जनजातीय अनुसंधान संस्थान को उत्तराखंड की किस सांस्कृतिक परंपरा/क्षेत्र से जोड़ा जाता है?",
+        "उत्तराखंड जनजातीय अनुसंधान संस्थान को उत्तराखंड की किस सांस्कृतिक परंपरा/क्षेत्र से जोड़ा जाता है?"
+      ],
+      "subjects": [
+        "uttarakhand_gk",
+        "uttarakhand_gk"
+      ]
+    },
+    {
+      "ids": [
+        "86557d8e-1557-5204-9b7d-8d8fba588fa7",
+        "e5c5b602-222a-5f85-8073-0fbcce7fa2c3"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? अंग्रेजी, भारत, हिंदी, उर्दू",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? उर्दू, भारत, अंग्रेजी, हिंदी"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "2e5a9d31-1a76-53a1-bb4b-467f7fcb7cb6",
+        "74145f51-e516-5a2a-be19-fb9578b8b964"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "6000 रुपये पर 5% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज कितना होगा (ब्याज वार्षिक चक्रवृद्धि)?",
+        "6000 रुपये पर 5% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्ष का चक्रवृद्धि ब्याज कितना होगा?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "126b62df-c3b5-5c6a-936d-2beaf95ab62b",
+        "3f269467-eb8f-5ba4-ac67-6aed1cc77578"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? कुर्सी, पलंग, मेज, किताब",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? मेज, किताब, पलंग, कुर्सी"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "7290c8d8-9994-5c08-a8cc-4cb93bbcc5f8",
+        "ece8d43e-4448-5bcc-bc31-9038f723bfa6"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "0be0d5cd-33d3-5d9e-a347-11862165d6f2",
+        "7aceaf19-1b48-5ecc-a27f-6b435205d649"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "उत्तराखण्ड लैंड पूलिंग विनियम 2025 में विकसित भूमि वापसी का सिद्धांत क्या है?",
+        "उत्तराखण्ड में 'लैंड पूलिंग विनियम 2025' में विकसित भूमि वापसी का सिद्धांत क्या है?"
+      ],
+      "subjects": [
+        "current_affairs",
+        "current_affairs"
+      ]
+    },
+    {
+      "ids": [
+        "27551ad7-4ea0-46e4-9815-3d2f7a899501",
+        "801039b2-fa04-487e-b574-5bf18f2d7dc7"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "उत्तराखंड संस्कृति के संदर्भ में निम्न में से कौन-सा कथन सही है: उत्तराखंड जनजातीय अनुसंधान संस्थान?",
+        "उत्तराखंड संस्कृति के संदर्भ में निम्न में से कौन-सा कथन सही है: जनजातीय अनुसंधान संस्थान?"
+      ],
+      "subjects": [
+        "uttarakhand_gk",
+        "uttarakhand_gk"
+      ]
+    },
+    {
+      "ids": [
+        "1f6f79af-4e61-5655-a589-771b463080e5",
+        "3e391f28-79c0-5621-a342-98bea814c0c1"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? गाय, बिल्ली, तोता, कुत्ता",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? बिल्ली, कुत्ता, गाय, तोता"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "7592b04e-817f-5d68-b8b1-398c1da6399f",
+        "c62cf111-afac-553c-bca1-4f584ea87277"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "उत्तराखंड बजट 2025-26 में जामरानी बांध परियोजना के लिए कितनी राशि आवंटित की गई?",
+        "उत्तराखंड में 'जामरानी बांध परियोजना' के लिए बजट 2025-26 में कितनी राशि आवंटित की गई?"
+      ],
+      "subjects": [
+        "current_affairs",
+        "current_affairs"
+      ]
+    },
+    {
+      "ids": [
+        "3eb7c053-704b-5889-b6c9-18c8fa7fc7d7",
+        "7a1d817b-c8c7-5a7b-ab7e-30eb584b61b8"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? चमेली, गुलाब, सेब, कमल",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? सेब, गुलाब, कमल, चमेली"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "7796db52-af37-5f12-8474-033140a2d31a",
+        "f8e73a79-3cf4-56be-8290-94c1fc7102aa"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? केला, गुलाब, कमल, चमेली",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? कमल, केला, गुलाब, चमेली"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "de39e7c7-dc06-516e-ab36-995f5d502dd0",
+        "feae66c5-e912-5639-a9c7-876e9bc971a4"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
+        "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "07c67bfb-6e83-556a-b465-6bb8da11ab8e",
+        "1947e85e-3c31-5390-9a6d-1d1aaf503e0d"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? आलू, सेब, आम, केला",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? केला, आम, आलू, सेब"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "aaf1c6ed-0c96-4e27-a61d-4eb7a9a9f2cc",
+        "f75046f4-ebee-5501-a92c-e389da59155b"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "भिलंगना नदी किस नदी की सहायक है?",
+        "भिलंगना नदी किस नदी की सहायक नदी है?"
+      ],
+      "subjects": [
+        "uttarakhand_gk",
+        "current_affairs"
+      ]
+    },
+    {
+      "ids": [
+        "827fbb7a-7a5d-5f49-9bf2-961929aee00b",
+        "86ec0cef-a4a2-5459-9c6c-08b3ab115316"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक थैले में 9 हरी और 4 पीली गेंदें हैं। एक गेंद निकालने पर पीली गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 9 हरी और 4 पीली गेंदें हैं। एक गेंद निकालने पर हरी गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "7290c8d8-9994-5c08-a8cc-4cb93bbcc5f8",
+        "da6f7208-c668-5a14-87d1-4887f376dc36"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "3c34e38a-aa11-5b6a-884e-467cb4677da5",
+        "b1a5abea-437e-522d-a168-015cf76d65ec"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
+        "A, B का भाई है। C, B की बहन है। D, A की माँ है। E, C का पिता है। E का B से क्या संबंध है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "a95e48a7-e11c-508f-aa97-63c6ce650b07",
+        "ef7576b2-c48f-532c-8c4c-0a9a117de904"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? चीन, भारत, पाकिस्तान, कोलकाता",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? कोलकाता, पाकिस्तान, चीन, भारत"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "126b62df-c3b5-5c6a-936d-2beaf95ab62b",
+        "a022c5fa-73be-5fef-8eb8-88b1164e0127"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? कुर्सी, पलंग, मेज, किताब",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? किताब, कुर्सी, मेज, पलंग"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "290fb674-991d-5364-8f76-a27e4e70b919",
+        "6c48ec1e-faba-54d2-a8cd-48d27a0e1c6c"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "एक थैले में 3 लाल और 7 नीली गेंदें हैं। लाल गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 7 लाल और 3 नीली गेंदें हैं। लाल गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "7290c8d8-9994-5c08-a8cc-4cb93bbcc5f8",
+        "8b3241dc-c0ca-5592-b0ff-c26076bf7f44"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "39fc5faf-805c-5fbd-9466-4df24fcfb309",
+        "86557d8e-1557-5204-9b7d-8d8fba588fa7"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? अंग्रेजी, उर्दू, हिंदी, भारत",
+        "निम्नलिखित में से कौन सा शब्द समूह से भिन्न है? अंग्रेजी, भारत, हिंदी, उर्दू"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "d0be5b96-024c-550e-a122-c5d6708a54e0",
+        "ece8d43e-4448-5bcc-bc31-9038f723bfa6"
+      ],
+      "jaccard": 1.0,
+      "questions": [
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+        "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "84fab897-460e-5ba5-accf-f1c734ac3ba2",
+        "bd40226b-ee8a-5d24-be3b-b4f67e75e395"
+      ],
+      "jaccard": 0.944,
+      "questions": [
+        "एक थैले में 5 हरी और 7 पीली गेंदें हैं। एक गेंद निकालने पर हरी गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 5 हरी और 5 पीली गेंदें हैं। एक गेंद निकालने पर हरी गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "85216a20-d190-5b32-a324-b6109a2b9a81",
+        "a1f30ee6-5360-58eb-9278-ab63d35797d0"
+      ],
+      "jaccard": 0.944,
+      "questions": [
+        "एक थैले में 10 सफेद और 4 काली गेंदें हैं। एक गेंद निकालने पर काली गेंद निकलने की प्रायिकता क्या है?",
+        "एक थैले में 4 सफेद और 4 काली गेंदें हैं। एक गेंद निकालने पर सफेद गेंद निकलने की प्रायिकता क्या है?"
+      ],
+      "subjects": [
+        "math",
+        "math"
+      ]
+    },
+    {
+      "ids": [
+        "2e6e8e90-38d2-54fa-b1a3-278abc159780",
+        "8ac12b41-ec94-5c65-ad55-ee53862c4b9f"
+      ],
+      "jaccard": 0.941,
+      "questions": [
+        "स्वतंत्रता संग्राम में सल्ट क्षेत्र की भूमिका के कारण महात्मा गांधी ने इसे क्या उपाधि दी थी?",
+        "स्वतंत्रता संग्राम में सल्ट क्षेत्र की भूमिका के कारण महात्मा गांधी ने इसे क्या उपाधि दी?"
+      ],
+      "subjects": [
+        "uttarakhand_gk",
+        "uttarakhand_gk"
+      ]
+    },
+    {
+      "ids": [
+        "2e41f288-406b-583e-8534-0e0b8292269d",
+        "716591af-cc03-5610-af77-dcf9bfcdbe23"
+      ],
+      "jaccard": 0.941,
+      "questions": [
+        "एक पंक्ति में राम बाएँ से 11वें और दाएँ से 11वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+        "एक पंक्ति में राम बाएँ से 11वें और दाएँ से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "2e41f288-406b-583e-8534-0e0b8292269d",
+        "51cc65b3-47dc-5da2-838f-22171932a204"
+      ],
+      "jaccard": 0.941,
+      "questions": [
+        "एक पंक्ति में राम बाएँ से 11वें और दाएँ से 11वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+        "एक पंक्ति में राम बाएँ से 7वें और दाएँ से 11वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "3c34e38a-aa11-5b6a-884e-467cb4677da5",
+        "ecb04b1a-88a3-5161-8094-d8d4eba86b82"
+      ],
+      "jaccard": 0.938,
+      "questions": [
+        "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
+        "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    },
+    {
+      "ids": [
+        "5bf57cab-f0ec-430e-b7e2-608ec4123308",
+        "afd7b1f6-f673-4312-8886-4ef122f0a99d"
+      ],
+      "jaccard": 0.938,
+      "questions": [
+        "बजट 2026-27 में PMGSY (प्रधानमंत्री ग्राम सड़क योजना) के लिए कितनी राशि आवंटित की गई है?",
+        "बजट 2026-27 में PMGSY (प्रधानमंत्री ग्राम सड़क योजना) के लिए कितनी राशि आवंटित की गई?"
+      ],
+      "subjects": [
+        "current_affairs",
+        "current_affairs"
+      ]
+    },
+    {
+      "ids": [
+        "12d066a5-74ce-58c0-a5f2-25b112cfa205",
+        "3c34e38a-aa11-5b6a-884e-467cb4677da5"
+      ],
+      "jaccard": 0.938,
+      "questions": [
+        "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
+        "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?"
+      ],
+      "subjects": [
+        "reasoning",
+        "reasoning"
+      ]
+    }
+  ],
+  "note": "No questions were deleted. The 24 exact-duplicate groups (52 records) and 6,394 near pairs are reported for a deliberate app-side dedupe decision; 6 exact groups carry keyed-answer conflicts and are routed to needs_manual_review via the conflicts file above."
+}
