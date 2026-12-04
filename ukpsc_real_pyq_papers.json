@@ -59568,7 +59568,7 @@
         {
           "id": "ukpsc_70eb7c86b750",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। S, Q के बाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "P",
             "Q",
@@ -59577,17 +59577,17 @@
           ],
           "correctIndex": 3,
           "answer": "T",
-          "explanation": "P, Q के दाएँ। R, S के बाएँ। T, P के दाएँ। क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
+          "explanation": "R, S के बाएँ है (R < S), S, Q के बाएँ है (S < Q), P, Q के दाएँ है (Q < P) और T, P के दाएँ है (P < T)। अतः बाएँ से दाएँ क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
           "correctAnswer": "T",
           "extra_data": {
-            "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
+            "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. S is to the left of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
             "options_en": [
               "P",
               "Q",
               "R",
               "T"
             ],
-            "explanation_en": "P is right of Q",
+            "explanation_en": "R is to the left of S, S is to the left of Q, P is to the right of Q, and T is to the right of P. Left-to-right order: R, S, Q, P, T. T is on the far right.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -121562,7 +121562,7 @@
         {
           "id": "ukpsc_f5bc35856151",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। E, A के बाएँ है। D, E के बाएँ है। C, D के बाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -121571,17 +121571,17 @@
           ],
           "correctIndex": 0,
           "answer": "B",
-          "explanation": "A, B के दाएँ। C, D के बाएँ। E, A के बाएँ। क्रम: C, D, E, A, B। सबसे दाएँ B है।",
+          "explanation": "C, D के बाएँ है (C < D), D, E के बाएँ है (D < E), E, A के बाएँ है (E < A) और A, B के बाएँ है (A < B)। अतः बाएँ से दाएँ क्रम: C, D, E, A, B। सबसे दाएँ B है।",
           "correctAnswer": "B",
           "extra_data": {
-            "question_en": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. E is to the left of A. D is to the left of E. C is to the left of D. Who is on the far right?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "A, B के दाएँ",
+            "explanation_en": "C is to the left of D, D is to the left of E, E is to the left of A, and A is to the left of B. Left-to-right order: C, D, E, A, B. B is on the far right.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -122134,7 +122134,7 @@
         {
           "id": "ukpsc_4d27d84a7cdf",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। E, A के दाएँ और B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "A",
             "B",
@@ -122143,17 +122143,17 @@
           ],
           "correctIndex": 0,
           "answer": "A",
-          "explanation": "A, B के बाएँ। C, D के दाएँ। E, A के दाएँ। क्रम: A, E, B, D, C। सबसे बाएँ A है।",
+          "explanation": "E, A के दाएँ और B के बाएँ है (A < E < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: A, E, B, D, C। सबसे बाएँ A है।",
           "correctAnswer": "A",
           "extra_data": {
-            "question_en": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. E is to the right of A and to the left of B. D is to the right of B. C is to the right of D. Who is on the far left?",
             "options_en": [
               "A",
               "B",
               "C",
               "D"
             ],
-            "explanation_en": "A, B के बाएँ",
+            "explanation_en": "E is to the right of A and to the left of B (A < E < B), D is to the right of B (B < D), and C is to the right of D (D < C). Left-to-right order: A, E, B, D, C. A is on the far left.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -139334,7 +139334,7 @@
         {
           "id": "ukpsc_fe813558438c",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। D, B के बाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -139343,18 +139343,18 @@
           ],
           "correctIndex": 1,
           "answer": "C",
-          "explanation": "A, B के दाएँ। C, D के बाएँ। E, A के दाएँ। क्रम: C, D, B, A, E। सबसे बाएँ C है।",
+          "explanation": "C, D के बाएँ है (C < D), D, B के बाएँ है (D < B), A, B के दाएँ है (B < A) और E, A के दाएँ है (A < E)। अतः बाएँ से दाएँ क्रम: C, D, B, A, E। सबसे बाएँ C है।",
           "correctAnswer": "C",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the right of B. C is to the left of D. E is to the right of A. Who is on the left?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the right of B. D is to the left of B. C is to the left of D. E is to the right of A. Who is on the far left?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "A is to the right of B"
+            "explanation_en": "C is to the left of D, D is to the left of B, A is to the right of B, and E is to the right of A. Left-to-right order: C, D, B, A, E. C is on the far left."
           }
         },
         {
@@ -143855,7 +143855,7 @@
         {
           "id": "ukpsc_9723fb79601c",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "A",
             "B",
@@ -143864,18 +143864,18 @@
           ],
           "correctIndex": 3,
           "answer": "E",
-          "explanation": "E, A के बाएँ है। A, B के बाएँ है। C, D के दाएँ है। क्रम: E, A, B, D, C। सबसे बाएँ E है।",
+          "explanation": "E, A के बाएँ है (E < A), A, B के बाएँ है (A < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: E, A, B, D, C। सबसे बाएँ E है।",
           "correctAnswer": "E",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. C is to the right of D. E is to the left of A. Who is on the left?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. D is to the right of B. C is to the right of D. E is to the left of A. Who is on the far left?",
             "options_en": [
               "A",
               "B",
               "C",
               "E"
             ],
-            "explanation_en": "E is to the left of A"
+            "explanation_en": "E is to the left of A, A is to the left of B, D is to the right of B, and C is to the right of D. Left-to-right order: E, A, B, D, C. E is on the far left."
           }
         },
         {
@@ -166434,7 +166434,7 @@
         {
           "id": "ukpsc_77acdfa4a5c4",
           "subject_id": "reasoning",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -166443,18 +166443,18 @@
           ],
           "correctIndex": 1,
           "answer": "C",
-          "explanation": "E, A के बाएँ। A, B के बाएँ। C, D के दाएँ। क्रम: E, A, B, D, C। सबसे दाएँ C है।",
+          "explanation": "E, A के बाएँ है (E < A), A, B के बाएँ है (A < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: E, A, B, D, C। सबसे दाएँ C है।",
           "correctAnswer": "C",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. C is to the right of D. E is to the left of A. Who is on the far right?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. D is to the right of B. C is to the right of D. E is to the left of A. Who is on the far right?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "E is to the left of A"
+            "explanation_en": "E is to the left of A, A is to the left of B, D is to the right of B, and C is to the right of D. Left-to-right order: E, A, B, D, C. C is on the far right."
           }
         },
         {
@@ -219255,7 +219255,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "ece8d43e-4448-5bcc-bc31-9038f723bfa6",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "A",
             "B",
@@ -219263,7 +219263,7 @@
             "E"
           ],
           "correctIndex": 3,
-          "explanation": "E, A के बाएँ है। A, B के बाएँ है। C, D के दाएँ है। क्रम: E, A, B, D, C। सबसे बाएँ E है।",
+          "explanation": "E, A के बाएँ है (E < A), A, B के बाएँ है (A < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: E, A, B, D, C। सबसे बाएँ E है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219275,14 +219275,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. C is to the right of D. E is to the left of A. Who is on the left?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. D is to the right of B. C is to the right of D. E is to the left of A. Who is on the far left?",
             "options_en": [
               "A",
               "B",
               "C",
               "E"
             ],
-            "explanation_en": "E is to the left of A. A is to the left of B. C is to the right of D. Order: E, A, B, D, C. The leftmost one is E."
+            "explanation_en": "E is to the left of A, A is to the left of B, D is to the right of B, and C is to the right of D. Left-to-right order: E, A, B, D, C. E is on the far left."
           }
         },
         {
@@ -219519,7 +219519,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "ab736b5b-6f69-5b61-b51e-b47dbb8f1768",
-          "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। S, Q के बाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "P",
             "Q",
@@ -219527,7 +219527,7 @@
             "T"
           ],
           "correctIndex": 3,
-          "explanation": "P, Q के दाएँ। R, S के बाएँ। T, P के दाएँ। क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
+          "explanation": "R, S के बाएँ है (R < S), S, Q के बाएँ है (S < Q), P, Q के दाएँ है (Q < P) और T, P के दाएँ है (P < T)। अतः बाएँ से दाएँ क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219539,14 +219539,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
+            "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. S is to the left of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
             "options_en": [
               "P",
               "Q",
               "R",
               "T"
             ],
-            "explanation_en": "P is to the right of Q. R is to the left of S. T is to the right of P. Order: R, S, Q, P, T. T is on the far right."
+            "explanation_en": "R is to the left of S, S is to the left of Q, P is to the right of Q, and T is to the right of P. Left-to-right order: R, S, Q, P, T. T is on the far right."
           }
         },
         {
@@ -219750,7 +219750,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "da6f7208-c668-5a14-87d1-4887f376dc36",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। D, B के बाएँ है। C, D के बाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -219758,7 +219758,7 @@
             "E"
           ],
           "correctIndex": 1,
-          "explanation": "A, B के दाएँ। C, D के बाएँ। E, A के दाएँ। क्रम: C, D, B, A, E। सबसे बाएँ C है।",
+          "explanation": "C, D के बाएँ है (C < D), D, B के बाएँ है (D < B), A, B के दाएँ है (B < A) और E, A के दाएँ है (A < E)। अतः बाएँ से दाएँ क्रम: C, D, B, A, E। सबसे बाएँ C है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219770,14 +219770,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the right of B. C is to the left of D. E is to the right of A. Who is on the left?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the right of B. D is to the left of B. C is to the left of D. E is to the right of A. Who is on the far left?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "A is to the right of B. C is to the left of D. E is to the right of A. Order: C, D, B, A, E. The leftmost one is C."
+            "explanation_en": "C is to the left of D, D is to the left of B, A is to the right of B, and E is to the right of A. Left-to-right order: C, D, B, A, E. C is on the far left."
           }
         },
         {
@@ -219981,7 +219981,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "d0be5b96-024c-550e-a122-c5d6708a54e0",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -219989,7 +219989,7 @@
             "E"
           ],
           "correctIndex": 1,
-          "explanation": "E, A के बाएँ। A, B के बाएँ। C, D के दाएँ। क्रम: E, A, B, D, C। सबसे दाएँ C है।",
+          "explanation": "E, A के बाएँ है (E < A), A, B के बाएँ है (A < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: E, A, B, D, C। सबसे दाएँ C है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -220001,14 +220001,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. C is to the right of D. E is to the left of A. Who is on the far right?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. D is to the right of B. C is to the right of D. E is to the left of A. Who is on the far right?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "E is to the left of A. A is to the left of B. C is to the right of D. Order: E, A, B, D, C. C is on the far right."
+            "explanation_en": "E is to the left of A, A is to the left of B, D is to the right of B, and C is to the right of D. Left-to-right order: E, A, B, D, C. C is on the far right."
           }
         },
         {
@@ -224439,7 +224439,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "8b3241dc-c0ca-5592-b0ff-c26076bf7f44",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। C, D के दाएँ है। E, A के दाएँ है। सबसे बाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। E, A के दाएँ और B के बाएँ है। D, B के दाएँ है। C, D के दाएँ है। सबसे बाएँ कौन है?",
           "options": [
             "A",
             "B",
@@ -224447,7 +224447,7 @@
             "D"
           ],
           "correctIndex": 0,
-          "explanation": "A, B के बाएँ। C, D के दाएँ। E, A के दाएँ। क्रम: A, E, B, D, C। सबसे बाएँ A है।",
+          "explanation": "E, A के दाएँ और B के बाएँ है (A < E < B), D, B के दाएँ है (B < D) और C, D के दाएँ है (D < C)। अतः बाएँ से दाएँ क्रम: A, E, B, D, C। सबसे बाएँ A है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224459,14 +224459,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. C is to the right of D. E is to the right of A. Who is on the left?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. E is to the right of A and to the left of B. D is to the right of B. C is to the right of D. Who is on the far left?",
             "options_en": [
               "A",
               "B",
               "C",
               "D"
             ],
-            "explanation_en": "A is to the left of B. C is to the right of D. E is to the right of A. Order: A, E, B, D, C. The leftmost one is A."
+            "explanation_en": "E is to the right of A and to the left of B (A < E < B), D is to the right of B (B < D), and C is to the right of D (D < C). Left-to-right order: A, E, B, D, C. A is on the far left."
           }
         },
         {
@@ -224703,7 +224703,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "7290c8d8-9994-5c08-a8cc-4cb93bbcc5f8",
-          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के दाएँ है। C, D के बाएँ है। E, A के बाएँ है। सबसे दाएँ कौन है?",
+          "question": "पाँच व्यक्ति A, B, C, D, E एक पंक्ति में बैठे हैं। A, B के बाएँ है। E, A के बाएँ है। D, E के बाएँ है। C, D के बाएँ है। सबसे दाएँ कौन है?",
           "options": [
             "B",
             "C",
@@ -224711,7 +224711,7 @@
             "E"
           ],
           "correctIndex": 0,
-          "explanation": "A, B के दाएँ। C, D के बाएँ। E, A के बाएँ। क्रम: C, D, E, A, B। सबसे दाएँ B है।",
+          "explanation": "C, D के बाएँ है (C < D), D, E के बाएँ है (D < E), E, A के बाएँ है (E < A) और A, B के बाएँ है (A < B)। अतः बाएँ से दाएँ क्रम: C, D, E, A, B। सबसे दाएँ B है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224723,14 +224723,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the right of B. C is to the left of D. E is to the left of A. Who is on the far right?",
+            "question_en": "Five persons A, B, C, D, E are sitting in a row. A is to the left of B. E is to the left of A. D is to the left of E. C is to the left of D. Who is on the far right?",
             "options_en": [
               "B",
               "C",
               "D",
               "E"
             ],
-            "explanation_en": "A is to the right of B. C is to the left of D. E is to the left of A. Order: C, D, E, A, B. B is on the extreme right."
+            "explanation_en": "C is to the left of D, D is to the left of E, E is to the left of A, and A is to the left of B. Left-to-right order: C, D, E, A, B. B is on the far right."
           }
         },
         {
