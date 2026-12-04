@@ -3343,25 +3343,25 @@
       "subject_id": "math",
       "question": "A एक काम को 15 दिनों में और B 25 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
       "options": [
-        "9.4 दिन",
-        "11.4 दिन",
-        "12.4 दिन",
-        "10.4 दिन"
+        "9.375 दिन",
+        "11.375 दिन",
+        "12.375 दिन",
+        "10.375 दिन"
       ],
       "correctIndex": 0,
-      "answer": "9.4 दिन",
-      "explanation": "A की क्षमता = 1/15, B की = 1/25। कुल = (15+25)/(15×25)। समय = (15×25)/(15+25) = 9.4 दिन।",
-      "correctAnswer": "9.4 दिन",
+      "answer": "9.375 दिन",
+      "explanation": "A की क्षमता = 1/15, B की = 1/25। कुल क्षमता = (15+25)/(15×25)। समय = (15×25)/(15+25) = 75/8 = 9.375 दिन।",
+      "correctAnswer": "9.375 दिन",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A can do a piece of work in 15 days and B in 25 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 15 days and B in 25 days. In how many days will both together complete it?",
         "options_en": [
-          "9.4 days",
-          "11.4 days",
-          "12.4 days",
-          "10.4 days"
+          "9.375 days",
+          "11.375 days",
+          "12.375 days",
+          "10.375 days"
         ],
-        "explanation_en": "Capacity of A = 1/15, of B = 1/25"
+        "explanation_en": "Combined rate = 1/15 + 1/25 = (15+25)/(15×25). Time = (15×25)/(15+25) = 75/8 = 9.375 days."
       }
     },
     {
@@ -4199,27 +4199,27 @@
     {
       "id": "ukpsc_dfca3f0e6476",
       "subject_id": "reasoning",
-      "question": "यदि REPUBLIC को 18-5-21-16-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
+      "question": "यदि REPUBLIC को 18-5-16-21-2-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
       "options": [
-        "4-5-13-15-3-18-1-25",
-        "4-5-13-15-3-18-2-25",
-        "4-5-13-15-3-19-1-25",
-        "4-5-12-15-3-18-1-25"
+        "4-5-13-15-3-18-1-3-25",
+        "4-5-13-15-3-18-2-3-25",
+        "4-5-13-15-3-19-1-3-25",
+        "4-5-12-15-3-18-1-3-25"
       ],
       "correctIndex": 0,
-      "answer": "4-5-13-15-3-18-1-25",
-      "explanation": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25।",
-      "correctAnswer": "4-5-13-15-3-18-1-25",
+      "answer": "4-5-13-15-3-18-1-3-25",
+      "explanation": "प्रत्येक अक्षर का वर्णमाला क्रमांक लिखा गया है: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। इसी प्रकार DEMOCRACY = D(4)-E(5)-M(13)-O(15)-C(3)-R(18)-A(1)-C(3)-Y(25) = 4-5-13-15-3-18-1-3-25।",
+      "correctAnswer": "4-5-13-15-3-18-1-3-25",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "If REPUBLIC is written as 18-5-21-16-12-9-3 then how will DEMOCRACY be written?",
+        "question_en": "If REPUBLIC is written as 18-5-16-21-2-12-9-3, how will DEMOCRACY be written?",
         "options_en": [
-          "4-5-13-15-3-18-1-25",
-          "4-5-13-15-3-18-2-25",
-          "4-5-13-15-3-19-1-25",
-          "4-5-12-15-3-18-1-25"
+          "4-5-13-15-3-18-1-3-25",
+          "4-5-13-15-3-18-2-3-25",
+          "4-5-13-15-3-19-1-3-25",
+          "4-5-12-15-3-18-1-3-25"
         ],
-        "explanation_en": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3"
+        "explanation_en": "Each letter is coded by its alphabetical position: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3. Similarly, DEMOCRACY = 4-5-13-15-3-18-1-3-25."
       }
     },
     {

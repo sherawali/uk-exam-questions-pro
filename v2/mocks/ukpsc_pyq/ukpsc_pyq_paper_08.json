@@ -3161,24 +3161,24 @@
       "subject_id": "reasoning",
       "question": "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
       "options": [
+        "दादी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "answer": "माँ",
-      "explanation": "E, D की माँ है और D, C का पिता है। अतः E, C की माँ है।",
-      "correctAnswer": "माँ",
+      "answer": "दादी",
+      "explanation": "A, B और C की माँ है तथा D, A का पति (अर्थात C का पिता) है। E, D की माँ है। अतः E, C की दादी है।",
+      "correctAnswer": "दादी",
       "extra_data": {
-        "question_en": "A is the mother of B. C is brother of B. D is husband of A. E is mother of D. How is E related to C?",
+        "question_en": "A is the mother of B. C is the brother of B. D is the husband of A. E is the mother of D. How is E related to C?",
         "options_en": [
-          "mother",
-          "wife",
-          "sister",
-          "daughter"
+          "Grandmother",
+          "Mother",
+          "Wife",
+          "Sister"
         ],
-        "explanation_en": "E is the mother of D and D is the father of C.",
+        "explanation_en": "A is the mother of B and C, and D is A's husband (so D is C's father). E is D's mother. Therefore, E is C's paternal grandmother.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4017,26 +4017,26 @@
     {
       "id": "ukpsc_a2cc9c91087e",
       "subject_id": "math",
-      "question": "एक वस्तु को 10% हानि पर 480 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+      "question": "एक वस्तु को 10% हानि पर 480 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
       "options": [
-        "508 रुपये",
-        "483 रुपये",
-        "533 रुपये",
-        "633 रुपये"
+        "508.33 रुपये",
+        "483.33 रुपये",
+        "533.33 रुपये",
+        "633.33 रुपये"
       ],
       "correctIndex": 2,
-      "answer": "533 रुपये",
-      "explanation": "SP = CP × (100-हानि%)/100 → 480 = CP × 90/100 → CP = 533 रुपये।",
-      "correctAnswer": "533 रुपये",
+      "answer": "533.33 रुपये",
+      "explanation": "SP = CP × (100 − हानि%)/100 → 480 = CP × 90/100 → CP = 48000/90 ≈ 533.33 रुपये।",
+      "correctAnswer": "533.33 रुपये",
       "extra_data": {
-        "question_en": "An article was sold for Rs 480 at a loss of 10%. What was the purchase price?",
+        "question_en": "An item was sold for ₹480 at a 10% loss. What was its approximate cost price?",
         "options_en": [
-          "Rs 508",
-          "Rs 483",
-          "Rs 533",
-          "Rs 633"
+          "₹508.33",
+          "₹483.33",
+          "₹533.33",
+          "₹633.33"
         ],
-        "explanation_en": "SP = CP × (100-loss%)/100 → 480 = CP × 90/100 → CP = Rs 533",
+        "explanation_en": "SP = CP × (100 − 10)/100 → 480 = CP × 90/100 → CP = 48000/90 ≈ ₹533.33.",
         "exam": "UKPSC State Exam"
       }
     },

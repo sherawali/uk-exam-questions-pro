@@ -3861,27 +3861,27 @@
     {
       "id": "ukpsc_c0b61ca536e7",
       "subject_id": "math",
-      "question": "A एक काम को 24 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 24 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "13.1 दिन",
-        "14.1 दिन",
-        "15.1 दिन",
-        "16.1 दिन"
+        "13.07 दिन",
+        "14.07 दिन",
+        "15.07 दिन",
+        "16.07 दिन"
       ],
       "correctIndex": 1,
-      "answer": "14.1 दिन",
-      "explanation": "A की क्षमता = 1/24, B की = 1/34। कुल = (24+34)/(24×34)। समय = (24×34)/(24+34) = 14.1 दिन।",
-      "correctAnswer": "14.1 दिन",
+      "answer": "14.07 दिन",
+      "explanation": "A की क्षमता = 1/24, B की = 1/34। कुल क्षमता = (24+34)/(24×34)। समय = (24×34)/(24+34) = 408/29 ≈ 14.07 दिन।",
+      "correctAnswer": "14.07 दिन",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A can do a piece of work in 24 days and B in 34 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 24 days and B in 34 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "13.1 days",
-          "14.1 days",
-          "15.1 days",
-          "16.1 days"
+          "13.07 days",
+          "14.07 days",
+          "15.07 days",
+          "16.07 days"
         ],
-        "explanation_en": "Capacity of A = 1/24, Capacity of B = 1/34"
+        "explanation_en": "Combined rate = 1/24 + 1/34 = (24+34)/(24×34). Time = (24×34)/(24+34) = 408/29 ≈ 14.07 days."
       }
     },
     {
@@ -3993,25 +3993,25 @@
       "subject_id": "reasoning",
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
       "options": [
+        "मौसी",
         "माँ",
-        "पत्नी",
         "बहन",
         "बेटी"
       ],
       "correctIndex": 0,
-      "answer": "माँ",
-      "explanation": "E, C की बहन है और C, A की माँ है। अतः E, A की माँ है।",
-      "correctAnswer": "माँ",
+      "answer": "मौसी",
+      "explanation": "C, A की माँ है और E, C की बहन है। माँ की बहन मौसी होती है, अतः E, A की मौसी है।",
+      "correctAnswer": "मौसी",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A is brother of B. C is mother of A. D is father of B. E is sister of C. How is E related to A?",
+        "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the sister of C. How is E related to A?",
         "options_en": [
+          "Maternal Aunt",
           "Mother",
-          "Wife",
           "Sister",
           "Daughter"
         ],
-        "explanation_en": "E is sister of C and C is mother of A."
+        "explanation_en": "C is A's mother and E is C's sister. A mother's sister is the maternal aunt, so E is A's maternal aunt."
       }
     },
     {

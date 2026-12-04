@@ -3185,26 +3185,26 @@
     {
       "id": "ukpsc_8b60e34e6c7b",
       "subject_id": "math",
-      "question": "A एक काम को 12 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 12 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "10.8 दिन",
-        "6.8 दिन",
-        "7.8 दिन",
-        "8.8 दिन"
+        "10.76 दिन",
+        "6.76 दिन",
+        "7.76 दिन",
+        "8.76 दिन"
       ],
       "correctIndex": 2,
-      "answer": "7.8 दिन",
-      "explanation": "A की क्षमता = 1/12, B की = 1/22। कुल = (12+22)/(12×22)। समय = (12×22)/(12+22) = 7.8 दिन।",
-      "correctAnswer": "7.8 दिन",
+      "answer": "7.76 दिन",
+      "explanation": "A की क्षमता = 1/12, B की = 1/22। कुल क्षमता = (12+22)/(12×22)। समय = (12×22)/(12+22) = 132/17 ≈ 7.76 दिन।",
+      "correctAnswer": "7.76 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 12 days and B in 22 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 12 days and B in 22 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "10.8 days",
-          "6.8 days",
-          "7.8 days",
-          "8.8 days"
+          "10.76 days",
+          "6.76 days",
+          "7.76 days",
+          "8.76 days"
         ],
-        "explanation_en": "Capacity of A = 1/12, of B = 1/22",
+        "explanation_en": "Combined rate = 1/12 + 1/22 = (12+22)/(12×22). Time = (12×22)/(12+22) = 132/17 ≈ 7.76 days.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3551,24 +3551,24 @@
       "subject_id": "math",
       "question": "नौ संख्याओं का औसत 50 है। यदि आठ संख्याएँ 45, 46, 47, 48, 49, 50, 51, और 52 हैं, तो नौवीं संख्या क्या होगी?",
       "options": [
-        "50",
-        "51",
-        "52",
-        "53"
+        "62",
+        "58",
+        "60",
+        "64"
       ],
       "correctIndex": 0,
-      "answer": "50",
+      "answer": "62",
       "explanation": "औसत = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50। 388 + x = 450। x = 62।",
-      "correctAnswer": "50",
+      "correctAnswer": "62",
       "extra_data": {
-        "question_en": "The average of nine numbers is 50. If the eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, then what will be the ninth number?",
+        "question_en": "The average of nine numbers is 50. If eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, what will be the ninth number?",
         "options_en": [
-          "50",
-          "51",
-          "52",
-          "53"
+          "62",
+          "58",
+          "60",
+          "64"
         ],
-        "explanation_en": "Average = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50",
+        "explanation_en": "Sum of 9 numbers = 9 × 50 = 450. Sum of given 8 numbers = 388. Ninth number = 450 − 388 = 62.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3809,26 +3809,26 @@
     {
       "id": "ukpsc_a831d310c32d",
       "subject_id": "math",
-      "question": "एक वस्तु को 10% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+      "question": "एक वस्तु को 10% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
       "options": [
-        "686 रुपये",
-        "811 रुपये",
-        "761 रुपये",
-        "711 रुपये"
+        "686.11 रुपये",
+        "811.11 रुपये",
+        "761.11 रुपये",
+        "711.11 रुपये"
       ],
       "correctIndex": 3,
-      "answer": "711 रुपये",
-      "explanation": "SP = CP × (100-हानि%)/100 → 640 = CP × 90/100 → CP = 711 रुपये।",
-      "correctAnswer": "711 रुपये",
+      "answer": "711.11 रुपये",
+      "explanation": "SP = CP × (100 − हानि%)/100 → 640 = CP × 90/100 → CP = 6400/9 ≈ 711.11 रुपये।",
+      "correctAnswer": "711.11 रुपये",
       "extra_data": {
-        "question_en": "An article was sold for Rs 640 at a loss of 10%. What was the purchase price?",
+        "question_en": "An item was sold for ₹640 at a 10% loss. What was its approximate cost price?",
         "options_en": [
-          "Rs 686",
-          "Rs 811",
-          "Rs 761",
-          "711 rupees"
+          "₹686.11",
+          "₹811.11",
+          "₹761.11",
+          "₹711.11"
         ],
-        "explanation_en": "SP = CP × (100-loss%)/100 → 640 = CP × 90/100 → CP = Rs 711",
+        "explanation_en": "SP = CP × (100 − 10)/100 → 640 = CP × 90/100 → CP = 6400/9 ≈ ₹711.11.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4227,24 +4227,24 @@
       "subject_id": "reasoning",
       "question": "यदि CAT = 24 हो तो MOBILE = ?",
       "options": [
-        "54",
+        "56",
         "58",
         "62",
         "64"
       ],
       "correctIndex": 0,
-      "answer": "54",
-      "explanation": "C=3, A=1, T=20 = 24। M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56। But 13+15+2+9+12+5=56, not 54। Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56।",
-      "correctAnswer": "54",
+      "answer": "56",
+      "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: CAT = 3 + 1 + 20 = 24। इसी प्रकार, MOBILE = M(13) + O(15) + B(2) + I(9) + L(12) + E(5) = 56। अतः सही उत्तर 56 है।",
+      "correctAnswer": "56",
       "extra_data": {
-        "question_en": "If CAT = 24 then MOBILE = ?",
+        "question_en": "If CAT = 24, then MOBILE = ?",
         "options_en": [
-          "54",
+          "56",
           "58",
           "62",
           "64"
         ],
-        "explanation_en": "C=3, A=1, T=20 = 24",
+        "explanation_en": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24. Similarly, MOBILE = 13 + 15 + 2 + 9 + 12 + 5 = 56.",
         "exam": "UKPSC State Exam"
       }
     },

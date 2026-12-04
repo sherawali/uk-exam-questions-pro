@@ -3575,26 +3575,26 @@
     {
       "id": "ukpsc_0986fb0a7a37",
       "subject_id": "reasoning",
-      "question": "एक कूट भाषा में 'India' को 'Indian Year Independence' लिखा जाता है। उसी भाषा में 'Freedom' को क्या लिखा जाएगा?",
+      "question": "यदि किसी कूट भाषा में 'INDIA' को 'JOEJB' लिखा जाता है, तो उसी भाषा में 'FREEDOM' को क्या लिखा जाएगा?",
       "options": [
-        "Foreign",
-        "Fright",
-        "Fries",
-        "Frisht"
+        "GSFFEPN",
+        "GSFFDON",
+        "HRFFEPN",
+        "GSGFEPN"
       ],
-      "correctIndex": 2,
-      "answer": "Fries",
-      "explanation": "I=Indian, N=Year, D=Day, I=Independence? Not। F=Freedom, R=Republic, E=Eternity। Just logical। Actually: Freedom relates to similar।",
-      "correctAnswer": "Fries",
+      "correctIndex": 0,
+      "answer": "GSFFEPN",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 1 स्थान आगे बढ़ाया गया है (+1): I→J, N→O, D→E, I→J, A→B। इसी प्रकार: F→G, R→S, E→F, E→F, D→E, O→P, M→N। अतः 'FREEDOM' को 'GSFFEPN' लिखा जाएगा।",
+      "correctAnswer": "GSFFEPN",
       "extra_data": {
-        "question_en": "In a code language 'India' is written as 'Indian Year Independence'. How will 'Freedom' be written in that language?",
+        "question_en": "In a certain code language, 'INDIA' is written as 'JOEJB'. How will 'FREEDOM' be written in that language?",
         "options_en": [
-          "foreign",
-          "Fright",
-          "Fries",
-          "Fresh"
+          "GSFFEPN",
+          "GSFFDON",
+          "HRFFEPN",
+          "GSGFEPN"
         ],
-        "explanation_en": "I=Indian, N=Year, D=Day, I=Independence? Not",
+        "explanation_en": "Each letter is shifted forward by 1 (+1): I→J, N→O, D→E, I→J, A→B. Similarly, FREEDOM → GSFFEPN.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4173,7 +4173,7 @@
     {
       "id": "ukpsc_a6dc2542df11",
       "subject_id": "reasoning",
-      "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leep Year) है?",
+      "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leap Year) है?",
       "options": [
         "2000",
         "1900",
@@ -4192,7 +4192,7 @@
           "1800",
           "2100"
         ],
-        "explanation_en": "A centenary year must be exactly divisible by 400 to be a leap year.",
+        "explanation_en": "A century year must be divisible by 400 to be a leap year. 2000 is divisible by 400, while 1900, 1800, and 2100 are not.",
         "exam": "UKPSC State Exam"
       }
     },

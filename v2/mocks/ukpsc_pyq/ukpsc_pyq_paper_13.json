@@ -3109,24 +3109,24 @@
       "subject_id": "reasoning",
       "question": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
       "options": [
+        "नानी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "answer": "माँ",
-      "explanation": "E, C की माँ है और C, B की माँ है। अतः E, B की माँ है।",
-      "correctAnswer": "माँ",
+      "answer": "नानी",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की माँ है, इसलिए E, B की नानी है।",
+      "correctAnswer": "नानी",
       "extra_data": {
-        "question_en": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
+        "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the mother of C. How is E related to B?",
         "options_en": [
-          "माँ",
-          "पत्नी",
-          "बहन",
-          "बेटी"
+          "Maternal Grandmother",
+          "Mother",
+          "Wife",
+          "Sister"
         ],
-        "explanation_en": "E, C की माँ है और C, B की माँ है",
+        "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's mother, so E is B's maternal grandmother.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3393,26 +3393,26 @@
     {
       "id": "ukpsc_529b7884c450",
       "subject_id": "math",
-      "question": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "6.8 दिन",
-        "4.8 दिन",
-        "5.8 दिन",
-        "8.8 दिन"
+        "6.83 दिन",
+        "4.83 दिन",
+        "5.83 दिन",
+        "8.83 दिन"
       ],
       "correctIndex": 2,
-      "answer": "5.8 दिन",
-      "explanation": "A की क्षमता = 1/10, B की = 1/14। कुल = (10+14)/(10×14)। समय = (10×14)/(10+14) = 5.8 दिन।",
-      "correctAnswer": "5.8 दिन",
+      "answer": "5.83 दिन",
+      "explanation": "A की क्षमता = 1/10, B की = 1/14। कुल क्षमता = (10+14)/(10×14)। समय = (10×14)/(10+14) = 35/6 ≈ 5.83 दिन।",
+      "correctAnswer": "5.83 दिन",
       "extra_data": {
-        "question_en": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+        "question_en": "A completes a work in 10 days and B in 14 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "6.8 दिन",
-          "4.8 दिन",
-          "5.8 दिन",
-          "8.8 दिन"
+          "6.83 days",
+          "4.83 days",
+          "5.83 days",
+          "8.83 days"
         ],
-        "explanation_en": "A की क्षमता = 1/10, B की = 1/14",
+        "explanation_en": "Combined rate = 1/10 + 1/14 = (10+14)/(10×14). Time = (10×14)/(10+14) = 35/6 ≈ 5.83 days.",
         "exam": "UKPSC State Exam"
       }
     },

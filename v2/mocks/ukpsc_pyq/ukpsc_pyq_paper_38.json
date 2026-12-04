@@ -3370,13 +3370,13 @@
       "uuid": "12d066a5-74ce-58c0-a5f2-25b112cfa205",
       "question": "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "दादा",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का पिता है और C, A का पिता है। अतः E, A का पिता है।",
+      "explanation": "C, A का पिता है और E, C का पिता है। पिता के पिता दादा होते हैं, अतः E, A के दादा हैं।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3388,28 +3388,28 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is sister of B. C is father of A. D is mother of B. E is father of C. How is E related to A?",
+        "question_en": "A is the sister of B. C is the father of A. D is the mother of B. E is the father of C. How is E related to A?",
         "options_en": [
+          "Grandfather",
           "Father",
-          "Husband",
           "Brother",
           "Son"
         ],
-        "explanation_en": "E is father of C and C is father of A. Hence, E is the father of A."
+        "explanation_en": "C is A's father and E is C's father. A father's father is the grandfather, so E is A's grandfather."
       }
     },
     {
       "subject_id": "reasoning",
       "uuid": "e2f44cbd-ad2e-59f8-b6cc-c7b2b364dd8f",
-      "question": "यदि 'STAR' को 'UVYZ' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+      "question": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
       "options": [
+        "NPPO",
         "OPQR",
         "PQRS",
-        "QRST",
-        "RSTU"
+        "NQPO"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया जाता है: S+1=T, T+1=U, A+1=B, R+1=S। उसी तरह, M+1=N, O+1=P, O+1=P, N+1=O।",
+      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है (+1): S+1=T, T+1=U, A+1=B, R+1=S। इसी प्रकार: M+1=N, O+1=P, O+1=P, N+1=O। अतः सही उत्तर 'NPPO' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3421,14 +3421,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "If 'STAR' is written as 'UVYZ', then how will 'MOON' be written?",
+        "question_en": "If 'STAR' is written as 'TUBS', how will 'MOON' be written?",
         "options_en": [
+          "NPPO",
           "OPQR",
           "PQRS",
-          "QRST",
-          "RSTU"
+          "NQPO"
         ],
-        "explanation_en": "Each letter is moved forward 1 space: S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O."
+        "explanation_en": "Each letter is shifted forward by 1 position (+1): S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O. Hence, 'NPPO' is correct."
       }
     },
     {
@@ -3500,15 +3500,15 @@
     {
       "subject_id": "reasoning",
       "uuid": "b1e7ef2d-6576-5248-96f7-6802f3b049e3",
-      "question": "यदि 'CLOCK' को 'IQPSU' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
+      "question": "यदि 'CLOCK' को 'IRUIQ' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
       "options": [
+        "CGZIN",
         "AFZTK",
         "BGAVL",
-        "CHBWM",
-        "DIEXN"
+        "CHBWM"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 6 स्थान आगे बढ़ाया जाता है: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। उसी तरह, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N।",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 6 स्थान आगे बढ़ाया गया है (+6): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। इसी प्रकार (चक्रानुसार): W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N। अतः सही उत्तर 'CGZIN' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3520,14 +3520,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "If 'CLOCK' is written as 'IQPSU', then how will 'WATCH' be written?",
+        "question_en": "If 'CLOCK' is written as 'IRUIQ', how will 'WATCH' be written?",
         "options_en": [
+          "CGZIN",
           "AFZTK",
           "BGAVL",
-          "CHBWM",
-          "DIEXN"
+          "CHBWM"
         ],
-        "explanation_en": "Each letter is moved forward 6 spaces: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N."
+        "explanation_en": "Each letter is shifted forward by 6 positions (+6, wrapping around): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N. Hence, 'CGZIN' is correct."
       }
     },
     {
@@ -3570,11 +3570,11 @@
       "options": [
         "माँ",
         "पत्नी",
-        "बहन",
+        "मौसी",
         "बेटी"
       ],
       "correctIndex": 2,
-      "explanation": "E, C की बहन है और C, B की माँ है। अतः E, B की बहन नहीं, बल्कि माँ है। लेकिन विकल्पों में त्रुटि है, सही उत्तर 'माँ' होना चाहिए।",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की बहन है, इसलिए E, B की मौसी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3586,14 +3586,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is the father of B. C is wife of A. D is sister of B. E is sister of C. How is E related to B?",
+        "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the sister of C. How is E related to B?",
         "options_en": [
           "Mother",
           "Wife",
-          "Sister",
+          "Maternal Aunt",
           "Daughter"
         ],
-        "explanation_en": "E is sister of C and C is mother of B. Hence, E is not the sister but mother of B. But there is an error in the options, the correct answer should be 'Mother'."
+        "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's sister, so E is B's maternal aunt."
       }
     },
     {
@@ -3832,13 +3832,13 @@
       "uuid": "3c34e38a-aa11-5b6a-884e-467cb4677da5",
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
       "options": [
+        "मौसी",
         "माँ",
-        "पत्नी",
         "बहन",
         "बेटी"
       ],
       "correctIndex": 0,
-      "explanation": "E, C की बहन है और C, A की माँ है। अतः E, A की माँ है।",
+      "explanation": "C, A की माँ है और E, C की बहन है। माँ की बहन मौसी होती है, अतः E, A की मौसी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3850,14 +3850,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is brother of B. C is mother of A. D is father of B. E is sister of C. How is E related to A?",
+        "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the sister of C. How is E related to A?",
         "options_en": [
+          "Maternal Aunt",
           "Mother",
-          "Wife",
           "Sister",
           "Daughter"
         ],
-        "explanation_en": "E is sister of C and C is mother of A. Hence, E is the mother of A."
+        "explanation_en": "C is A's mother and E is C's sister. A mother's sister is the maternal aunt, so E is A's maternal aunt."
       }
     },
     {
@@ -4096,13 +4096,13 @@
       "uuid": "feae66c5-e912-5639-a9c7-876e9bc971a4",
       "question": "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?",
       "options": [
+        "चाचा / ताऊ",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का भाई है और C, B का पिता है। अतः E, B का पिता है।",
+      "explanation": "A, B की माँ है और C, A का पति है, अतः C, B का पिता है। E, C का भाई है, इसलिए E, B का चाचा / ताऊ है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -4114,14 +4114,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is the mother of B. C is husband of A. D is brother of B. E is brother of C. How is E related to B?",
+        "question_en": "A is the mother of B. C is the husband of A. D is the brother of B. E is the brother of C. How is E related to B?",
         "options_en": [
+          "Paternal Uncle",
           "Father",
-          "Husband",
           "Brother",
           "Son"
         ],
-        "explanation_en": "E is brother of C and C is father of B. Hence, E is the father of B."
+        "explanation_en": "A is B's mother and C is A's husband, so C is B's father. E is C's brother, so E is B's paternal uncle."
       }
     },
     {

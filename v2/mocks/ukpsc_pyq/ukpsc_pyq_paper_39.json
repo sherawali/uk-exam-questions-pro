@@ -3672,8 +3672,8 @@
         "M",
         "P"
       ],
-      "correctIndex": 2,
-      "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
+      "correctIndex": 1,
+      "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
       "subCategory": "Alphabet Series",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -3687,12 +3687,12 @@
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
         "question_en": "Complete the series: A, C, F, J, ?",
         "options_en": [
-          "n",
-          "Oh",
+          "N",
+          "O",
           "M",
           "P"
         ],
-        "explanation_en": "Difference: +2, +3, +4, +5. A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10. Diff: 2,3,4. Next diff 5 gives 10+5=15=O. But in alphabet next is M=13. Either O or M. Usually O correct."
+        "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
       }
     },
     {
@@ -4069,7 +4069,7 @@
         "अंगूर"
       ],
       "correctIndex": 2,
-      "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+      "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
       "subCategory": "Odd One Out",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -4081,14 +4081,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
-        "question_en": "Identify the odd word out of the given words:",
+        "question_en": "Identify the odd one out from the given words:",
         "options_en": [
           "Apple",
           "Orange",
-          "banana",
-          "Grape"
+          "Banana",
+          "Grapes"
         ],
-        "explanation_en": "Banana is a fruit with seeds, the rest have no seeds."
+        "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits."
       }
     },
     {
@@ -4193,7 +4193,7 @@
     {
       "subject_id": "reasoning",
       "uuid": "8b49846b-cd19-5593-8a6f-1bc07dcfc079",
-      "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+      "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
       "options": [
         "उत्तर",
         "दक्षिण",
@@ -4201,7 +4201,7 @@
         "पश्चिम"
       ],
       "correctIndex": 1,
-      "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+      "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
       "subCategory": "Direction Sense",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -4213,14 +4213,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
-        "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+        "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
         "options_en": [
-          "Answer",
+          "North",
           "South",
           "East",
           "West"
         ],
-        "explanation_en": "By turning right = towards south."
+        "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct."
       }
     },
     {
@@ -4261,13 +4261,13 @@
       "uuid": "59d7a637-b380-5c57-a75b-ea3a1a284cc5",
       "question": "यदि CAT = 24 हो तो MOBILE = ?",
       "options": [
-        "54",
+        "56",
         "58",
         "62",
         "64"
       ],
       "correctIndex": 0,
-      "explanation": "C=3, A=1, T=20 = 24। M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56। But 13+15+2+9+12+5=56, not 54। Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56।",
+      "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: CAT = 3 + 1 + 20 = 24। इसी प्रकार, MOBILE = M(13) + O(15) + B(2) + I(9) + L(12) + E(5) = 56। अतः सही उत्तर 56 है।",
       "subCategory": "Coding Decoding",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -4279,14 +4279,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
-        "question_en": "If CAT = 24 then MOBILE = ?",
+        "question_en": "If CAT = 24, then MOBILE = ?",
         "options_en": [
-          "54",
+          "56",
           "58",
           "62",
           "64"
         ],
-        "explanation_en": "C=3, A=1, T=20 = 24. M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56. But 13+15+2+9+12+5=56, not 54. Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56."
+        "explanation_en": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24. Similarly, MOBILE = 13 + 15 + 2 + 9 + 12 + 5 = 56."
       }
     },
     {
@@ -4921,10 +4921,10 @@
       "uuid": "55a1534d-706c-5b17-8ace-3199bc4616a0",
       "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
       "options": [
-        "42",
-        "43",
-        "44",
-        "45"
+        "54",
+        "52",
+        "56",
+        "50"
       ],
       "correctIndex": 0,
       "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
@@ -4939,14 +4939,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
-        "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+        "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
         "options_en": [
-          "42",
-          "43",
-          "44",
-          "45"
+          "54",
+          "52",
+          "56",
+          "50"
         ],
-        "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40. 266 + x = 320. x = 54."
+        "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54."
       }
     },
     {

@@ -4123,24 +4123,24 @@
       "subject_id": "math",
       "question": "दस संख्याओं का औसत 45 है। यदि नौ संख्याएँ 40, 41, 42, 43, 44, 45, 46, 47, और 48 हैं, तो दसवीं संख्या क्या होगी?",
       "options": [
-        "49",
+        "54",
         "50",
-        "51",
-        "52"
+        "52",
+        "56"
       ],
       "correctIndex": 0,
-      "answer": "49",
+      "answer": "54",
       "explanation": "औसत = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45। 396 + x = 450। x = 54।",
-      "correctAnswer": "49",
+      "correctAnswer": "54",
       "extra_data": {
-        "question_en": "The average of ten numbers is 45. If the nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, then what will be the tenth number?",
+        "question_en": "The average of ten numbers is 45. If nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, what will be the tenth number?",
         "options_en": [
-          "49",
+          "54",
           "50",
-          "51",
-          "52"
+          "52",
+          "56"
         ],
-        "explanation_en": "Average = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45",
+        "explanation_en": "Sum of 10 numbers = 10 × 45 = 450. Sum of given 9 numbers = 396. Tenth number = 450 − 396 = 54.",
         "exam": "UKPSC State Exam"
       }
     },

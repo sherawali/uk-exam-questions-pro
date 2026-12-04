@@ -3133,27 +3133,27 @@
     {
       "id": "ukpsc_f1c5ea203383",
       "subject_id": "math",
-      "question": "A एक काम को 18 दिनों में और B 24 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 18 दिनों में और B 24 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "12.3 दिन",
-        "10.3 दिन",
-        "9.3 दिन",
-        "11.3 दिन"
+        "12.29 दिन",
+        "10.29 दिन",
+        "9.29 दिन",
+        "11.29 दिन"
       ],
       "correctIndex": 1,
-      "answer": "10.3 दिन",
-      "explanation": "A की क्षमता = 1/18, B की = 1/24। कुल = (18+24)/(18×24)। समय = (18×24)/(18+24) = 10.3 दिन।",
-      "correctAnswer": "10.3 दिन",
+      "answer": "10.29 दिन",
+      "explanation": "A की क्षमता = 1/18, B की = 1/24। कुल क्षमता = (18+24)/(18×24)। समय = (18×24)/(18+24) = 72/7 ≈ 10.29 दिन।",
+      "correctAnswer": "10.29 दिन",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A can do a piece of work in 18 days and B in 24 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 18 days and B in 24 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "12.3 days",
-          "10.3 days",
-          "9.3 days",
-          "11.3 days"
+          "12.29 days",
+          "10.29 days",
+          "9.29 days",
+          "11.29 days"
         ],
-        "explanation_en": "Capacity of A = 1/18, of B = 1/24"
+        "explanation_en": "Combined rate = 1/18 + 1/24 = (18+24)/(18×24). Time = (18×24)/(18+24) = 72/7 ≈ 10.29 days."
       }
     },
     {
@@ -3499,25 +3499,25 @@
       "subject_id": "math",
       "question": "250 का 25% कितना होगा?",
       "options": [
-        "52",
-        "62",
-        "72",
-        "82"
+        "52.5",
+        "62.5",
+        "72.5",
+        "82.5"
       ],
       "correctIndex": 1,
-      "answer": "62",
-      "explanation": "250 का 25% = 250 × 25/100 = 62।",
-      "correctAnswer": "62",
+      "answer": "62.5",
+      "explanation": "250 का 25% = 250 × 25/100 = 62.5।",
+      "correctAnswer": "62.5",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "What will be 25% of 250?",
+        "question_en": "What is 25% of 250?",
         "options_en": [
-          "52",
-          "62",
-          "72",
-          "82"
+          "52.5",
+          "62.5",
+          "72.5",
+          "82.5"
         ],
-        "explanation_en": "25% of 250 = 250 × 25/100 = 62"
+        "explanation_en": "25% of 250 = 250 × 25/100 = 62.5."
       }
     },
     {
@@ -4364,7 +4364,7 @@
       ],
       "correctIndex": 2,
       "answer": "Grapes",
-      "explanation": "Grapes बीज वाले अंगूर हैं, बाकी एकल बीज वाले।",
+      "explanation": "अंगूर (Grapes) बेल पर गुच्छों में उगता है, जबकि सेब (Apple), आम (Mango) और संतरा (Orange) पेड़ों पर एकल फल के रूप में उगते हैं।",
       "correctAnswer": "Grapes",
       "extra_data": {
         "exam": "UKPSC State Exam",
@@ -4372,10 +4372,10 @@
         "options_en": [
           "Apple",
           "Mango",
-          "grapes",
+          "Grapes",
           "Orange"
         ],
-        "explanation_en": "Grapes are seeded grapes, the rest are single seeded."
+        "explanation_en": "Grapes grow in bunches on a vine, whereas apple, mango, and orange grow individually on trees."
       }
     },
     {

@@ -3161,24 +3161,24 @@
       "subject_id": "reasoning",
       "question": "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "दादा",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "answer": "पिता",
-      "explanation": "E, C का पिता है और C, A का पिता है। अतः E, A का पिता है।",
-      "correctAnswer": "पिता",
+      "answer": "दादा",
+      "explanation": "C, A का पिता है और E, C का पिता है। पिता के पिता दादा होते हैं, अतः E, A के दादा हैं।",
+      "correctAnswer": "दादा",
       "extra_data": {
-        "question_en": "A is sister of B. C is father of A. D is mother of B. E is father of C. How is E related to A?",
+        "question_en": "A is the sister of B. C is the father of A. D is the mother of B. E is the father of C. How is E related to A?",
         "options_en": [
-          "father",
-          "husband",
-          "brother",
-          "son"
+          "Grandfather",
+          "Father",
+          "Brother",
+          "Son"
         ],
-        "explanation_en": "E is father of C and C is father of A",
+        "explanation_en": "C is A's father and E is C's father. A father's father is the grandfather, so E is A's grandfather.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3705,33 +3705,33 @@
     {
       "id": "ukpsc_593b715d44c2",
       "subject_id": "math",
-      "question": "A एक काम को 18 दिनों में और B 26 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 18 दिनों में और B 26 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "9.6 दिन",
-        "13.6 दिन",
-        "12.6 दिन",
-        "10.6 दिन"
+        "9.64 दिन",
+        "13.64 दिन",
+        "12.64 दिन",
+        "10.64 दिन"
       ],
       "correctIndex": 3,
-      "answer": "10.6 दिन",
-      "explanation": "A की क्षमता = 1/18, B की = 1/26। कुल = (18+26)/(18×26)। समय = (18×26)/(18+26) = 10.6 दिन।",
-      "correctAnswer": "10.6 दिन",
+      "answer": "10.64 दिन",
+      "explanation": "A की क्षमता = 1/18, B की = 1/26। कुल क्षमता = (18+26)/(18×26)। समय = (18×26)/(18+26) = 117/11 ≈ 10.64 दिन।",
+      "correctAnswer": "10.64 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 18 days and B in 26 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 18 days and B in 26 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "9.6 days",
-          "13.6 days",
-          "12.6 days",
-          "10.6 days"
+          "9.64 days",
+          "13.64 days",
+          "12.64 days",
+          "10.64 days"
         ],
-        "explanation_en": "Capacity of A = 1/18, Capacity of B = 1/26",
+        "explanation_en": "Combined rate = 1/18 + 1/26 = (18+26)/(18×26). Time = (18×26)/(18+26) = 117/11 ≈ 10.64 days.",
         "exam": "UKPSC State Exam"
       }
     },
     {
       "id": "ukpsc_bd0acf1f76d2",
       "subject_id": "reasoning",
-      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXP' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXQ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
       "options": [
         "PRRQ",
         "OQQP",
@@ -3740,17 +3740,17 @@
       ],
       "correctIndex": 0,
       "answer": "PRRQ",
-      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=P। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
+      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=Q। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
       "correctAnswer": "PRRQ",
       "extra_data": {
-        "question_en": "If in a certain code language 'SUN' is written as 'VXP', then how will 'MOON' be written?",
+        "question_en": "In a certain code language, 'SUN' is written as 'VXQ'. How will 'MOON' be written in that code?",
         "options_en": [
           "PRRQ",
-          "OKQP",
+          "OQQP",
           "QSSR",
           "NPPQ"
         ],
-        "explanation_en": "Each letter is increased by +3: S+3=V, U+3=X, N+3=P",
+        "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=Q. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct.",
         "exam": "UKPSC State Exam"
       }
     },

@@ -3211,7 +3211,7 @@
     {
       "id": "ukpsc_c42c12576d8f",
       "subject_id": "reasoning",
-      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
       "options": [
         "निष्कर्ष निश्चित रूप से सत्य है",
         "निष्कर्ष केवल संभव है",
@@ -3220,17 +3220,17 @@
       ],
       "correctIndex": 0,
       "answer": "निष्कर्ष निश्चित रूप से सत्य है",
-      "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+      "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
       "correctAnswer": "निष्कर्ष निश्चित रूप से सत्य है",
       "extra_data": {
-        "question_en": "Statement:\nI. All books are interesting.\nII. No book is interesting.\n\nConclusion:\nThere are no interesting books.\n\nWhich option is correct regarding the conclusion based on the above statements?",
+        "question_en": "Statements:\nI. All books are interesting.\nII. Some interesting things are novels.\n\nConclusion:\nSome novels are interesting.\n\nWhich option is correct regarding the conclusion based on the above statements?",
         "options_en": [
           "The conclusion is definitely true",
-          "Conclusion is only possible",
-          "the conclusion is false",
-          "cannot be determined"
+          "The conclusion is only possible",
+          "The conclusion is false",
+          "Cannot be determined"
         ],
-        "explanation_en": "According to the statements, if no book is interesting, then some interesting things cannot be books.",
+        "explanation_en": "Statement II states that 'some interesting things are novels', whose direct conversion is 'some novels are interesting'. Hence, the conclusion is definitely true.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3991,26 +3991,26 @@
     {
       "id": "ukpsc_701c0d17c6fe",
       "subject_id": "reasoning",
-      "question": "यदि 'STAR' को 'UVYZ' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+      "question": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
       "options": [
+        "NPPO",
         "OPQR",
         "PQRS",
-        "QRST",
-        "RSTU"
+        "NQPO"
       ],
       "correctIndex": 0,
-      "answer": "OPQR",
-      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया जाता है: S+1=T, T+1=U, A+1=B, R+1=S। उसी तरह, M+1=N, O+1=P, O+1=P, N+1=O।",
-      "correctAnswer": "OPQR",
+      "answer": "NPPO",
+      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है (+1): S+1=T, T+1=U, A+1=B, R+1=S। इसी प्रकार: M+1=N, O+1=P, O+1=P, N+1=O। अतः सही उत्तर 'NPPO' है।",
+      "correctAnswer": "NPPO",
       "extra_data": {
-        "question_en": "If 'STAR' is written as 'UVYZ', then how will 'MOON' be written?",
+        "question_en": "If 'STAR' is written as 'TUBS', how will 'MOON' be written?",
         "options_en": [
+          "NPPO",
           "OPQR",
           "PQRS",
-          "QRST",
-          "RSTU"
+          "NQPO"
         ],
-        "explanation_en": "Each letter is moved forward 1 space: S+1=T, T+1=U, A+1=B, R+1=S",
+        "explanation_en": "Each letter is shifted forward by 1 position (+1): S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O. Hence, 'NPPO' is correct.",
         "exam": "UKPSC State Exam"
       }
     },

@@ -232,13 +232,13 @@
     {
       "question": "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
       "options": [
+        "दादी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "explanation": "E, D की माँ है और D, C का पिता है। अतः E, C की माँ है।",
+      "explanation": "A, B और C की माँ है तथा D, A का पति (अर्थात C का पिता) है। E, D की माँ है। अतः E, C की दादी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -393,13 +393,13 @@
     {
       "question": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
       "options": [
+        "नानी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "explanation": "E, C की माँ है और C, B की माँ है। अतः E, B की माँ है।",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की माँ है, इसलिए E, B की नानी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -414,7 +414,7 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXP' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXQ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
       "options": [
         "PRRQ",
         "OQQP",
@@ -422,7 +422,7 @@
         "NPPQ"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=P। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
+      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=Q। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -435,14 +435,14 @@
         "Reasoning"
       ],
       "extra_data": {
-        "question_en": "In a certain code language, 'SUN' is written as 'VXP'. How will 'MOON' be written in that code?",
+        "question_en": "In a certain code language, 'SUN' is written as 'VXQ'. How will 'MOON' be written in that code?",
         "options_en": [
           "PRRQ",
           "OQQP",
           "QSSR",
           "NPPQ"
         ],
-        "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=P. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct.",
+        "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=Q. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct.",
         "raw_topic": "रीजनिंग"
       },
       "topic": "कोडिंग-डिकोडिंग व वर्णमाला परीक्षण"
@@ -565,13 +565,13 @@
     {
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "नाना",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का पिता है और C, A की माँ है। अतः E, A का पिता है।",
+      "explanation": "C, A की माँ है और E, C का पिता है। माँ के पिता नाना होते हैं, अतः E, A के नाना हैं।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -712,15 +712,15 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "यदि 'FAN' को 'KJS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
+      "question": "यदि 'FAN' को 'KFS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
       "options": [
-        "LPU",
+        "LZS",
         "MQV",
         "NRW",
-        "OSX"
+        "LPU"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 5 स्थान आगे बढ़ाया जाता है: F+5=K, A+5=F, N+5=S। उसी तरह, G+5=L, U+5=Z, N+5=S।",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 5 स्थान आगे बढ़ाया गया है (+5): F+5=K, A+5=F, N+5=S। इसी प्रकार: G+5=L, U+5=Z, N+5=S। अतः सही उत्तर 'LZS' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -760,13 +760,13 @@
     {
       "question": "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "दादा",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का पिता है और C, A का पिता है। अतः E, A का पिता है।",
+      "explanation": "C, A का पिता है और E, C का पिता है। पिता के पिता दादा होते हैं, अतः E, A के दादा हैं।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -781,15 +781,15 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "यदि 'STAR' को 'UVYZ' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+      "question": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
       "options": [
+        "NPPO",
         "OPQR",
         "PQRS",
-        "QRST",
-        "RSTU"
+        "NQPO"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया जाता है: S+1=T, T+1=U, A+1=B, R+1=S। उसी तरह, M+1=N, O+1=P, O+1=P, N+1=O।",
+      "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है (+1): S+1=T, T+1=U, A+1=B, R+1=S। इसी प्रकार: M+1=N, O+1=P, O+1=P, N+1=O। अतः सही उत्तर 'NPPO' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -850,15 +850,15 @@
       "topic": "तर्कशक्ति — विविध अभ्यास"
     },
     {
-      "question": "यदि 'CLOCK' को 'IQPSU' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
+      "question": "यदि 'CLOCK' को 'IRUIQ' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
       "options": [
+        "CGZIN",
         "AFZTK",
         "BGAVL",
-        "CHBWM",
-        "DIEXN"
+        "CHBWM"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 6 स्थान आगे बढ़ाया जाता है: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। उसी तरह, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N।",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 6 स्थान आगे बढ़ाया गया है (+6): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। इसी प्रकार (चक्रानुसार): W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N। अतः सही उत्तर 'CGZIN' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -900,11 +900,11 @@
       "options": [
         "माँ",
         "पत्नी",
-        "बहन",
+        "मौसी",
         "बेटी"
       ],
       "correctIndex": 2,
-      "explanation": "E, C की बहन है और C, B की माँ है। अतः E, B की बहन नहीं, बल्कि माँ है। लेकिन विकल्पों में त्रुटि है, सही उत्तर 'माँ' होना चाहिए।",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की बहन है, इसलिए E, B की मौसी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -1104,13 +1104,13 @@
     {
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
       "options": [
+        "मौसी",
         "माँ",
-        "पत्नी",
         "बहन",
         "बेटी"
       ],
       "correctIndex": 0,
-      "explanation": "E, C की बहन है और C, A की माँ है। अतः E, A की माँ है।",
+      "explanation": "C, A की माँ है और E, C की बहन है। माँ की बहन मौसी होती है, अतः E, A की मौसी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -1310,13 +1310,13 @@
     {
       "question": "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?",
       "options": [
+        "चाचा / ताऊ",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का भाई है और C, B का पिता है। अतः E, B का पिता है।",
+      "explanation": "A, B की माँ है और C, A का पति है, अतः C, B का पिता है। E, C का भाई है, इसलिए E, B का चाचा / ताऊ है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "examTarget": [
@@ -1756,8 +1756,8 @@
         "M",
         "P"
       ],
-      "correctIndex": 2,
-      "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
+      "correctIndex": 1,
+      "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
       "category": "Reasoning",
       "subCategory": "Alphabet Series",
       "difficulty": "easy",
@@ -2056,7 +2056,7 @@
         "अंगूर"
       ],
       "correctIndex": 2,
-      "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+      "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
       "category": "Reasoning",
       "subCategory": "Odd One Out",
       "difficulty": "easy",
@@ -2155,7 +2155,7 @@
       "topic": "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
     },
     {
-      "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+      "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
       "options": [
         "उत्तर",
         "दक्षिण",
@@ -2163,7 +2163,7 @@
         "पश्चिम"
       ],
       "correctIndex": 1,
-      "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+      "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
       "category": "Reasoning",
       "subCategory": "Direction Sense",
       "difficulty": "medium",
@@ -2205,13 +2205,13 @@
     {
       "question": "यदि CAT = 24 हो तो MOBILE = ?",
       "options": [
-        "54",
+        "56",
         "58",
         "62",
         "64"
       ],
       "correctIndex": 0,
-      "explanation": "C=3, A=1, T=20 = 24। M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56। But 13+15+2+9+12+5=56, not 54। Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56।",
+      "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: CAT = 3 + 1 + 20 = 24। इसी प्रकार, MOBILE = M(13) + O(15) + B(2) + I(9) + L(12) + E(5) = 56। अतः सही उत्तर 56 है।",
       "category": "Reasoning",
       "subCategory": "Coding Decoding",
       "difficulty": "easy",
@@ -2251,7 +2251,7 @@
       "topic": "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
     },
     {
-      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
       "options": [
         "निष्कर्ष निश्चित रूप से सत्य है",
         "निष्कर्ष केवल संभव है",
@@ -2259,7 +2259,7 @@
         "निर्धारित नहीं किया जा सकता"
       ],
       "correctIndex": 0,
-      "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+      "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
       "category": "Reasoning",
       "subCategory": "Syllogism",
       "difficulty": "hard",
@@ -2306,8 +2306,8 @@
         "8-3-1-18-9",
         "3-1-8-18-9"
       ],
-      "correctIndex": 0,
-      "explanation": "T=20, A=1, B=2, L=12, E=5। C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18।",
+      "correctIndex": 1,
+      "explanation": "अक्षरों के वर्णमाला क्रमांक लिखे गए हैं: T=20, A=1, B=2, L=12, E=5। इसी प्रकार: C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18।",
       "category": "Reasoning",
       "subCategory": "Coding Decoding",
       "difficulty": "medium",
@@ -2478,15 +2478,15 @@
       "topic": "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
     },
     {
-      "question": "यदि REPUBLIC को 18-5-21-16-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
+      "question": "यदि REPUBLIC को 18-5-16-21-2-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
       "options": [
-        "4-5-13-15-3-18-1-25",
-        "4-5-13-15-3-18-2-25",
-        "4-5-13-15-3-19-1-25",
-        "4-5-12-15-3-18-1-25"
+        "4-5-13-15-3-18-1-3-25",
+        "4-5-13-15-3-18-2-3-25",
+        "4-5-13-15-3-19-1-3-25",
+        "4-5-12-15-3-18-1-3-25"
       ],
       "correctIndex": 0,
-      "explanation": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25।",
+      "explanation": "प्रत्येक अक्षर का वर्णमाला क्रमांक लिखा गया है: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। इसी प्रकार DEMOCRACY = D(4)-E(5)-M(13)-O(15)-C(3)-R(18)-A(1)-C(3)-Y(25) = 4-5-13-15-3-18-1-3-25।",
       "category": "Reasoning",
       "subCategory": "Coding Decoding",
       "difficulty": "medium",
@@ -2689,7 +2689,7 @@
         "Orange"
       ],
       "correctIndex": 2,
-      "explanation": "Grapes बीज वाले अंगूर हैं, बाकी एकल बीज वाले।",
+      "explanation": "अंगूर (Grapes) बेल पर गुच्छों में उगता है, जबकि सेब (Apple), आम (Mango) और संतरा (Orange) पेड़ों पर एकल फल के रूप में उगते हैं।",
       "category": "Reasoning",
       "subCategory": "Odd One Out",
       "difficulty": "medium",
@@ -2777,15 +2777,15 @@
       "topic": "तर्कशक्ति — विविध अभ्यास"
     },
     {
-      "question": "एक कूट भाषा में 'India' को 'Indian Year Independence' लिखा जाता है। उसी भाषा में 'Freedom' को क्या लिखा जाएगा?",
+      "question": "यदि किसी कूट भाषा में 'INDIA' को 'JOEJB' लिखा जाता है, तो उसी भाषा में 'FREEDOM' को क्या लिखा जाएगा?",
       "options": [
-        "Foreign",
-        "Fright",
-        "Fries",
-        "Frisht"
+        "GSFFEPN",
+        "GSFFDON",
+        "HRFFEPN",
+        "GSGFEPN"
       ],
-      "correctIndex": 2,
-      "explanation": "I=Indian, N=Year, D=Day, I=Independence? Not। F=Freedom, R=Republic, E=Eternity। Just logical। Actually: Freedom relates to similar।",
+      "correctIndex": 0,
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 1 स्थान आगे बढ़ाया गया है (+1): I→J, N→O, D→E, I→J, A→B। इसी प्रकार: F→G, R→S, E→F, E→F, D→E, O→P, M→N। अतः 'FREEDOM' को 'GSFFEPN' लिखा जाएगा।",
       "category": "Reasoning",
       "subCategory": "Coding Decoding",
       "difficulty": "medium",
@@ -5809,7 +5809,7 @@
       "topic": "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
     },
     {
-      "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leep Year) है?",
+      "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leap Year) है?",
       "options": [
         "2000",
         "1900",
@@ -6057,7 +6057,7 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ कौन बैठा है?",
+      "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ दूसरे स्थान पर कौन बैठा है?",
       "options": [
         "C के विपरीत व्यक्ति",
         "C",
@@ -6065,7 +6065,7 @@
         "निर्धारित नहीं किया जा सकता"
       ],
       "correctIndex": 0,
-      "explanation": "वृत्त में 6 कुर्सियों में A और B आमने-सामने (180°) हैं। C यदि A के दाएँ दूसरा है, तो वह B के बाएँ दूसरा होगा। B के ठीक दाएँ बैठने वाला व्यक्ति C के ठीक सामने होगा।",
+      "explanation": "6 व्यक्तियों की वृत्ताकार व्यवस्था में आमने-सामने के स्थान 3 कदम की दूरी पर होते हैं। यदि A और B एक-दूसरे के ठीक सामने हैं तथा C, A के दाएँ दूसरे स्थान पर है, तो B के दाएँ दूसरे स्थान पर बैठा व्यक्ति C से ठीक 3 स्थान दूर अर्थात् C के ठीक विपरीत (सामने) होगा।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -6075,14 +6075,14 @@
         "Reasoning"
       ],
       "extra_data": {
-        "question_en": "Six persons are sitting around a circular table facing the center. A sits opposite to B. C is second to the right of A. Who sits to the immediate right of B?",
+        "question_en": "Six persons are sitting around a circular table facing the center. A sits opposite to B. C is second to the right of A. Who sits second to the right of B?",
         "options_en": [
           "The person opposite to C",
           "C",
           "A",
           "Cannot be determined"
         ],
-        "explanation_en": "In a 6-seat circle, opposite positions differ by 3 steps. Since C is 2 steps clockwise from A, the person immediate right of B sits directly opposite to C.",
+        "explanation_en": "In a 6-seat circular arrangement facing the center, opposite positions are 3 seats apart. Since A and B sit opposite each other and C is second to the right of A, the person sitting second to the right of B is 3 seats away from C — i.e., directly opposite to C.",
         "raw_topic": "Reasoning"
       },
       "topic": "रक्त संबंध, दिशा एवं दूरी"
@@ -11260,11 +11260,11 @@
       "options": [
         "WATER",
         "PEACE",
-        "LEVEL",
+        "MOM",
         "QUICK"
       ],
       "correctIndex": 2,
-      "explanation": "LEVEL एक सममित (palindrome) शब्द है जो दोनों ओर से एक जैसा पढ़ा जाता है, अतः इसका दर्पण प्रतिबिंब भी LEVEL ही होगा।",
+      "explanation": "अंग्रेजी के बड़े अक्षरों में A, H, I, M, O, T, U, V, W, X, Y का ऊर्ध्वाधर दर्पण प्रतिबिंब समान रहता है। 'MOM' केवल सममित अक्षरों (M और O) से बना है तथा उल्टा पढ़ने पर भी 'MOM' ही रहता है, अतः इसका दर्पण प्रतिबिंब समान होगा।",
       "questionType": "mcq",
       "subCategory": "दर्पण प्रतिबिंब",
       "uuid": "1efd5514-65c4-468e-81c3-c02116302a5c",
@@ -11274,14 +11274,14 @@
         "तर्कशक्ति (Reasoning)"
       ],
       "extra_data": {
-        "question_en": "Which of the following words will have a mirror image identical to the word itself?",
+        "question_en": "Which of the following words will have a vertical mirror image identical to the word itself?",
         "options_en": [
           "WATER",
           "PEACE",
-          "LEVEL",
+          "MOM",
           "QUICK"
         ],
-        "explanation_en": "LEVEL is a palindrome that reads the same from both sides, so its mirror image is also LEVEL.",
+        "explanation_en": "Among uppercase English letters, A, H, I, M, O, T, U, V, W, X, and Y remain unchanged in a vertical mirror. Since 'MOM' uses only mirror-symmetric letters (M and O) and is a palindrome, its mirror image is identical to 'MOM'.",
         "raw_topic": "दर्पण प्रतिबिंब"
       },
       "topic": "पासा, घन, दर्पण व आकृति गणना (Non-Verbal)"
@@ -11292,10 +11292,10 @@
         "6:00",
         "8:30",
         "9:30",
-        "9:00"
+        "3:30"
       ],
       "correctIndex": 3,
-      "explanation": "जल प्रतिबिंब में समय = 12:00 − दिया गया समय। अतः 12 − 3 = 9:00 बजे दिखेगा।",
+      "explanation": "घड़ी के जल प्रतिबिंब (क्षैतिज प्रतिबिंब) के लिए 18:30 में से दिया गया समय घटाते हैं: 18:30 − 3:00 = 15:30 अर्थात् 3:30। (क्षैतिज परावर्तन में 3 की सुई 3 पर रहती है और 12 की सुई 6 पर दिखती है।)",
       "questionType": "mcq",
       "subCategory": "जल प्रतिबिंब",
       "uuid": "bc4875c8-8026-4efe-b5ba-7c84f5d4cc70",
@@ -11310,9 +11310,9 @@
           "6:00",
           "8:30",
           "9:30",
-          "9:00"
+          "3:30"
         ],
-        "explanation_en": "For a water image the time equals 12:00 minus the given time; hence 12 − 3 = 9:00.",
+        "explanation_en": "For a clock's water (horizontal) image, subtract the given time from 18:30: 18:30 − 3:00 = 15:30, i.e., 3:30. (Across the 3–9 axis, the hand at 3 stays at 3 while 12 reflects to 6.)",
         "raw_topic": "जल प्रतिबिंब"
       },
       "topic": "घड़ी, कैलेंडर व गणितीय संक्रियाएँ"

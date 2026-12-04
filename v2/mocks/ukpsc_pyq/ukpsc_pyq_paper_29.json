@@ -3912,8 +3912,8 @@
         "M",
         "P"
       ],
-      "correctIndex": 2,
-      "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
+      "correctIndex": 1,
+      "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
       "subCategory": "Alphabet Series",
       "difficulty": "easy",
       "questionType": "reasoning",
@@ -3925,13 +3925,13 @@
       "extra_data": {
         "question_en": "Complete the series: A, C, F, J, ?",
         "options_en": [
-          "n",
-          "Oh",
+          "N",
+          "O",
           "M",
           "P"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "Difference: +2, +3, +4, +5"
+        "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
       }
     },
     {
@@ -4131,10 +4131,10 @@
       "uuid": "b8b79c59-5c37-4b49-8e4f-3eba144e4a4c",
       "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
       "options": [
-        "42",
-        "43",
-        "44",
-        "45"
+        "54",
+        "52",
+        "56",
+        "50"
       ],
       "correctIndex": 0,
       "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
@@ -4147,15 +4147,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+        "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
         "options_en": [
-          "42",
-          "43",
-          "44",
-          "45"
+          "54",
+          "52",
+          "56",
+          "50"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40"
+        "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54."
       }
     },
     {
@@ -4649,7 +4649,7 @@
         "अंगूर"
       ],
       "correctIndex": 2,
-      "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+      "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
       "subCategory": "Odd One Out",
       "difficulty": "easy",
       "questionType": "reasoning",
@@ -4659,15 +4659,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "Identify the odd word out of the given words:",
+        "question_en": "Identify the odd one out from the given words:",
         "options_en": [
           "Apple",
           "Orange",
-          "banana",
-          "Grape"
+          "Banana",
+          "Grapes"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "Banana is a fruit with seeds, no other seeds"
+        "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits."
       }
     },
     {
@@ -4769,7 +4769,7 @@
     {
       "subject_id": "reasoning",
       "uuid": "fc97bf3d-f794-4935-8aa7-9777f043e6dc",
-      "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+      "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
       "options": [
         "उत्तर",
         "दक्षिण",
@@ -4777,7 +4777,7 @@
         "पश्चिम"
       ],
       "correctIndex": 1,
-      "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+      "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
       "subCategory": "Direction Sense",
       "difficulty": "medium",
       "questionType": "reasoning",
@@ -4787,15 +4787,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+        "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
         "options_en": [
-          "Answer",
+          "North",
           "South",
           "East",
           "West"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "turning right = towards south"
+        "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct."
       }
     },
     {
@@ -4865,7 +4865,7 @@
     {
       "subject_id": "reasoning",
       "uuid": "ef136987-7512-4042-a48f-b2f543d7308e",
-      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+      "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
       "options": [
         "निष्कर्ष निश्चित रूप से सत्य है",
         "निष्कर्ष केवल संभव है",
@@ -4873,7 +4873,7 @@
         "निर्धारित नहीं किया जा सकता"
       ],
       "correctIndex": 0,
-      "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+      "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
       "subCategory": "Syllogism",
       "difficulty": "hard",
       "questionType": "reasoning",
@@ -4883,15 +4883,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "Statement:\nI. All books are interesting.\nII. No book is interesting.\n\nConclusion:\nThere are no interesting books.\n\nWhich option is correct regarding the conclusion based on the above statements?",
+        "question_en": "Statements:\nI. All books are interesting.\nII. Some interesting things are novels.\n\nConclusion:\nSome novels are interesting.\n\nWhich option is correct regarding the conclusion based on the above statements?",
         "options_en": [
           "The conclusion is definitely true",
-          "Conclusion is only possible",
-          "the conclusion is false",
-          "cannot be determined"
+          "The conclusion is only possible",
+          "The conclusion is false",
+          "Cannot be determined"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "According to the statements, if no book is interesting, then some interesting things cannot be books."
+        "explanation_en": "Statement II states that 'some interesting things are novels', whose direct conversion is 'some novels are interesting'. Hence, the conclusion is definitely true."
       }
     },
     {

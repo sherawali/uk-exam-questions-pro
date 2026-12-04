@@ -3939,26 +3939,26 @@
     {
       "id": "ukpsc_a9706a6673b9",
       "subject_id": "reasoning",
-      "question": "यदि 'FAN' को 'KJS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
+      "question": "यदि 'FAN' को 'KFS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
       "options": [
-        "LPU",
+        "LZS",
         "MQV",
         "NRW",
-        "OSX"
+        "LPU"
       ],
       "correctIndex": 0,
-      "answer": "LPU",
-      "explanation": "प्रत्येक अक्षर को 5 स्थान आगे बढ़ाया जाता है: F+5=K, A+5=F, N+5=S। उसी तरह, G+5=L, U+5=Z, N+5=S।",
-      "correctAnswer": "LPU",
+      "answer": "LZS",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 5 स्थान आगे बढ़ाया गया है (+5): F+5=K, A+5=F, N+5=S। इसी प्रकार: G+5=L, U+5=Z, N+5=S। अतः सही उत्तर 'LZS' है।",
+      "correctAnswer": "LZS",
       "extra_data": {
-        "question_en": "If 'FAN' is written as 'KJS', then how will 'GUN' be written?",
+        "question_en": "If 'FAN' is written as 'KFS', how will 'GUN' be written?",
         "options_en": [
-          "L.P.U.",
-          "mqv",
-          "N.R.W.",
-          "osx"
+          "LZS",
+          "MQV",
+          "NRW",
+          "LPU"
         ],
-        "explanation_en": "Each letter is moved forward 5 spaces: F+5=K, A+5=F, N+5=S",
+        "explanation_en": "Each letter is shifted forward by 5 positions (+5): F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S. Hence, 'LZS' is correct.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4277,26 +4277,26 @@
     {
       "id": "ukpsc_29a46d98b178",
       "subject_id": "reasoning",
-      "question": "यदि 'CLOCK' को 'IQPSU' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
+      "question": "यदि 'CLOCK' को 'IRUIQ' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
       "options": [
+        "CGZIN",
         "AFZTK",
         "BGAVL",
-        "CHBWM",
-        "DIEXN"
+        "CHBWM"
       ],
       "correctIndex": 0,
-      "answer": "AFZTK",
-      "explanation": "प्रत्येक अक्षर को 6 स्थान आगे बढ़ाया जाता है: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। उसी तरह, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N।",
-      "correctAnswer": "AFZTK",
+      "answer": "CGZIN",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 6 स्थान आगे बढ़ाया गया है (+6): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। इसी प्रकार (चक्रानुसार): W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N। अतः सही उत्तर 'CGZIN' है।",
+      "correctAnswer": "CGZIN",
       "extra_data": {
-        "question_en": "If 'CLOCK' is written as 'IQPSU', then how will 'WATCH' be written?",
+        "question_en": "If 'CLOCK' is written as 'IRUIQ', how will 'WATCH' be written?",
         "options_en": [
+          "CGZIN",
           "AFZTK",
           "BGAVL",
-          "CHBWM",
-          "DIEXN"
+          "CHBWM"
         ],
-        "explanation_en": "Each letter is moved forward 6 places: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q",
+        "explanation_en": "Each letter is shifted forward by 6 positions (+6, wrapping around): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N. Hence, 'CGZIN' is correct.",
         "exam": "UKPSC State Exam"
       }
     },
