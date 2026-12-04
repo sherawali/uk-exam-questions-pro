@@ -3315,7 +3315,7 @@
     {
       "id": "ukpsc_70eb7c86b750",
       "subject_id": "reasoning",
-      "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
+      "question": "पाँच व्यक्ति P, Q, R, S, T एक पंक्ति में बैठे हैं। P, Q के दाएँ है। S, Q के बाएँ है। R, S के बाएँ है। T, P के दाएँ है। सबसे दाएँ कौन है?",
       "options": [
         "P",
         "Q",
@@ -3324,17 +3324,17 @@
       ],
       "correctIndex": 3,
       "answer": "T",
-      "explanation": "P, Q के दाएँ। R, S के बाएँ। T, P के दाएँ। क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
+      "explanation": "R, S के बाएँ है (R < S), S, Q के बाएँ है (S < Q), P, Q के दाएँ है (Q < P) और T, P के दाएँ है (P < T)। अतः बाएँ से दाएँ क्रम: R, S, Q, P, T। सबसे दाएँ T है।",
       "correctAnswer": "T",
       "extra_data": {
-        "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
+        "question_en": "Five persons P, Q, R, S, T are sitting in a row. P is to the right of Q. S is to the left of Q. R is to the left of S. T is to the right of P. Who is on the far right?",
         "options_en": [
           "P",
           "Q",
           "R",
           "T"
         ],
-        "explanation_en": "P is right of Q",
+        "explanation_en": "R is to the left of S, S is to the left of Q, P is to the right of Q, and T is to the right of P. Left-to-right order: R, S, Q, P, T. T is on the far right.",
         "exam": "UKPSC State Exam"
       }
     },
