@@ -3636,17 +3636,17 @@
       ],
       "correctIndex": 2,
       "answer": "केला",
-      "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+      "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
       "correctAnswer": "केला",
       "extra_data": {
-        "question_en": "Identify the odd word out of the given words:",
+        "question_en": "Identify the odd one out from the given words:",
         "options_en": [
-          "apple",
-          "orange",
-          "banana",
-          "grapes"
+          "Apple",
+          "Orange",
+          "Banana",
+          "Grapes"
         ],
-        "explanation_en": "Banana is a fruit with seeds, no other seeds",
+        "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4199,7 +4199,7 @@
     {
       "id": "ukpsc_c33590825ce5",
       "subject_id": "reasoning",
-      "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+      "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
       "options": [
         "उत्तर",
         "दक्षिण",
@@ -4208,17 +4208,17 @@
       ],
       "correctIndex": 1,
       "answer": "दक्षिण",
-      "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+      "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
       "correctAnswer": "दक्षिण",
       "extra_data": {
-        "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+        "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
         "options_en": [
-          "Answer",
-          "south",
+          "North",
+          "South",
           "East",
-          "west"
+          "West"
         ],
-        "explanation_en": "turning right = towards south",
+        "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4331,24 +4331,24 @@
       "subject_id": "reasoning",
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "नाना",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "answer": "पिता",
-      "explanation": "E, C का पिता है और C, A की माँ है। अतः E, A का पिता है।",
-      "correctAnswer": "पिता",
+      "answer": "नाना",
+      "explanation": "C, A की माँ है और E, C का पिता है। माँ के पिता नाना होते हैं, अतः E, A के नाना हैं।",
+      "correctAnswer": "नाना",
       "extra_data": {
-        "question_en": "A is brother of B. C is mother of A. D is father of B. E is father of C. How is E related to A?",
+        "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the father of C. How is E related to A?",
         "options_en": [
-          "father",
-          "husband",
-          "brother",
-          "son"
+          "Maternal Grandfather",
+          "Father",
+          "Brother",
+          "Son"
         ],
-        "explanation_en": "E is father of C and C is mother of A",
+        "explanation_en": "C is A's mother and E is C's father. A mother's father is the maternal grandfather, so E is A's maternal grandfather.",
         "exam": "UKPSC State Exam"
       }
     },

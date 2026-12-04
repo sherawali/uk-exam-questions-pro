@@ -3291,24 +3291,24 @@
       "subject_id": "math",
       "question": "250 का 35% कितना होगा?",
       "options": [
-        "97",
-        "82",
-        "87",
-        "77"
+        "97.5",
+        "82.5",
+        "87.5",
+        "77.5"
       ],
       "correctIndex": 2,
-      "answer": "87",
-      "explanation": "250 का 35% = 250 × 35/100 = 87।",
-      "correctAnswer": "87",
+      "answer": "87.5",
+      "explanation": "250 का 35% = 250 × 35/100 = 87.5।",
+      "correctAnswer": "87.5",
       "extra_data": {
-        "question_en": "250 का 35% कितना होगा?",
+        "question_en": "What is 35% of 250?",
         "options_en": [
-          "97",
-          "82",
-          "87",
-          "77"
+          "97.5",
+          "82.5",
+          "87.5",
+          "77.5"
         ],
-        "explanation_en": "250 का 35% = 250 × 35/100 = 87",
+        "explanation_en": "35% of 250 = 250 × 35/100 = 87.5.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4121,26 +4121,26 @@
     {
       "id": "ukpsc_52a1b83a575c",
       "subject_id": "math",
-      "question": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "13.6 दिन",
-        "14.6 दिन",
-        "16.6 दिन",
-        "17.6 दिन"
+        "13.58 दिन",
+        "14.58 दिन",
+        "16.58 दिन",
+        "17.58 दिन"
       ],
       "correctIndex": 1,
-      "answer": "14.6 दिन",
-      "explanation": "A की क्षमता = 1/25, B की = 1/35। कुल = (25+35)/(25×35)। समय = (25×35)/(25+35) = 14.6 दिन।",
-      "correctAnswer": "14.6 दिन",
+      "answer": "14.58 दिन",
+      "explanation": "A की क्षमता = 1/25, B की = 1/35। कुल क्षमता = (25+35)/(25×35)। समय = (25×35)/(25+35) = 175/12 ≈ 14.58 दिन।",
+      "correctAnswer": "14.58 दिन",
       "extra_data": {
-        "question_en": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+        "question_en": "A completes a work in 25 days and B in 35 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "13.6 दिन",
-          "14.6 दिन",
-          "16.6 दिन",
-          "17.6 दिन"
+          "13.58 days",
+          "14.58 days",
+          "16.58 days",
+          "17.58 days"
         ],
-        "explanation_en": "A की क्षमता = 1/25, B की = 1/35",
+        "explanation_en": "Combined rate = 1/25 + 1/35 = (25+35)/(25×35). Time = (25×35)/(25+35) = 175/12 ≈ 14.58 days.",
         "exam": "UKPSC State Exam"
       }
     },

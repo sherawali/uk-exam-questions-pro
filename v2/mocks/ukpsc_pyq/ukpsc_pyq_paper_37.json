@@ -3634,13 +3634,13 @@
       "uuid": "de39e7c7-dc06-516e-ab36-995f5d502dd0",
       "question": "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
       "options": [
+        "दादी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "explanation": "E, D की माँ है और D, C का पिता है। अतः E, C की माँ है।",
+      "explanation": "A, B और C की माँ है तथा D, A का पति (अर्थात C का पिता) है। E, D की माँ है। अतः E, C की दादी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3652,14 +3652,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is the mother of B. C is brother of B. D is husband of A. E is mother of D. How is E related to C?",
+        "question_en": "A is the mother of B. C is the brother of B. D is the husband of A. E is the mother of D. How is E related to C?",
         "options_en": [
+          "Grandmother",
           "Mother",
           "Wife",
-          "Sister",
-          "Daughter"
+          "Sister"
         ],
-        "explanation_en": "E is the mother of D and D is the father of C. Hence, E is the mother of C."
+        "explanation_en": "A is the mother of B and C, and D is A's husband (so D is C's father). E is D's mother. Therefore, E is C's paternal grandmother."
       }
     },
     {
@@ -3865,13 +3865,13 @@
       "uuid": "48832f6b-9305-542e-8f88-0d343721b35e",
       "question": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
       "options": [
+        "नानी",
         "माँ",
         "पत्नी",
-        "बहन",
-        "बेटी"
+        "बहन"
       ],
       "correctIndex": 0,
-      "explanation": "E, C की माँ है और C, B की माँ है। अतः E, B की माँ है।",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की माँ है, इसलिए E, B की नानी है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3883,20 +3883,20 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is the father of B. C is wife of A. D is sister of B. E is mother of C. How is E related to B?",
+        "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the mother of C. How is E related to B?",
         "options_en": [
+          "Maternal Grandmother",
           "Mother",
           "Wife",
-          "Sister",
-          "Daughter"
+          "Sister"
         ],
-        "explanation_en": "E is the mother of C and C is the mother of B. Hence, E is the mother of B."
+        "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's mother, so E is B's maternal grandmother."
       }
     },
     {
       "subject_id": "reasoning",
       "uuid": "dd0b8465-9c25-5cea-b38b-5b1039d413fa",
-      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXP' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+      "question": "यदि किसी कूटभाषा में 'SUN' को 'VXQ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
       "options": [
         "PRRQ",
         "OQQP",
@@ -3904,7 +3904,7 @@
         "NPPQ"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=P। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
+      "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=Q। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -3916,14 +3916,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "If in a certain code language 'SUN' is written as 'VXP', then how will 'MOON' be written?",
+        "question_en": "In a certain code language, 'SUN' is written as 'VXQ'. How will 'MOON' be written in that code?",
         "options_en": [
           "PRRQ",
-          "OKQP",
+          "OQQP",
           "QSSR",
           "NPPQ"
         ],
-        "explanation_en": "Each letter is increased by +3: S+3=V, U+3=X, N+3=P. Similarly: M+3=P, O+3=R, O+3=R, N+3=Q. Hence 'PRRQ' is the correct answer."
+        "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=Q. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct."
       }
     },
     {
@@ -4096,13 +4096,13 @@
       "uuid": "ecb04b1a-88a3-5161-8094-d8d4eba86b82",
       "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?",
       "options": [
+        "नाना",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "E, C का पिता है और C, A की माँ है। अतः E, A का पिता है।",
+      "explanation": "C, A की माँ है और E, C का पिता है। माँ के पिता नाना होते हैं, अतः E, A के नाना हैं।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -4114,14 +4114,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "A is brother of B. C is mother of A. D is father of B. E is father of C. How is E related to A?",
+        "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the father of C. How is E related to A?",
         "options_en": [
+          "Maternal Grandfather",
           "Father",
-          "Husband",
           "Brother",
           "Son"
         ],
-        "explanation_en": "E is the father of C and C is the mother of A. Hence, E is the father of A."
+        "explanation_en": "C is A's mother and E is C's father. A mother's father is the maternal grandfather, so E is A's maternal grandfather."
       }
     },
     {
@@ -4292,15 +4292,15 @@
     {
       "subject_id": "reasoning",
       "uuid": "f65b0273-f0b8-5841-be73-c1cc3cd63737",
-      "question": "यदि 'FAN' को 'KJS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
+      "question": "यदि 'FAN' को 'KFS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
       "options": [
-        "LPU",
+        "LZS",
         "MQV",
         "NRW",
-        "OSX"
+        "LPU"
       ],
       "correctIndex": 0,
-      "explanation": "प्रत्येक अक्षर को 5 स्थान आगे बढ़ाया जाता है: F+5=K, A+5=F, N+5=S। उसी तरह, G+5=L, U+5=Z, N+5=S।",
+      "explanation": "प्रत्येक अक्षर को वर्णमाला में 5 स्थान आगे बढ़ाया गया है (+5): F+5=K, A+5=F, N+5=S। इसी प्रकार: G+5=L, U+5=Z, N+5=S। अतः सही उत्तर 'LZS' है।",
       "subCategory": "रीजनिंग",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -4312,14 +4312,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC RO/ARO Pre Exam 2026",
-        "question_en": "If 'FAN' is written as 'KJS', then how will 'GUN' be written?",
+        "question_en": "If 'FAN' is written as 'KFS', how will 'GUN' be written?",
         "options_en": [
-          "IPU",
-          "mqv",
-          "N.R.W.",
-          "osx"
+          "LZS",
+          "MQV",
+          "NRW",
+          "LPU"
         ],
-        "explanation_en": "Each letter is moved forward 5 spaces: F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S."
+        "explanation_en": "Each letter is shifted forward by 5 positions (+5): F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S. Hence, 'LZS' is correct."
       }
     },
     {

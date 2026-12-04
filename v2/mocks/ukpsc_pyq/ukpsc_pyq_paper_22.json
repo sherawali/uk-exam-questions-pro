@@ -3185,27 +3185,27 @@
     {
       "id": "ukpsc_a8b9041b46d0",
       "subject_id": "math",
-      "question": "एक वस्तु को 25% हानि पर 800 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+      "question": "एक वस्तु को 25% हानि पर 800 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
       "options": [
-        "1066 रुपये",
-        "1091 रुपये",
-        "1116 रुपये",
-        "1041 रुपये"
+        "1066.67 रुपये",
+        "1091.67 रुपये",
+        "1116.67 रुपये",
+        "1041.67 रुपये"
       ],
       "correctIndex": 0,
-      "answer": "1066 रुपये",
-      "explanation": "SP = CP × (100-हानि%)/100 → 800 = CP × 75/100 → CP = 1066 रुपये।",
-      "correctAnswer": "1066 रुपये",
+      "answer": "1066.67 रुपये",
+      "explanation": "SP = CP × (100 − हानि%)/100 → 800 = CP × 75/100 → CP = 3200/3 ≈ 1066.67 रुपये।",
+      "correctAnswer": "1066.67 रुपये",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "An article was sold for Rs 800 at a loss of 25%. What was the purchase price?",
+        "question_en": "An item was sold for ₹800 at a 25% loss. What was its approximate cost price?",
         "options_en": [
-          "1066 rupees",
-          "Rs 1091",
-          "Rs 1116",
-          "Rs 1041"
+          "₹1066.67",
+          "₹1091.67",
+          "₹1116.67",
+          "₹1041.67"
         ],
-        "explanation_en": "SP = CP × (100-loss%)/100 → 800 = CP × 75/100 → CP = Rs 1066"
+        "explanation_en": "SP = CP × (100 − 25)/100 → 800 = CP × 75/100 → CP = 3200/3 ≈ ₹1066.67."
       }
     },
     {
@@ -3790,20 +3790,20 @@
         "M",
         "P"
       ],
-      "correctIndex": 2,
-      "answer": "M",
-      "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
-      "correctAnswer": "M",
+      "correctIndex": 1,
+      "answer": "O",
+      "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
+      "correctAnswer": "O",
       "extra_data": {
         "exam": "UKPSC State Exam",
         "question_en": "Complete the series: A, C, F, J, ?",
         "options_en": [
-          "n",
-          "Oh",
+          "N",
+          "O",
           "M",
           "P"
         ],
-        "explanation_en": "Difference: +2, +3, +4, +5"
+        "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
       }
     },
     {
@@ -4123,25 +4123,25 @@
       "subject_id": "math",
       "question": "150 का 25% कितना होगा?",
       "options": [
-        "42",
-        "27",
-        "37",
-        "47"
+        "42.5",
+        "27.5",
+        "37.5",
+        "47.5"
       ],
       "correctIndex": 2,
-      "answer": "37",
-      "explanation": "150 का 25% = 150 × 25/100 = 37।",
-      "correctAnswer": "37",
+      "answer": "37.5",
+      "explanation": "150 का 25% = 150 × 25/100 = 37.5।",
+      "correctAnswer": "37.5",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "What will be 25% of 150?",
+        "question_en": "What is 25% of 150?",
         "options_en": [
-          "42",
-          "27",
-          "37",
-          "47"
+          "42.5",
+          "27.5",
+          "37.5",
+          "47.5"
         ],
-        "explanation_en": "25% of 150 = 150 × 25/100 = 37"
+        "explanation_en": "25% of 150 = 150 × 25/100 = 37.5."
       }
     },
     {

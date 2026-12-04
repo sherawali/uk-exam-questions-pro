@@ -3965,26 +3965,26 @@
     {
       "id": "ukpsc_f584299e2f79",
       "subject_id": "math",
-      "question": "A एक काम को 18 दिनों में और B 28 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 18 दिनों में और B 28 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "11.0 दिन",
-        "13.0 दिन",
-        "14.0 दिन",
-        "12.0 दिन"
+        "10.96 दिन",
+        "12.96 दिन",
+        "13.96 दिन",
+        "11.96 दिन"
       ],
       "correctIndex": 0,
-      "answer": "11.0 दिन",
-      "explanation": "A की क्षमता = 1/18, B की = 1/28। कुल = (18+28)/(18×28)। समय = (18×28)/(18+28) = 11.0 दिन।",
-      "correctAnswer": "11.0 दिन",
+      "answer": "10.96 दिन",
+      "explanation": "A की क्षमता = 1/18, B की = 1/28। कुल क्षमता = (18+28)/(18×28)। समय = (18×28)/(18+28) = 252/23 ≈ 10.96 दिन।",
+      "correctAnswer": "10.96 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 18 days and B in 28 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 18 days and B in 28 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "11.0 days",
-          "13.0 days",
-          "14.0 days",
-          "12.0 days"
+          "10.96 days",
+          "12.96 days",
+          "13.96 days",
+          "11.96 days"
         ],
-        "explanation_en": "Capacity of A = 1/18, of B = 1/28",
+        "explanation_en": "Combined rate = 1/18 + 1/28 = (18+28)/(18×28). Time = (18×28)/(18+28) = 252/23 ≈ 10.96 days.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4173,7 +4173,7 @@
     {
       "id": "ukpsc_9c05c9220f90",
       "subject_id": "reasoning",
-      "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ कौन बैठा है?",
+      "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ दूसरे स्थान पर कौन बैठा है?",
       "options": [
         "C के विपरीत व्यक्ति",
         "C",
@@ -4182,17 +4182,17 @@
       ],
       "correctIndex": 0,
       "answer": "C के विपरीत व्यक्ति",
-      "explanation": "वृत्त में 6 कुर्सियों में A और B आमने-सामने (180°) हैं। C यदि A के दाएँ दूसरा है, तो वह B के बाएँ दूसरा होगा। B के ठीक दाएँ बैठने वाला व्यक्ति C के ठीक सामने होगा।",
+      "explanation": "6 व्यक्तियों की वृत्ताकार व्यवस्था में आमने-सामने के स्थान 3 कदम की दूरी पर होते हैं। यदि A और B एक-दूसरे के ठीक सामने हैं तथा C, A के दाएँ दूसरे स्थान पर है, तो B के दाएँ दूसरे स्थान पर बैठा व्यक्ति C से ठीक 3 स्थान दूर अर्थात् C के ठीक विपरीत (सामने) होगा।",
       "correctAnswer": "C के विपरीत व्यक्ति",
       "extra_data": {
-        "question_en": "Six persons are sitting around a circular table facing the centre. A is sitting immediately opposite to B. C is second to the right of A. Who is sitting to the right of B?",
+        "question_en": "Six persons are sitting around a circular table facing the center. A sits opposite to B. C is second to the right of A. Who sits second to the right of B?",
         "options_en": [
           "The person opposite to C",
           "C",
           "A",
-          "cannot be determined"
+          "Cannot be determined"
         ],
-        "explanation_en": "Among the 6 chairs in the circle, A and B are facing each other (180°)",
+        "explanation_en": "In a 6-seat circular arrangement facing the center, opposite positions are 3 seats apart. Since A and B sit opposite each other and C is second to the right of A, the person sitting second to the right of B is 3 seats away from C — i.e., directly opposite to C.",
         "exam": "UKPSC State Exam"
       }
     },

@@ -3615,10 +3615,10 @@
       "uuid": "6cb216fb-72f6-419d-ae2d-b6f1ff0f376e",
       "question": "छह संख्याओं का औसत 60 है। यदि पाँच संख्याएँ 55, 56, 57, 58, और 59 हैं, तो छठी संख्या क्या होगी?",
       "options": [
-        "60",
-        "61",
-        "62",
-        "63"
+        "75",
+        "69",
+        "72",
+        "78"
       ],
       "correctIndex": 0,
       "explanation": "औसत = (55 + 56 + 57 + 58 + 59 + x) ÷ 6 = 60। 285 + x = 360। x = 75।",
@@ -3631,15 +3631,15 @@
         "CSAT"
       ],
       "extra_data": {
-        "question_en": "The average of six numbers is 60. If the five numbers are 55, 56, 57, 58, and 59, what will be the sixth number?",
+        "question_en": "The average of six numbers is 60. If five numbers are 55, 56, 57, 58, and 59, what will be the sixth number?",
         "options_en": [
-          "60",
-          "61",
-          "62",
-          "63"
+          "75",
+          "69",
+          "72",
+          "78"
         ],
         "exam": "UKPSC State Exam",
-        "explanation_en": "Average = (55 + 56 + 57 + 58 + 59 + x) ÷ 6 = 60"
+        "explanation_en": "Sum of 6 numbers = 6 × 60 = 360. Sum of given 5 numbers = 285. Sixth number = 360 − 285 = 75."
       }
     },
     {

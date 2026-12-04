@@ -55054,19 +55054,19 @@
             "8-3-1-18-9",
             "3-1-8-18-9"
           ],
-          "correctIndex": 0,
-          "answer": "3-8-1-18-9",
-          "explanation": "T=20, A=1, B=2, L=12, E=5। C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18।",
-          "correctAnswer": "3-8-1-18-9",
+          "correctIndex": 1,
+          "answer": "3-8-1-9-18",
+          "explanation": "अक्षरों के वर्णमाला क्रमांक लिखे गए हैं: T=20, A=1, B=2, L=12, E=5। इसी प्रकार: C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18।",
+          "correctAnswer": "3-8-1-9-18",
           "extra_data": {
-            "question_en": "If 'TABLE' is written as 20-1-2-12-5 then how will 'CHAIR' be written?",
+            "question_en": "If 'TABLE' is written as 20-1-2-12-5, how will 'CHAIR' be written?",
             "options_en": [
               "3-8-1-18-9",
               "3-8-1-9-18",
               "8-3-1-18-9",
               "3-1-8-18-9"
             ],
-            "explanation_en": "T=20, A=1, B=2, L=12, E=5",
+            "explanation_en": "Each letter is replaced by its alphabetical position: T=20, A=1, B=2, L=12, E=5. Similarly, C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -55333,26 +55333,26 @@
         {
           "id": "ukpsc_e6106d89f4cc",
           "subject_id": "math",
-          "question": "A एक काम को 24 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 24 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "15.7 दिन",
-            "13.7 दिन",
-            "12.7 दिन",
-            "16.7 दिन"
+            "15.71 दिन",
+            "13.71 दिन",
+            "12.71 दिन",
+            "16.71 दिन"
           ],
           "correctIndex": 1,
-          "answer": "13.7 दिन",
-          "explanation": "A की क्षमता = 1/24, B की = 1/32। कुल = (24+32)/(24×32)। समय = (24×32)/(24+32) = 13.7 दिन।",
-          "correctAnswer": "13.7 दिन",
+          "answer": "13.71 दिन",
+          "explanation": "A की क्षमता = 1/24, B की = 1/32। कुल क्षमता = (24+32)/(24×32)। समय = (24×32)/(24+32) = 96/7 ≈ 13.71 दिन।",
+          "correctAnswer": "13.71 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 24 days and B in 32 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 24 days and B in 32 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "15.7 days",
-              "13.7 days",
-              "12.7 days",
-              "16.7 days"
+              "15.71 days",
+              "13.71 days",
+              "12.71 days",
+              "16.71 days"
             ],
-            "explanation_en": "Capacity of A = 1/24, of B = 1/32",
+            "explanation_en": "Combined rate = 1/24 + 1/32 = (24+32)/(24×32). Time = (24×32)/(24+32) = 96/7 ≈ 13.71 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -55853,26 +55853,26 @@
         {
           "id": "ukpsc_e098cbe4e089",
           "subject_id": "math",
-          "question": "A एक काम को 6 दिनों में और B 8 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 6 दिनों में और B 8 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "5.4 दिन",
-            "2.4 दिन",
-            "3.4 दिन",
-            "4.4 दिन"
+            "5.43 दिन",
+            "2.43 दिन",
+            "3.43 दिन",
+            "4.43 दिन"
           ],
           "correctIndex": 2,
-          "answer": "3.4 दिन",
-          "explanation": "A की क्षमता = 1/6, B की = 1/8। कुल = (6+8)/(6×8)। समय = (6×8)/(6+8) = 3.4 दिन।",
-          "correctAnswer": "3.4 दिन",
+          "answer": "3.43 दिन",
+          "explanation": "A की क्षमता = 1/6, B की = 1/8। कुल क्षमता = (6+8)/(6×8)। समय = (6×8)/(6+8) = 24/7 ≈ 3.43 दिन।",
+          "correctAnswer": "3.43 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 6 days and B in 8 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 6 days and B in 8 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "5.4 days",
-              "2.4 days",
-              "3.4 days",
-              "4.4 days"
+              "5.43 days",
+              "2.43 days",
+              "3.43 days",
+              "4.43 days"
             ],
-            "explanation_en": "Capacity of A = 1/6, of B = 1/8",
+            "explanation_en": "Combined rate = 1/6 + 1/8 = (6+8)/(6×8). Time = (6×8)/(6+8) = 24/7 ≈ 3.43 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -55905,26 +55905,26 @@
         {
           "id": "ukpsc_68eed027f3f5",
           "subject_id": "math",
-          "question": "A एक काम को 30 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 30 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "17.5 दिन",
-            "15.5 दिन",
-            "18.5 दिन",
-            "14.5 दिन"
+            "17.48 दिन",
+            "15.48 दिन",
+            "18.48 दिन",
+            "14.48 दिन"
           ],
           "correctIndex": 1,
-          "answer": "15.5 दिन",
-          "explanation": "A की क्षमता = 1/30, B की = 1/32। कुल = (30+32)/(30×32)। समय = (30×32)/(30+32) = 15.5 दिन।",
-          "correctAnswer": "15.5 दिन",
+          "answer": "15.48 दिन",
+          "explanation": "A की क्षमता = 1/30, B की = 1/32। कुल क्षमता = (30+32)/(30×32)। समय = (30×32)/(30+32) = 480/31 ≈ 15.48 दिन।",
+          "correctAnswer": "15.48 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 30 days and B in 32 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 30 days and B in 32 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "17.5 days",
-              "15.5 days",
-              "18.5 days",
-              "14.5 days"
+              "17.48 days",
+              "15.48 days",
+              "18.48 days",
+              "14.48 days"
             ],
-            "explanation_en": "Efficiency of A = 1/30, of B = 1/32",
+            "explanation_en": "Combined rate = 1/30 + 1/32 = (30+32)/(30×32). Time = (30×32)/(30+32) = 480/31 ≈ 15.48 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -59438,26 +59438,26 @@
         {
           "id": "ukpsc_8b60e34e6c7b",
           "subject_id": "math",
-          "question": "A एक काम को 12 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 12 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "10.8 दिन",
-            "6.8 दिन",
-            "7.8 दिन",
-            "8.8 दिन"
+            "10.76 दिन",
+            "6.76 दिन",
+            "7.76 दिन",
+            "8.76 दिन"
           ],
           "correctIndex": 2,
-          "answer": "7.8 दिन",
-          "explanation": "A की क्षमता = 1/12, B की = 1/22। कुल = (12+22)/(12×22)। समय = (12×22)/(12+22) = 7.8 दिन।",
-          "correctAnswer": "7.8 दिन",
+          "answer": "7.76 दिन",
+          "explanation": "A की क्षमता = 1/12, B की = 1/22। कुल क्षमता = (12+22)/(12×22)। समय = (12×22)/(12+22) = 132/17 ≈ 7.76 दिन।",
+          "correctAnswer": "7.76 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 12 days and B in 22 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 12 days and B in 22 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "10.8 days",
-              "6.8 days",
-              "7.8 days",
-              "8.8 days"
+              "10.76 days",
+              "6.76 days",
+              "7.76 days",
+              "8.76 days"
             ],
-            "explanation_en": "Capacity of A = 1/12, of B = 1/22",
+            "explanation_en": "Combined rate = 1/12 + 1/22 = (12+22)/(12×22). Time = (12×22)/(12+22) = 132/17 ≈ 7.76 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -59804,24 +59804,24 @@
           "subject_id": "math",
           "question": "नौ संख्याओं का औसत 50 है। यदि आठ संख्याएँ 45, 46, 47, 48, 49, 50, 51, और 52 हैं, तो नौवीं संख्या क्या होगी?",
           "options": [
-            "50",
-            "51",
-            "52",
-            "53"
+            "62",
+            "58",
+            "60",
+            "64"
           ],
           "correctIndex": 0,
-          "answer": "50",
+          "answer": "62",
           "explanation": "औसत = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50। 388 + x = 450। x = 62।",
-          "correctAnswer": "50",
+          "correctAnswer": "62",
           "extra_data": {
-            "question_en": "The average of nine numbers is 50. If the eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, then what will be the ninth number?",
+            "question_en": "The average of nine numbers is 50. If eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, what will be the ninth number?",
             "options_en": [
-              "50",
-              "51",
-              "52",
-              "53"
+              "62",
+              "58",
+              "60",
+              "64"
             ],
-            "explanation_en": "Average = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50",
+            "explanation_en": "Sum of 9 numbers = 9 × 50 = 450. Sum of given 8 numbers = 388. Ninth number = 450 − 388 = 62.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -60062,26 +60062,26 @@
         {
           "id": "ukpsc_a831d310c32d",
           "subject_id": "math",
-          "question": "एक वस्तु को 10% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+          "question": "एक वस्तु को 10% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
           "options": [
-            "686 रुपये",
-            "811 रुपये",
-            "761 रुपये",
-            "711 रुपये"
+            "686.11 रुपये",
+            "811.11 रुपये",
+            "761.11 रुपये",
+            "711.11 रुपये"
           ],
           "correctIndex": 3,
-          "answer": "711 रुपये",
-          "explanation": "SP = CP × (100-हानि%)/100 → 640 = CP × 90/100 → CP = 711 रुपये।",
-          "correctAnswer": "711 रुपये",
+          "answer": "711.11 रुपये",
+          "explanation": "SP = CP × (100 − हानि%)/100 → 640 = CP × 90/100 → CP = 6400/9 ≈ 711.11 रुपये।",
+          "correctAnswer": "711.11 रुपये",
           "extra_data": {
-            "question_en": "An article was sold for Rs 640 at a loss of 10%. What was the purchase price?",
+            "question_en": "An item was sold for ₹640 at a 10% loss. What was its approximate cost price?",
             "options_en": [
-              "Rs 686",
-              "Rs 811",
-              "Rs 761",
-              "711 rupees"
+              "₹686.11",
+              "₹811.11",
+              "₹761.11",
+              "₹711.11"
             ],
-            "explanation_en": "SP = CP × (100-loss%)/100 → 640 = CP × 90/100 → CP = Rs 711",
+            "explanation_en": "SP = CP × (100 − 10)/100 → 640 = CP × 90/100 → CP = 6400/9 ≈ ₹711.11.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -60480,24 +60480,24 @@
           "subject_id": "reasoning",
           "question": "यदि CAT = 24 हो तो MOBILE = ?",
           "options": [
-            "54",
+            "56",
             "58",
             "62",
             "64"
           ],
           "correctIndex": 0,
-          "answer": "54",
-          "explanation": "C=3, A=1, T=20 = 24। M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56। But 13+15+2+9+12+5=56, not 54। Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56।",
-          "correctAnswer": "54",
+          "answer": "56",
+          "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: CAT = 3 + 1 + 20 = 24। इसी प्रकार, MOBILE = M(13) + O(15) + B(2) + I(9) + L(12) + E(5) = 56। अतः सही उत्तर 56 है।",
+          "correctAnswer": "56",
           "extra_data": {
-            "question_en": "If CAT = 24 then MOBILE = ?",
+            "question_en": "If CAT = 24, then MOBILE = ?",
             "options_en": [
-              "54",
+              "56",
               "58",
               "62",
               "64"
             ],
-            "explanation_en": "C=3, A=1, T=20 = 24",
+            "explanation_en": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24. Similarly, MOBILE = 13 + 15 + 2 + 9 + 12 + 5 = 56.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -64065,24 +64065,24 @@
           "subject_id": "math",
           "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
           "options": [
-            "42",
-            "43",
-            "44",
-            "45"
+            "54",
+            "52",
+            "56",
+            "50"
           ],
           "correctIndex": 0,
-          "answer": "42",
+          "answer": "54",
           "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
-          "correctAnswer": "42",
+          "correctAnswer": "54",
           "extra_data": {
-            "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+            "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
             "options_en": [
-              "42",
-              "43",
-              "44",
-              "45"
+              "54",
+              "52",
+              "56",
+              "50"
             ],
-            "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40",
+            "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -64427,26 +64427,26 @@
         {
           "id": "ukpsc_86054c7ae2e8",
           "subject_id": "math",
-          "question": "एक वस्तु को 25% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+          "question": "एक वस्तु को 25% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
           "options": [
-            "853 रुपये",
-            "803 रुपये",
-            "828 रुपये",
-            "953 रुपये"
+            "853.33 रुपये",
+            "803.33 रुपये",
+            "828.33 रुपये",
+            "953.33 रुपये"
           ],
           "correctIndex": 0,
-          "answer": "853 रुपये",
-          "explanation": "SP = CP × (100-हानि%)/100 → 640 = CP × 75/100 → CP = 853 रुपये।",
-          "correctAnswer": "853 रुपये",
+          "answer": "853.33 रुपये",
+          "explanation": "SP = CP × (100 − हानि%)/100 → 640 = CP × 75/100 → CP = 2560/3 ≈ 853.33 रुपये।",
+          "correctAnswer": "853.33 रुपये",
           "extra_data": {
-            "question_en": "An article was sold for Rs 640 at a loss of 25%. What was the purchase price?",
+            "question_en": "An item was sold for ₹640 at a 25% loss. What was its approximate cost price?",
             "options_en": [
-              "Rs 853",
-              "Rs 803",
-              "Rs 828",
-              "Rs 953"
+              "₹853.33",
+              "₹803.33",
+              "₹828.33",
+              "₹953.33"
             ],
-            "explanation_en": "SP = CP × (100-loss%)/100 → 640 = CP × 75/100 → CP = Rs 853",
+            "explanation_en": "SP = CP × (100 − 25)/100 → 640 = CP × 75/100 → CP = 2560/3 ≈ ₹853.33.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -64635,26 +64635,26 @@
         {
           "id": "ukpsc_657ff0c1bd33",
           "subject_id": "math",
-          "question": "A एक काम को 30 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 30 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "18.9 दिन",
-            "17.9 दिन",
-            "14.9 दिन",
-            "15.9 दिन"
+            "18.94 दिन",
+            "17.94 दिन",
+            "14.94 दिन",
+            "15.94 दिन"
           ],
           "correctIndex": 3,
-          "answer": "15.9 दिन",
-          "explanation": "A की क्षमता = 1/30, B की = 1/34। कुल = (30+34)/(30×34)। समय = (30×34)/(30+34) = 15.9 दिन।",
-          "correctAnswer": "15.9 दिन",
+          "answer": "15.94 दिन",
+          "explanation": "A की क्षमता = 1/30, B की = 1/34। कुल क्षमता = (30+34)/(30×34)। समय = (30×34)/(30+34) = 255/16 ≈ 15.94 दिन।",
+          "correctAnswer": "15.94 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 30 days and B in 34 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 30 days and B in 34 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "18.9 days",
-              "17.9 days",
-              "14.9 days",
-              "15.9 days"
+              "18.94 days",
+              "17.94 days",
+              "14.94 days",
+              "15.94 days"
             ],
-            "explanation_en": "Capacity of A = 1/30, of B = 1/34",
+            "explanation_en": "Combined rate = 1/30 + 1/34 = (30+34)/(30×34). Time = (30×34)/(30+34) = 255/16 ≈ 15.94 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -68662,26 +68662,26 @@
         {
           "id": "ukpsc_0986fb0a7a37",
           "subject_id": "reasoning",
-          "question": "एक कूट भाषा में 'India' को 'Indian Year Independence' लिखा जाता है। उसी भाषा में 'Freedom' को क्या लिखा जाएगा?",
+          "question": "यदि किसी कूट भाषा में 'INDIA' को 'JOEJB' लिखा जाता है, तो उसी भाषा में 'FREEDOM' को क्या लिखा जाएगा?",
           "options": [
-            "Foreign",
-            "Fright",
-            "Fries",
-            "Frisht"
+            "GSFFEPN",
+            "GSFFDON",
+            "HRFFEPN",
+            "GSGFEPN"
           ],
-          "correctIndex": 2,
-          "answer": "Fries",
-          "explanation": "I=Indian, N=Year, D=Day, I=Independence? Not। F=Freedom, R=Republic, E=Eternity। Just logical। Actually: Freedom relates to similar।",
-          "correctAnswer": "Fries",
+          "correctIndex": 0,
+          "answer": "GSFFEPN",
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 1 स्थान आगे बढ़ाया गया है (+1): I→J, N→O, D→E, I→J, A→B। इसी प्रकार: F→G, R→S, E→F, E→F, D→E, O→P, M→N। अतः 'FREEDOM' को 'GSFFEPN' लिखा जाएगा।",
+          "correctAnswer": "GSFFEPN",
           "extra_data": {
-            "question_en": "In a code language 'India' is written as 'Indian Year Independence'. How will 'Freedom' be written in that language?",
+            "question_en": "In a certain code language, 'INDIA' is written as 'JOEJB'. How will 'FREEDOM' be written in that language?",
             "options_en": [
-              "foreign",
-              "Fright",
-              "Fries",
-              "Fresh"
+              "GSFFEPN",
+              "GSFFDON",
+              "HRFFEPN",
+              "GSGFEPN"
             ],
-            "explanation_en": "I=Indian, N=Year, D=Day, I=Independence? Not",
+            "explanation_en": "Each letter is shifted forward by 1 (+1): I→J, N→O, D→E, I→J, A→B. Similarly, FREEDOM → GSFFEPN.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -69260,7 +69260,7 @@
         {
           "id": "ukpsc_a6dc2542df11",
           "subject_id": "reasoning",
-          "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leep Year) है?",
+          "question": "निम्नलिखित में से कौन-सा वर्ष एक अधिवर्ष (Leap Year) है?",
           "options": [
             "2000",
             "1900",
@@ -69279,7 +69279,7 @@
               "1800",
               "2100"
             ],
-            "explanation_en": "A centenary year must be exactly divisible by 400 to be a leap year.",
+            "explanation_en": "A century year must be divisible by 400 to be a leap year. 2000 is divisible by 400, while 1900, 1800, and 2100 are not.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -73140,17 +73140,17 @@
           ],
           "correctIndex": 2,
           "answer": "केला",
-          "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+          "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
           "correctAnswer": "केला",
           "extra_data": {
-            "question_en": "Identify the odd word out of the given words:",
+            "question_en": "Identify the odd one out from the given words:",
             "options_en": [
-              "apple",
-              "orange",
-              "banana",
-              "grapes"
+              "Apple",
+              "Orange",
+              "Banana",
+              "Grapes"
             ],
-            "explanation_en": "Banana is a fruit with seeds, no other seeds",
+            "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -73703,7 +73703,7 @@
         {
           "id": "ukpsc_c33590825ce5",
           "subject_id": "reasoning",
-          "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+          "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
           "options": [
             "उत्तर",
             "दक्षिण",
@@ -73712,17 +73712,17 @@
           ],
           "correctIndex": 1,
           "answer": "दक्षिण",
-          "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+          "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
           "correctAnswer": "दक्षिण",
           "extra_data": {
-            "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+            "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
             "options_en": [
-              "Answer",
-              "south",
+              "North",
+              "South",
               "East",
-              "west"
+              "West"
             ],
-            "explanation_en": "turning right = towards south",
+            "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -73835,24 +73835,24 @@
           "subject_id": "reasoning",
           "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?",
           "options": [
+            "नाना",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "answer": "पिता",
-          "explanation": "E, C का पिता है और C, A की माँ है। अतः E, A का पिता है।",
-          "correctAnswer": "पिता",
+          "answer": "नाना",
+          "explanation": "C, A की माँ है और E, C का पिता है। माँ के पिता नाना होते हैं, अतः E, A के नाना हैं।",
+          "correctAnswer": "नाना",
           "extra_data": {
-            "question_en": "A is brother of B. C is mother of A. D is father of B. E is father of C. How is E related to A?",
+            "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the father of C. How is E related to A?",
             "options_en": [
-              "father",
-              "husband",
-              "brother",
-              "son"
+              "Maternal Grandfather",
+              "Father",
+              "Brother",
+              "Son"
             ],
-            "explanation_en": "E is father of C and C is mother of A",
+            "explanation_en": "C is A's mother and E is C's father. A mother's father is the maternal grandfather, so E is A's maternal grandfather.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -77886,26 +77886,26 @@
         {
           "id": "ukpsc_f584299e2f79",
           "subject_id": "math",
-          "question": "A एक काम को 18 दिनों में और B 28 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 18 दिनों में और B 28 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "11.0 दिन",
-            "13.0 दिन",
-            "14.0 दिन",
-            "12.0 दिन"
+            "10.96 दिन",
+            "12.96 दिन",
+            "13.96 दिन",
+            "11.96 दिन"
           ],
           "correctIndex": 0,
-          "answer": "11.0 दिन",
-          "explanation": "A की क्षमता = 1/18, B की = 1/28। कुल = (18+28)/(18×28)। समय = (18×28)/(18+28) = 11.0 दिन।",
-          "correctAnswer": "11.0 दिन",
+          "answer": "10.96 दिन",
+          "explanation": "A की क्षमता = 1/18, B की = 1/28। कुल क्षमता = (18+28)/(18×28)। समय = (18×28)/(18+28) = 252/23 ≈ 10.96 दिन।",
+          "correctAnswer": "10.96 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 18 days and B in 28 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 18 days and B in 28 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "11.0 days",
-              "13.0 days",
-              "14.0 days",
-              "12.0 days"
+              "10.96 days",
+              "12.96 days",
+              "13.96 days",
+              "11.96 days"
             ],
-            "explanation_en": "Capacity of A = 1/18, of B = 1/28",
+            "explanation_en": "Combined rate = 1/18 + 1/28 = (18+28)/(18×28). Time = (18×28)/(18+28) = 252/23 ≈ 10.96 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -78094,7 +78094,7 @@
         {
           "id": "ukpsc_9c05c9220f90",
           "subject_id": "reasoning",
-          "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ कौन बैठा है?",
+          "question": "छह व्यक्ति केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। A, B के ठीक सामने बैठा है। C, A के दाएँ दूसरे स्थान पर है। B के दाएँ दूसरे स्थान पर कौन बैठा है?",
           "options": [
             "C के विपरीत व्यक्ति",
             "C",
@@ -78103,17 +78103,17 @@
           ],
           "correctIndex": 0,
           "answer": "C के विपरीत व्यक्ति",
-          "explanation": "वृत्त में 6 कुर्सियों में A और B आमने-सामने (180°) हैं। C यदि A के दाएँ दूसरा है, तो वह B के बाएँ दूसरा होगा। B के ठीक दाएँ बैठने वाला व्यक्ति C के ठीक सामने होगा।",
+          "explanation": "6 व्यक्तियों की वृत्ताकार व्यवस्था में आमने-सामने के स्थान 3 कदम की दूरी पर होते हैं। यदि A और B एक-दूसरे के ठीक सामने हैं तथा C, A के दाएँ दूसरे स्थान पर है, तो B के दाएँ दूसरे स्थान पर बैठा व्यक्ति C से ठीक 3 स्थान दूर अर्थात् C के ठीक विपरीत (सामने) होगा।",
           "correctAnswer": "C के विपरीत व्यक्ति",
           "extra_data": {
-            "question_en": "Six persons are sitting around a circular table facing the centre. A is sitting immediately opposite to B. C is second to the right of A. Who is sitting to the right of B?",
+            "question_en": "Six persons are sitting around a circular table facing the center. A sits opposite to B. C is second to the right of A. Who sits second to the right of B?",
             "options_en": [
               "The person opposite to C",
               "C",
               "A",
-              "cannot be determined"
+              "Cannot be determined"
             ],
-            "explanation_en": "Among the 6 chairs in the circle, A and B are facing each other (180°)",
+            "explanation_en": "In a 6-seat circular arrangement facing the center, opposite positions are 3 seats apart. Since A and B sit opposite each other and C is second to the right of A, the person sitting second to the right of B is 3 seats away from C — i.e., directly opposite to C.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -82461,24 +82461,24 @@
           "subject_id": "math",
           "question": "दस संख्याओं का औसत 45 है। यदि नौ संख्याएँ 40, 41, 42, 43, 44, 45, 46, 47, और 48 हैं, तो दसवीं संख्या क्या होगी?",
           "options": [
-            "49",
+            "54",
             "50",
-            "51",
-            "52"
+            "52",
+            "56"
           ],
           "correctIndex": 0,
-          "answer": "49",
+          "answer": "54",
           "explanation": "औसत = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45। 396 + x = 450। x = 54।",
-          "correctAnswer": "49",
+          "correctAnswer": "54",
           "extra_data": {
-            "question_en": "The average of ten numbers is 45. If the nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, then what will be the tenth number?",
+            "question_en": "The average of ten numbers is 45. If nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, what will be the tenth number?",
             "options_en": [
-              "49",
+              "54",
               "50",
-              "51",
-              "52"
+              "52",
+              "56"
             ],
-            "explanation_en": "Average = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45",
+            "explanation_en": "Sum of 10 numbers = 10 × 45 = 450. Sum of given 9 numbers = 396. Tenth number = 450 − 396 = 54.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -85916,24 +85916,24 @@
           "subject_id": "reasoning",
           "question": "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
           "options": [
+            "दादी",
             "माँ",
             "पत्नी",
-            "बहन",
-            "बेटी"
+            "बहन"
           ],
           "correctIndex": 0,
-          "answer": "माँ",
-          "explanation": "E, D की माँ है और D, C का पिता है। अतः E, C की माँ है।",
-          "correctAnswer": "माँ",
+          "answer": "दादी",
+          "explanation": "A, B और C की माँ है तथा D, A का पति (अर्थात C का पिता) है। E, D की माँ है। अतः E, C की दादी है।",
+          "correctAnswer": "दादी",
           "extra_data": {
-            "question_en": "A is the mother of B. C is brother of B. D is husband of A. E is mother of D. How is E related to C?",
+            "question_en": "A is the mother of B. C is the brother of B. D is the husband of A. E is the mother of D. How is E related to C?",
             "options_en": [
-              "mother",
-              "wife",
-              "sister",
-              "daughter"
+              "Grandmother",
+              "Mother",
+              "Wife",
+              "Sister"
             ],
-            "explanation_en": "E is the mother of D and D is the father of C.",
+            "explanation_en": "A is the mother of B and C, and D is A's husband (so D is C's father). E is D's mother. Therefore, E is C's paternal grandmother.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -86772,26 +86772,26 @@
         {
           "id": "ukpsc_a2cc9c91087e",
           "subject_id": "math",
-          "question": "एक वस्तु को 10% हानि पर 480 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+          "question": "एक वस्तु को 10% हानि पर 480 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
           "options": [
-            "508 रुपये",
-            "483 रुपये",
-            "533 रुपये",
-            "633 रुपये"
+            "508.33 रुपये",
+            "483.33 रुपये",
+            "533.33 रुपये",
+            "633.33 रुपये"
           ],
           "correctIndex": 2,
-          "answer": "533 रुपये",
-          "explanation": "SP = CP × (100-हानि%)/100 → 480 = CP × 90/100 → CP = 533 रुपये।",
-          "correctAnswer": "533 रुपये",
+          "answer": "533.33 रुपये",
+          "explanation": "SP = CP × (100 − हानि%)/100 → 480 = CP × 90/100 → CP = 48000/90 ≈ 533.33 रुपये।",
+          "correctAnswer": "533.33 रुपये",
           "extra_data": {
-            "question_en": "An article was sold for Rs 480 at a loss of 10%. What was the purchase price?",
+            "question_en": "An item was sold for ₹480 at a 10% loss. What was its approximate cost price?",
             "options_en": [
-              "Rs 508",
-              "Rs 483",
-              "Rs 533",
-              "Rs 633"
+              "₹508.33",
+              "₹483.33",
+              "₹533.33",
+              "₹633.33"
             ],
-            "explanation_en": "SP = CP × (100-loss%)/100 → 480 = CP × 90/100 → CP = Rs 533",
+            "explanation_en": "SP = CP × (100 − 10)/100 → 480 = CP × 90/100 → CP = 48000/90 ≈ ₹533.33.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -90333,24 +90333,24 @@
           "subject_id": "reasoning",
           "question": "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
           "options": [
+            "दादा",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "answer": "पिता",
-          "explanation": "E, C का पिता है और C, A का पिता है। अतः E, A का पिता है।",
-          "correctAnswer": "पिता",
+          "answer": "दादा",
+          "explanation": "C, A का पिता है और E, C का पिता है। पिता के पिता दादा होते हैं, अतः E, A के दादा हैं।",
+          "correctAnswer": "दादा",
           "extra_data": {
-            "question_en": "A is sister of B. C is father of A. D is mother of B. E is father of C. How is E related to A?",
+            "question_en": "A is the sister of B. C is the father of A. D is the mother of B. E is the father of C. How is E related to A?",
             "options_en": [
-              "father",
-              "husband",
-              "brother",
-              "son"
+              "Grandfather",
+              "Father",
+              "Brother",
+              "Son"
             ],
-            "explanation_en": "E is father of C and C is father of A",
+            "explanation_en": "C is A's father and E is C's father. A father's father is the grandfather, so E is A's grandfather.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -90877,33 +90877,33 @@
         {
           "id": "ukpsc_593b715d44c2",
           "subject_id": "math",
-          "question": "A एक काम को 18 दिनों में और B 26 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 18 दिनों में और B 26 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "9.6 दिन",
-            "13.6 दिन",
-            "12.6 दिन",
-            "10.6 दिन"
+            "9.64 दिन",
+            "13.64 दिन",
+            "12.64 दिन",
+            "10.64 दिन"
           ],
           "correctIndex": 3,
-          "answer": "10.6 दिन",
-          "explanation": "A की क्षमता = 1/18, B की = 1/26। कुल = (18+26)/(18×26)। समय = (18×26)/(18+26) = 10.6 दिन।",
-          "correctAnswer": "10.6 दिन",
+          "answer": "10.64 दिन",
+          "explanation": "A की क्षमता = 1/18, B की = 1/26। कुल क्षमता = (18+26)/(18×26)। समय = (18×26)/(18+26) = 117/11 ≈ 10.64 दिन।",
+          "correctAnswer": "10.64 दिन",
           "extra_data": {
-            "question_en": "A can do a piece of work in 18 days and B in 26 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 18 days and B in 26 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "9.6 days",
-              "13.6 days",
-              "12.6 days",
-              "10.6 days"
+              "9.64 days",
+              "13.64 days",
+              "12.64 days",
+              "10.64 days"
             ],
-            "explanation_en": "Capacity of A = 1/18, Capacity of B = 1/26",
+            "explanation_en": "Combined rate = 1/18 + 1/26 = (18+26)/(18×26). Time = (18×26)/(18+26) = 117/11 ≈ 10.64 days.",
             "exam": "UKPSC State Exam"
           }
         },
         {
           "id": "ukpsc_bd0acf1f76d2",
           "subject_id": "reasoning",
-          "question": "यदि किसी कूटभाषा में 'SUN' को 'VXP' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+          "question": "यदि किसी कूटभाषा में 'SUN' को 'VXQ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
           "options": [
             "PRRQ",
             "OQQP",
@@ -90912,17 +90912,17 @@
           ],
           "correctIndex": 0,
           "answer": "PRRQ",
-          "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=P। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
+          "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=Q। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
           "correctAnswer": "PRRQ",
           "extra_data": {
-            "question_en": "If in a certain code language 'SUN' is written as 'VXP', then how will 'MOON' be written?",
+            "question_en": "In a certain code language, 'SUN' is written as 'VXQ'. How will 'MOON' be written in that code?",
             "options_en": [
               "PRRQ",
-              "OKQP",
+              "OQQP",
               "QSSR",
               "NPPQ"
             ],
-            "explanation_en": "Each letter is increased by +3: S+3=V, U+3=X, N+3=P",
+            "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=Q. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -99945,26 +99945,26 @@
         {
           "id": "ukpsc_a9706a6673b9",
           "subject_id": "reasoning",
-          "question": "यदि 'FAN' को 'KJS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
+          "question": "यदि 'FAN' को 'KFS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
           "options": [
-            "LPU",
+            "LZS",
             "MQV",
             "NRW",
-            "OSX"
+            "LPU"
           ],
           "correctIndex": 0,
-          "answer": "LPU",
-          "explanation": "प्रत्येक अक्षर को 5 स्थान आगे बढ़ाया जाता है: F+5=K, A+5=F, N+5=S। उसी तरह, G+5=L, U+5=Z, N+5=S।",
-          "correctAnswer": "LPU",
+          "answer": "LZS",
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 5 स्थान आगे बढ़ाया गया है (+5): F+5=K, A+5=F, N+5=S। इसी प्रकार: G+5=L, U+5=Z, N+5=S। अतः सही उत्तर 'LZS' है।",
+          "correctAnswer": "LZS",
           "extra_data": {
-            "question_en": "If 'FAN' is written as 'KJS', then how will 'GUN' be written?",
+            "question_en": "If 'FAN' is written as 'KFS', how will 'GUN' be written?",
             "options_en": [
-              "L.P.U.",
-              "mqv",
-              "N.R.W.",
-              "osx"
+              "LZS",
+              "MQV",
+              "NRW",
+              "LPU"
             ],
-            "explanation_en": "Each letter is moved forward 5 spaces: F+5=K, A+5=F, N+5=S",
+            "explanation_en": "Each letter is shifted forward by 5 positions (+5): F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S. Hence, 'LZS' is correct.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -100283,26 +100283,26 @@
         {
           "id": "ukpsc_29a46d98b178",
           "subject_id": "reasoning",
-          "question": "यदि 'CLOCK' को 'IQPSU' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
+          "question": "यदि 'CLOCK' को 'IRUIQ' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
           "options": [
+            "CGZIN",
             "AFZTK",
             "BGAVL",
-            "CHBWM",
-            "DIEXN"
+            "CHBWM"
           ],
           "correctIndex": 0,
-          "answer": "AFZTK",
-          "explanation": "प्रत्येक अक्षर को 6 स्थान आगे बढ़ाया जाता है: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। उसी तरह, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N।",
-          "correctAnswer": "AFZTK",
+          "answer": "CGZIN",
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 6 स्थान आगे बढ़ाया गया है (+6): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। इसी प्रकार (चक्रानुसार): W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N। अतः सही उत्तर 'CGZIN' है।",
+          "correctAnswer": "CGZIN",
           "extra_data": {
-            "question_en": "If 'CLOCK' is written as 'IQPSU', then how will 'WATCH' be written?",
+            "question_en": "If 'CLOCK' is written as 'IRUIQ', how will 'WATCH' be written?",
             "options_en": [
+              "CGZIN",
               "AFZTK",
               "BGAVL",
-              "CHBWM",
-              "DIEXN"
+              "CHBWM"
             ],
-            "explanation_en": "Each letter is moved forward 6 places: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q",
+            "explanation_en": "Each letter is shifted forward by 6 positions (+6, wrapping around): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N. Hence, 'CGZIN' is correct.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -103634,7 +103634,7 @@
         {
           "id": "ukpsc_c42c12576d8f",
           "subject_id": "reasoning",
-          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
           "options": [
             "निष्कर्ष निश्चित रूप से सत्य है",
             "निष्कर्ष केवल संभव है",
@@ -103643,17 +103643,17 @@
           ],
           "correctIndex": 0,
           "answer": "निष्कर्ष निश्चित रूप से सत्य है",
-          "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+          "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
           "correctAnswer": "निष्कर्ष निश्चित रूप से सत्य है",
           "extra_data": {
-            "question_en": "Statement:\nI. All books are interesting.\nII. No book is interesting.\n\nConclusion:\nThere are no interesting books.\n\nWhich option is correct regarding the conclusion based on the above statements?",
+            "question_en": "Statements:\nI. All books are interesting.\nII. Some interesting things are novels.\n\nConclusion:\nSome novels are interesting.\n\nWhich option is correct regarding the conclusion based on the above statements?",
             "options_en": [
               "The conclusion is definitely true",
-              "Conclusion is only possible",
-              "the conclusion is false",
-              "cannot be determined"
+              "The conclusion is only possible",
+              "The conclusion is false",
+              "Cannot be determined"
             ],
-            "explanation_en": "According to the statements, if no book is interesting, then some interesting things cannot be books.",
+            "explanation_en": "Statement II states that 'some interesting things are novels', whose direct conversion is 'some novels are interesting'. Hence, the conclusion is definitely true.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -104414,26 +104414,26 @@
         {
           "id": "ukpsc_701c0d17c6fe",
           "subject_id": "reasoning",
-          "question": "यदि 'STAR' को 'UVYZ' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+          "question": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
           "options": [
+            "NPPO",
             "OPQR",
             "PQRS",
-            "QRST",
-            "RSTU"
+            "NQPO"
           ],
           "correctIndex": 0,
-          "answer": "OPQR",
-          "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया जाता है: S+1=T, T+1=U, A+1=B, R+1=S। उसी तरह, M+1=N, O+1=P, O+1=P, N+1=O।",
-          "correctAnswer": "OPQR",
+          "answer": "NPPO",
+          "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है (+1): S+1=T, T+1=U, A+1=B, R+1=S। इसी प्रकार: M+1=N, O+1=P, O+1=P, N+1=O। अतः सही उत्तर 'NPPO' है।",
+          "correctAnswer": "NPPO",
           "extra_data": {
-            "question_en": "If 'STAR' is written as 'UVYZ', then how will 'MOON' be written?",
+            "question_en": "If 'STAR' is written as 'TUBS', how will 'MOON' be written?",
             "options_en": [
+              "NPPO",
               "OPQR",
               "PQRS",
-              "QRST",
-              "RSTU"
+              "NQPO"
             ],
-            "explanation_en": "Each letter is moved forward 1 space: S+1=T, T+1=U, A+1=B, R+1=S",
+            "explanation_en": "Each letter is shifted forward by 1 position (+1): S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O. Hence, 'NPPO' is correct.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -107949,24 +107949,24 @@
           "subject_id": "reasoning",
           "question": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
           "options": [
+            "नानी",
             "माँ",
             "पत्नी",
-            "बहन",
-            "बेटी"
+            "बहन"
           ],
           "correctIndex": 0,
-          "answer": "माँ",
-          "explanation": "E, C की माँ है और C, B की माँ है। अतः E, B की माँ है।",
-          "correctAnswer": "माँ",
+          "answer": "नानी",
+          "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की माँ है, इसलिए E, B की नानी है।",
+          "correctAnswer": "नानी",
           "extra_data": {
-            "question_en": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
+            "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the mother of C. How is E related to B?",
             "options_en": [
-              "माँ",
-              "पत्नी",
-              "बहन",
-              "बेटी"
+              "Maternal Grandmother",
+              "Mother",
+              "Wife",
+              "Sister"
             ],
-            "explanation_en": "E, C की माँ है और C, B की माँ है",
+            "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's mother, so E is B's maternal grandmother.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -108233,26 +108233,26 @@
         {
           "id": "ukpsc_529b7884c450",
           "subject_id": "math",
-          "question": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "6.8 दिन",
-            "4.8 दिन",
-            "5.8 दिन",
-            "8.8 दिन"
+            "6.83 दिन",
+            "4.83 दिन",
+            "5.83 दिन",
+            "8.83 दिन"
           ],
           "correctIndex": 2,
-          "answer": "5.8 दिन",
-          "explanation": "A की क्षमता = 1/10, B की = 1/14। कुल = (10+14)/(10×14)। समय = (10×14)/(10+14) = 5.8 दिन।",
-          "correctAnswer": "5.8 दिन",
+          "answer": "5.83 दिन",
+          "explanation": "A की क्षमता = 1/10, B की = 1/14। कुल क्षमता = (10+14)/(10×14)। समय = (10×14)/(10+14) = 35/6 ≈ 5.83 दिन।",
+          "correctAnswer": "5.83 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 10 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 10 days and B in 14 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "6.8 दिन",
-              "4.8 दिन",
-              "5.8 दिन",
-              "8.8 दिन"
+              "6.83 days",
+              "4.83 days",
+              "5.83 days",
+              "8.83 days"
             ],
-            "explanation_en": "A की क्षमता = 1/10, B की = 1/14",
+            "explanation_en": "Combined rate = 1/10 + 1/14 = (10+14)/(10×14). Time = (10×14)/(10+14) = 35/6 ≈ 5.83 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -112548,24 +112548,24 @@
           "subject_id": "math",
           "question": "250 का 35% कितना होगा?",
           "options": [
-            "97",
-            "82",
-            "87",
-            "77"
+            "97.5",
+            "82.5",
+            "87.5",
+            "77.5"
           ],
           "correctIndex": 2,
-          "answer": "87",
-          "explanation": "250 का 35% = 250 × 35/100 = 87।",
-          "correctAnswer": "87",
+          "answer": "87.5",
+          "explanation": "250 का 35% = 250 × 35/100 = 87.5।",
+          "correctAnswer": "87.5",
           "extra_data": {
-            "question_en": "250 का 35% कितना होगा?",
+            "question_en": "What is 35% of 250?",
             "options_en": [
-              "97",
-              "82",
-              "87",
-              "77"
+              "97.5",
+              "82.5",
+              "87.5",
+              "77.5"
             ],
-            "explanation_en": "250 का 35% = 250 × 35/100 = 87",
+            "explanation_en": "35% of 250 = 250 × 35/100 = 87.5.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -113378,26 +113378,26 @@
         {
           "id": "ukpsc_52a1b83a575c",
           "subject_id": "math",
-          "question": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "13.6 दिन",
-            "14.6 दिन",
-            "16.6 दिन",
-            "17.6 दिन"
+            "13.58 दिन",
+            "14.58 दिन",
+            "16.58 दिन",
+            "17.58 दिन"
           ],
           "correctIndex": 1,
-          "answer": "14.6 दिन",
-          "explanation": "A की क्षमता = 1/25, B की = 1/35। कुल = (25+35)/(25×35)। समय = (25×35)/(25+35) = 14.6 दिन।",
-          "correctAnswer": "14.6 दिन",
+          "answer": "14.58 दिन",
+          "explanation": "A की क्षमता = 1/25, B की = 1/35। कुल क्षमता = (25+35)/(25×35)। समय = (25×35)/(25+35) = 175/12 ≈ 14.58 दिन।",
+          "correctAnswer": "14.58 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 25 दिनों में और B 35 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 25 days and B in 35 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "13.6 दिन",
-              "14.6 दिन",
-              "16.6 दिन",
-              "17.6 दिन"
+              "13.58 days",
+              "14.58 days",
+              "16.58 days",
+              "17.58 days"
             ],
-            "explanation_en": "A की क्षमता = 1/25, B की = 1/35",
+            "explanation_en": "Combined rate = 1/25 + 1/35 = (25+35)/(25×35). Time = (25×35)/(25+35) = 175/12 ≈ 14.58 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -116859,26 +116859,26 @@
         {
           "id": "ukpsc_d701735d0be3",
           "subject_id": "math",
-          "question": "A एक काम को 30 दिनों में और B 40 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 30 दिनों में और B 40 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "17.1 दिन",
-            "18.1 दिन",
-            "19.1 दिन",
-            "20.1 दिन"
+            "17.14 दिन",
+            "18.14 दिन",
+            "19.14 दिन",
+            "20.14 दिन"
           ],
           "correctIndex": 0,
-          "answer": "17.1 दिन",
-          "explanation": "A की क्षमता = 1/30, B की = 1/40। कुल = (30+40)/(30×40)। समय = (30×40)/(30+40) = 17.1 दिन।",
-          "correctAnswer": "17.1 दिन",
+          "answer": "17.14 दिन",
+          "explanation": "A की क्षमता = 1/30, B की = 1/40। कुल क्षमता = (30+40)/(30×40)। समय = (30×40)/(30+40) = 120/7 ≈ 17.14 दिन।",
+          "correctAnswer": "17.14 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 30 दिनों में और B 40 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 30 days and B in 40 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "17.1 दिन",
-              "18.1 दिन",
-              "19.1 दिन",
-              "20.1 दिन"
+              "17.14 days",
+              "18.14 days",
+              "19.14 days",
+              "20.14 days"
             ],
-            "explanation_en": "A की क्षमता = 1/30, B की = 1/40",
+            "explanation_en": "Combined rate = 1/30 + 1/40 = (30+40)/(30×40). Time = (30×40)/(30+40) = 120/7 ≈ 17.14 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -121484,26 +121484,26 @@
         {
           "id": "ukpsc_be16ae9b2d74",
           "subject_id": "math",
-          "question": "A एक काम को 25 दिनों में और B 29 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 25 दिनों में और B 29 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "13.4 दिन",
-            "16.4 दिन",
-            "12.4 दिन",
-            "15.4 दिन"
+            "13.43 दिन",
+            "16.43 दिन",
+            "12.43 दिन",
+            "15.43 दिन"
           ],
           "correctIndex": 0,
-          "answer": "13.4 दिन",
-          "explanation": "A की क्षमता = 1/25, B की = 1/29। कुल = (25+29)/(25×29)। समय = (25×29)/(25+29) = 13.4 दिन।",
-          "correctAnswer": "13.4 दिन",
+          "answer": "13.43 दिन",
+          "explanation": "A की क्षमता = 1/25, B की = 1/29। कुल क्षमता = (25+29)/(25×29)। समय = (25×29)/(25+29) = 725/54 ≈ 13.43 दिन।",
+          "correctAnswer": "13.43 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 25 दिनों में और B 29 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 25 days and B in 29 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "13.4 दिन",
-              "16.4 दिन",
-              "12.4 दिन",
-              "15.4 दिन"
+              "13.43 days",
+              "16.43 days",
+              "12.43 days",
+              "15.43 days"
             ],
-            "explanation_en": "A की क्षमता = 1/25, B की = 1/29",
+            "explanation_en": "Combined rate = 1/25 + 1/29 = (25+29)/(25×29). Time = (25×29)/(25+29) = 725/54 ≈ 13.43 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -121536,26 +121536,26 @@
         {
           "id": "ukpsc_d06534b2f6e0",
           "subject_id": "math",
-          "question": "A एक काम को 10 दिनों में और B 20 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 10 दिनों में और B 20 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "8.7 दिन",
-            "9.7 दिन",
-            "5.7 दिन",
-            "6.7 दिन"
+            "8.67 दिन",
+            "9.67 दिन",
+            "5.67 दिन",
+            "6.67 दिन"
           ],
           "correctIndex": 3,
-          "answer": "6.7 दिन",
-          "explanation": "A की क्षमता = 1/10, B की = 1/20। कुल = (10+20)/(10×20)। समय = (10×20)/(10+20) = 6.7 दिन।",
-          "correctAnswer": "6.7 दिन",
+          "answer": "6.67 दिन",
+          "explanation": "A की क्षमता = 1/10, B की = 1/20। कुल क्षमता = (10+20)/(10×20)। समय = (10×20)/(10+20) = 20/3 ≈ 6.67 दिन।",
+          "correctAnswer": "6.67 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 10 दिनों में और B 20 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 10 days and B in 20 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "8.7 दिन",
-              "9.7 दिन",
-              "5.7 दिन",
-              "6.7 दिन"
+              "8.67 days",
+              "9.67 days",
+              "5.67 days",
+              "6.67 days"
             ],
-            "explanation_en": "A की क्षमता = 1/10, B की = 1/20",
+            "explanation_en": "Combined rate = 1/10 + 1/20 = (10+20)/(10×20). Time = (10×20)/(10+20) = 20/3 ≈ 6.67 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -121692,26 +121692,26 @@
         {
           "id": "ukpsc_742726703527",
           "subject_id": "math",
-          "question": "A एक काम को 20 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 20 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "12.5 दिन",
-            "11.5 दिन",
-            "9.5 दिन",
-            "10.5 दिन"
+            "12.48 दिन",
+            "11.48 दिन",
+            "9.48 दिन",
+            "10.48 दिन"
           ],
           "correctIndex": 3,
-          "answer": "10.5 दिन",
-          "explanation": "A की क्षमता = 1/20, B की = 1/22। कुल = (20+22)/(20×22)। समय = (20×22)/(20+22) = 10.5 दिन।",
-          "correctAnswer": "10.5 दिन",
+          "answer": "10.48 दिन",
+          "explanation": "A की क्षमता = 1/20, B की = 1/22। कुल क्षमता = (20+22)/(20×22)। समय = (20×22)/(20+22) = 220/21 ≈ 10.48 दिन।",
+          "correctAnswer": "10.48 दिन",
           "extra_data": {
-            "question_en": "A एक काम को 20 दिनों में और B 22 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+            "question_en": "A completes a work in 20 days and B in 22 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "12.5 दिन",
-              "11.5 दिन",
-              "9.5 दिन",
-              "10.5 दिन"
+              "12.48 days",
+              "11.48 days",
+              "9.48 days",
+              "10.48 days"
             ],
-            "explanation_en": "A की क्षमता = 1/20, B की = 1/22",
+            "explanation_en": "Combined rate = 1/20 + 1/22 = (20+22)/(20×22). Time = (20×22)/(20+22) = 220/21 ≈ 10.48 days.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -121952,26 +121952,26 @@
         {
           "id": "ukpsc_c529a6a9c281",
           "subject_id": "math",
-          "question": "एक वृत्त की त्रिज्या 3 सेमी है। इसका क्षेत्रफल कितना होगा? (π = 22/7)",
+          "question": "एक वृत्त की त्रिज्या 3 सेमी है। इसका क्षेत्रफल लगभग कितना होगा? (π = 22/7)",
           "options": [
-            "39 वर्ग सेमी",
-            "28 वर्ग सेमी",
-            "72 वर्ग सेमी",
-            "6 वर्ग सेमी"
+            "39.29 वर्ग सेमी",
+            "28.29 वर्ग सेमी",
+            "72.29 वर्ग सेमी",
+            "18.86 वर्ग सेमी"
           ],
           "correctIndex": 1,
-          "answer": "28 वर्ग सेमी",
-          "explanation": "क्षेत्रफल = πr² = (22/7) × 3² = 28 वर्ग सेमी।",
-          "correctAnswer": "28 वर्ग सेमी",
+          "answer": "28.29 वर्ग सेमी",
+          "explanation": "क्षेत्रफल = πr² = (22/7) × 3² = 198/7 ≈ 28.29 वर्ग सेमी।",
+          "correctAnswer": "28.29 वर्ग सेमी",
           "extra_data": {
-            "question_en": "एक वृत्त की त्रिज्या 3 सेमी है। इसका क्षेत्रफल कितना होगा? (π = 22/7)",
+            "question_en": "The radius of a circle is 3 cm. What is its approximate area? (π = 22/7)",
             "options_en": [
-              "39 वर्ग सेमी",
-              "28 वर्ग सेमी",
-              "72 वर्ग सेमी",
-              "6 वर्ग सेमी"
+              "39.29 sq cm",
+              "28.29 sq cm",
+              "72.29 sq cm",
+              "18.86 sq cm"
             ],
-            "explanation_en": "क्षेत्रफल = πr² = (22/7) × 3² = 28 वर्ग सेमी",
+            "explanation_en": "Area = πr² = (22/7) × 3² = 198/7 ≈ 28.29 sq cm.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -130608,22 +130608,22 @@
           "options": [
             "माँ",
             "पत्नी",
-            "बहन",
+            "मौसी",
             "बेटी"
           ],
           "correctIndex": 2,
-          "answer": "बहन",
-          "explanation": "E, C की बहन है और C, B की माँ है। अतः E, B की बहन नहीं, बल्कि माँ है। लेकिन विकल्पों में त्रुटि है, सही उत्तर 'माँ' होना चाहिए।",
-          "correctAnswer": "बहन",
+          "answer": "मौसी",
+          "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की बहन है, इसलिए E, B की मौसी है।",
+          "correctAnswer": "मौसी",
           "extra_data": {
-            "question_en": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की बहन है। E का B से क्या संबंध है?",
+            "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the sister of C. How is E related to B?",
             "options_en": [
-              "माँ",
-              "पत्नी",
-              "बहन",
-              "बेटी"
+              "Mother",
+              "Wife",
+              "Maternal Aunt",
+              "Daughter"
             ],
-            "explanation_en": "E, C की बहन है और C, B की माँ है",
+            "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's sister, so E is B's maternal aunt.",
             "exam": "UKPSC State Exam"
           }
         },
@@ -135411,27 +135411,27 @@
         {
           "id": "ukpsc_6461aa4cbd85",
           "subject_id": "math",
-          "question": "A एक काम को 25 दिनों में और B 27 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 25 दिनों में और B 27 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "12.0 दिन",
-            "15.0 दिन",
-            "14.0 दिन",
-            "13.0 दिन"
+            "11.98 दिन",
+            "14.98 दिन",
+            "13.98 दिन",
+            "12.98 दिन"
           ],
           "correctIndex": 3,
-          "answer": "13.0 दिन",
-          "explanation": "A की क्षमता = 1/25, B की = 1/27। कुल = (25+27)/(25×27)। समय = (25×27)/(25+27) = 13.0 दिन।",
-          "correctAnswer": "13.0 दिन",
+          "answer": "12.98 दिन",
+          "explanation": "A की क्षमता = 1/25, B की = 1/27। कुल क्षमता = (25+27)/(25×27)। समय = (25×27)/(25+27) = 675/52 ≈ 12.98 दिन।",
+          "correctAnswer": "12.98 दिन",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A can do a piece of work in 25 days and B in 27 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 25 days and B in 27 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "12.0 days",
-              "15.0 days",
-              "14.0 days",
-              "13.0 days"
+              "11.98 days",
+              "14.98 days",
+              "13.98 days",
+              "12.98 days"
             ],
-            "explanation_en": "Capacity of A = 1/25, of B = 1/27"
+            "explanation_en": "Combined rate = 1/25 + 1/27 = (25+27)/(25×27). Time = (25×27)/(25+27) = 675/52 ≈ 12.98 days."
           }
         },
         {
@@ -135463,27 +135463,27 @@
         {
           "id": "ukpsc_0cbe9b956baa",
           "subject_id": "math",
-          "question": "A एक काम को 12 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 12 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "6.5 दिन",
-            "5.5 दिन",
-            "7.5 दिन",
-            "8.5 दिन"
+            "6.46 दिन",
+            "5.46 दिन",
+            "7.46 दिन",
+            "8.46 दिन"
           ],
           "correctIndex": 0,
-          "answer": "6.5 दिन",
-          "explanation": "A की क्षमता = 1/12, B की = 1/14। कुल = (12+14)/(12×14)। समय = (12×14)/(12+14) = 6.5 दिन।",
-          "correctAnswer": "6.5 दिन",
+          "answer": "6.46 दिन",
+          "explanation": "A की क्षमता = 1/12, B की = 1/14। कुल क्षमता = (12+14)/(12×14)। समय = (12×14)/(12+14) = 84/13 ≈ 6.46 दिन।",
+          "correctAnswer": "6.46 दिन",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A can do a piece of work in 12 days and B in 14 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 12 days and B in 14 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "6.5 days",
-              "5.5 days",
-              "7.5 days",
-              "8.5 days"
+              "6.46 days",
+              "5.46 days",
+              "7.46 days",
+              "8.46 days"
             ],
-            "explanation_en": "Capacity of A = 1/12, of B = 1/14"
+            "explanation_en": "Combined rate = 1/12 + 1/14 = (12+14)/(12×14). Time = (12×14)/(12+14) = 84/13 ≈ 6.46 days."
           }
         },
         {
@@ -143309,27 +143309,27 @@
         {
           "id": "ukpsc_f1c5ea203383",
           "subject_id": "math",
-          "question": "A एक काम को 18 दिनों में और B 24 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 18 दिनों में और B 24 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "12.3 दिन",
-            "10.3 दिन",
-            "9.3 दिन",
-            "11.3 दिन"
+            "12.29 दिन",
+            "10.29 दिन",
+            "9.29 दिन",
+            "11.29 दिन"
           ],
           "correctIndex": 1,
-          "answer": "10.3 दिन",
-          "explanation": "A की क्षमता = 1/18, B की = 1/24। कुल = (18+24)/(18×24)। समय = (18×24)/(18+24) = 10.3 दिन।",
-          "correctAnswer": "10.3 दिन",
+          "answer": "10.29 दिन",
+          "explanation": "A की क्षमता = 1/18, B की = 1/24। कुल क्षमता = (18+24)/(18×24)। समय = (18×24)/(18+24) = 72/7 ≈ 10.29 दिन।",
+          "correctAnswer": "10.29 दिन",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A can do a piece of work in 18 days and B in 24 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 18 days and B in 24 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "12.3 days",
-              "10.3 days",
-              "9.3 days",
-              "11.3 days"
+              "12.29 days",
+              "10.29 days",
+              "9.29 days",
+              "11.29 days"
             ],
-            "explanation_en": "Capacity of A = 1/18, of B = 1/24"
+            "explanation_en": "Combined rate = 1/18 + 1/24 = (18+24)/(18×24). Time = (18×24)/(18+24) = 72/7 ≈ 10.29 days."
           }
         },
         {
@@ -143675,25 +143675,25 @@
           "subject_id": "math",
           "question": "250 का 25% कितना होगा?",
           "options": [
-            "52",
-            "62",
-            "72",
-            "82"
+            "52.5",
+            "62.5",
+            "72.5",
+            "82.5"
           ],
           "correctIndex": 1,
-          "answer": "62",
-          "explanation": "250 का 25% = 250 × 25/100 = 62।",
-          "correctAnswer": "62",
+          "answer": "62.5",
+          "explanation": "250 का 25% = 250 × 25/100 = 62.5।",
+          "correctAnswer": "62.5",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "What will be 25% of 250?",
+            "question_en": "What is 25% of 250?",
             "options_en": [
-              "52",
-              "62",
-              "72",
-              "82"
+              "52.5",
+              "62.5",
+              "72.5",
+              "82.5"
             ],
-            "explanation_en": "25% of 250 = 250 × 25/100 = 62"
+            "explanation_en": "25% of 250 = 250 × 25/100 = 62.5."
           }
         },
         {
@@ -144540,7 +144540,7 @@
           ],
           "correctIndex": 2,
           "answer": "Grapes",
-          "explanation": "Grapes बीज वाले अंगूर हैं, बाकी एकल बीज वाले।",
+          "explanation": "अंगूर (Grapes) बेल पर गुच्छों में उगता है, जबकि सेब (Apple), आम (Mango) और संतरा (Orange) पेड़ों पर एकल फल के रूप में उगते हैं।",
           "correctAnswer": "Grapes",
           "extra_data": {
             "exam": "UKPSC State Exam",
@@ -144548,10 +144548,10 @@
             "options_en": [
               "Apple",
               "Mango",
-              "grapes",
+              "Grapes",
               "Orange"
             ],
-            "explanation_en": "Grapes are seeded grapes, the rest are single seeded."
+            "explanation_en": "Grapes grow in bunches on a vine, whereas apple, mango, and orange grow individually on trees."
           }
         },
         {
@@ -147778,27 +147778,27 @@
         {
           "id": "ukpsc_a8b9041b46d0",
           "subject_id": "math",
-          "question": "एक वस्तु को 25% हानि पर 800 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+          "question": "एक वस्तु को 25% हानि पर 800 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
           "options": [
-            "1066 रुपये",
-            "1091 रुपये",
-            "1116 रुपये",
-            "1041 रुपये"
+            "1066.67 रुपये",
+            "1091.67 रुपये",
+            "1116.67 रुपये",
+            "1041.67 रुपये"
           ],
           "correctIndex": 0,
-          "answer": "1066 रुपये",
-          "explanation": "SP = CP × (100-हानि%)/100 → 800 = CP × 75/100 → CP = 1066 रुपये।",
-          "correctAnswer": "1066 रुपये",
+          "answer": "1066.67 रुपये",
+          "explanation": "SP = CP × (100 − हानि%)/100 → 800 = CP × 75/100 → CP = 3200/3 ≈ 1066.67 रुपये।",
+          "correctAnswer": "1066.67 रुपये",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "An article was sold for Rs 800 at a loss of 25%. What was the purchase price?",
+            "question_en": "An item was sold for ₹800 at a 25% loss. What was its approximate cost price?",
             "options_en": [
-              "1066 rupees",
-              "Rs 1091",
-              "Rs 1116",
-              "Rs 1041"
+              "₹1066.67",
+              "₹1091.67",
+              "₹1116.67",
+              "₹1041.67"
             ],
-            "explanation_en": "SP = CP × (100-loss%)/100 → 800 = CP × 75/100 → CP = Rs 1066"
+            "explanation_en": "SP = CP × (100 − 25)/100 → 800 = CP × 75/100 → CP = 3200/3 ≈ ₹1066.67."
           }
         },
         {
@@ -148383,20 +148383,20 @@
             "M",
             "P"
           ],
-          "correctIndex": 2,
-          "answer": "M",
-          "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
-          "correctAnswer": "M",
+          "correctIndex": 1,
+          "answer": "O",
+          "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
+          "correctAnswer": "O",
           "extra_data": {
             "exam": "UKPSC State Exam",
             "question_en": "Complete the series: A, C, F, J, ?",
             "options_en": [
-              "n",
-              "Oh",
+              "N",
+              "O",
               "M",
               "P"
             ],
-            "explanation_en": "Difference: +2, +3, +4, +5"
+            "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
           }
         },
         {
@@ -148716,25 +148716,25 @@
           "subject_id": "math",
           "question": "150 का 25% कितना होगा?",
           "options": [
-            "42",
-            "27",
-            "37",
-            "47"
+            "42.5",
+            "27.5",
+            "37.5",
+            "47.5"
           ],
           "correctIndex": 2,
-          "answer": "37",
-          "explanation": "150 का 25% = 150 × 25/100 = 37।",
-          "correctAnswer": "37",
+          "answer": "37.5",
+          "explanation": "150 का 25% = 150 × 25/100 = 37.5।",
+          "correctAnswer": "37.5",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "What will be 25% of 150?",
+            "question_en": "What is 25% of 150?",
             "options_en": [
-              "42",
-              "27",
-              "37",
-              "47"
+              "42.5",
+              "27.5",
+              "37.5",
+              "47.5"
             ],
-            "explanation_en": "25% of 150 = 150 × 25/100 = 37"
+            "explanation_en": "25% of 150 = 150 × 25/100 = 37.5."
           }
         },
         {
@@ -152871,27 +152871,27 @@
         {
           "id": "ukpsc_c0b61ca536e7",
           "subject_id": "math",
-          "question": "A एक काम को 24 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+          "question": "A एक काम को 24 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
           "options": [
-            "13.1 दिन",
-            "14.1 दिन",
-            "15.1 दिन",
-            "16.1 दिन"
+            "13.07 दिन",
+            "14.07 दिन",
+            "15.07 दिन",
+            "16.07 दिन"
           ],
           "correctIndex": 1,
-          "answer": "14.1 दिन",
-          "explanation": "A की क्षमता = 1/24, B की = 1/34। कुल = (24+34)/(24×34)। समय = (24×34)/(24+34) = 14.1 दिन।",
-          "correctAnswer": "14.1 दिन",
+          "answer": "14.07 दिन",
+          "explanation": "A की क्षमता = 1/24, B की = 1/34। कुल क्षमता = (24+34)/(24×34)। समय = (24×34)/(24+34) = 408/29 ≈ 14.07 दिन।",
+          "correctAnswer": "14.07 दिन",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A can do a piece of work in 24 days and B in 34 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 24 days and B in 34 days. In approximately how many days will both together complete it?",
             "options_en": [
-              "13.1 days",
-              "14.1 days",
-              "15.1 days",
-              "16.1 days"
+              "13.07 days",
+              "14.07 days",
+              "15.07 days",
+              "16.07 days"
             ],
-            "explanation_en": "Capacity of A = 1/24, Capacity of B = 1/34"
+            "explanation_en": "Combined rate = 1/24 + 1/34 = (24+34)/(24×34). Time = (24×34)/(24+34) = 408/29 ≈ 14.07 days."
           }
         },
         {
@@ -153003,25 +153003,25 @@
           "subject_id": "reasoning",
           "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
           "options": [
+            "मौसी",
             "माँ",
-            "पत्नी",
             "बहन",
             "बेटी"
           ],
           "correctIndex": 0,
-          "answer": "माँ",
-          "explanation": "E, C की बहन है और C, A की माँ है। अतः E, A की माँ है।",
-          "correctAnswer": "माँ",
+          "answer": "मौसी",
+          "explanation": "C, A की माँ है और E, C की बहन है। माँ की बहन मौसी होती है, अतः E, A की मौसी है।",
+          "correctAnswer": "मौसी",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A is brother of B. C is mother of A. D is father of B. E is sister of C. How is E related to A?",
+            "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the sister of C. How is E related to A?",
             "options_en": [
+              "Maternal Aunt",
               "Mother",
-              "Wife",
               "Sister",
               "Daughter"
             ],
-            "explanation_en": "E is sister of C and C is mother of A."
+            "explanation_en": "C is A's mother and E is C's sister. A mother's sister is the maternal aunt, so E is A's maternal aunt."
           }
         },
         {
@@ -161213,25 +161213,25 @@
           "subject_id": "reasoning",
           "question": "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?",
           "options": [
+            "चाचा / ताऊ",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "answer": "पिता",
-          "explanation": "E, C का भाई है और C, B का पिता है। अतः E, B का पिता है।",
-          "correctAnswer": "पिता",
+          "answer": "चाचा / ताऊ",
+          "explanation": "A, B की माँ है और C, A का पति है, अतः C, B का पिता है। E, C का भाई है, इसलिए E, B का चाचा / ताऊ है।",
+          "correctAnswer": "चाचा / ताऊ",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A is the mother of B. C is husband of A. D is brother of B. E is brother of C. How is E related to B?",
+            "question_en": "A is the mother of B. C is the husband of A. D is the brother of B. E is the brother of C. How is E related to B?",
             "options_en": [
+              "Paternal Uncle",
               "Father",
-              "Husband",
               "Brother",
               "Son"
             ],
-            "explanation_en": "E is brother of C and C is father of B"
+            "explanation_en": "A is B's mother and C is A's husband, so C is B's father. E is C's brother, so E is B's paternal uncle."
           }
         },
         {
@@ -165604,25 +165604,25 @@
           "subject_id": "math",
           "question": "A एक काम को 15 दिनों में और B 25 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
           "options": [
-            "9.4 दिन",
-            "11.4 दिन",
-            "12.4 दिन",
-            "10.4 दिन"
+            "9.375 दिन",
+            "11.375 दिन",
+            "12.375 दिन",
+            "10.375 दिन"
           ],
           "correctIndex": 0,
-          "answer": "9.4 दिन",
-          "explanation": "A की क्षमता = 1/15, B की = 1/25। कुल = (15+25)/(15×25)। समय = (15×25)/(15+25) = 9.4 दिन।",
-          "correctAnswer": "9.4 दिन",
+          "answer": "9.375 दिन",
+          "explanation": "A की क्षमता = 1/15, B की = 1/25। कुल क्षमता = (15+25)/(15×25)। समय = (15×25)/(15+25) = 75/8 = 9.375 दिन।",
+          "correctAnswer": "9.375 दिन",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "A can do a piece of work in 15 days and B in 25 days. In how many days will both of them together do it?",
+            "question_en": "A completes a work in 15 days and B in 25 days. In how many days will both together complete it?",
             "options_en": [
-              "9.4 days",
-              "11.4 days",
-              "12.4 days",
-              "10.4 days"
+              "9.375 days",
+              "11.375 days",
+              "12.375 days",
+              "10.375 days"
             ],
-            "explanation_en": "Capacity of A = 1/15, of B = 1/25"
+            "explanation_en": "Combined rate = 1/15 + 1/25 = (15+25)/(15×25). Time = (15×25)/(15+25) = 75/8 = 9.375 days."
           }
         },
         {
@@ -166460,27 +166460,27 @@
         {
           "id": "ukpsc_dfca3f0e6476",
           "subject_id": "reasoning",
-          "question": "यदि REPUBLIC को 18-5-21-16-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
+          "question": "यदि REPUBLIC को 18-5-16-21-2-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
           "options": [
-            "4-5-13-15-3-18-1-25",
-            "4-5-13-15-3-18-2-25",
-            "4-5-13-15-3-19-1-25",
-            "4-5-12-15-3-18-1-25"
+            "4-5-13-15-3-18-1-3-25",
+            "4-5-13-15-3-18-2-3-25",
+            "4-5-13-15-3-19-1-3-25",
+            "4-5-12-15-3-18-1-3-25"
           ],
           "correctIndex": 0,
-          "answer": "4-5-13-15-3-18-1-25",
-          "explanation": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25।",
-          "correctAnswer": "4-5-13-15-3-18-1-25",
+          "answer": "4-5-13-15-3-18-1-3-25",
+          "explanation": "प्रत्येक अक्षर का वर्णमाला क्रमांक लिखा गया है: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। इसी प्रकार DEMOCRACY = D(4)-E(5)-M(13)-O(15)-C(3)-R(18)-A(1)-C(3)-Y(25) = 4-5-13-15-3-18-1-3-25।",
+          "correctAnswer": "4-5-13-15-3-18-1-3-25",
           "extra_data": {
             "exam": "UKPSC State Exam",
-            "question_en": "If REPUBLIC is written as 18-5-21-16-12-9-3 then how will DEMOCRACY be written?",
+            "question_en": "If REPUBLIC is written as 18-5-16-21-2-12-9-3, how will DEMOCRACY be written?",
             "options_en": [
-              "4-5-13-15-3-18-1-25",
-              "4-5-13-15-3-18-2-25",
-              "4-5-13-15-3-19-1-25",
-              "4-5-12-15-3-18-1-25"
+              "4-5-13-15-3-18-1-3-25",
+              "4-5-13-15-3-18-2-3-25",
+              "4-5-13-15-3-19-1-3-25",
+              "4-5-12-15-3-18-1-3-25"
             ],
-            "explanation_en": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3"
+            "explanation_en": "Each letter is coded by its alphabetical position: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3. Similarly, DEMOCRACY = 4-5-13-15-3-18-1-3-25."
           }
         },
         {
@@ -179962,8 +179962,8 @@
             "M",
             "P"
           ],
-          "correctIndex": 2,
-          "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
+          "correctIndex": 1,
+          "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
           "subCategory": "Alphabet Series",
           "difficulty": "easy",
           "questionType": "reasoning",
@@ -179975,13 +179975,13 @@
           "extra_data": {
             "question_en": "Complete the series: A, C, F, J, ?",
             "options_en": [
-              "n",
-              "Oh",
+              "N",
+              "O",
               "M",
               "P"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Difference: +2, +3, +4, +5"
+            "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
           }
         },
         {
@@ -180181,10 +180181,10 @@
           "uuid": "b8b79c59-5c37-4b49-8e4f-3eba144e4a4c",
           "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
           "options": [
-            "42",
-            "43",
-            "44",
-            "45"
+            "54",
+            "52",
+            "56",
+            "50"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
@@ -180197,15 +180197,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+            "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
             "options_en": [
-              "42",
-              "43",
-              "44",
-              "45"
+              "54",
+              "52",
+              "56",
+              "50"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40"
+            "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54."
           }
         },
         {
@@ -180699,7 +180699,7 @@
             "अंगूर"
           ],
           "correctIndex": 2,
-          "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+          "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
           "subCategory": "Odd One Out",
           "difficulty": "easy",
           "questionType": "reasoning",
@@ -180709,15 +180709,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "Identify the odd word out of the given words:",
+            "question_en": "Identify the odd one out from the given words:",
             "options_en": [
               "Apple",
               "Orange",
-              "banana",
-              "Grape"
+              "Banana",
+              "Grapes"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Banana is a fruit with seeds, no other seeds"
+            "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits."
           }
         },
         {
@@ -180819,7 +180819,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "fc97bf3d-f794-4935-8aa7-9777f043e6dc",
-          "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+          "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
           "options": [
             "उत्तर",
             "दक्षिण",
@@ -180827,7 +180827,7 @@
             "पश्चिम"
           ],
           "correctIndex": 1,
-          "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+          "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
           "subCategory": "Direction Sense",
           "difficulty": "medium",
           "questionType": "reasoning",
@@ -180837,15 +180837,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+            "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
             "options_en": [
-              "Answer",
+              "North",
               "South",
               "East",
               "West"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "turning right = towards south"
+            "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct."
           }
         },
         {
@@ -180915,7 +180915,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "ef136987-7512-4042-a48f-b2f543d7308e",
-          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
           "options": [
             "निष्कर्ष निश्चित रूप से सत्य है",
             "निष्कर्ष केवल संभव है",
@@ -180923,7 +180923,7 @@
             "निर्धारित नहीं किया जा सकता"
           ],
           "correctIndex": 0,
-          "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+          "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
           "subCategory": "Syllogism",
           "difficulty": "hard",
           "questionType": "reasoning",
@@ -180933,15 +180933,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "Statement:\nI. All books are interesting.\nII. No book is interesting.\n\nConclusion:\nThere are no interesting books.\n\nWhich option is correct regarding the conclusion based on the above statements?",
+            "question_en": "Statements:\nI. All books are interesting.\nII. Some interesting things are novels.\n\nConclusion:\nSome novels are interesting.\n\nWhich option is correct regarding the conclusion based on the above statements?",
             "options_en": [
               "The conclusion is definitely true",
-              "Conclusion is only possible",
-              "the conclusion is false",
-              "cannot be determined"
+              "The conclusion is only possible",
+              "The conclusion is false",
+              "Cannot be determined"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "According to the statements, if no book is interesting, then some interesting things cannot be books."
+            "explanation_en": "Statement II states that 'some interesting things are novels', whose direct conversion is 'some novels are interesting'. Hence, the conclusion is definitely true."
           }
         },
         {
@@ -184322,8 +184322,8 @@
             "8-3-1-18-9",
             "3-1-8-18-9"
           ],
-          "correctIndex": 0,
-          "explanation": "T=20, A=1, B=2, L=12, E=5। C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18।",
+          "correctIndex": 1,
+          "explanation": "अक्षरों के वर्णमाला क्रमांक लिखे गए हैं: T=20, A=1, B=2, L=12, E=5। इसी प्रकार: C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "reasoning",
@@ -184333,7 +184333,7 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "If 'TABLE' is written as 20-1-2-12-5 then how will 'CHAIR' be written?",
+            "question_en": "If 'TABLE' is written as 20-1-2-12-5, how will 'CHAIR' be written?",
             "options_en": [
               "3-8-1-18-9",
               "3-8-1-9-18",
@@ -184341,7 +184341,7 @@
               "3-1-8-18-9"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "T=20, A=1, B=2, L=12, E=5"
+            "explanation_en": "Each letter is replaced by its alphabetical position: T=20, A=1, B=2, L=12, E=5. Similarly, C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18."
           }
         },
         {
@@ -184349,10 +184349,10 @@
           "uuid": "6707a695-da07-4a63-bf60-44078db14ce4",
           "question": "नौ संख्याओं का औसत 50 है। यदि आठ संख्याएँ 45, 46, 47, 48, 49, 50, 51, और 52 हैं, तो नौवीं संख्या क्या होगी?",
           "options": [
-            "50",
-            "51",
-            "52",
-            "53"
+            "62",
+            "58",
+            "60",
+            "64"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50। 388 + x = 450। x = 62।",
@@ -184365,15 +184365,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "The average of nine numbers is 50. If the eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, then what will be the ninth number?",
+            "question_en": "The average of nine numbers is 50. If eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, what will be the ninth number?",
             "options_en": [
-              "50",
-              "51",
-              "52",
-              "53"
+              "62",
+              "58",
+              "60",
+              "64"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Average = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50"
+            "explanation_en": "Sum of 9 numbers = 9 × 50 = 450. Sum of given 8 numbers = 388. Ninth number = 450 − 388 = 62."
           }
         },
         {
@@ -184763,15 +184763,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "213faf9d-5948-4135-bae4-a8714d4782f1",
-          "question": "यदि REPUBLIC को 18-5-21-16-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
+          "question": "यदि REPUBLIC को 18-5-16-21-2-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
           "options": [
-            "4-5-13-15-3-18-1-25",
-            "4-5-13-15-3-18-2-25",
-            "4-5-13-15-3-19-1-25",
-            "4-5-12-15-3-18-1-25"
+            "4-5-13-15-3-18-1-3-25",
+            "4-5-13-15-3-18-2-3-25",
+            "4-5-13-15-3-19-1-3-25",
+            "4-5-12-15-3-18-1-3-25"
           ],
           "correctIndex": 0,
-          "explanation": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25।",
+          "explanation": "प्रत्येक अक्षर का वर्णमाला क्रमांक लिखा गया है: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। इसी प्रकार DEMOCRACY = D(4)-E(5)-M(13)-O(15)-C(3)-R(18)-A(1)-C(3)-Y(25) = 4-5-13-15-3-18-1-3-25।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "reasoning",
@@ -184781,15 +184781,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "If REPUBLIC is written as 18-5-21-16-12-9-3 then how will DEMOCRACY be written?",
+            "question_en": "If REPUBLIC is written as 18-5-16-21-2-12-9-3, how will DEMOCRACY be written?",
             "options_en": [
-              "4-5-13-15-3-18-1-25",
-              "4-5-13-15-3-18-2-25",
-              "4-5-13-15-3-19-1-25",
-              "4-5-12-15-3-18-1-25"
+              "4-5-13-15-3-18-1-3-25",
+              "4-5-13-15-3-18-2-3-25",
+              "4-5-13-15-3-19-1-3-25",
+              "4-5-12-15-3-18-1-3-25"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3"
+            "explanation_en": "Each letter is coded by its alphabetical position: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3. Similarly, DEMOCRACY = 4-5-13-15-3-18-1-3-25."
           }
         },
         {
@@ -184861,10 +184861,10 @@
           "uuid": "672f5bea-51ee-4901-b40b-c7d0bd970004",
           "question": "दस संख्याओं का औसत 45 है। यदि नौ संख्याएँ 40, 41, 42, 43, 44, 45, 46, 47, और 48 हैं, तो दसवीं संख्या क्या होगी?",
           "options": [
-            "49",
+            "54",
             "50",
-            "51",
-            "52"
+            "52",
+            "56"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45। 396 + x = 450। x = 54।",
@@ -184877,15 +184877,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "The average of ten numbers is 45. If the nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, then what will be the tenth number?",
+            "question_en": "The average of ten numbers is 45. If nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, what will be the tenth number?",
             "options_en": [
-              "49",
+              "54",
               "50",
-              "51",
-              "52"
+              "52",
+              "56"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Average = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45"
+            "explanation_en": "Sum of 10 numbers = 10 × 45 = 450. Sum of given 9 numbers = 396. Tenth number = 450 − 396 = 54."
           }
         },
         {
@@ -185283,7 +185283,7 @@
             "Orange"
           ],
           "correctIndex": 2,
-          "explanation": "Grapes बीज वाले अंगूर हैं, बाकी एकल बीज वाले।",
+          "explanation": "अंगूर (Grapes) बेल पर गुच्छों में उगता है, जबकि सेब (Apple), आम (Mango) और संतरा (Orange) पेड़ों पर एकल फल के रूप में उगते हैं।",
           "subCategory": "Odd One Out",
           "difficulty": "medium",
           "questionType": "reasoning",
@@ -185297,11 +185297,11 @@
             "options_en": [
               "Apple",
               "Mango",
-              "grapes",
+              "Grapes",
               "Orange"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Grapes are seeded grapes, the rest are single seeded."
+            "explanation_en": "Grapes grow in bunches on a vine, whereas apple, mango, and orange grow individually on trees."
           }
         },
         {
@@ -185373,10 +185373,10 @@
           "uuid": "9e561586-df51-40b2-b8c3-bd37959889e1",
           "question": "पाँच संख्याओं का औसत 55 है। यदि चार संख्याएँ 50, 52, 54, और 56 हैं, तो पाँचवीं संख्या क्या होगी?",
           "options": [
-            "57",
-            "58",
+            "63",
             "59",
-            "60"
+            "61",
+            "65"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (50 + 52 + 54 + 56 + x) ÷ 5 = 55। 212 + x = 275। x = 63।",
@@ -185389,15 +185389,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "The average of five numbers is 55. If the four numbers are 50, 52, 54, and 56, what will be the fifth number?",
+            "question_en": "The average of five numbers is 55. If four numbers are 50, 52, 54, and 56, what will be the fifth number?",
             "options_en": [
-              "57",
-              "58",
+              "63",
               "59",
-              "60"
+              "61",
+              "65"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Average = (50 + 52 + 54 + 56 + x) ÷ 5 = 55"
+            "explanation_en": "Sum of 5 numbers = 5 × 55 = 275. Sum of given 4 numbers = 212. Fifth number = 275 − 212 = 63."
           }
         },
         {
@@ -185531,15 +185531,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "8daf564a-4357-4e47-9c80-fe42c9a651d1",
-          "question": "एक कूट भाषा में 'India' को 'Indian Year Independence' लिखा जाता है। उसी भाषा में 'Freedom' को क्या लिखा जाएगा?",
+          "question": "यदि किसी कूट भाषा में 'INDIA' को 'JOEJB' लिखा जाता है, तो उसी भाषा में 'FREEDOM' को क्या लिखा जाएगा?",
           "options": [
-            "Foreign",
-            "Fright",
-            "Fries",
-            "Frisht"
+            "GSFFEPN",
+            "GSFFDON",
+            "HRFFEPN",
+            "GSGFEPN"
           ],
-          "correctIndex": 2,
-          "explanation": "I=Indian, N=Year, D=Day, I=Independence? Not। F=Freedom, R=Republic, E=Eternity। Just logical। Actually: Freedom relates to similar।",
+          "correctIndex": 0,
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 1 स्थान आगे बढ़ाया गया है (+1): I→J, N→O, D→E, I→J, A→B। इसी प्रकार: F→G, R→S, E→F, E→F, D→E, O→P, M→N। अतः 'FREEDOM' को 'GSFFEPN' लिखा जाएगा।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "reasoning",
@@ -185549,15 +185549,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "In a code language 'India' is written as 'Indian Year Independence'. How will 'Freedom' be written in that language?",
+            "question_en": "In a certain code language, 'INDIA' is written as 'JOEJB'. How will 'FREEDOM' be written in that language?",
             "options_en": [
-              "foreign",
-              "Fright",
-              "Fries",
-              "Fresh"
+              "GSFFEPN",
+              "GSFFDON",
+              "HRFFEPN",
+              "GSGFEPN"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "I=Indian, N=Year, D=Day, I=Independence? Not"
+            "explanation_en": "Each letter is shifted forward by 1 (+1): I→J, N→O, D→E, I→J, A→B. Similarly, FREEDOM → GSFFEPN."
           }
         },
         {
@@ -189541,10 +189541,10 @@
           "uuid": "6cb216fb-72f6-419d-ae2d-b6f1ff0f376e",
           "question": "छह संख्याओं का औसत 60 है। यदि पाँच संख्याएँ 55, 56, 57, 58, और 59 हैं, तो छठी संख्या क्या होगी?",
           "options": [
-            "60",
-            "61",
-            "62",
-            "63"
+            "75",
+            "69",
+            "72",
+            "78"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (55 + 56 + 57 + 58 + 59 + x) ÷ 6 = 60। 285 + x = 360। x = 75।",
@@ -189557,15 +189557,15 @@
             "CSAT"
           ],
           "extra_data": {
-            "question_en": "The average of six numbers is 60. If the five numbers are 55, 56, 57, 58, and 59, what will be the sixth number?",
+            "question_en": "The average of six numbers is 60. If five numbers are 55, 56, 57, 58, and 59, what will be the sixth number?",
             "options_en": [
-              "60",
-              "61",
-              "62",
-              "63"
+              "75",
+              "69",
+              "72",
+              "78"
             ],
             "exam": "UKPSC State Exam",
-            "explanation_en": "Average = (55 + 56 + 57 + 58 + 59 + x) ÷ 6 = 60"
+            "explanation_en": "Sum of 6 numbers = 6 × 60 = 360. Sum of given 5 numbers = 285. Sixth number = 360 − 285 = 75."
           }
         },
         {
@@ -219356,13 +219356,13 @@
           "uuid": "de39e7c7-dc06-516e-ab36-995f5d502dd0",
           "question": "A, B की माँ है। C, B का भाई है। D, A का पति है। E, D की माँ है। E का C से क्या संबंध है?",
           "options": [
+            "दादी",
             "माँ",
             "पत्नी",
-            "बहन",
-            "बेटी"
+            "बहन"
           ],
           "correctIndex": 0,
-          "explanation": "E, D की माँ है और D, C का पिता है। अतः E, C की माँ है।",
+          "explanation": "A, B और C की माँ है तथा D, A का पति (अर्थात C का पिता) है। E, D की माँ है। अतः E, C की दादी है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219374,14 +219374,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is the mother of B. C is brother of B. D is husband of A. E is mother of D. How is E related to C?",
+            "question_en": "A is the mother of B. C is the brother of B. D is the husband of A. E is the mother of D. How is E related to C?",
             "options_en": [
+              "Grandmother",
               "Mother",
               "Wife",
-              "Sister",
-              "Daughter"
+              "Sister"
             ],
-            "explanation_en": "E is the mother of D and D is the father of C. Hence, E is the mother of C."
+            "explanation_en": "A is the mother of B and C, and D is A's husband (so D is C's father). E is D's mother. Therefore, E is C's paternal grandmother."
           }
         },
         {
@@ -219587,13 +219587,13 @@
           "uuid": "48832f6b-9305-542e-8f88-0d343721b35e",
           "question": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की माँ है। E का B से क्या संबंध है?",
           "options": [
+            "नानी",
             "माँ",
             "पत्नी",
-            "बहन",
-            "बेटी"
+            "बहन"
           ],
           "correctIndex": 0,
-          "explanation": "E, C की माँ है और C, B की माँ है। अतः E, B की माँ है।",
+          "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की माँ है, इसलिए E, B की नानी है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219605,20 +219605,20 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is the father of B. C is wife of A. D is sister of B. E is mother of C. How is E related to B?",
+            "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the mother of C. How is E related to B?",
             "options_en": [
+              "Maternal Grandmother",
               "Mother",
               "Wife",
-              "Sister",
-              "Daughter"
+              "Sister"
             ],
-            "explanation_en": "E is the mother of C and C is the mother of B. Hence, E is the mother of B."
+            "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's mother, so E is B's maternal grandmother."
           }
         },
         {
           "subject_id": "reasoning",
           "uuid": "dd0b8465-9c25-5cea-b38b-5b1039d413fa",
-          "question": "यदि किसी कूटभाषा में 'SUN' को 'VXP' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
+          "question": "यदि किसी कूटभाषा में 'SUN' को 'VXQ' लिखा जाता है, तो 'MOON' को क्या लिखा जाएगा?",
           "options": [
             "PRRQ",
             "OQQP",
@@ -219626,7 +219626,7 @@
             "NPPQ"
           ],
           "correctIndex": 0,
-          "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=P। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
+          "explanation": "प्रत्येक अक्षर में +3 की वृद्धि की गई है: S+3=V, U+3=X, N+3=Q। इसी प्रकार: M+3=P, O+3=R, O+3=R, N+3=Q। अतः 'PRRQ' सही उत्तर है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219638,14 +219638,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "If in a certain code language 'SUN' is written as 'VXP', then how will 'MOON' be written?",
+            "question_en": "In a certain code language, 'SUN' is written as 'VXQ'. How will 'MOON' be written in that code?",
             "options_en": [
               "PRRQ",
-              "OKQP",
+              "OQQP",
               "QSSR",
               "NPPQ"
             ],
-            "explanation_en": "Each letter is increased by +3: S+3=V, U+3=X, N+3=P. Similarly: M+3=P, O+3=R, O+3=R, N+3=Q. Hence 'PRRQ' is the correct answer."
+            "explanation_en": "Each letter is shifted by +3: S+3=V, U+3=X, N+3=Q. Similarly, M+3=P, O+3=R, O+3=R, N+3=Q. Hence, 'PRRQ' is correct."
           }
         },
         {
@@ -219818,13 +219818,13 @@
           "uuid": "ecb04b1a-88a3-5161-8094-d8d4eba86b82",
           "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C का पिता है। E का A से क्या संबंध है?",
           "options": [
+            "नाना",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "explanation": "E, C का पिता है और C, A की माँ है। अतः E, A का पिता है।",
+          "explanation": "C, A की माँ है और E, C का पिता है। माँ के पिता नाना होते हैं, अतः E, A के नाना हैं।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -219836,14 +219836,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is brother of B. C is mother of A. D is father of B. E is father of C. How is E related to A?",
+            "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the father of C. How is E related to A?",
             "options_en": [
+              "Maternal Grandfather",
               "Father",
-              "Husband",
               "Brother",
               "Son"
             ],
-            "explanation_en": "E is the father of C and C is the mother of A. Hence, E is the father of A."
+            "explanation_en": "C is A's mother and E is C's father. A mother's father is the maternal grandfather, so E is A's maternal grandfather."
           }
         },
         {
@@ -220014,15 +220014,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "f65b0273-f0b8-5841-be73-c1cc3cd63737",
-          "question": "यदि 'FAN' को 'KJS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
+          "question": "यदि 'FAN' को 'KFS' लिखा जाता है, तो 'GUN' को कैसे लिखा जाएगा?",
           "options": [
-            "LPU",
+            "LZS",
             "MQV",
             "NRW",
-            "OSX"
+            "LPU"
           ],
           "correctIndex": 0,
-          "explanation": "प्रत्येक अक्षर को 5 स्थान आगे बढ़ाया जाता है: F+5=K, A+5=F, N+5=S। उसी तरह, G+5=L, U+5=Z, N+5=S।",
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 5 स्थान आगे बढ़ाया गया है (+5): F+5=K, A+5=F, N+5=S। इसी प्रकार: G+5=L, U+5=Z, N+5=S। अतः सही उत्तर 'LZS' है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -220034,14 +220034,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "If 'FAN' is written as 'KJS', then how will 'GUN' be written?",
+            "question_en": "If 'FAN' is written as 'KFS', how will 'GUN' be written?",
             "options_en": [
-              "IPU",
-              "mqv",
-              "N.R.W.",
-              "osx"
+              "LZS",
+              "MQV",
+              "NRW",
+              "LPU"
             ],
-            "explanation_en": "Each letter is moved forward 5 spaces: F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S."
+            "explanation_en": "Each letter is shifted forward by 5 positions (+5): F+5=K, A+5=F, N+5=S. Similarly, G+5=L, U+5=Z, N+5=S. Hence, 'LZS' is correct."
           }
         },
         {
@@ -224078,13 +224078,13 @@
           "uuid": "12d066a5-74ce-58c0-a5f2-25b112cfa205",
           "question": "A, B की बहन है। C, A का पिता है। D, B की माँ है। E, C का पिता है। E का A से क्या संबंध है?",
           "options": [
+            "दादा",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "explanation": "E, C का पिता है और C, A का पिता है। अतः E, A का पिता है।",
+          "explanation": "C, A का पिता है और E, C का पिता है। पिता के पिता दादा होते हैं, अतः E, A के दादा हैं।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224096,28 +224096,28 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is sister of B. C is father of A. D is mother of B. E is father of C. How is E related to A?",
+            "question_en": "A is the sister of B. C is the father of A. D is the mother of B. E is the father of C. How is E related to A?",
             "options_en": [
+              "Grandfather",
               "Father",
-              "Husband",
               "Brother",
               "Son"
             ],
-            "explanation_en": "E is father of C and C is father of A. Hence, E is the father of A."
+            "explanation_en": "C is A's father and E is C's father. A father's father is the grandfather, so E is A's grandfather."
           }
         },
         {
           "subject_id": "reasoning",
           "uuid": "e2f44cbd-ad2e-59f8-b6cc-c7b2b364dd8f",
-          "question": "यदि 'STAR' को 'UVYZ' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
+          "question": "यदि 'STAR' को 'TUBS' लिखा जाता है, तो 'MOON' को कैसे लिखा जाएगा?",
           "options": [
+            "NPPO",
             "OPQR",
             "PQRS",
-            "QRST",
-            "RSTU"
+            "NQPO"
           ],
           "correctIndex": 0,
-          "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया जाता है: S+1=T, T+1=U, A+1=B, R+1=S। उसी तरह, M+1=N, O+1=P, O+1=P, N+1=O।",
+          "explanation": "प्रत्येक अक्षर को 1 स्थान आगे बढ़ाया गया है (+1): S+1=T, T+1=U, A+1=B, R+1=S। इसी प्रकार: M+1=N, O+1=P, O+1=P, N+1=O। अतः सही उत्तर 'NPPO' है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224129,14 +224129,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "If 'STAR' is written as 'UVYZ', then how will 'MOON' be written?",
+            "question_en": "If 'STAR' is written as 'TUBS', how will 'MOON' be written?",
             "options_en": [
+              "NPPO",
               "OPQR",
               "PQRS",
-              "QRST",
-              "RSTU"
+              "NQPO"
             ],
-            "explanation_en": "Each letter is moved forward 1 space: S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O."
+            "explanation_en": "Each letter is shifted forward by 1 position (+1): S+1=T, T+1=U, A+1=B, R+1=S. Similarly, M+1=N, O+1=P, O+1=P, N+1=O. Hence, 'NPPO' is correct."
           }
         },
         {
@@ -224208,15 +224208,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "b1e7ef2d-6576-5248-96f7-6802f3b049e3",
-          "question": "यदि 'CLOCK' को 'IQPSU' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
+          "question": "यदि 'CLOCK' को 'IRUIQ' लिखा जाता है, तो 'WATCH' को कैसे लिखा जाएगा?",
           "options": [
+            "CGZIN",
             "AFZTK",
             "BGAVL",
-            "CHBWM",
-            "DIEXN"
+            "CHBWM"
           ],
           "correctIndex": 0,
-          "explanation": "प्रत्येक अक्षर को 6 स्थान आगे बढ़ाया जाता है: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। उसी तरह, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N।",
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 6 स्थान आगे बढ़ाया गया है (+6): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q। इसी प्रकार (चक्रानुसार): W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N। अतः सही उत्तर 'CGZIN' है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224228,14 +224228,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "If 'CLOCK' is written as 'IQPSU', then how will 'WATCH' be written?",
+            "question_en": "If 'CLOCK' is written as 'IRUIQ', how will 'WATCH' be written?",
             "options_en": [
+              "CGZIN",
               "AFZTK",
               "BGAVL",
-              "CHBWM",
-              "DIEXN"
+              "CHBWM"
             ],
-            "explanation_en": "Each letter is moved forward 6 spaces: C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N."
+            "explanation_en": "Each letter is shifted forward by 6 positions (+6, wrapping around): C+6=I, L+6=R, O+6=U, C+6=I, K+6=Q. Similarly, W+6=C, A+6=G, T+6=Z, C+6=I, H+6=N. Hence, 'CGZIN' is correct."
           }
         },
         {
@@ -224278,11 +224278,11 @@
           "options": [
             "माँ",
             "पत्नी",
-            "बहन",
+            "मौसी",
             "बेटी"
           ],
           "correctIndex": 2,
-          "explanation": "E, C की बहन है और C, B की माँ है। अतः E, B की बहन नहीं, बल्कि माँ है। लेकिन विकल्पों में त्रुटि है, सही उत्तर 'माँ' होना चाहिए।",
+          "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की बहन है, इसलिए E, B की मौसी है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224294,14 +224294,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is the father of B. C is wife of A. D is sister of B. E is sister of C. How is E related to B?",
+            "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the sister of C. How is E related to B?",
             "options_en": [
               "Mother",
               "Wife",
-              "Sister",
+              "Maternal Aunt",
               "Daughter"
             ],
-            "explanation_en": "E is sister of C and C is mother of B. Hence, E is not the sister but mother of B. But there is an error in the options, the correct answer should be 'Mother'."
+            "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's sister, so E is B's maternal aunt."
           }
         },
         {
@@ -224540,13 +224540,13 @@
           "uuid": "3c34e38a-aa11-5b6a-884e-467cb4677da5",
           "question": "A, B का भाई है। C, A की माँ है। D, B का पिता है। E, C की बहन है। E का A से क्या संबंध है?",
           "options": [
+            "मौसी",
             "माँ",
-            "पत्नी",
             "बहन",
             "बेटी"
           ],
           "correctIndex": 0,
-          "explanation": "E, C की बहन है और C, A की माँ है। अतः E, A की माँ है।",
+          "explanation": "C, A की माँ है और E, C की बहन है। माँ की बहन मौसी होती है, अतः E, A की मौसी है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224558,14 +224558,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is brother of B. C is mother of A. D is father of B. E is sister of C. How is E related to A?",
+            "question_en": "A is the brother of B. C is the mother of A. D is the father of B. E is the sister of C. How is E related to A?",
             "options_en": [
+              "Maternal Aunt",
               "Mother",
-              "Wife",
               "Sister",
               "Daughter"
             ],
-            "explanation_en": "E is sister of C and C is mother of A. Hence, E is the mother of A."
+            "explanation_en": "C is A's mother and E is C's sister. A mother's sister is the maternal aunt, so E is A's maternal aunt."
           }
         },
         {
@@ -224804,13 +224804,13 @@
           "uuid": "feae66c5-e912-5639-a9c7-876e9bc971a4",
           "question": "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?",
           "options": [
+            "चाचा / ताऊ",
             "पिता",
-            "पति",
             "भाई",
             "पुत्र"
           ],
           "correctIndex": 0,
-          "explanation": "E, C का भाई है और C, B का पिता है। अतः E, B का पिता है।",
+          "explanation": "A, B की माँ है और C, A का पति है, अतः C, B का पिता है। E, C का भाई है, इसलिए E, B का चाचा / ताऊ है।",
           "subCategory": "रीजनिंग",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -224822,14 +224822,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC RO/ARO Pre Exam 2026",
-            "question_en": "A is the mother of B. C is husband of A. D is brother of B. E is brother of C. How is E related to B?",
+            "question_en": "A is the mother of B. C is the husband of A. D is the brother of B. E is the brother of C. How is E related to B?",
             "options_en": [
+              "Paternal Uncle",
               "Father",
-              "Husband",
               "Brother",
               "Son"
             ],
-            "explanation_en": "E is brother of C and C is father of B. Hence, E is the father of B."
+            "explanation_en": "A is B's mother and C is A's husband, so C is B's father. E is C's brother, so E is B's paternal uncle."
           }
         },
         {
@@ -229366,8 +229366,8 @@
             "M",
             "P"
           ],
-          "correctIndex": 2,
-          "explanation": "अंतर: +2, +3, +4, +5। A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10। Diff: 2,3,4। Next diff 5 gives 10+5=15=O। But in alphabet next is M=13। Either O or M। Usually O correct।",
+          "correctIndex": 1,
+          "explanation": "अक्षरों के स्थान मान में क्रमशः +2, +3, +4, +5 की वृद्धि हो रही है: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15)। अतः सही उत्तर O है।",
           "subCategory": "Alphabet Series",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -229381,12 +229381,12 @@
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
             "question_en": "Complete the series: A, C, F, J, ?",
             "options_en": [
-              "n",
-              "Oh",
+              "N",
+              "O",
               "M",
               "P"
             ],
-            "explanation_en": "Difference: +2, +3, +4, +5. A(1)+2=C(3), C+3=F(6), F+4=J(10), J+5=O(15) or M(13)? Wait, positions: A=1, C=3, F=6, J=10. Diff: 2,3,4. Next diff 5 gives 10+5=15=O. But in alphabet next is M=13. Either O or M. Usually O correct."
+            "explanation_en": "Alphabetical positions increase by +2, +3, +4, +5: A(1)+2=C(3), C(3)+3=F(6), F(6)+4=J(10), J(10)+5=O(15). Hence, O is correct."
           }
         },
         {
@@ -229763,7 +229763,7 @@
             "अंगूर"
           ],
           "correctIndex": 2,
-          "explanation": "केला बीज वाला फल है, बाकी बीज नहीं।",
+          "explanation": "केला सामान्यतः बीज-रहित (seedless) और लंबे आकार का फल है (जो शाकीय पौधे पर लगता है), जबकि सेब, संतरा और अंगूर बीज वाले फल हैं।",
           "subCategory": "Odd One Out",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -229775,14 +229775,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "Identify the odd word out of the given words:",
+            "question_en": "Identify the odd one out from the given words:",
             "options_en": [
               "Apple",
               "Orange",
-              "banana",
-              "Grape"
+              "Banana",
+              "Grapes"
             ],
-            "explanation_en": "Banana is a fruit with seeds, the rest have no seeds."
+            "explanation_en": "Banana is typically a seedless, elongated fruit growing on a herbaceous plant, whereas apple, orange, and grapes are seeded fruits."
           }
         },
         {
@@ -229887,7 +229887,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "8b49846b-cd19-5593-8a6f-1bc07dcfc079",
-          "question": "मैंने अपने दाएं हाथ की ओर जाकर बाएं कुत्ते को देखा। कुत्ता किस दिशा में था?",
+          "question": "यदि मैं पूर्व की ओर मुख करके खड़ा हूँ और अपने दाएँ मुड़कर सीधा चलता हूँ, तो मैं किस दिशा की ओर जा रहा हूँ?",
           "options": [
             "उत्तर",
             "दक्षिण",
@@ -229895,7 +229895,7 @@
             "पश्चिम"
           ],
           "correctIndex": 1,
-          "explanation": "दाएं हाथ से मुड़कर = दक्षिण की ओर।",
+          "explanation": "पूर्व दिशा की ओर मुख होने पर दाएँ (दक्षिणावर्त 90°) मुड़ने से दिशा दक्षिण हो जाती है। अतः सही उत्तर दक्षिण है।",
           "subCategory": "Direction Sense",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -229907,14 +229907,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "I turned to my right and looked at the dog on my left. In which direction was the dog?",
+            "question_en": "If I am standing facing East and turn to my right and walk straight, which direction am I moving in?",
             "options_en": [
-              "Answer",
+              "North",
               "South",
               "East",
               "West"
             ],
-            "explanation_en": "By turning right = towards south."
+            "explanation_en": "Turning right (90° clockwise) from East leads to South. Hence, South is correct."
           }
         },
         {
@@ -229955,13 +229955,13 @@
           "uuid": "59d7a637-b380-5c57-a75b-ea3a1a284cc5",
           "question": "यदि CAT = 24 हो तो MOBILE = ?",
           "options": [
-            "54",
+            "56",
             "58",
             "62",
             "64"
           ],
           "correctIndex": 0,
-          "explanation": "C=3, A=1, T=20 = 24। M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56। But 13+15+2+9+12+5=56, not 54। Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56।",
+          "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग किया गया है: CAT = 3 + 1 + 20 = 24। इसी प्रकार, MOBILE = M(13) + O(15) + B(2) + I(9) + L(12) + E(5) = 56। अतः सही उत्तर 56 है।",
           "subCategory": "Coding Decoding",
           "difficulty": "easy",
           "questionType": "mcq",
@@ -229973,14 +229973,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "If CAT = 24 then MOBILE = ?",
+            "question_en": "If CAT = 24, then MOBILE = ?",
             "options_en": [
-              "54",
+              "56",
               "58",
               "62",
               "64"
             ],
-            "explanation_en": "C=3, A=1, T=20 = 24. M=13, O=15, B=2, I=9, L=12, E=5 = 56? Sum = 56. But 13+15+2+9+12+5=56, not 54. Use alphabetical position: 3+1+20=24, 13+15+2+9+12+5? 13+15=28, 28+2=30, 30+9=39, 39+12=51, 51+5=56."
+            "explanation_en": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24. Similarly, MOBILE = 13 + 15 + 2 + 9 + 12 + 5 = 56."
           }
         },
         {
@@ -230615,10 +230615,10 @@
           "uuid": "55a1534d-706c-5b17-8ace-3199bc4616a0",
           "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
           "options": [
-            "42",
-            "43",
-            "44",
-            "45"
+            "54",
+            "52",
+            "56",
+            "50"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
@@ -230633,14 +230633,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+            "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
             "options_en": [
-              "42",
-              "43",
-              "44",
-              "45"
+              "54",
+              "52",
+              "56",
+              "50"
             ],
-            "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40. 266 + x = 320. x = 54."
+            "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54."
           }
         },
         {
@@ -234015,7 +234015,7 @@
         {
           "subject_id": "reasoning",
           "uuid": "0ba98944-7437-5898-afbd-c66005af0468",
-          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कोई किताब रोचक नहीं है।\n\nनिष्कर्ष:\nकुछ रोचक पुस्तकें नहीं हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
+          "question": "कथन:\nI. सभी पुस्तकें रोचक हैं।\nII. कुछ रोचक वस्तुएँ उपन्यास हैं।\n\nनिष्कर्ष:\nकुछ उपन्यास रोचक हैं।\n\nउपर्युक्त कथनों के आधार पर निष्कर्ष के संबंध में कौन-सा विकल्प सही है?",
           "options": [
             "निष्कर्ष निश्चित रूप से सत्य है",
             "निष्कर्ष केवल संभव है",
@@ -234023,7 +234023,7 @@
             "निर्धारित नहीं किया जा सकता"
           ],
           "correctIndex": 0,
-          "explanation": "कथनों के अनुसार यदि कोई भी किताब रोचक नहीं है, तो कुछ रोचक वस्तुएं पुस्तकें नहीं हो सकतीं। अतः निष्कर्ष निश्चित रूप से सत्य है।",
+          "explanation": "कथन II के अनुसार 'कुछ रोचक वस्तुएँ उपन्यास हैं', जिसका प्रत्यक्ष व्युत्क्रम (conversion) है कि 'कुछ उपन्यास रोचक हैं'। अतः निष्कर्ष निश्चित रूप से सत्य है।",
           "subCategory": "Syllogism",
           "difficulty": "hard",
           "questionType": "mcq",
@@ -234035,14 +234035,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "Statement:\nI. All books are interesting.\nII. No book is interesting.\n\nConclusion:\nThere are no interesting books.\n\nWhich option is correct regarding the conclusion based on the above statements?",
+            "question_en": "Statements:\nI. All books are interesting.\nII. Some interesting things are novels.\n\nConclusion:\nSome novels are interesting.\n\nWhich option is correct regarding the conclusion based on the above statements?",
             "options_en": [
               "The conclusion is definitely true",
-              "Conclusion is only possible",
-              "the conclusion is false",
-              "cannot be determined"
+              "The conclusion is only possible",
+              "The conclusion is false",
+              "Cannot be determined"
             ],
-            "explanation_en": "According to the statements, if no book is interesting, then some interesting things cannot be books. Hence the conclusion is definitely true."
+            "explanation_en": "Statement II states that 'some interesting things are novels', whose direct conversion is 'some novels are interesting'. Hence, the conclusion is definitely true."
           }
         },
         {
@@ -234088,8 +234088,8 @@
             "8-3-1-18-9",
             "3-1-8-18-9"
           ],
-          "correctIndex": 0,
-          "explanation": "T=20, A=1, B=2, L=12, E=5। C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18।",
+          "correctIndex": 1,
+          "explanation": "अक्षरों के वर्णमाला क्रमांक लिखे गए हैं: T=20, A=1, B=2, L=12, E=5। इसी प्रकार: C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -234101,14 +234101,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "If 'TABLE' is written as 20-1-2-12-5 then how will 'CHAIR' be written?",
+            "question_en": "If 'TABLE' is written as 20-1-2-12-5, how will 'CHAIR' be written?",
             "options_en": [
               "3-8-1-18-9",
               "3-8-1-9-18",
               "8-3-1-18-9",
               "3-1-8-18-9"
             ],
-            "explanation_en": "T=20, A=1, B=2, L=12, E=5. C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18."
+            "explanation_en": "Each letter is replaced by its alphabetical position: T=20, A=1, B=2, L=12, E=5. Similarly, C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18."
           }
         },
         {
@@ -234312,15 +234312,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "87d97ebf-e6c0-5c77-9257-5ce3efda5ced",
-          "question": "यदि REPUBLIC को 18-5-21-16-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
+          "question": "यदि REPUBLIC को 18-5-16-21-2-12-9-3 लिखा जाए तो DEMOCRACY कैसे लिखा जाएगा?",
           "options": [
-            "4-5-13-15-3-18-1-25",
-            "4-5-13-15-3-18-2-25",
-            "4-5-13-15-3-19-1-25",
-            "4-5-12-15-3-18-1-25"
+            "4-5-13-15-3-18-1-3-25",
+            "4-5-13-15-3-18-2-3-25",
+            "4-5-13-15-3-19-1-3-25",
+            "4-5-12-15-3-18-1-3-25"
           ],
           "correctIndex": 0,
-          "explanation": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25।",
+          "explanation": "प्रत्येक अक्षर का वर्णमाला क्रमांक लिखा गया है: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3। इसी प्रकार DEMOCRACY = D(4)-E(5)-M(13)-O(15)-C(3)-R(18)-A(1)-C(3)-Y(25) = 4-5-13-15-3-18-1-3-25।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -234332,14 +234332,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "If REPUBLIC is written as 18-5-21-16-12-9-3 then how will DEMOCRACY be written?",
+            "question_en": "If REPUBLIC is written as 18-5-16-21-2-12-9-3, how will DEMOCRACY be written?",
             "options_en": [
-              "4-5-13-15-3-18-1-25",
-              "4-5-13-15-3-18-2-25",
-              "4-5-13-15-3-19-1-25",
-              "4-5-12-15-3-18-1-25"
+              "4-5-13-15-3-18-1-3-25",
+              "4-5-13-15-3-18-2-3-25",
+              "4-5-13-15-3-19-1-3-25",
+              "4-5-12-15-3-18-1-3-25"
             ],
-            "explanation_en": "R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3. D=4, E=5, M=13, O=15, C=3, R=18, A=1, C=3, Y=25 = 4-5-13-15-3-18-1-25."
+            "explanation_en": "Each letter is coded by its alphabetical position: R=18, E=5, P=16, U=21, B=2, L=12, I=9, C=3. Similarly, DEMOCRACY = 4-5-13-15-3-18-1-3-25."
           }
         },
         {
@@ -234584,7 +234584,7 @@
             "Orange"
           ],
           "correctIndex": 2,
-          "explanation": "Grapes बीज वाले अंगूर हैं, बाकी एकल बीज वाले।",
+          "explanation": "अंगूर (Grapes) बेल पर गुच्छों में उगता है, जबकि सेब (Apple), आम (Mango) और संतरा (Orange) पेड़ों पर एकल फल के रूप में उगते हैं।",
           "subCategory": "Odd One Out",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -234600,10 +234600,10 @@
             "options_en": [
               "Apple",
               "Mango",
-              "grapes",
+              "Grapes",
               "Orange"
             ],
-            "explanation_en": "Grapes are seeded grapes, the rest are single seeded."
+            "explanation_en": "Grapes grow in bunches on a vine, whereas apple, mango, and orange grow individually on trees."
           }
         },
         {
@@ -234708,15 +234708,15 @@
         {
           "subject_id": "reasoning",
           "uuid": "d5be8846-3915-584d-8e2d-9ddb69b6dbcc",
-          "question": "एक कूट भाषा में 'India' को 'Indian Year Independence' लिखा जाता है। उसी भाषा में 'Freedom' को क्या लिखा जाएगा?",
+          "question": "यदि किसी कूट भाषा में 'INDIA' को 'JOEJB' लिखा जाता है, तो उसी भाषा में 'FREEDOM' को क्या लिखा जाएगा?",
           "options": [
-            "Foreign",
-            "Fright",
-            "Fries",
-            "Frisht"
+            "GSFFEPN",
+            "GSFFDON",
+            "HRFFEPN",
+            "GSGFEPN"
           ],
-          "correctIndex": 2,
-          "explanation": "I=Indian, N=Year, D=Day, I=Independence? Not। F=Freedom, R=Republic, E=Eternity। Just logical। Actually: Freedom relates to similar।",
+          "correctIndex": 0,
+          "explanation": "प्रत्येक अक्षर को वर्णमाला में 1 स्थान आगे बढ़ाया गया है (+1): I→J, N→O, D→E, I→J, A→B। इसी प्रकार: F→G, R→S, E→F, E→F, D→E, O→P, M→N। अतः 'FREEDOM' को 'GSFFEPN' लिखा जाएगा।",
           "subCategory": "Coding Decoding",
           "difficulty": "medium",
           "questionType": "mcq",
@@ -234728,14 +234728,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "In a code language 'India' is written as 'Indian Year Independence'. How will 'Freedom' be written in that language?",
+            "question_en": "In a certain code language, 'INDIA' is written as 'JOEJB'. How will 'FREEDOM' be written in that language?",
             "options_en": [
-              "foreign",
-              "Fright",
-              "Fries",
-              "Fresh"
+              "GSFFEPN",
+              "GSFFDON",
+              "HRFFEPN",
+              "GSGFEPN"
             ],
-            "explanation_en": "I=Indian, N=Year, D=Day, I=Independence? Not. F=Freedom, R=Republic, E=Eternity. Just logical. Actually: Freedom relates to similar."
+            "explanation_en": "Each letter is shifted forward by 1 (+1): I→J, N→O, D→E, I→J, A→B. Similarly, FREEDOM → GSFFEPN."
           }
         },
         {
@@ -235238,10 +235238,10 @@
           "uuid": "d590fac6-7ebd-52f0-b9c4-ae4875b939a5",
           "question": "नौ संख्याओं का औसत 50 है। यदि आठ संख्याएँ 45, 46, 47, 48, 49, 50, 51, और 52 हैं, तो नौवीं संख्या क्या होगी?",
           "options": [
-            "50",
-            "51",
-            "52",
-            "53"
+            "62",
+            "58",
+            "60",
+            "64"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50। 388 + x = 450। x = 62।",
@@ -235256,14 +235256,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "The average of nine numbers is 50. If the eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, then what will be the ninth number?",
+            "question_en": "The average of nine numbers is 50. If eight numbers are 45, 46, 47, 48, 49, 50, 51, and 52, what will be the ninth number?",
             "options_en": [
-              "50",
-              "51",
-              "52",
-              "53"
+              "62",
+              "58",
+              "60",
+              "64"
             ],
-            "explanation_en": "Average = (45 + 46 + 47 + 48 + 49 + 50 + 51 + 52 + x) ÷ 9 = 50. 388 + x = 450. x = 62."
+            "explanation_en": "Sum of 9 numbers = 9 × 50 = 450. Sum of given 8 numbers = 388. Ninth number = 450 − 388 = 62."
           }
         },
         {
@@ -235535,10 +235535,10 @@
           "uuid": "74a5788d-4e0c-51f0-ae6a-9ab0a86fec1e",
           "question": "दस संख्याओं का औसत 45 है। यदि नौ संख्याएँ 40, 41, 42, 43, 44, 45, 46, 47, और 48 हैं, तो दसवीं संख्या क्या होगी?",
           "options": [
-            "49",
+            "54",
             "50",
-            "51",
-            "52"
+            "52",
+            "56"
           ],
           "correctIndex": 0,
           "explanation": "औसत = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45। 396 + x = 450। x = 54।",
@@ -235553,14 +235553,14 @@
           ],
           "extra_data": {
             "exam": "UKPSC EO / Tax Inspector Exam 2026",
-            "question_en": "The average of ten numbers is 45. If the nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, then what will be the tenth number?",
+            "question_en": "The average of ten numbers is 45. If nine numbers are 40, 41, 42, 43, 44, 45, 46, 47, and 48, what will be the tenth number?",
             "options_en": [
-              "49",
+              "54",
               "50",
-              "51",
-              "52"
+              "52",
+              "56"
             ],
-            "explanation_en": "Average = (40 + 41 + 42 + 43 + 44 + 45 + 46 + 47 + 48 + x) ÷ 10 = 45. 396 + x = 450. x = 54."
+            "explanation_en": "Sum of 10 numbers = 10 × 45 = 450. Sum of given 9 numbers = 396. Tenth number = 450 − 396 = 54."
           }
         },
         {

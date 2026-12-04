@@ -3683,22 +3683,22 @@
       "options": [
         "माँ",
         "पत्नी",
-        "बहन",
+        "मौसी",
         "बेटी"
       ],
       "correctIndex": 2,
-      "answer": "बहन",
-      "explanation": "E, C की बहन है और C, B की माँ है। अतः E, B की बहन नहीं, बल्कि माँ है। लेकिन विकल्पों में त्रुटि है, सही उत्तर 'माँ' होना चाहिए।",
-      "correctAnswer": "बहन",
+      "answer": "मौसी",
+      "explanation": "A, B का पिता है और C, A की पत्नी है, अतः C, B की माँ है। E, C की बहन है, इसलिए E, B की मौसी है।",
+      "correctAnswer": "मौसी",
       "extra_data": {
-        "question_en": "A, B का पिता है। C, A की पत्नी है। D, B की बहन है। E, C की बहन है। E का B से क्या संबंध है?",
+        "question_en": "A is the father of B. C is the wife of A. D is the sister of B. E is the sister of C. How is E related to B?",
         "options_en": [
-          "माँ",
-          "पत्नी",
-          "बहन",
-          "बेटी"
+          "Mother",
+          "Wife",
+          "Maternal Aunt",
+          "Daughter"
         ],
-        "explanation_en": "E, C की बहन है और C, B की माँ है",
+        "explanation_en": "A is B's father and C is A's wife, so C is B's mother. E is C's sister, so E is B's maternal aunt.",
         "exam": "UKPSC State Exam"
       }
     },

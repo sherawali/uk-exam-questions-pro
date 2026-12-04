@@ -3218,19 +3218,19 @@
         "8-3-1-18-9",
         "3-1-8-18-9"
       ],
-      "correctIndex": 0,
-      "answer": "3-8-1-18-9",
-      "explanation": "T=20, A=1, B=2, L=12, E=5। C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18? Wait I=9, R=18, so C=3, H=8, A=1, I=9, R=18 = 3-8-1-9-18।",
-      "correctAnswer": "3-8-1-18-9",
+      "correctIndex": 1,
+      "answer": "3-8-1-9-18",
+      "explanation": "अक्षरों के वर्णमाला क्रमांक लिखे गए हैं: T=20, A=1, B=2, L=12, E=5। इसी प्रकार: C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18।",
+      "correctAnswer": "3-8-1-9-18",
       "extra_data": {
-        "question_en": "If 'TABLE' is written as 20-1-2-12-5 then how will 'CHAIR' be written?",
+        "question_en": "If 'TABLE' is written as 20-1-2-12-5, how will 'CHAIR' be written?",
         "options_en": [
           "3-8-1-18-9",
           "3-8-1-9-18",
           "8-3-1-18-9",
           "3-1-8-18-9"
         ],
-        "explanation_en": "T=20, A=1, B=2, L=12, E=5",
+        "explanation_en": "Each letter is replaced by its alphabetical position: T=20, A=1, B=2, L=12, E=5. Similarly, C=3, H=8, A=1, I=9, R=18 → 3-8-1-9-18.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3497,26 +3497,26 @@
     {
       "id": "ukpsc_e6106d89f4cc",
       "subject_id": "math",
-      "question": "A एक काम को 24 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 24 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "15.7 दिन",
-        "13.7 दिन",
-        "12.7 दिन",
-        "16.7 दिन"
+        "15.71 दिन",
+        "13.71 दिन",
+        "12.71 दिन",
+        "16.71 दिन"
       ],
       "correctIndex": 1,
-      "answer": "13.7 दिन",
-      "explanation": "A की क्षमता = 1/24, B की = 1/32। कुल = (24+32)/(24×32)। समय = (24×32)/(24+32) = 13.7 दिन।",
-      "correctAnswer": "13.7 दिन",
+      "answer": "13.71 दिन",
+      "explanation": "A की क्षमता = 1/24, B की = 1/32। कुल क्षमता = (24+32)/(24×32)। समय = (24×32)/(24+32) = 96/7 ≈ 13.71 दिन।",
+      "correctAnswer": "13.71 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 24 days and B in 32 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 24 days and B in 32 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "15.7 days",
-          "13.7 days",
-          "12.7 days",
-          "16.7 days"
+          "15.71 days",
+          "13.71 days",
+          "12.71 days",
+          "16.71 days"
         ],
-        "explanation_en": "Capacity of A = 1/24, of B = 1/32",
+        "explanation_en": "Combined rate = 1/24 + 1/32 = (24+32)/(24×32). Time = (24×32)/(24+32) = 96/7 ≈ 13.71 days.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4017,26 +4017,26 @@
     {
       "id": "ukpsc_e098cbe4e089",
       "subject_id": "math",
-      "question": "A एक काम को 6 दिनों में और B 8 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 6 दिनों में और B 8 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "5.4 दिन",
-        "2.4 दिन",
-        "3.4 दिन",
-        "4.4 दिन"
+        "5.43 दिन",
+        "2.43 दिन",
+        "3.43 दिन",
+        "4.43 दिन"
       ],
       "correctIndex": 2,
-      "answer": "3.4 दिन",
-      "explanation": "A की क्षमता = 1/6, B की = 1/8। कुल = (6+8)/(6×8)। समय = (6×8)/(6+8) = 3.4 दिन।",
-      "correctAnswer": "3.4 दिन",
+      "answer": "3.43 दिन",
+      "explanation": "A की क्षमता = 1/6, B की = 1/8। कुल क्षमता = (6+8)/(6×8)। समय = (6×8)/(6+8) = 24/7 ≈ 3.43 दिन।",
+      "correctAnswer": "3.43 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 6 days and B in 8 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 6 days and B in 8 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "5.4 days",
-          "2.4 days",
-          "3.4 days",
-          "4.4 days"
+          "5.43 days",
+          "2.43 days",
+          "3.43 days",
+          "4.43 days"
         ],
-        "explanation_en": "Capacity of A = 1/6, of B = 1/8",
+        "explanation_en": "Combined rate = 1/6 + 1/8 = (6+8)/(6×8). Time = (6×8)/(6+8) = 24/7 ≈ 3.43 days.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -4069,26 +4069,26 @@
     {
       "id": "ukpsc_68eed027f3f5",
       "subject_id": "math",
-      "question": "A एक काम को 30 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 30 दिनों में और B 32 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "17.5 दिन",
-        "15.5 दिन",
-        "18.5 दिन",
-        "14.5 दिन"
+        "17.48 दिन",
+        "15.48 दिन",
+        "18.48 दिन",
+        "14.48 दिन"
       ],
       "correctIndex": 1,
-      "answer": "15.5 दिन",
-      "explanation": "A की क्षमता = 1/30, B की = 1/32। कुल = (30+32)/(30×32)। समय = (30×32)/(30+32) = 15.5 दिन।",
-      "correctAnswer": "15.5 दिन",
+      "answer": "15.48 दिन",
+      "explanation": "A की क्षमता = 1/30, B की = 1/32। कुल क्षमता = (30+32)/(30×32)। समय = (30×32)/(30+32) = 480/31 ≈ 15.48 दिन।",
+      "correctAnswer": "15.48 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 30 days and B in 32 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 30 days and B in 32 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "17.5 days",
-          "15.5 days",
-          "18.5 days",
-          "14.5 days"
+          "17.48 days",
+          "15.48 days",
+          "18.48 days",
+          "14.48 days"
         ],
-        "explanation_en": "Efficiency of A = 1/30, of B = 1/32",
+        "explanation_en": "Combined rate = 1/30 + 1/32 = (30+32)/(30×32). Time = (30×32)/(30+32) = 480/31 ≈ 15.48 days.",
         "exam": "UKPSC State Exam"
       }
     },

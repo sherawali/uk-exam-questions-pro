@@ -3369,25 +3369,25 @@
       "subject_id": "reasoning",
       "question": "A, B की माँ है। C, A का पति है। D, B का भाई है। E, C का भाई है। E का B से क्या संबंध है?",
       "options": [
+        "चाचा / ताऊ",
         "पिता",
-        "पति",
         "भाई",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "answer": "पिता",
-      "explanation": "E, C का भाई है और C, B का पिता है। अतः E, B का पिता है।",
-      "correctAnswer": "पिता",
+      "answer": "चाचा / ताऊ",
+      "explanation": "A, B की माँ है और C, A का पति है, अतः C, B का पिता है। E, C का भाई है, इसलिए E, B का चाचा / ताऊ है।",
+      "correctAnswer": "चाचा / ताऊ",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A is the mother of B. C is husband of A. D is brother of B. E is brother of C. How is E related to B?",
+        "question_en": "A is the mother of B. C is the husband of A. D is the brother of B. E is the brother of C. How is E related to B?",
         "options_en": [
+          "Paternal Uncle",
           "Father",
-          "Husband",
           "Brother",
           "Son"
         ],
-        "explanation_en": "E is brother of C and C is father of B"
+        "explanation_en": "A is B's mother and C is A's husband, so C is B's father. E is C's brother, so E is B's paternal uncle."
       }
     },
     {

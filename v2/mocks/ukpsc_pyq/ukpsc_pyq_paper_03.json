@@ -3395,24 +3395,24 @@
       "subject_id": "math",
       "question": "आठ संख्याओं का औसत 40 है। यदि सात संख्याएँ 35, 36, 37, 38, 39, 40, और 41 हैं, तो आठवीं संख्या क्या होगी?",
       "options": [
-        "42",
-        "43",
-        "44",
-        "45"
+        "54",
+        "52",
+        "56",
+        "50"
       ],
       "correctIndex": 0,
-      "answer": "42",
+      "answer": "54",
       "explanation": "औसत = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40। 266 + x = 320। x = 54।",
-      "correctAnswer": "42",
+      "correctAnswer": "54",
       "extra_data": {
-        "question_en": "The average of eight numbers is 40. If the seven numbers are 35, 36, 37, 38, 39, 40, and 41, then what will be the eighth number?",
+        "question_en": "The average of eight numbers is 40. If seven numbers are 35, 36, 37, 38, 39, 40, and 41, what will be the eighth number?",
         "options_en": [
-          "42",
-          "43",
-          "44",
-          "45"
+          "54",
+          "52",
+          "56",
+          "50"
         ],
-        "explanation_en": "Average = (35 + 36 + 37 + 38 + 39 + 40 + 41 + x) ÷ 8 = 40",
+        "explanation_en": "Sum of 8 numbers = 8 × 40 = 320. Sum of given 7 numbers = 266. Eighth number = 320 − 266 = 54.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3757,26 +3757,26 @@
     {
       "id": "ukpsc_86054c7ae2e8",
       "subject_id": "math",
-      "question": "एक वस्तु को 25% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य क्या था?",
+      "question": "एक वस्तु को 25% हानि पर 640 रुपये में बेचा गया। क्रय मूल्य लगभग कितना था?",
       "options": [
-        "853 रुपये",
-        "803 रुपये",
-        "828 रुपये",
-        "953 रुपये"
+        "853.33 रुपये",
+        "803.33 रुपये",
+        "828.33 रुपये",
+        "953.33 रुपये"
       ],
       "correctIndex": 0,
-      "answer": "853 रुपये",
-      "explanation": "SP = CP × (100-हानि%)/100 → 640 = CP × 75/100 → CP = 853 रुपये।",
-      "correctAnswer": "853 रुपये",
+      "answer": "853.33 रुपये",
+      "explanation": "SP = CP × (100 − हानि%)/100 → 640 = CP × 75/100 → CP = 2560/3 ≈ 853.33 रुपये।",
+      "correctAnswer": "853.33 रुपये",
       "extra_data": {
-        "question_en": "An article was sold for Rs 640 at a loss of 25%. What was the purchase price?",
+        "question_en": "An item was sold for ₹640 at a 25% loss. What was its approximate cost price?",
         "options_en": [
-          "Rs 853",
-          "Rs 803",
-          "Rs 828",
-          "Rs 953"
+          "₹853.33",
+          "₹803.33",
+          "₹828.33",
+          "₹953.33"
         ],
-        "explanation_en": "SP = CP × (100-loss%)/100 → 640 = CP × 75/100 → CP = Rs 853",
+        "explanation_en": "SP = CP × (100 − 25)/100 → 640 = CP × 75/100 → CP = 2560/3 ≈ ₹853.33.",
         "exam": "UKPSC State Exam"
       }
     },
@@ -3965,26 +3965,26 @@
     {
       "id": "ukpsc_657ff0c1bd33",
       "subject_id": "math",
-      "question": "A एक काम को 30 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 30 दिनों में और B 34 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "18.9 दिन",
-        "17.9 दिन",
-        "14.9 दिन",
-        "15.9 दिन"
+        "18.94 दिन",
+        "17.94 दिन",
+        "14.94 दिन",
+        "15.94 दिन"
       ],
       "correctIndex": 3,
-      "answer": "15.9 दिन",
-      "explanation": "A की क्षमता = 1/30, B की = 1/34। कुल = (30+34)/(30×34)। समय = (30×34)/(30+34) = 15.9 दिन।",
-      "correctAnswer": "15.9 दिन",
+      "answer": "15.94 दिन",
+      "explanation": "A की क्षमता = 1/30, B की = 1/34। कुल क्षमता = (30+34)/(30×34)। समय = (30×34)/(30+34) = 255/16 ≈ 15.94 दिन।",
+      "correctAnswer": "15.94 दिन",
       "extra_data": {
-        "question_en": "A can do a piece of work in 30 days and B in 34 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 30 days and B in 34 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "18.9 days",
-          "17.9 days",
-          "14.9 days",
-          "15.9 days"
+          "18.94 days",
+          "17.94 days",
+          "14.94 days",
+          "15.94 days"
         ],
-        "explanation_en": "Capacity of A = 1/30, of B = 1/34",
+        "explanation_en": "Combined rate = 1/30 + 1/34 = (30+34)/(30×34). Time = (30×34)/(30+34) = 255/16 ≈ 15.94 days.",
         "exam": "UKPSC State Exam"
       }
     },

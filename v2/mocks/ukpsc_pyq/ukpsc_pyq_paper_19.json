@@ -4069,27 +4069,27 @@
     {
       "id": "ukpsc_6461aa4cbd85",
       "subject_id": "math",
-      "question": "A एक काम को 25 दिनों में और B 27 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 25 दिनों में और B 27 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "12.0 दिन",
-        "15.0 दिन",
-        "14.0 दिन",
-        "13.0 दिन"
+        "11.98 दिन",
+        "14.98 दिन",
+        "13.98 दिन",
+        "12.98 दिन"
       ],
       "correctIndex": 3,
-      "answer": "13.0 दिन",
-      "explanation": "A की क्षमता = 1/25, B की = 1/27। कुल = (25+27)/(25×27)। समय = (25×27)/(25+27) = 13.0 दिन।",
-      "correctAnswer": "13.0 दिन",
+      "answer": "12.98 दिन",
+      "explanation": "A की क्षमता = 1/25, B की = 1/27। कुल क्षमता = (25+27)/(25×27)। समय = (25×27)/(25+27) = 675/52 ≈ 12.98 दिन।",
+      "correctAnswer": "12.98 दिन",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A can do a piece of work in 25 days and B in 27 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 25 days and B in 27 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "12.0 days",
-          "15.0 days",
-          "14.0 days",
-          "13.0 days"
+          "11.98 days",
+          "14.98 days",
+          "13.98 days",
+          "12.98 days"
         ],
-        "explanation_en": "Capacity of A = 1/25, of B = 1/27"
+        "explanation_en": "Combined rate = 1/25 + 1/27 = (25+27)/(25×27). Time = (25×27)/(25+27) = 675/52 ≈ 12.98 days."
       }
     },
     {
@@ -4121,27 +4121,27 @@
     {
       "id": "ukpsc_0cbe9b956baa",
       "subject_id": "math",
-      "question": "A एक काम को 12 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे कितने दिनों में करेंगे?",
+      "question": "A एक काम को 12 दिनों में और B 14 दिनों में करता है। दोनों मिलकर इसे लगभग कितने दिनों में करेंगे?",
       "options": [
-        "6.5 दिन",
-        "5.5 दिन",
-        "7.5 दिन",
-        "8.5 दिन"
+        "6.46 दिन",
+        "5.46 दिन",
+        "7.46 दिन",
+        "8.46 दिन"
       ],
       "correctIndex": 0,
-      "answer": "6.5 दिन",
-      "explanation": "A की क्षमता = 1/12, B की = 1/14। कुल = (12+14)/(12×14)। समय = (12×14)/(12+14) = 6.5 दिन।",
-      "correctAnswer": "6.5 दिन",
+      "answer": "6.46 दिन",
+      "explanation": "A की क्षमता = 1/12, B की = 1/14। कुल क्षमता = (12+14)/(12×14)। समय = (12×14)/(12+14) = 84/13 ≈ 6.46 दिन।",
+      "correctAnswer": "6.46 दिन",
       "extra_data": {
         "exam": "UKPSC State Exam",
-        "question_en": "A can do a piece of work in 12 days and B in 14 days. In how many days will both of them together do it?",
+        "question_en": "A completes a work in 12 days and B in 14 days. In approximately how many days will both together complete it?",
         "options_en": [
-          "6.5 days",
-          "5.5 days",
-          "7.5 days",
-          "8.5 days"
+          "6.46 days",
+          "5.46 days",
+          "7.46 days",
+          "8.46 days"
         ],
-        "explanation_en": "Capacity of A = 1/12, of B = 1/14"
+        "explanation_en": "Combined rate = 1/12 + 1/14 = (12+14)/(12×14). Time = (12×14)/(12+14) = 84/13 ≈ 6.46 days."
       }
     },
     {
