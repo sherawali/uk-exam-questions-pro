@@ -61,7 +61,7 @@ INVISIBLE = {
 }
 INVISIBLE_RE = re.compile("[" + "".join(INVISIBLE) + "]")
 
-PLACEHOLDER_RE = re.compile(r"(वैकल्पिक\s*\d|योजना\s*[ABC]\))")
+PLACEHOLDER_RE = re.compile(r"(वैकल्पिक\s*\d|योजना\s*[ABC]\)|\(alternative\s*[ABC]\))")
 INTERNAL_NOTE_RE = re.compile(r"(?i)\brecheck\b|Testbook")
 
 
@@ -104,7 +104,22 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     FINDINGS.mkdir(parents=True, exist_ok=True)
 
+    # Capture the PREVIOUS published artifacts BEFORE any writes so the
+    # cumulative merge at the end folds this run into the committed state.
+    def _prev(name, default):
+        try:
+            return json.loads((OUT / name).read_text(encoding="utf-8"))
+        except Exception:
+            return default
+    prev_log = _prev("correction_log.json", [])
+    prev_nr = _prev("needs_manual_review.json", [])
+    prev_fr = _prev("flagged_records.json", {})
+    prev_summary = _prev("audit_summary.json", {})
+    prev_curated = _prev("devanagari_corruption_curated.json", [])
+
     correction_log = []          # every field-level change
+    already_applied = 0          # corrections already present in the bank (counted, not logged)
+    content_seen, dfx_seen = set(), set()   # uuids whose corrections were processed
     needs_review = []            # records that cannot be fixed automatically
     resolved_review = []         # previously flagged items now resolved with sources
     unresolved_tokens = {}       # token -> occurrences
@@ -138,21 +153,32 @@ def main() -> int:
                     cyr_sweep += 1
     print(f"cyrillic pre-normalization: {cyr_sweep} fields")
 
-    from corrections import CONTENT_CORRECTIONS  # manually verified edits
+    from corrections import (CONTENT_CORRECTIONS, ENRICHMENTS, DISTRACTOR_FIXES,
+                             EN_DISTRACTOR_FIXES, EN_DISTRACTOR_EXPL_FIXES)  # verified edits
+
+    # merged map: pass-1 fact corrections + pass-2 enrichments + pass-2b EN fixes
+    all_content = {**CONTENT_CORRECTIONS, **ENRICHMENTS,
+                   **EN_DISTRACTOR_FIXES, **EN_DISTRACTOR_EXPL_FIXES}
 
     for subj, bank in banks.items():
         data = bank["data"]
         questions = data.get("questions", [])
         stats[subj] = {"questions": len(questions), "records_repaired": 0,
-                       "fields_repaired": 0, "fields_fact_corrected": 0}
+                       "fields_repaired": 0, "fields_fact_corrected": 0,
+                       "fields_distractor_fixed": 0}
         for idx, q in enumerate(questions):
             uuid = q.get("uuid", "<missing>")
             label = f"{subj}#{idx} ({uuid})"
             reasons = []
 
             # 1. content corrections (manually verified, evidence-backed)
-            for cc in CONTENT_CORRECTIONS.get(uuid, []):
+            if uuid in all_content:
+                content_seen.add(uuid)
+            for cc in all_content.get(uuid, []):
                 field = cc["field"]
+                cc_type = cc.get("type") or (
+                    "DISTRACTOR_FIX" if field.startswith("extra_data.options_en")
+                    else "FACTUAL_CORRECTION")
                 old_val, new_val = cc["before"], cc["after"]
                 cur = q
                 # resolve path
@@ -169,27 +195,94 @@ def main() -> int:
                         actual = ed.get(fl)
                 elif field == "detailedExplanation":
                     actual = q.get(field)
-                if actual != old_val:
+                if actual != old_val and actual != new_val:
                     raise SystemExit(f"PRECONDITION FAILED {label} {field}: {actual!r} != {old_val!r}")
+                if actual == new_val:
+                    # already applied in a previous pass — count silently, do not re-log
+                    already_applied += 1
+                    continue
                 set_text(q, field, new_val)
                 correction_log.append({
                     "id": uuid, "subject": subj, "index": idx, "file": str(bank["path"]),
-                    "type": "FACTUAL_CORRECTION", "field": field,
+                    "type": cc_type, "field": field,
                     "original": old_val, "corrected": new_val,
                     "reason": cc["reason"], "sources": cc.get("sources", []),
                     "verification_date": cc.get("verified_at", NOW),
                     "confidence": cc.get("confidence", "high"),
-                    "audit_status": cc.get("audit_status", "CORRECTED_VERIFIED"),
+                    "audit_status": cc.get("audit_status",
+                                           "CORRECTED_VERIFIED" if cc_type == "FACTUAL_CORRECTION"
+                                           else "CORRECTED"),
                 })
-                stats[subj]["fields_fact_corrected"] += 1
+                if cc_type == "FACTUAL_CORRECTION":
+                    stats[subj]["fields_fact_corrected"] += 1
+                else:
+                    stats[subj]["fields_distractor_fixed"] += 1
                 resolved_review.append({
-                    "id": uuid, "subject": subj, "topic": cc["topic"],
-                    "issue": cc["topic"], "verdict": cc.get("verdict", "CORRECTED_VERIFIED"),
+                    "id": uuid, "subject": subj,
+                    "topic": cc.get("topic", f"{field} distractor/wording correction"),
+                    "issue": cc.get("topic", f"{field} distractor/wording correction"),
+                    "verdict": cc.get("verdict", "CORRECTED_VERIFIED"),
                     "resolution": cc["reason"],
                     "sources": cc.get("sources", []),
                     "verified_at": cc.get("verified_at", NOW),
                     "confidence": cc.get("confidence", "high"),
                 })
+
+            # 1b. placeholder distractor replacement (pass 2)
+            dfx = DISTRACTOR_FIXES.get(uuid)
+            if dfx:
+                dfx_seen.add(uuid)
+                for j, new_hi in enumerate(dfx["options_hi"], start=1):
+                    cur_hi = q["options"][j]
+                    if cur_hi == new_hi:
+                        continue
+                    if not PLACEHOLDER_RE.search(cur_hi):
+                        # already a real distractor (e.g. record whose hi options were
+                        # repaired in an earlier pass and whose en placeholders are being
+                        # fixed now) — keep it, but assert it is not a copy of the key.
+                        if cur_hi.strip() == q["options"][0].strip():
+                            raise SystemExit(
+                                f"PRECONDITION FAILED {label} options[{j}]: non-placeholder but "
+                                f"duplicates key: {cur_hi!r}")
+                        continue
+                    q["options"][j] = new_hi
+                    correction_log.append({
+                        "id": uuid, "subject": subj, "index": idx, "file": str(bank["path"]),
+                        "type": "DISTRACTOR_FIX", "field": f"options[{j}]",
+                        "original": cur_hi, "corrected": new_hi,
+                        "reason": "Template placeholder distractor (वैकल्पिक N / योजना A-C) replaced "
+                                  "with a clearly-wrong option (wrong domain / opposite statement / "
+                                  "wrong full-form / other district's product); keyed answer at index 0 "
+                                  "UNCHANGED",
+                        "sources": [], "verification_date": NOW,
+                        "confidence": "high", "audit_status": "CORRECTED",
+                    })
+                    stats[subj]["fields_distractor_fixed"] += 1
+                ed = q.get("extra_data") or {}
+                oen = ed.get("options_en")
+                if isinstance(oen, list) and len(oen) == len(q["options"]):
+                    for j, new_en in enumerate(dfx["options_en"], start=1):
+                        cur_en = oen[j]
+                        if cur_en == new_en:
+                            continue
+                        if "(alternative" not in cur_en.lower():
+                            raise SystemExit(
+                                f"PRECONDITION FAILED {label} extra_data.options_en[{j}]: {cur_en!r}")
+                        oen[j] = new_en
+                        correction_log.append({
+                            "id": uuid, "subject": subj, "index": idx, "file": str(bank["path"]),
+                            "type": "DISTRACTOR_FIX", "field": f"extra_data.options_en[{j}]",
+                            "original": cur_en, "corrected": new_en,
+                            "reason": "English mirror distractor placeholder '(alternative A/B/C)' "
+                                      "replaced with the clearly-wrong English distractor; keyed "
+                                      "answer at index 0 UNCHANGED",
+                            "sources": [], "verification_date": NOW,
+                            "confidence": "high", "audit_status": "CORRECTED",
+                        })
+                        stats[subj]["fields_distractor_fixed"] += 1
+                else:
+                    raise SystemExit(
+                        f"PRECONDITION FAILED {label}: options_en missing or length mismatch")
 
             # 2. corruption repair
             rec_changed = False
@@ -251,7 +344,7 @@ def main() -> int:
             note_hits = sorted({m.group(0) for _, t in walk_texts(q)
                                 for m in [INTERNAL_NOTE_RE.search(t)] if m})
             if note_hits and not any(c["field"] == "explanation" for c in
-                                     CONTENT_CORRECTIONS.get(uuid, [])):
+                                     all_content.get(uuid, [])):
                 reasons.append(f"INTERNAL_NOTES_IN_EXPLANATION: {'|'.join(note_hits)}")
             if reasons:
                 flagged_records[uuid] = {"subject": subj, "index": idx, "reasons": reasons}
@@ -274,6 +367,17 @@ def main() -> int:
         # no trailing newline; preserve original line endings)
         payload = json.dumps(data, ensure_ascii=False, indent=2)
         bank["path"].write_bytes(payload.encode("utf-8"))
+
+    # pass-2 completeness assertion: every DISTRACTOR_FIXES uuid and every
+    # content-correction uuid must have been seen and processed (no silent no-ops)
+    missing_dfx = set(DISTRACTOR_FIXES) - dfx_seen
+    missing_cc = set(all_content) - content_seen
+    if missing_dfx or missing_cc:
+        raise SystemExit(f"corrections never processed — DISTRACTOR_FIXES: {sorted(missing_dfx)}; "
+                         f"CONTENT_CORRECTIONS: {sorted(missing_cc)}")
+    print(f"distractor-fix records processed: {len(dfx_seen)}/{len(DISTRACTOR_FIXES)}; "
+          f"content-correction records processed: {len(content_seen)}/{len(all_content)}; "
+          f"fields already applied in earlier passes: {already_applied}")
 
     # --------------------------------------------------------------- mirrors
     # Root mirrors keep their ORIGINAL line-ending style (CRLF for most banks)
@@ -403,8 +507,12 @@ def main() -> int:
     }
     for name, payload in deliverables.items():
         (OUT / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # curated file is append-only across passes (repair events accumulate)
     (OUT / "devanagari_corruption_curated.json").write_text(
-        json.dumps(curated, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        json.dumps(prev_curated + curated, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # NOTE: correction_log / needs_manual_review / flagged_records / audit_summary
+    # are CUMULATIVE across passes — the merge block below rewrites them after
+    # this per-run write.
 
     summary = {
         "generated_at": NOW,
@@ -417,6 +525,25 @@ def main() -> int:
         "note": "content_version and bank_manifest totals unchanged (no questions added/removed); "
                 "content_manifest regenerated for questions_pack.sqlite.gz parity.",
     }
+    # Cumulative totals across ALL passes: fold this run's numbers into the
+    # previously published audit_output artifacts (captured before any writes),
+    # so the artifacts describe the whole correction campaign.
+    merged_log = prev_log + correction_log
+    (OUT / "correction_log.json").write_text(
+        json.dumps(merged_log, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # needs_manual_review / flagged_records are FULLY recomputed every run, so
+    # this run's lists are the current truth — records fixed in earlier passes
+    # must drop off. (Only correction_log is append-only.)
+    (OUT / "needs_manual_review.json").write_text(
+        json.dumps(needs_review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (OUT / "flagged_records.json").write_text(
+        json.dumps(flagged_records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    cum_changes = prev_summary.get("total_field_changes", 0) + len(correction_log)
+    cum_cyr = prev_summary.get("cyrillic_pre_normalization_fields", 0) + cyr_sweep
+    summary["total_field_changes"] = cum_changes
+    summary["cyrillic_pre_normalization_fields"] = cum_cyr
+    summary["this_run_field_changes"] = len(correction_log)
+    summary["already_applied_fields_previous_passes"] = already_applied
     (OUT / "audit_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print(json.dumps(summary, ensure_ascii=False, indent=2))

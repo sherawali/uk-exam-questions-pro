@@ -1,105 +1,124 @@
 {
-  "generated_at": "2026-12-04T23:11:17Z",
+  "generated_at": "2026-12-05T00:04:30Z",
   "cyrillic_pre_normalization_fields": 1,
   "total_questions": 16824,
   "banks": {
     "agriculture": {
       "questions": 172,
-      "records_repaired": 24,
-      "fields_repaired": 27,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "computer": {
       "questions": 273,
-      "records_repaired": 2,
-      "fields_repaired": 2,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "current_affairs": {
       "questions": 2896,
-      "records_repaired": 71,
-      "fields_repaired": 79,
-      "fields_fact_corrected": 30
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 5,
+      "fields_distractor_fixed": 198
     },
     "economics": {
       "questions": 225,
-      "records_repaired": 20,
-      "fields_repaired": 25,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "environment": {
       "questions": 182,
       "records_repaired": 0,
       "fields_repaired": 0,
-      "fields_fact_corrected": 0
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "general_hindi": {
       "questions": 908,
-      "records_repaired": 1,
-      "fields_repaired": 1,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "geography": {
       "questions": 332,
-      "records_repaired": 63,
-      "fields_repaired": 113,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "history": {
       "questions": 1768,
-      "records_repaired": 203,
-      "fields_repaired": 458,
-      "fields_fact_corrected": 0
+      "records_repaired": 1,
+      "fields_repaired": 1,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "math": {
       "questions": 524,
       "records_repaired": 0,
       "fields_repaired": 0,
-      "fields_fact_corrected": 0
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "polity": {
       "questions": 1364,
-      "records_repaired": 17,
-      "fields_repaired": 25,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "reasoning": {
       "questions": 528,
       "records_repaired": 0,
       "fields_repaired": 0,
-      "fields_fact_corrected": 0
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "science": {
       "questions": 696,
-      "records_repaired": 28,
-      "fields_repaired": 49,
-      "fields_fact_corrected": 0
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     },
     "uttarakhand_gk": {
       "questions": 6816,
-      "records_repaired": 21,
-      "fields_repaired": 38,
-      "fields_fact_corrected": 1
+      "records_repaired": 0,
+      "fields_repaired": 0,
+      "fields_fact_corrected": 1,
+      "fields_distractor_fixed": 0
     },
     "high_court_clerk": {
       "questions": 140,
       "records_repaired": 0,
       "fields_repaired": 0,
-      "fields_fact_corrected": 0
+      "fields_fact_corrected": 0,
+      "fields_distractor_fixed": 0
     }
   },
-  "total_field_changes": 848,
-  "records_flagged": 88,
+  "total_field_changes": 1053,
+  "records_flagged": 59,
   "unresolved_tokens": 65,
   "note": "content_version and bank_manifest totals unchanged (no questions added/removed); content_manifest regenerated for questions_pack.sqlite.gz parity.",
+  "this_run_field_changes": 205,
+  "already_applied_fields_previous_passes": 29,
   "needs_manual_review": {
-    "total": 88,
-    "placeholder_distractor_records": 28,
-    "other_flagged_records": 60
+    "total": 59,
+    "placeholder_distractor_records": 0,
+    "other_flagged_records": 59
   },
   "duplicate_groups": 24,
   "duplicate_records": 52,
   "near_duplicate_pairs": 6394,
   "verification_entries": 21,
-  "fact_correction_fields": 31
+  "fact_correction_fields": 37,
+  "fact_correction_records": 22,
+  "distractor_fix_fields": 198,
+  "distractor_fix_records": 38
 }

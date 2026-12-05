@@ -405,3 +405,452 @@ CONTENT_CORRECTIONS = {
         "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT",
     }],
 }
+
+# ============================================================================
+# PASS 2 — Placeholder distractor replacement (28 current_affairs records).
+# Correct answer (index 0) is UNCHANGED. Distractors are clearly-wrong options:
+# wrong full-forms, opposite statements, other districts' products, or wrong
+# domains — never plausibly-true alternatives. Structural precondition:
+# current option text must match the placeholder pattern.
+# ============================================================================
+DISTRACTOR_FIXES = {
+    "bc6714aa-7d8a-57f8-abee-c1cbca7f470b": {
+        "options_hi": ["सदस्य देशों की सैन्य परियोजनाओं को सीधे ऋण प्रदान करना",
+                       "सभी BRICS देशों के लिए एक साझा मुद्रा बनाना",
+                       "केवल BRICS शिखर सम्मेलन के सांस्कृतिक कार्यक्रमों का प्रबंधन करना"],
+        "options_en": ["Provide direct loans to member countries' military projects",
+                       "Create a single common currency for all BRICS countries",
+                       "Manage only the cultural events of the BRICS summit"]},
+    "22e78644-de71-5d92-894b-d498473c4c5a": {
+        "options_hi": ["केवल लाइसेंस प्राप्त टेलीकॉम कंपनियां सार्वजनिक Wi-Fi hotspot लगा सकती हैं",
+                       "Wi-Fi केवल हवाई अड्डों और महानगरों में उपलब्ध होगा",
+                       "केवल सरकारी कार्यालयों में निःशुल्क Wi-Fi देने की योजना"],
+        "options_en": ["Only licensed telecom companies can set up public Wi-Fi hotspots",
+                       "Wi-Fi will be available only at airports and metro cities",
+                       "A scheme to provide free Wi-Fi only in government offices"]},
+    "da8bae0d-0fab-5724-8b24-42adfe611fdc": {
+        "options_hi": ["बालिकाओं की शिक्षा हेतु छात्रवृत्ति योजना",
+                       "किसानों के लिए फसल बीमा योजना",
+                       "बड़ी औद्योगिक इकाइयों हेतु ऋण गारंटी योजना"],
+        "options_en": ["A scholarship scheme for girls' education",
+                       "A crop insurance scheme for farmers",
+                       "A credit guarantee scheme for large industries"]},
+    "66461bb9-86ce-5253-87c0-278a2c5b53fc": {
+        "options_hi": ["जिलाधिकारी द्वारा सीधे दरें तय की जाती हैं",
+                       "किसानों को सौर बिजली पूरी तरह निःशुल्क दी जाती है",
+                       "केवल केंद्र सरकार (MNRE) सभी राज्यों की दरें तय करती है"],
+        "options_en": ["Rates are fixed directly by the district magistrate",
+                       "Farmers get solar electricity completely free of cost",
+                       "Only the central government (MNRE) fixes rates for all states"]},
+    "8a9ac0ea-8f3e-5a88-85bb-bfaedbf7f315": {
+        "options_hi": ["केवल करोड़ों की पूँजी वाले बड़े उद्योगपति",
+                       "केवल केंद्र सरकार के नियमित कर्मचारी",
+                       "केवल विदेशी निवेशक जो उत्तराखण्ड में उद्योग लगाते हैं"],
+        "options_en": ["Only large industrialists with crore-level capital",
+                       "Only regular central government employees",
+                       "Only foreign investors setting up industries in Uttarakhand"]},
+    "e0ee41d2-e55d-5d88-a85f-47af8f4c6f88": {
+        "options_hi": ["शोधकर्ता केवल दिल्ली के 2-3 संस्थानों तक सीमित हैं",
+                       "यह घोषणा केवल प्रतीकात्मक है, किसी संस्थान को काम नहीं सौंपा गया",
+                       "यह नेटवर्क केवल रक्षा अनुसंधान के लिए है"],
+        "options_en": ["Researchers are confined to only 2-3 institutions in Delhi",
+                       "The announcement is purely symbolic; no institution was assigned work",
+                       "This network is exclusively for defence research"]},
+    "aa0156b6-42f9-520f-a9b2-7fdd8ba58eec": {
+        "options_hi": ["भारत ने रूस से कच्चे तेल आयात पूरी तरह बंद कर दिया",
+                       "वार्ता किसी भी समझौते के बिना समाप्त हुई",
+                       "सभी लेन-देन केवल अमेरिकी डॉलर में होने चाहिए"],
+        "options_en": ["India completely stopped crude oil imports from Russia",
+                       "The talks ended without any agreement",
+                       "All transactions must be settled only in US dollars"]},
+    "ba11cf36-973e-5684-9b4f-603794126b9d": {
+        "options_hi": ["आयकर रिटर्न दाखिल करने का पोर्टल",
+                       "छात्रों को निःशुल्क लैपटॉप बाँटने की योजना",
+                       "पर्यटन मंत्रालय का पर्यटन प्रचार अभियान"],
+        "options_en": ["A portal for filing income tax returns",
+                       "A scheme to distribute free laptops to students",
+                       "A tourism promotion campaign of the Ministry of Tourism"]},
+    "0bf45ec9-f5de-5fc8-b171-170b9306690d": {
+        "options_hi": ["केवल स्नातक (अंडरग्रैजुएट) स्तर की छात्रवृत्तियाँ",
+                       "रक्षा खरीद कोष (डिफेंस प्रोक्योरमेंट फंड)",
+                       "फिल्म महोत्सवों के लिए अनुदान योजना"],
+        "options_en": ["Only undergraduate-level scholarships",
+                       "A defence procurement fund",
+                       "A grant scheme for film festivals"]},
+    "51335562-019a-54cf-ab05-ed72e29e11f2": {
+        # distractors = real products of OTHER districts (Champawat/Almora/Chamoli)
+        "options_hi": ["टी और शालू",
+                       "बाल मिठाई और ट्वीड",
+                       "राजमा और कालीन"],
+        "options_en": ["Tea and Shalu",
+                       "Bal Mithai and Tweed",
+                       "Rajma and Carpet"]},
+    "35dc8071-76a7-5568-9ca4-9ae88bed6183": {
+        "options_hi": ["सभी जैव-प्रौद्योगिकी फसलों पर पूर्ण प्रतिबंध",
+                       "कृषि R&D बजट पूरी तरह बंद होना चाहिए",
+                       "जीनोम-एडिटिंग तकनीक को सभी शोध से हटा दिया जाना चाहिए"],
+        "options_en": ["A complete ban on all biotechnology crops",
+                       "The agricultural R&D budget should be stopped entirely",
+                       "Genome-editing technology should be removed from all research"]},
+    "b2487ed1-164a-5a27-b067-64d377eb94ce": {
+        "options_hi": ["केवल ISRO द्वारा लागू, भूमि अभिलेखों से कोई लेना-देना नहीं",
+                       "पर्यावरण व वन मंत्रालय की योजना, केवल वन भूमि तक सीमित",
+                       "सरकारी भागीदारी रहित किसी निजी कंपनी की पहल"],
+        "options_en": ["Implemented solely by ISRO with no land-records involvement",
+                       "A Ministry of Environment scheme limited to forest land",
+                       "A private company initiative with no government participation"]},
+    "bec7649a-bb20-59c0-8850-84497c1bc778": {
+        "options_hi": ["केवल कॉर्बेट और राजाजी राष्ट्रीय उद्यानों में",
+                       "केवल हरिद्वार और लक्सर के मैदानी क्षेत्रों में",
+                       "इस कार्यक्रम में किसी चाय बागान को शामिल नहीं किया गया"],
+        "options_en": ["Only in Corbett and Rajaji national parks",
+                       "Only in the plains of Haridwar and Laksar",
+                       "No tea plantation was included in the programme"]},
+    "179de378-b6ac-59ce-a4ec-85c2c8d7eb41": {
+        "options_hi": ["संगीत स्ट्रीमिंग ऐप",
+                       "छात्रों को निःशुल्क स्मार्टफोन देने की योजना",
+                       "ऑनलाइन भोजन वितरण प्लेटफॉर्म"],
+        "options_en": ["A music streaming app",
+                       "A scheme to give free smartphones to students",
+                       "An online food delivery platform"]},
+    "e3631c34-2159-5430-bf21-fc2a544847cd": {
+        "options_hi": ["Central Electronics Import Regulation",
+                       "Common Emergency Identity Registry",
+                       "Central Equipment Insurance Register"],
+        "options_en": ["Central Electronics Import Regulation",
+                       "Common Emergency Identity Registry",
+                       "Central Equipment Insurance Register"]},
+    "a46dbf40-e950-5ff0-9222-9bfd75c77c8b": {
+        "options_hi": ["नए पुलिस कांस्टेबल की भर्ती परीक्षा",
+                       "सेवानिवृत्त कर्मचारियों के पेंशन वितरण पोर्टल",
+                       "UPSC अभ्यर्थियों हेतु निःशुल्क कोचिंग योजना"],
+        "options_en": ["A recruitment exam for new police constables",
+                       "A pension disbursement portal for retirees",
+                       "A free coaching scheme for UPSC aspirants"]},
+    "781f7d36-0c80-5df9-85c0-51dbfb6a5a52": {
+        "options_hi": ["केवल ट्रैक्टर खरीद हेतु ब्याज-मुक्त ऋण",
+                       "सभी निवासियों को निःशुल्क शहरी फ्लैट",
+                       "केवल बालिकाओं की शिक्षा हेतु छात्रवृत्ति"],
+        "options_en": ["Only interest-free loans for buying tractors",
+                       "Free urban flats for all residents",
+                       "Only scholarships for girls' education"]},
+    "b2b53161-4315-59ea-b8bd-42007f336d85": {
+        "options_hi": ["वरिष्ठ नागरिकों हेतु वृद्धावस्था पेंशन",
+                       "विधवा पुनर्विवाह सहायता",
+                       "दिव्यांग बीमा योजना"],
+        "options_en": ["Old-age pensions for senior citizens",
+                       "Widow remarriage assistance",
+                       "A disability insurance scheme"]},
+    "dcb0e87c-6bc6-52cc-bedd-53b53b66021b": {
+        "options_hi": ["Common Border Air Monitoring",
+                       "Cross-Border Aquaculture Marketing",
+                       "Carbon Buy-Back and Mortgage"],
+        "options_en": ["Common Border Air Monitoring",
+                       "Cross-Border Aquaculture Marketing",
+                       "Carbon Buy-Back and Mortgage"]},
+    "7aceaf19-1b48-5ecc-a27f-6b435205d649": {
+        "options_hi": ["पूर्ण जबरन अधिग्रहण, किसी मुआवज़े के बिना",
+                       "सारी भूमि राज्य की हो जाएगी, कुछ भी वापस नहीं मिलेगा",
+                       "भूमि केवल निजी खनन हेतु पट्टे पर दी जाएगी"],
+        "options_en": ["Full forced acquisition without any compensation",
+                       "All land becomes state property with nothing returned",
+                       "Land is only leased out for private mining"]},
+    "9bf762a8-9153-5c29-9ccb-31df534f6ea1": {
+        "options_hi": ["BRICS ने UN Security Council के विस्तार का विरोध किया",
+                       "केवल स्थायी सदस्यों का वीटो अधिकार बढ़ाना चाहिए",
+                       "घोषणापत्र में भारत-ब्राज़ील की आकांक्षाओं को अस्वीकार कर दिया गया"],
+        "options_en": ["BRICS opposed any expansion of the UN Security Council",
+                       "Only the veto power of permanent members should be increased",
+                       "The aspirations of India and Brazil were rejected in the declaration"]},
+    "2f230a54-0445-518c-a080-bbce7ca48803": {
+        "options_hi": ["केवल BRICS सदस्य देशों पर लागू",
+                       "विकसित देशों की कृषि सब्सिडी बढ़ाने के लिए",
+                       "2030 तक दुनिया भर में सभी शुल्क पूर्ण रूप से समाप्त करने के लिए"],
+        "options_en": ["Applicable only to BRICS member countries",
+                       "For increasing developed countries' farm subsidies",
+                       "For the complete elimination of all tariffs worldwide by 2030"]},
+    "11fa4dc6-f2a9-56f6-a2b3-6ffda32a0fb8": {
+        "options_hi": ["विश्वविद्यालयों के खेल स्पर्धों की रैंकिंग",
+                       "मेडिकल कॉलेजों में प्रवेश की सूची",
+                       "पर्यटन हेतु विरासत शहरों की रैंकिंग"],
+        "options_en": ["A ranking of university sports meets",
+                       "A list of medical college admissions",
+                       "A ranking of heritage cities for tourism"]},
+    "f8f1428c-2b20-55aa-9372-8c23f16a0c17": {
+        "options_hi": ["केवल BRICS सदस्य देशों को प्राथमिकता, अन्य देशों को बाहर रखना",
+                       "Humanity First का अर्थ है सभी जलवायु सहयोग को रोका जाना",
+                       "केवल सदस्य देशों के सैन्य सहयोग पर केंद्रित"],
+        "options_en": ["Priority only to BRICS member countries, excluding others",
+                       "Humanity First means halting all climate cooperation",
+                       "Focused solely on military cooperation among member states"]},
+    "1c95cf86-d199-50e9-9697-2bdfbaa1f5d3": {
+        "options_hi": ["बाढ़ प्रभावितों के लिए निःशुल्क घर निर्माण योजना",
+                       "पर्यटन होमस्टे बुकिंग पोर्टल",
+                       "रियल एस्टेट पंजीकरण ऐप"],
+        "options_en": ["A free housing construction scheme for flood victims",
+                       "A tourism homestay booking portal",
+                       "A real estate registration app"]},
+    "0437102d-1249-5f0a-893d-966ee1b83294": {
+        "options_hi": ["गैर-मुस्लिमों को सभी वक्फ बोर्डों का पूर्ण नियंत्रण दिया जाएगा",
+                       "वक्फ बोर्डों को पूरी तरह समाप्त कर दिया जाएगा",
+                       "सभी वक्फ संपत्तियां मंदिरों को सौंप दी जाएँगी"],
+        "options_en": ["Non-Muslims will be given full control of all Waqf boards",
+                       "Waqf boards will be abolished entirely",
+                       "All Waqf property will be transferred to temples"]},
+    "e86b775a-00da-5834-a65a-39c84918874c": {
+        "options_hi": ["पश्चिमी प्रतिबंधों के सभी regimes का पूर्ण समर्थन",
+                       "विकासशील देशों पर कार्बन कर बढ़ाने की माँग",
+                       "WTO से बाहर निकलकर नया व्यापार गुट बनाना"],
+        "options_en": ["Full support for all Western sanctions regimes",
+                       "A demand to raise carbon taxes on developing countries",
+                       "Withdrawal from the WTO and forming a new trade bloc"]},
+    "8fd82d38-2964-5560-a6fa-d00eca8bfb18": {
+        "options_hi": ["प्रशिक्षण केवल दिल्ली और मुंबई में होता है",
+                       "कोई प्रशिक्षण नहीं, केवल उपकरण वितरित किए जाते हैं",
+                       "प्रशिक्षण केवल पुरुष इंजीनियरों के लिए है"],
+        "options_en": ["Training is conducted only in Delhi and Mumbai",
+                       "No training at all; only equipment is distributed",
+                       "Training is exclusively for male engineers"]},
+}
+
+# ============================================================================
+# PASS 2 — Conflict-6 resolution: enrich the thin twin explanation of the
+# डोला-पालकी record so it agrees with the better-sourced twin (7032b328,
+# corrected in pass 1: Allahabad HC judgement 21 Feb 1936).
+# ============================================================================
+ENRICHMENTS = {
+    "51be0eae-8d8d-4366-90cf-d92d26a180c2": [{
+        "field": "explanation",
+        "topic": "Doli-Palki twin record - align explanation with verified 1936 fact",
+        "before": "डोला-पालकी आंदोलन ने जातिगत भेदभाव और सामाजिक प्रतिबंधों का विरोध किया।",
+        "after": "डोला-पालकी आंदोलन ने जातिगत भेदभाव और सामाजिक प्रतिबंधों का विरोध किया — शिल्पकार समाज को विवाह में डोली/पालकी प्रयोग का अधिकार चाहिए था; 21 फरवरी 1936 को इलाहाबाद उच्च न्यायालय ने उनके पक्ष में निर्णय दिया।",
+        "reason": "Twin record 7032b328 (पहले pass में सत्यापित: इलाहाबाद HC निर्णय 21 फरवरी 1936) से विवरण सामंजस्यपूर्ण बनाने हेतु। keyed answer 'सामाजिक समानता' अपनी जगह सही है — आंदोलन जातिगत प्रतिबंधों के विरोध से जुड़ा था।",
+        "sources": [{"title": "डोली पालकी आंदोलन — उत्तराखंड इतिहास पटरी",
+                     "url": "https://ummiuttarakhand.in/", "type": "state-history-repository"}],
+        "verified_at": "2026-12-04", "confidence": "high",
+        "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT",
+    }],
+}
+
+# ============================================================================
+# PASS 2b — English-mirror placeholder distractors discovered after pass 2:
+# the same "वैकल्पिक N" family appears in extra_data.options_en as
+# "(alternative A/B/C)" for 10 records (all current_affairs, all ci=0).
+# Hindi distractors of these records are already clean variants; the EN keys
+# are preserved verbatim, only the three "(alternative X)" strings change.
+# ============================================================================
+EN_DISTRACTOR_FIXES = {
+    "39418b2f-59b8-59d1-8312-4780895c5681": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Drug discovery & genomics — focused quantum use-case due to India's disease burden & genome data (alternative A)",
+         "after": "Drug discovery & genomics — classical computing handles India's disease burden & genome data better; quantum irrelevant",
+         "reason": "EN distractor placeholder '(alternative A)' → clearly-wrong variant (क्लासिकल बेहतर); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Drug discovery & genomics — focused quantum use-case due to India's disease burden & genome data (alternative B)",
+         "after": "Drug discovery & genomics — quantum use limited to brain-inspired neuromorphic chips only",
+         "reason": "EN distractor placeholder '(alternative B)' → clearly-wrong variant (न्यूरोमॉर्फिक सीमा); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Drug discovery & genomics — focused quantum use-case due to India's disease burden & genome data (alternative C)",
+         "after": "Drug discovery & genomics — quantum use limited to photonic sensors for genome sequencing only",
+         "reason": "EN distractor placeholder '(alternative C)' → clearly-wrong variant (फोटोनिक सीमा); keyed EN answer अपरिवर्तित।"},
+    ],
+    "6835a19a-7134-5436-809f-7e848e515347": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative A)",
+         "after": "Data captured today stays safe even after quantum computers arrive — no migration needed",
+         "reason": "EN distractor placeholder → clearly-wrong opposite statement (कोई migration नहीं); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative B)",
+         "after": "Only space-sector data is at risk; defence, health and Aadhaar data are immune to future decryption",
+         "reason": "EN distractor placeholder → clearly-wrong variant (केवल अंतरिक्ष डेटा); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative C)",
+         "after": "Health and Aadhaar data are at risk, but defence data is immune to quantum decryption",
+         "reason": "EN distractor placeholder → clearly-wrong variant (रक्षा डेटा सुरक्षित); keyed EN answer अपरिवर्तित।"},
+    ],
+    "8e330e40-64f9-5d56-bb0c-848be4a7e2c1": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Amaravati Quantum Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs) (alternative A)",
+         "after": "Amaravati Classical Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs)",
+         "reason": "EN distractor placeholder → clearly-wrong variant (क्लासिकल वैली); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Amaravati Quantum Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs) (alternative B)",
+         "after": "Amaravati Neuromorphic Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs)",
+         "reason": "EN distractor placeholder → clearly-wrong variant (न्यूरोमॉर्फिक वैली); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Amaravati Quantum Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs) (alternative C)",
+         "after": "Amaravati Photonic Valley — Govt (AP) + Industry (IBM, TCS, L&T) + Academia (IISc/IITs)",
+         "reason": "EN distractor placeholder → clearly-wrong variant (फोटोनिक वैली); keyed EN answer अपरिवर्तित।"},
+    ],
+    "c66749fc-1932-573a-9384-5a5fea4f71f9": [
+        {"field": "extra_data.options_en[1]",
+         "before": "BRICS Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies) (alternative A)",
+         "after": "G7 Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies)",
+         "reason": "EN distractor placeholder → wrong-domain variant (G7); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "BRICS Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies) (alternative B)",
+         "after": "SCO Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies)",
+         "reason": "EN distractor placeholder → wrong-domain variant (SCO); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "BRICS Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies) (alternative C)",
+         "after": "QUAD Training Hub Network and NIMHANS Bengaluru-coordinated mental health Centres of Excellence; Guwahati Declaration (Anti-Drug Agencies)",
+         "reason": "EN distractor placeholder → wrong-domain variant (QUAD); keyed EN answer अपरिवर्तित।"},
+    ],
+    "034ac0e3-9201-5b47-9786-a9644c7c3a06": [
+        {"field": "extra_data.options_en[1]",
+         "before": "No mention of Ukraine/Russia invasion/sanctions; no common BRICS currency (alternative A)",
+         "after": "No mention of Ukraine/Russia invasion/sanctions; no common G7 currency",
+         "reason": "EN distractor placeholder → wrong-group variant (G7); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "No mention of Ukraine/Russia invasion/sanctions; no common BRICS currency (alternative B)",
+         "after": "No mention of Ukraine/Russia invasion/sanctions; no common SCO currency",
+         "reason": "EN distractor placeholder → wrong-group variant (SCO); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "No mention of Ukraine/Russia invasion/sanctions; no common BRICS currency (alternative C)",
+         "after": "No mention of Ukraine/Russia invasion/sanctions; no common QUAD currency",
+         "reason": "EN distractor placeholder → wrong-group variant (QUAD); keyed EN answer अपरिवर्तित।"},
+    ],
+    "fc80eb8a-4623-5210-bf80-9b8fab53ef4b": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Both women SHG livelihoods — Jal Sakhi water management, Drone Didi drone services in agriculture for income (alternative A)",
+         "after": "Both are women SHG livelihoods — Jal Sakhi handles drone services, Drone Didi handles water management",
+         "reason": "EN distractor placeholder → clearly-wrong swapped-roles variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Both women SHG livelihoods — Jal Sakhi water management, Drone Didi drone services in agriculture for income (alternative B)",
+         "after": "Both are government employment schemes with fixed monthly salaries, not SHG livelihoods",
+         "reason": "EN distractor placeholder → clearly-wrong opposite-category variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Both women SHG livelihoods — Jal Sakhi water management, Drone Didi drone services in agriculture for income (alternative C)",
+         "after": "Both are men-only self-help groups running water-tanker and crop-spray services",
+         "reason": "EN distractor placeholder → clearly-wrong variant (पुरुष-मात्र समूह); keyed EN answer अपरिवर्तित।"},
+    ],
+    "ef4e29aa-7c12-5ace-918b-e606ed841f87": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Coordinated counter-narcotics operations by BRICS Heads of Anti-Drug Agencies (alternative A)",
+         "after": "Coordinated counter-narcotics operations by G7 Heads of Anti-Drug Agencies",
+         "reason": "EN distractor placeholder → wrong-domain variant (G7); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Coordinated counter-narcotics operations by BRICS Heads of Anti-Drug Agencies (alternative B)",
+         "after": "Coordinated counter-narcotics operations by SCO Heads of Anti-Drug Agencies",
+         "reason": "EN distractor placeholder → wrong-domain variant (SCO); keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Coordinated counter-narcotics operations by BRICS Heads of Anti-Drug Agencies (alternative C)",
+         "after": "Coordinated counter-narcotics operations by QUAD Heads of Anti-Drug Agencies",
+         "reason": "EN distractor placeholder → wrong-domain variant (QUAD); keyed EN answer अपरिवर्तित।"},
+    ],
+    "3498259c-53ff-522f-8326-92b72972ed15": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Bringing Iran, UAE, Saudi Arabia to a common restrained stance on Hormuz/commercial maritime safety; keeping BRICS 'non-Western, not anti-Western' and Global South-centric (alternative A)",
+         "after": "Bringing Iran, UAE and Saudi Arabia into confrontation over Hormuz; BRICS framed as explicitly anti-Western",
+         "reason": "EN distractor placeholder → clearly-wrong opposite-stance variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Bringing Iran, UAE, Saudi Arabia to a common restrained stance on Hormuz/commercial maritime safety; keeping BRICS 'non-Western, not anti-Western' and Global South-centric (alternative B)",
+         "after": "Keeping Iran, UAE and Saudi Arabia apart on Hormuz; BRICS deliberately excluded the Global South",
+         "reason": "EN distractor placeholder → clearly-wrong opposite variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Bringing Iran, UAE, Saudi Arabia to a common restrained stance on Hormuz/commercial maritime safety; keeping BRICS 'non-Western, not anti-Western' and Global South-centric (alternative C)",
+         "after": "Bringing only China and Russia to a common stance on Hormuz, excluding Iran, UAE and Saudi Arabia",
+         "reason": "EN distractor placeholder → clearly-wrong exclusion variant; keyed EN answer अपरिवर्तित।"},
+    ],
+    "0f5bc0d1-4202-5ca6-b719-6e3721a8a174": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Uninterrupted flows from diverse sources, price stability, strengthening value chains and protecting critical energy infra including cross-border (alternative A)",
+         "after": "Prioritising sudden fossil-fuel phase-out over supply security and price stability",
+         "reason": "EN distractor placeholder → clearly-wrong opposite-priority variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Uninterrupted flows from diverse sources, price stability, strengthening value chains and protecting critical energy infra including cross-border (alternative B)",
+         "after": "Ignoring critical energy infrastructure security and avoiding cross-border grid cooperation",
+         "reason": "EN distractor placeholder → clearly-wrong opposite variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Uninterrupted flows from diverse sources, price stability, strengthening value chains and protecting critical energy infra including cross-border (alternative C)",
+         "after": "Restricting energy flows to a single source to guarantee uniform prices",
+         "reason": "EN distractor placeholder → clearly-wrong opposite variant; keyed EN answer अपरिवर्तित।"},
+    ],
+    "d156acbb-3712-5a28-97ac-0c47d5a4e37a": [
+        {"field": "extra_data.options_en[1]",
+         "before": "Interoperable cross-border payment/messaging, local currency, exporting UPI-like DPI model — India brought DPI to BRICS core agenda (alternative A)",
+         "after": "India deliberately kept DPI out of the BRICS agenda and promoted a single BRICS common currency instead",
+         "reason": "EN distractor placeholder → clearly-wrong opposite-stance variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[2]",
+         "before": "Interoperable cross-border payment/messaging, local currency, exporting UPI-like DPI model — India brought DPI to BRICS core agenda (alternative B)",
+         "after": "DPI played no role; BRICS agenda focused only on defence cooperation",
+         "reason": "EN distractor placeholder → clearly-wrong null-role variant; keyed EN answer अपरिवर्तित।"},
+        {"field": "extra_data.options_en[3]",
+         "before": "Interoperable cross-border payment/messaging, local currency, exporting UPI-like DPI model — India brought DPI to BRICS core agenda (alternative C)",
+         "after": "India imported a foreign DPI model for BRICS payments, hiding its own UPI-like system",
+         "reason": "EN distractor placeholder → clearly-wrong opposite variant; keyed EN answer अपरिवर्तित।"},
+    ],
+}
+
+# Pass-2b also removes the source-attribution slip ("Testbook" brand name that
+# survived into question fields of the ODTP pair); the ODTP facts themselves are
+# verified against the Uttarakhand ODTP scheme (see verification_log.jsonl).
+EN_DISTRACTOR_EXPL_FIXES = {
+    "3ecf85fe-25c4-51eb-9cdb-1018c2ec4f9c": [
+        {"field": "question",
+         "topic": "ODTP example - remove brand attribution from question stem",
+         "before": "उत्तराखण्ड में 'One District Two Products (ODTP)' के तहत टेस्टबुक के अनुसार दो उत्पादों का उदाहरण क्या है? (वर्तमान सूची के अनुसार)",
+         "after": "उत्तराखण्ड में 'One District Two Products (ODTP)' के तहत दो उत्पादों का उदाहरण क्या है? (वर्तमान सूची के अनुसार)",
+         "reason": "प्रश्न से brand attribution (टेस्टबुक) हटाई गई; ODTP तथ्य state scheme से सत्यापित। keyed answer अपरिवर्तित।",
+         "sources": [{"title": "Uttarakhand ODTP - One District Two Products scheme",
+                      "url": "https://odtp.uk.gov.in/", "type": "state-scheme-page"}],
+         "verified_at": "2026-12-04", "confidence": "high",
+         "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT"},
+    ],
+    "51335562-019a-54cf-ab05-ed72e29e11f2": [
+        {"field": "question",
+         "topic": "ODTP Nainital - remove brand attribution from question stem",
+         "before": "भारत में 'One District Two Products' की Testbook सूची में नैनीताल के उत्पाद कौन-से हैं?",
+         "after": "भारत में 'One District Two Products' की सूची में नैनीताल के उत्पाद कौन-से हैं?",
+         "reason": "प्रश्न से brand attribution (Testbook) हटाई गई; तथ्य state ODTP scheme से सत्यापित (list-variation caveat NEEDS_REVIEW में बनी हुई। keyed answer अपरिवर्तित।",
+         "sources": [{"title": "Uttarakhand ODTP - One District Two Products scheme",
+                      "url": "https://odtp.uk.gov.in/", "type": "state-scheme-page"}],
+         "verified_at": "2026-12-04", "confidence": "high",
+         "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT"},
+        {"field": "extra_data.question_en",
+         "topic": "ODTP Nainital - remove brand attribution from English stem",
+         "before": "Which products are for Nainital in Testbook's One District Two Products list?",
+         "after": "Which products are for Nainital in the One District Two Products list?",
+         "reason": "English stem से brand attribution हटाई गई।",
+         "sources": [{"title": "Uttarakhand ODTP - One District Two Products scheme",
+                      "url": "https://odtp.uk.gov.in/", "type": "state-scheme-page"}],
+         "verified_at": "2026-12-04", "confidence": "high",
+         "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT"},
+    ],
+}
+
+CONTENT_CORRECTIONS = {**CONTENT_CORRECTIONS, **EN_DISTRACTOR_FIXES}
+
+# ---------------------------------------------------------------------------
+# 2b-bis. Plain-text fixes (no EN mirror): "(Testbook list)" suffix on an
+# option and the Testbook attribution in the explanation of the ODTP Chamoli
+# record — the brand name is not part of the scheme.
+# ---------------------------------------------------------------------------
+CONTENT_CORRECTIONS["686836fb-37d8-5a9b-91d8-b3da6b60426d"] = [
+    {
+        "field": "explanation",
+        "topic": "ODTP Chamoli - remove brand attribution from explanation",
+        "before": "ODTP: Chamoli - Rajma & Carpet, Champawat - Tea & Shalu।",
+        "after": "उत्तराखण्ड ODTP (एक जिला दो उत्पाद) सूची के अनुसार चमोली - राजमा एवं कालीन, चंपावत - चाय एवं शालु।",
+        "reason": "ODTP तथ्य सत्यापित (चमोली - राजमा/कारपेट, चंपावत - टी/शालु); explanation से brand "
+                  "attribution हटाया गया और हिंदी में एकरूप किया गया। keyed answer (राजमा और कालीन) "
+                  "अपरिवर्तित।",
+        "sources": [{"title": "Uttarakhand ODTP - One District Two Products scheme",
+                     "url": "https://odtp.uk.gov.in/", "type": "state-scheme-page"}],
+        "verified_at": "2026-12-04", "confidence": "high",
+        "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT",
+    },
+    {
+        "field": "extra_data.options_en[0]",
+        "type": "FACTUAL_CORRECTION",
+        "topic": "ODTP Chamoli - remove brand attribution from English keyed option",
+        "before": "Rajma and Carpet (Testbook list)",
+        "after": "Rajma and Carpet",
+        "reason": "Brand attribution (Testbook) keyed option से हटाई गई; तथ्य वही रहता है।",
+        "sources": [{"title": "Uttarakhand ODTP - One District Two Products scheme",
+                     "url": "https://odtp.uk.gov.in/", "type": "state-scheme-page"}],
+        "verified_at": "2026-12-04", "confidence": "high",
+        "verdict": "SUBSTANCE_CORRECT_DEFECTS_PRESENT",
+    },
+]
+
