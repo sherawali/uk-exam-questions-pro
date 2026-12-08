@@ -54,7 +54,21 @@ The question incorrectly stated a target of 75 water structures **per block** an
 
 Verification: Press Information Bureau, [Mission Amrit Sarovar](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2122478&reg=3&lang=2).
 
-### 4. Translation and explanation hygiene
+### 4. `hindx-0019` — 'अपराजित' में उपसर्ग (issue #228, 1 question record)
+
+The question `'अपराजित' शब्द में कौन-सा उपसर्ग है?` was keyed to **`अप`** with the explanation *"अप + जित = अपराजित"*. That segmentation is wrong — `अप + जित` gives **अपजित**, not अपराजित. The correct break-up is **अ + पराजित**, where **`अ`** is the निषेधवाचक (negative) उपसर्ग and **पराजित** is the root word ("जो पराजित न हुआ हो / अजेय").
+
+- Correct answer changed to **`अ`** (`correctIndex` 3 → 1); options and UUID unchanged.
+- Hindi and English explanations rewritten with the correct break-up and with a note that `अपि`/`परा`/`अप` do not form this word.
+- Fixed in `v2/mocks/uksssc_graduate_level/uksssc_graduate_level_mock_09.json` and propagated to the legacy bridge `ukpsc_real_pyq_papers.json` (`version` 4.4.4 → 4.4.5).
+
+Reference: Monier-Williams/Sanskrit dictionaries derive अपराजित as **अ-पराजित** ("unconquered"); Hindi grammar lists `अ` (निषेध/अभाव) with examples such as अमर, अटल, **अपराजित** — see the [Hindi उपसर्ग examples list](https://www.hindicbse.com/p/upsarg.html).
+
+### 5. SQLite pack rebuilt (content_version 54 → 55)
+
+`questions_pack.sqlite.gz` still carried **108 obsolete rows** (104 template-cloned and 4 duplicate `uttarakhand_gk` records) that commit `276401a` had already removed from `uttarakhand_questions.json`; a later in-place pack sync rewrote matching rows without dropping them, so `master_config.json` (6,816) and the audit disagreed with the banks (6,708). The obsolete rows were deleted, the pack re-gzipped, and `content_manifest.json`, `master_config.json` (manifest count, top-level total, subject-bank badge), `v2/bank_manifest.json` and `v2/mocks_index.json` regenerated. `python3 scripts/audit_question_content.py` now passes with **0** structural errors, **0** source-reference artifacts, **0** root/v2 mirror mismatches, **0** master-config count mismatches and **0** SQLite pack mismatches across **31,316** readable records.
+
+### 6. Translation and explanation hygiene
 
 - Replaced the malformed geothermal-energy option “जल-भोजन / water-feeding” with **heating and cooling**, and made the option/explanation include water purification and community development consistently.
 - Corrected the English translation of the Hindi distractor “मंगल” from “Fortunate” to **Mars**.
