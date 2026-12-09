@@ -117951,7 +117951,7 @@
         {
           "id": "ukpsc_1804274808a0",
           "subject_id": "reasoning",
-          "question": "निम्नलिखित में से विषम संख्या कौन सी है? 19, 2, 26, 23",
+          "question": "निम्नलिखित में से कौन सी संख्या अभाज्य नहीं है? 19, 2, 26, 23",
           "options": [
             "19",
             "2",
@@ -117960,17 +117960,17 @@
           ],
           "correctIndex": 2,
           "answer": "26",
-          "explanation": "26 अभाज्य संख्या नहीं है जबकि बाकी सभी अभाज्य हैं।",
+          "explanation": "26 = 2 × 13, इसलिए यह भाज्य संख्या है। 2, 19 और 23 अभाज्य हैं; 2 एकमात्र सम अभाज्य संख्या है।",
           "correctAnswer": "26",
           "extra_data": {
-            "question_en": "निम्नलिखित में से विषम संख्या कौन सी है? 19, 2, 26, 23",
+            "question_en": "निम्नलिखित में से कौन सी संख्या अभाज्य नहीं है? 19, 2, 26, 23",
             "options_en": [
               "19",
               "2",
               "26",
               "23"
             ],
-            "explanation_en": "26 is not a prime number while all others are prime",
+            "explanation_en": "26 = 2 x 13 is composite; 2, 19 and 23 are prime. 2 is the only even prime number.",
             "exam": "UKPSC State Exam"
           }
         },
