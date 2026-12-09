@@ -1,6 +1,6 @@
 {
   "version": "5.2.5",
-  "last_sync": "2026-12-09T13:21:59+00:00",
+  "last_sync": "2026-12-09T13:32:25+00:00",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -111,6 +111,22 @@
     }
   },
   "flash_news": [
+    {
+      "id": "news_ca_dec_2026_batch_live",
+      "enabled": true,
+      "title": "दिसंबर 2026 समसामयिकी: 101 नए प्रश्न लाइव!",
+      "title_en": "Dec 2026 Current Affairs: 101 New Qs Live!",
+      "message": "उत्तराखंड बजट 2026–27, आर्थिक सर्वेक्षण, नोबेल पुरस्कार 2026, एशियाई खेल, राष्ट्रमंडल खेल व रामसर स्थल (103) पर आधारित 101 नए करेंट अफेयर्स प्रश्न अभी अभ्यास के लिए उपलब्ध हैं!",
+      "message_en": "101 new Current Affairs questions covering Uttarakhand Budget 2026–27, Economic Survey, Nobel 2026, Asian Games, CWG 2026 & 103 Ramsar Sites are now live!",
+      "tag": "🔥 Dec 2026",
+      "tag_en": "🔥 Dec 2026",
+      "post_id": "current_affairs",
+      "is_vip": false,
+      "action_label": "करेंट अफेयर्स पढ़ें ➔",
+      "action_label_en": "Practice Now ➔",
+      "action_route": "subject:current_affairs",
+      "date": "09 Dec 2026"
+    },
     {
       "id": "news_ca_special_5_pro_mocks_dec2026_live",
       "enabled": true,
@@ -602,7 +618,7 @@
       "science_questions.json": 696,
       "uttarakhand_questions.json": 6708
     },
-    "current_affairs_questions.json": 2897
+    "current_affairs_questions.json": 2997
   },
   "total_questions": 16716,
   "last_updated": "2026-12-08T13:34:18.000Z",
