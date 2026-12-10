@@ -1,6 +1,6 @@
 {
   "version": "5.2.6",
-  "last_sync": "2026-12-10T01:41:00+00:00",
+  "last_sync": "2026-12-10T02:24:37.455149Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -602,11 +602,11 @@
   "min_app_version": "1.0.0",
   "recommended_app_version": "1.0.0",
   "manifest": {
-    "total_questions": 16817,
+    "total_questions": 16727,
     "files": {
       "agriculture_questions.json": 172,
       "computer_questions.json": 273,
-      "current_affairs_questions.json": 2997,
+      "current_affairs_questions.json": 3047,
       "economics_questions.json": 225,
       "environment_questions.json": 182,
       "geography_questions.json": 332,
@@ -617,10 +617,25 @@
       "reasoning_questions.json": 528,
       "science_questions.json": 696,
       "uttarakhand_questions.json": 6708
+    },
+    "file_hashes": {
+      "agriculture_questions.json": "77edb4b5c6d71a920cb08166e8628f41f2d4272f6af9a1c91c02721c92af43aa",
+      "computer_questions.json": "a3d21b32a901b93bcbcaa313603b29b3d0c89bfe84e7201515f23da33a14d81f",
+      "current_affairs_questions.json": "3335c633eece5989e4540e98ddcfb679013b714635202ff6a06ef06e65b60257",
+      "economics_questions.json": "171a8ffddf99975c027cdab7671bad8d3a14cc28b68effa34750f38da31dc63a",
+      "environment_questions.json": "3ce6f1fe858c5927b500b4bd9e4a556ceffcabce274574b507b3cba6b06af770",
+      "geography_questions.json": "5c3c661bf3d401a46c855f8a4c34084db61f9742738b4ae197a44da78a756f66",
+      "hindi_questions.json": "ea69627d4ec4eb4fb8457e4835b94db9e8e162f5b011de7ce132c78c37a8b079",
+      "history_questions.json": "1be50116bca65f83be017779fd3682048d9f40ffb94d8c2030c2d21f6c5662ab",
+      "math_questions.json": "cb29bfd4a7f6583ea6bdebd34452f894e636cdc170b02eae55634d2a573029ef",
+      "polity_questions.json": "51d7e7246d0ff5a4ff1b556675da6df8261b1b5593118b7dd97dd4b7f3237a6c",
+      "reasoning_questions.json": "27feea9871823fcf20d146643f38e18b62a2cce478dbcc14c1e639519194114d",
+      "science_questions.json": "7584f0abe951c0b3b2df3ae6bde426ff91fa5a376cc4b09b6b15dab7d4b5d3e2",
+      "uttarakhand_questions.json": "ca320461ac223223c12bae7e71c9db74094ddd0b1af4737158f70ab0a71ad752"
     }
   },
-  "total_questions": 16817,
-  "last_updated": "2026-12-10T01:41:00.000Z",
+  "total_questions": 16727,
+  "last_updated": "2026-12-10T02:24:37.455149Z",
   "ca_monthly_sets": {
     "1": {
       "title_hi": "दिसंबर 2026 (भाग 1: उत्तराखंड बजट व आर्थिक सर्वेक्षण)",

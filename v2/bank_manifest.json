@@ -1,7 +1,7 @@
 {
   "version": 56,
-  "generated_at": "2026-12-10T01:48:23.600749Z",
-  "total_questions": 16677,
+  "generated_at": "2026-12-10T02:24:37.331687Z",
+  "total_questions": 16727,
   "subjects": [
     {
       "subject_id": "agriculture",
@@ -15,7 +15,7 @@
         "सस्य व मृदा विज्ञान (Agronomy & Soil Science)"
       ],
       "file_path": "v2/subjects/agriculture.json",
-      "sha256": "0f077eb31e7981cab697cec957228ebaed1cc7862ccaedc178a1e92cfcd9c01f"
+      "sha256": "77edb4b5c6d71a920cb08166e8628f41f2d4272f6af9a1c91c02721c92af43aa"
     },
     {
       "subject_id": "computer",
@@ -29,11 +29,11 @@
         "सॉफ्टवेयर, ऑपरेटिंग सिस्टम व MS Office"
       ],
       "file_path": "v2/subjects/computer.json",
-      "sha256": "a82ae18cb82a42176b10721db9f50b09d32ab26d765db304caee1e9176ea0d02"
+      "sha256": "a3d21b32a901b93bcbcaa313603b29b3d0c89bfe84e7201515f23da33a14d81f"
     },
     {
       "subject_id": "current_affairs",
-      "total_questions": 2997,
+      "total_questions": 3047,
       "chapters_count": 7,
       "chapters": [
         "अंतर्राष्ट्रीय घटनाक्रम, शिखर सम्मेलन व कूटनीति",
@@ -45,7 +45,7 @@
         "राष्ट्रीय समसामयिकी, योजनाएं, नियुक्तियाँ व अर्थव्यवस्था"
       ],
       "file_path": "v2/subjects/current_affairs.json",
-      "sha256": "b6fbaac4019b41d41f431ec1969c628bf0e33657618395cc96fd9d8c455653b3"
+      "sha256": "3335c633eece5989e4540e98ddcfb679013b714635202ff6a06ef06e65b60257"
     },
     {
       "subject_id": "economics",
@@ -59,7 +59,7 @@
         "राष्ट्रीय आय, पंचवर्षीय योजना व नीति आयोग"
       ],
       "file_path": "v2/subjects/economics.json",
-      "sha256": "7c912e947d73b8645e71be4214cf365f03b149aa512a252ad534f7559f7eb07a"
+      "sha256": "171a8ffddf99975c027cdab7671bad8d3a14cc28b68effa34750f38da31dc63a"
     },
     {
       "subject_id": "environment",
@@ -73,7 +73,7 @@
         "प्रदूषण, जलवायु परिवर्तन व अंतर्राष्ट्रीय सम्मेलन"
       ],
       "file_path": "v2/subjects/environment.json",
-      "sha256": "c82191e25a4ff22f980b8c4e7746f699544b4322c43e1d691fa200a5c23d63cc"
+      "sha256": "3ce6f1fe858c5927b500b4bd9e4a556ceffcabce274574b507b3cba6b06af770"
     },
     {
       "subject_id": "general_hindi",
@@ -90,7 +90,7 @@
         "सामान्य हिंदी — विविध"
       ],
       "file_path": "v2/subjects/general_hindi.json",
-      "sha256": "f8dcfcdbb79239cad511721cdd81a94d6fae2a49dd4422aa9e1f312a9ca44b52"
+      "sha256": "ea69627d4ec4eb4fb8457e4835b94db9e8e162f5b011de7ce132c78c37a8b079"
     },
     {
       "subject_id": "geography",
@@ -103,7 +103,7 @@
         "विश्व भूगोल (महाद्वीप, महासागर, जलधाराएँ व वायुमंडल)"
       ],
       "file_path": "v2/subjects/geography.json",
-      "sha256": "6618da0df066b745e3d3d961170a05f6dc22abc5cc8f2d9c176780da57b61935"
+      "sha256": "5c3c661bf3d401a46c855f8a4c34084db61f9742738b4ae197a44da78a756f66"
     },
     {
       "subject_id": "history",
@@ -118,7 +118,7 @@
         "विश्व इतिहास"
       ],
       "file_path": "v2/subjects/history.json",
-      "sha256": "32f6b864d00d5fd813b351804b2a1665dbdd756dbed856e25c65b4025e5b0963"
+      "sha256": "1be50116bca65f83be017779fd3682048d9f40ffb94d8c2030c2d21f6c5662ab"
     },
     {
       "subject_id": "math",
@@ -134,7 +134,7 @@
         "समय, कार्य, पाइप-टंकी व चाल-दूरी-रेलगाड़ी"
       ],
       "file_path": "v2/subjects/math.json",
-      "sha256": "bb3a3c2713948e99ad91a2e0ad086969836fb22494fc022fc1b6b742f11a7795"
+      "sha256": "cb29bfd4a7f6583ea6bdebd34452f894e636cdc170b02eae55634d2a573029ef"
     },
     {
       "subject_id": "polity",
@@ -151,7 +151,7 @@
         "स्थानीय स्वशासन (73वाँ व 74वाँ संशोधन) व संघ-राज्य संबंध"
       ],
       "file_path": "v2/subjects/polity.json",
-      "sha256": "86ce1d23aadc5eac80323ad17e5ccff824ed017bdc1ad1738db42afd54e908bb"
+      "sha256": "51d7e7246d0ff5a4ff1b556675da6df8261b1b5593118b7dd97dd4b7f3237a6c"
     },
     {
       "subject_id": "reasoning",
@@ -168,7 +168,7 @@
         "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
       ],
       "file_path": "v2/subjects/reasoning.json",
-      "sha256": "8dd4e00281fba59356dd24b18f19a7ac3a5fee592c41a2f6ac51070d2e981c77"
+      "sha256": "27feea9871823fcf20d146643f38e18b62a2cce478dbcc14c1e639519194114d"
     },
     {
       "subject_id": "science",
@@ -182,7 +182,7 @@
         "सामान्य विज्ञान — विविध"
       ],
       "file_path": "v2/subjects/science.json",
-      "sha256": "0978d51505f3cbb1a6c10a33fa0824cc8fee3936c0516c1f16dd243f9819ba87"
+      "sha256": "7584f0abe951c0b3b2df3ae6bde426ff91fa5a376cc4b09b6b15dab7d4b5d3e2"
     },
     {
       "subject_id": "uttarakhand_gk",
