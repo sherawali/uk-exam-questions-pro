@@ -1,0 +1,35 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Prepare Cloudflare Pages bundle (files <= 20MB)
+        run: |
+          mkdir -p cf_dist
+          rsync -a \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='audit-reports/' \
+            --exclude='scripts/' \
+            --exclude='cf_dist/' \
+            --exclude='README.md' \
+            --exclude='ukpsc_real_pyq_papers.json' \
+            ./ cf_dist/
+          find cf_dist -type f -size +20M -delete
+
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy cf_dist --project-name=uk-exam-questions-pro --branch=main
