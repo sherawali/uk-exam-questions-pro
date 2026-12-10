@@ -137,3 +137,55 @@ Deleted the five duplicate rows from the pack, re-synced all 3,042 Current Affai
 - Asian Games 2026 final tally — Olympics.com and The Hindu (85 medals: 21-27-37, 4th; China 341, Japan 269, Korea 150): <https://www.olympics.com/en/news/asian-games-2026-medal-tally-india-winners-table-list>
 - 38th National Games 2025 — Sportstar final table (Uttarakhand 7th, 24-35-44 = 103): <https://sportstar.thehindu.com/other-sports/national-games-2025-medal-tally-february-13-uttarakhand-gold-silver-bronze-position-ranking-news/article69220652.ece>
 - Commonwealth Games 2026 — DD News/Wikipedia (India 4th, 39 medals: 13-17-9): <https://ddnews.gov.in/en/commonwealth-games-2026-india-finish-fourth-with-39-medals-boxing-leads-record-haul/>
+
+## 13. Final pre-merge sweep (content_version 61)
+
+**Result:** bank reduced 3,042 → **3,014** questions; audit `audit_question_content.py` exit 0; pack rows 16,898 = manifest total.
+
+### 13.1 Duplicate removal (28 records)
+Collapsed exact and near-exact duplicates (identical stem + identical option set + identical keyed answer), keeping the best-written record of each pair/cluster:
+
+| Kept | Removed |
+|---|---|
+| `3764e454` (UCF announcement — 3 copies) | `6ced02c0`, `b8808914`, `6e24e1c3` |
+| `5bc15427` (health allocation growth 2025-26) | `211edabd` |
+| `c2bf5c1f` (agriculture allocation growth 2025-26) | `b83c7ef9` |
+| `8c616df2` (CM Aanchal Amrit objective) | `f51d1705` |
+| `f328c02c` (Tehri lake development) | `30ea0cf6` |
+| `8999465a` (renewable capacity global rank) | `2a134899` |
+| `5f2fcc7b` (single-woman subsidy %) | `a7b8c9d0`, `7064711c` |
+| `b8c9d0e1` (Teelu Rauteli award 2025-26) | `25ee5846` |
+| `c9d0e1f2` (Teelu Rauteli award amount) | `737181ee` |
+| `e8dacd6d` (special capital investment 2nd instalment) | `e1f2a3b4` |
+| `82b5984e` (Syanachatti relief amount) | `813d282c` |
+| `07aac63f` (Nanda Gaura allocation) | `6c1b1567` |
+| `1d28873f` (AI Mission allocation) | `51385e9c` |
+| `125e6e23` (pothole-free roads) | `1f2092f0` |
+| `647ed6be` (Kumbh Mela allocation) | `c20f29cb` |
+| `5d9255c1` (VB-G RAM G allocation) | `e1fa0871` |
+| `fe9052eb` (Nirbhaya Fund allocation) | `2ce31109` |
+| `d41f299d` (IPS Abhinav Kumar promotion) | `f75014bb` |
+| `bc50da6e` (Padma 2026 total) | `34848078` |
+| `369a77dd` (UCC ST exemption section) | `2687eecf` |
+| `19afb18e` (PM-JANMAN PMAY target) | `6f69a88d` |
+| `b739500b` (IndiaAI statements) | `28fa6fa3` |
+| `ed8cf842` (Homestay/Udyamshala matching) | `cd02365e` |
+| `5a055009` (SAWF president) | `ceee1ada` |
+| `bf22d246` (melioidosis agent) | `46d45fbc` |
+
+### 13.2 Explanation quality fixes
+- **28 leftover internal notes removed** ("rechecked", "sites wrong", "कई साइट्स", "exam trap", "क्लासिक ट्रैप", "Testbook", "(पुनः…)").
+- **40 explanations rewritten** in full exam-grade Hindi + English where content was shorthand or internally inconsistent.
+- Two factual/coherence repairs:
+  - `ca-nat-…-529211cc0046` (Stand-Up India, "कौन-सा कथन सही नहीं"): explanation now correctly justifies the MSME-ministry statement as the **wrong** one (earlier text contradicted its own key).
+  - `d2b6c3f2` (ODTP matching): option C and explanation corrected — Chamoli = rajma/carpet, **tea/shalu = Champawat**; earlier version wrongly attributed tea/shalu to Chamoli.
+  - `78c1ed23` (health budget): options were ₹1000/2000/3000/4916 cr — rebuilt as ₹2,916/3,916/4,916/5,916 cr with a real explanation.
+  - `a62e72d8`: stray "(पुनः…)" removed from the stem.
+- 69 instances of the "…है है।" duplicated-verb artifact fixed.
+- Legitimate uses left intact: "कैमरा ट्रैप" (camera trap), "ट्रैप शूटिंग" (trap shooting).
+
+### 13.3 Pack rebuild
+- 28 rows deleted from `questions_pack.sqlite.gz`, 3,014 rows re-synced (`question_text`, `options_json`, `correct_answer`, `explanation`, `extra_data`); `correct_answer` now stores the **option text** (as the audit expects, not the index).
+- content_version 60 → **61**; total_questions 16,926 → **16,898**; sha256/size recomputed after `autopilot_build.py`.
+- `v2/bank_manifest.json` 16,694 Qs / 13 subjects, `v2/mocks_index.json` 118 mocks.
+- Audit: 0 structural, 0 hygiene, 0 mirror, 0 manifest, 0 pack mismatches.
