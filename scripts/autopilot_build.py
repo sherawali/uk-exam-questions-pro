@@ -195,7 +195,69 @@ def build_bank_manifest():
     print(f"Built v2/bank_manifest.json ({len(subjects_meta)} subjects, {total_q} Qs).")
 
 
+def sync_master_config_manifest():
+    """Keep master_config.json manifest.files, file_hashes & total_questions synced with root *_questions.json."""
+    mc_path = os.path.join(REPO_DIR, "master_config.json")
+    if not os.path.exists(mc_path):
+        return
+
+    with open(mc_path, encoding="utf-8") as f:
+        mc = json.load(f)
+
+    files_counts = {}
+    file_hashes = {}
+    total_q = 0
+
+    for root_fn in sorted(FILE_TO_SUBJ.keys()):
+        fp = os.path.join(REPO_DIR, root_fn)
+        if not os.path.exists(fp):
+            continue
+        raw_bytes = open(fp, "rb").read()
+        file_hashes[root_fn] = hashlib.sha256(raw_bytes).hexdigest()
+        raw = json.loads(raw_bytes.decode("utf-8"))
+        qs = raw if isinstance(raw, list) else raw.get("questions", [])
+        count = len(qs)
+        files_counts[root_fn] = count
+        total_q += count
+
+    manifest = mc.get("manifest")
+    if not isinstance(manifest, dict):
+        manifest = {}
+
+    old_files = manifest.get("files", {})
+    old_hashes = manifest.get("file_hashes", {})
+    old_total = mc.get("total_questions")
+    has_stray_keys = any(k.endswith("_questions.json") for k in manifest.keys())
+
+    if (
+        old_files == files_counts
+        and old_hashes == file_hashes
+        and old_total == total_q
+        and manifest.get("total_questions") == total_q
+        and not has_stray_keys
+    ):
+        print("master_config.json manifest already up-to-date.")
+        return
+
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    # Rebuild manifest cleanly (strips any stray *_questions.json keys outside 'files')
+    mc["manifest"] = {
+        "total_questions": total_q,
+        "files": files_counts,
+        "file_hashes": file_hashes,
+    }
+    mc["total_questions"] = total_q
+    mc["last_updated"] = now_iso
+    mc["last_sync"] = now_iso
+
+    with open(mc_path, "w", encoding="utf-8") as f:
+        json.dump(mc, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"Updated master_config.json manifest ({len(files_counts)} files, {total_q} total Qs).")
+
+
 if __name__ == "__main__":
     bootstrap_v2_from_legacy()
     validate_and_build_mocks()
     build_bank_manifest()
+    sync_master_config_manifest()
