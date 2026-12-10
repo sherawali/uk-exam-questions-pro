@@ -1,0 +1,19 @@
+/master_config.json
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/content_manifest.json
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/pro_mocks_manifest.json
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/v2/*
+  Cache-Control: public, max-age=120, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/*
+  Cache-Control: public, max-age=300
+  Access-Control-Allow-Origin: *
