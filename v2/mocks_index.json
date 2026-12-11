@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T06:44:15.450174Z",
+  "generated_at": "2026-12-11T06:45:30.669118Z",
   "total_mocks": 126,
   "mocks": [
     {
@@ -319,27 +319,6 @@
       "sha256": "b8412d7c145c0148088a987e39d06c65f561a010650548df3cd020ffd2f4d550"
     },
     {
-      "id": "ukpsc_lower_pcs_mock_37_2026",
-      "exam_id": "ukpsc_lower_pcs",
-      "post_id": "ukpsc_lower_pcs",
-      "paper_number": 37,
-      "title_hi": "UKPSC लोअर पीसीएस संपूर्ण मॉडल मॉक 01 (2026)",
-      "title_en": "UKPSC Lower PCS Full Model Mock 01 (2026)",
-      "subtitle": "कुल 150 प्रश्न • 100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित (150 अंक, 120 मिनट) • निःशुल्क",
-      "year_badge": "2026",
-      "total_questions": 150,
-      "duration_minutes": 120,
-      "negative_marking": 0.25,
-      "is_pro_only": false,
-      "is_booklet_only": false,
-      "access_tier": "free",
-      "is_new": true,
-      "commission": "ukpsc",
-      "is_archived": false,
-      "file_path": "v2/mocks/ukpsc_lower_pcs/ukpsc_lower_pcs_mock_37_2026.json",
-      "sha256": "7aa1c4f15cb43dd17ce5f8f8210c45c8531143d3df320d8420ca6bcca5fba72e"
-    },
-    {
       "id": "ukpsc_lower_mock_02",
       "exam_id": "ukpsc_lower_pcs",
       "post_id": "ukpsc_lower_pcs",
@@ -401,6 +380,27 @@
       "is_archived": false,
       "file_path": "v2/mocks/ukpsc_lower_pcs/ukpsc_lower_mock_04.json",
       "sha256": "4f6daf11052e052ded68d8dfa715960569cd16c3901d494da0055504421498f5"
+    },
+    {
+      "id": "ukpsc_lower_pcs_mock_37_2026",
+      "exam_id": "ukpsc_lower_pcs",
+      "post_id": "ukpsc_lower_pcs",
+      "paper_number": 37,
+      "title_hi": "UKPSC लोअर पीसीएस संपूर्ण मॉडल मॉक 01 (2026)",
+      "title_en": "UKPSC Lower PCS Full Model Mock 01 (2026)",
+      "subtitle": "कुल 150 प्रश्न • 100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित (150 अंक, 120 मिनट) • निःशुल्क",
+      "year_badge": "2026",
+      "total_questions": 150,
+      "duration_minutes": 120,
+      "negative_marking": 0.25,
+      "is_pro_only": false,
+      "is_booklet_only": false,
+      "access_tier": "free",
+      "is_new": true,
+      "commission": "ukpsc",
+      "is_archived": false,
+      "file_path": "v2/mocks/ukpsc_lower_pcs/ukpsc_lower_pcs_mock_37_2026.json",
+      "sha256": "7aa1c4f15cb43dd17ce5f8f8210c45c8531143d3df320d8420ca6bcca5fba72e"
     },
     {
       "id": "ukpsc_pyq_paper_01",
