@@ -1013,9 +1013,9 @@
         "question_en": "Which is the first negative term of the arithmetic progression 121, 117, 113, ...?",
         "options_en": [
           "32nd",
-          "34th",
           "31st",
-          "33rd"
+          "33rd",
+          "34th"
         ],
         "explanation_en": "With a = 121 and d = -4, the nth term 121 - 4(n - 1) < 0 requires n - 1 > 30.25, so the first negative term is the 32nd."
       },
@@ -1132,10 +1132,10 @@
       "extra_data": {
         "question_en": "Which of the following numbers (91, 105, 121, 147) is of a different kind in the series?",
         "options_en": [
+          "105",
           "147",
           "121",
-          "91",
-          "105"
+          "91"
         ],
         "explanation_en": "91, 105 and 147 are all multiples of 7 (and of 3 in two cases), whereas 121 = 11^2 is not a multiple of 7."
       },
@@ -1252,10 +1252,10 @@
       "extra_data": {
         "question_en": "The difference between the simple and compound interest on a sum at 5% per annum for 2 years is Rs 25. The sum is:",
         "options_en": [
-          "Rs 8,000",
           "Rs 10,000",
           "Rs 9,000",
-          "Rs 15,000"
+          "Rs 15,000",
+          "Rs 8,000"
         ],
         "explanation_en": "For 2 years CI - SI = P(r/100)^2 = P/400 = 25, so P = Rs 10,000."
       },
@@ -1372,10 +1372,10 @@
       "extra_data": {
         "question_en": "A sum becomes Rs 1,344 in 3 years and Rs 1,536 in 7 years at simple interest. The principal is:",
         "options_en": [
+          "Rs 4,000",
           "Rs 1,200",
           "Rs 1,500",
-          "Rs 2,800",
-          "Rs 4,000"
+          "Rs 2,800"
         ],
         "explanation_en": "Interest for 4 years = 1536 - 1344 = 192, i.e. Rs 48 per year; principal = 1344 - 3 x 48 = Rs 1,200."
       },
@@ -2132,10 +2132,10 @@
       "extra_data": {
         "question_en": "In which year did the National Commission on Agriculture first use the term 'social forestry'?",
         "options_en": [
-          "1982",
           "1976",
           "1978",
-          "1961"
+          "1961",
+          "1982"
         ],
         "explanation_en": "The term social forestry was used by the National Commission on Agriculture in 1976."
       },

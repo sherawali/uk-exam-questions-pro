@@ -1012,10 +1012,10 @@
       "extra_data": {
         "question_en": "If in a code the value of SUN is 54, what will be the value of MOON in the same code?",
         "options_en": [
-          "56",
+          "58",
           "55",
           "57",
-          "58"
+          "56"
         ],
         "explanation_en": "The alphabetical position numbers of the letters are added: S(19) + U(21) + N(14) = 54; likewise M(13) + O(15) + O(15) + N(14) = 57."
       },
@@ -1132,10 +1132,10 @@
       "extra_data": {
         "question_en": "If the code of SITA is the sum of the position numbers of its letters, what will be the value of SITA?",
         "options_en": [
-          "49",
-          "48",
+          "47",
           "50",
-          "47"
+          "49",
+          "48"
         ],
         "explanation_en": "S = 19, I = 9, T = 20, A = 1; the sum is 19 + 9 + 20 + 1 = 49."
       },
@@ -1252,10 +1252,10 @@
       "extra_data": {
         "question_en": "What is the smallest number that must be added to 1428 so that the result is exactly divisible by 3, 4, 5 and 6?",
         "options_en": [
+          "18",
           "12",
-          "9",
           "15",
-          "18"
+          "9"
         ],
         "explanation_en": "LCM of 3, 4, 5 and 6 is 60. 1428 divided by 60 leaves remainder 48, so 60 - 48 = 12 must be added."
       },
@@ -1292,10 +1292,10 @@
       "extra_data": {
         "question_en": "In triangle ABC, if angle A - angle B = 15 degrees and angle B - angle C = 30 degrees, then angle A equals:",
         "options_en": [
-          "85 degrees",
+          "80 degrees",
           "75 degrees",
-          "65 degrees",
-          "80 degrees"
+          "85 degrees",
+          "65 degrees"
         ],
         "explanation_en": "Angle A = B + 15 and C = B - 30; their sum of 180 degrees gives 3B - 15 = 180, so B = 65 and A = 80 degrees."
       },

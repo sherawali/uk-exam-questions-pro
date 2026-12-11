@@ -1092,10 +1092,10 @@
       "extra_data": {
         "question_en": "A man walks 4 km east from his house, then turns left and walks 3 km. How far is he from his house?",
         "options_en": [
-          "7 km",
-          "5 km",
           "3 km",
-          "4 km"
+          "4 km",
+          "5 km",
+          "7 km"
         ],
         "explanation_en": "He walks 4 km east and then 3 km north (on turning left), so the distance is sqrt(16 + 9) = 5 km."
       },
@@ -1132,10 +1132,10 @@
       "extra_data": {
         "question_en": "What will be the next number in the given series? 2, 6, 12, 20, 30, ?",
         "options_en": [
-          "36",
-          "45",
           "42",
-          "40"
+          "40",
+          "36",
+          "45"
         ],
         "explanation_en": "The series is of the form n(n+1): 1x2, 2x3, 3x4, 4x5, 5x6, so the next number is 6x7 = 42."
       },
@@ -1972,9 +1972,9 @@
       "extra_data": {
         "question_en": "Which Article of the Indian Constitution ensures equality before law and equal protection of laws?",
         "options_en": [
+          "Article 17",
           "Article 14",
           "Article 52",
-          "Article 17",
           "Article 32"
         ],
         "explanation_en": "Article 14 provides equality before law and equal protection of laws."

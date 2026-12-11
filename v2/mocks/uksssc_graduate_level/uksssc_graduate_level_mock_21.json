@@ -1052,10 +1052,10 @@
       "extra_data": {
         "question_en": "Complete the analogy: 145 : 154 : : 532 : ?",
         "options_en": [
-          "325",
-          "522",
+          "352",
           "523",
-          "352"
+          "522",
+          "325"
         ],
         "explanation_en": "Interchanging the last two digits of 145 gives 154; likewise interchanging the last two digits of 532 gives 523."
       },
@@ -1212,10 +1212,10 @@
       "extra_data": {
         "question_en": "If the mean of the first n natural numbers is 2n/3, then n equals:",
         "options_en": [
-          "3",
+          "2",
           "0",
           "4",
-          "2"
+          "3"
         ],
         "explanation_en": "The mean of the first n natural numbers is (n + 1)/2; (n + 1)/2 = 2n/3 gives 3n + 3 = 4n, so n = 3."
       },
@@ -1372,10 +1372,10 @@
       "extra_data": {
         "question_en": "A batsman scored 84 runs in his 21st innings, which raised his average by 2 runs. His average after 21 innings is:",
         "options_en": [
-          "44 runs",
-          "48 runs",
           "46 runs",
-          "42 runs"
+          "42 runs",
+          "48 runs",
+          "44 runs"
         ],
         "explanation_en": "Let the average of 20 innings be a. Then 20a + 84 = 21(a + 2), so a = 42 and the new average = 42 + 2 = 44 runs."
       },
@@ -2292,8 +2292,8 @@
       "extra_data": {
         "question_en": "When was the Securities and Exchange Board of India (SEBI) established?",
         "options_en": [
-          "1992",
           "1995",
+          "1992",
           "1985",
           "1988"
         ],

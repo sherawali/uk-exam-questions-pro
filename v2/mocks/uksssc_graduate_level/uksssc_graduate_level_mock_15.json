@@ -1132,10 +1132,10 @@
       "extra_data": {
         "question_en": "Which of the following numbers is different from the others? 121, 144, 169, 180",
         "options_en": [
-          "121",
+          "180",
           "144",
-          "169",
-          "180"
+          "121",
+          "169"
         ],
         "explanation_en": "121 = 11^2, 144 = 12^2 and 169 = 13^2 are perfect squares, whereas 180 is not a perfect square."
       },
@@ -1332,10 +1332,10 @@
       "extra_data": {
         "question_en": "Two numbers A and B are such that the sum of 5% of A and 10% of B is half the sum of 20% of A and 10% of B. Find A : B.",
         "options_en": [
+          "2 : 1",
           "1 : 3",
-          "1 : 2",
           "1 : 1",
-          "2 : 1"
+          "1 : 2"
         ],
         "explanation_en": "0.05A + 0.10B = 0.5(0.20A + 0.10B) gives 0.05A + 0.10B = 0.10A + 0.05B, so 0.05A = 0.05B and A : B = 1 : 1."
       },
@@ -1372,10 +1372,10 @@
       "extra_data": {
         "question_en": "Two numbers are in the ratio 7 : 11 and their LCM is 154. The first number is:",
         "options_en": [
-          "14",
           "22",
-          "7",
-          "32"
+          "32",
+          "14",
+          "7"
         ],
         "explanation_en": "Taking the numbers as 7x and 11x, their LCM is 77x = 154, so x = 2 and the first number is 14."
       },
@@ -1573,9 +1573,9 @@
         "question_en": "When was the 'Udaipur Prajamandal' established?",
         "options_en": [
           "1941",
-          "1934",
+          "1946",
           "1938",
-          "1946"
+          "1934"
         ],
         "explanation_en": "The Udaipur Prajamandal was established in 1938."
       },

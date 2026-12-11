@@ -1012,9 +1012,9 @@
       "extra_data": {
         "question_en": "Find the next number in the series: 62, 55, 48, 41, __",
         "options_en": [
-          "32",
           "36",
           "38",
+          "32",
           "34"
         ],
         "explanation_en": "Each term decreases by 7: 62 - 7 = 55 and so on, so the next term is 41 - 7 = 34."
@@ -1252,9 +1252,9 @@
       "extra_data": {
         "question_en": "Find the smallest six-digit number exactly divisible by 15, 21 and 28:",
         "options_en": [
-          "100270",
-          "100340",
           "100380",
+          "100340",
+          "100270",
           "100480"
         ],
         "explanation_en": "LCM of 15, 21 and 28 is 420. The smallest six-digit number is 100000, and dividing gives a remainder of 40, so 420 - 40 = 380 must be added: 100380."
@@ -1292,10 +1292,10 @@
       "extra_data": {
         "question_en": "If 20% of (A + B) = 50% of (A - B), then A : B is:",
         "options_en": [
-          "8 : 3",
           "3 : 2",
+          "7 : 3",
           "5 : 2",
-          "7 : 3"
+          "8 : 3"
         ],
         "explanation_en": "0.20(A + B) = 0.50(A - B) gives 2(A + B) = 5(A - B), so 2A + 2B = 5A - 5B, i.e. 7B = 3A, hence A : B = 7 : 3."
       },
@@ -1452,10 +1452,10 @@
       "extra_data": {
         "question_en": "In which year did Rao Jodha found the city of Jodhpur?",
         "options_en": [
-          "1459 AD",
-          "1458 AD",
           "1457 AD",
-          "1460 AD"
+          "1459 AD",
+          "1460 AD",
+          "1458 AD"
         ],
         "explanation_en": "Rao Jodha founded Jodhpur in 1459 AD."
       },

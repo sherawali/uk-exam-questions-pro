@@ -1132,10 +1132,10 @@
       "extra_data": {
         "question_en": "Which of the following numbers is different? 8, 27, 64, 100",
         "options_en": [
-          "8",
-          "100",
           "64",
-          "27"
+          "27",
+          "8",
+          "100"
         ],
         "explanation_en": "8 = 2^3, 27 = 3^3 and 64 = 4^3 are perfect cubes, whereas 100 is not a perfect cube."
       },
@@ -1172,10 +1172,10 @@
       "extra_data": {
         "question_en": "Complete the series: 2, 6, 12, 20, 30, 42, ___",
         "options_en": [
+          "49",
           "65",
           "56",
-          "51",
-          "49"
+          "51"
         ],
         "explanation_en": "The differences are 4, 6, 8, 10, 12, increasing by 2 each time, so the next difference is 14 and the term is 42 + 14 = 56."
       },

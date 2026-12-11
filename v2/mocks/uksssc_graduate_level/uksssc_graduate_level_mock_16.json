@@ -1172,10 +1172,10 @@
       "extra_data": {
         "question_en": "What is the next number in the series 3, 5, 11, 29, 83, __?",
         "options_en": [
-          "253",
           "233",
-          "283",
-          "245"
+          "245",
+          "253",
+          "283"
         ],
         "explanation_en": "Each term is multiplied by 3 and 4 subtracted: 3x3-4 = 5, 5x3-4 = 11, 11x3-4 = 29, 29x3-4 = 83, so the next is 83x3-4 = 245."
       },
@@ -1212,9 +1212,9 @@
       "extra_data": {
         "question_en": "Mohan is twice as old as his brother. Three years ago Mohan was three times as old as his brother. Mohan's present age is:",
         "options_en": [
+          "6 years",
           "16 years",
           "14 years",
-          "6 years",
           "12 years"
         ],
         "explanation_en": "Let the brother be b years old, so Mohan is 2b. 2b - 3 = 3(b - 3) gives b = 6, hence Mohan is 12 years old."
@@ -1252,10 +1252,10 @@
       "extra_data": {
         "question_en": "Sixteen persons reap 1/5 of a field in 6 days. How many persons are needed to reap the remaining field in 8 days?",
         "options_en": [
-          "64",
-          "27",
           "48",
-          "54"
+          "54",
+          "64",
+          "27"
         ],
         "explanation_en": "1/5 of the field took 16 x 6 = 96 person-days, so 4/5 takes 384 person-days; in 8 days this needs 384/8 = 48 persons."
       },
@@ -2053,8 +2053,8 @@
         "question_en": "Under the Right to Information Act 2005, how many types of Information Commissions are provided for?",
         "options_en": [
           "4",
-          "2",
           "5",
+          "2",
           "3"
         ],
         "explanation_en": "The Act provides for the Central Information Commission and State Information Commissions, i.e. two types."
@@ -2252,10 +2252,10 @@
       "extra_data": {
         "question_en": "In which year was the concept of the Multidimensional Poverty Index (MPI) introduced?",
         "options_en": [
-          "2008",
           "2000",
-          "2011",
-          "2010"
+          "2008",
+          "2010",
+          "2011"
         ],
         "explanation_en": "The MPI was developed by UNDP and the Oxford Poverty and Human Development Initiative and launched in 2010."
       },

@@ -1012,10 +1012,10 @@
       "extra_data": {
         "question_en": "What is the angle between the hour and minute hands of a clock at 3:30?",
         "options_en": [
-          "80 degrees",
           "105 degrees",
-          "90 degrees",
-          "75 degrees"
+          "75 degrees",
+          "80 degrees",
+          "90 degrees"
         ],
         "explanation_en": "At 3:30 the minute hand is at 180 degrees and the hour hand at 3 x 30 + 30 x 0.5 = 105 degrees, so the angle between them is 75 degrees."
       },
@@ -1172,8 +1172,8 @@
       "extra_data": {
         "question_en": "Find the next number in the given number series: 126, 112, 98, 84, 70, ___",
         "options_en": [
-          "63",
           "56",
+          "63",
           "53",
           "64"
         ],
@@ -1332,10 +1332,10 @@
       "extra_data": {
         "question_en": "A certain sum amounts to Rs 13,080 in 5 years and Rs 16,023 in 8 years at simple interest. The annual rate of interest is:",
         "options_en": [
-          "12%",
           "9%",
           "11%",
-          "8%"
+          "8%",
+          "12%"
         ],
         "explanation_en": "Interest for 3 years = 16023 - 13080 = 2943, i.e. Rs 981 per year. Principal = 13080 - 5 x 981 = 8175, so rate = 981/8175 x 100 = 12%."
       },
