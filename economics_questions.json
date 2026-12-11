@@ -3417,13 +3417,13 @@
     {
       "question": "संकुचित मुद्रा M1 का सूत्र क्या है?",
       "options": [
-        "बैंकों की मांग जमा आरबीआई के साथ + अन्य जमा + बैंकों के साथ समय जमा",
-        "जनता के पास मुद्रा + बैंकिंग प्रणाली में निवल मांग जमा + RBI के अन्य जमा",
-        "RBI के पास बैंकों की जमा + बैंकों के पास समय जमा",
-        "बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा"
+        "बैंकों में मांग जमा + बैंकों के साथ सावधि जमा + RBI के पास अन्य जमा",
+        "जनता के पास मुद्रा (नोट व सिक्के) + बैंकिंग प्रणाली में निवल मांग जमा + RBI के पास अन्य जमा",
+        "RBI के पास अन्य जमा + बैंकों के साथ सावधि जमा",
+        "बैंकों में मांग जमा + RBI के पास अन्य जमा"
       ],
       "correctIndex": 1,
-      "explanation": "संकुचित मुद्रा M1 = जनता के पास मुद्रा + बैंकिंग प्रणाली में निवल मांग जमा + RBI के अन्य जमा।",
+      "explanation": "संकुचित मुद्रा (M1) = जनता के पास मुद्रा (नोट व सिक्के) + बैंकिंग प्रणाली में निवल मांग जमा + RBI के पास अन्य जमा।",
       "subCategory": "भारतीय अर्थव्यवस्था",
       "questionType": "mcq",
       "uuid": "91cc04b2-4f37-4dc7-94d6-921134ae18a1",
@@ -3435,12 +3435,12 @@
       "extra_data": {
         "question_en": "What is the formula for narrow money (M1)?",
         "options_en": [
-          "Banks' Demand Deposits with RBI + Other Deposits + Time Deposits with Banks",
-          "Currency with the public + net demand deposits with the banking system + other deposits with the RBI",
-          "Bankers’ deposits with the RBI + time deposits with banks",
-          "Demand deposits of banks + other deposits with RBI"
+          "Demand deposits with banks + Time deposits with banks + Other deposits with RBI",
+          "Currency notes and coins held by the public + Net demand deposits with the banking system + Other deposits with RBI",
+          "Other deposits with RBI + Time deposits with banks",
+          "Demand deposits with banks + Other deposits with RBI"
         ],
-        "explanation_en": "Narrow money M1 = currency with the public + net demand deposits with the banking system + other deposits with the RBI.",
+        "explanation_en": "Narrow money (M1) = Currency with the public (notes and coins) + Net demand deposits with the banking system + Other deposits with RBI.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
       },
       "topic": "मुद्रा, बैंकिंग व RBI"
