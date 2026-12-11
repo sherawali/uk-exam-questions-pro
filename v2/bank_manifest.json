@@ -1,7 +1,7 @@
 {
   "version": 61,
-  "generated_at": "2026-12-11T06:45:31.496699Z",
-  "total_questions": 16694,
+  "generated_at": "2026-12-11T07:24:21.262258Z",
+  "total_questions": 16403,
   "subjects": [
     {
       "subject_id": "agriculture",
@@ -15,7 +15,7 @@
         "सस्य व मृदा विज्ञान (Agronomy & Soil Science)"
       ],
       "file_path": "v2/subjects/agriculture.json",
-      "sha256": "0f077eb31e7981cab697cec957228ebaed1cc7862ccaedc178a1e92cfcd9c01f"
+      "sha256": "1ea8962c2ad4837eaab9a281ba315530848418efd3ec88766730c43fd8cef49e"
     },
     {
       "subject_id": "computer",
@@ -29,7 +29,7 @@
         "सॉफ्टवेयर, ऑपरेटिंग सिस्टम व MS Office"
       ],
       "file_path": "v2/subjects/computer.json",
-      "sha256": "a82ae18cb82a42176b10721db9f50b09d32ab26d765db304caee1e9176ea0d02"
+      "sha256": "9ee5a8548f0b44d34ca0a60f17ca89646e917a8c8c36d0cb8c2db2b00b9e3e81"
     },
     {
       "subject_id": "current_affairs",
@@ -45,7 +45,7 @@
         "राष्ट्रीय समसामयिकी, योजनाएं, नियुक्तियाँ व अर्थव्यवस्था"
       ],
       "file_path": "v2/subjects/current_affairs.json",
-      "sha256": "d6c90981cdc38758ba86cd6c0f09a021aa7c8d6f56d9124d2bd7f396d2d76759"
+      "sha256": "870b8560f5fdc8b13e7d13ec8025a04034e56f0c80f3ad563694c65b580c117a"
     },
     {
       "subject_id": "economics",
@@ -59,7 +59,7 @@
         "राष्ट्रीय आय, पंचवर्षीय योजना व नीति आयोग"
       ],
       "file_path": "v2/subjects/economics.json",
-      "sha256": "7c912e947d73b8645e71be4214cf365f03b149aa512a252ad534f7559f7eb07a"
+      "sha256": "d920186e94076cab1c47cdf19a21ef33d698bad5486ec0607c38cbf3a758df7c"
     },
     {
       "subject_id": "environment",
@@ -73,7 +73,7 @@
         "प्रदूषण, जलवायु परिवर्तन व अंतर्राष्ट्रीय सम्मेलन"
       ],
       "file_path": "v2/subjects/environment.json",
-      "sha256": "c82191e25a4ff22f980b8c4e7746f699544b4322c43e1d691fa200a5c23d63cc"
+      "sha256": "341815c7dace054f1211849146928bd1e5dc5e897a598b6d72b1fde45a63d796"
     },
     {
       "subject_id": "general_hindi",
@@ -90,7 +90,7 @@
         "सामान्य हिंदी — विविध"
       ],
       "file_path": "v2/subjects/general_hindi.json",
-      "sha256": "f8dcfcdbb79239cad511721cdd81a94d6fae2a49dd4422aa9e1f312a9ca44b52"
+      "sha256": "063997c55f9eb9f5731301d1f6bc3651c18e6f7ec7db48bc5dc34ef2b9c0e257"
     },
     {
       "subject_id": "geography",
@@ -103,11 +103,11 @@
         "विश्व भूगोल (महाद्वीप, महासागर, जलधाराएँ व वायुमंडल)"
       ],
       "file_path": "v2/subjects/geography.json",
-      "sha256": "6618da0df066b745e3d3d961170a05f6dc22abc5cc8f2d9c176780da57b61935"
+      "sha256": "bd42455852cb61b3615d59299f2470d77d72b46adb42e2ed3feef5f585c73945"
     },
     {
       "subject_id": "history",
-      "total_questions": 1768,
+      "total_questions": 1766,
       "chapters_count": 6,
       "chapters": [
         "आधुनिक भारत एवं स्वतंत्रता संग्राम",
@@ -118,7 +118,7 @@
         "विश्व इतिहास"
       ],
       "file_path": "v2/subjects/history.json",
-      "sha256": "32f6b864d00d5fd813b351804b2a1665dbdd756dbed856e25c65b4025e5b0963"
+      "sha256": "73df77949e32ea4c839dc7f68deaef8084c25f3e90f4bf5607764766f0127d1b"
     },
     {
       "subject_id": "math",
@@ -134,11 +134,11 @@
         "समय, कार्य, पाइप-टंकी व चाल-दूरी-रेलगाड़ी"
       ],
       "file_path": "v2/subjects/math.json",
-      "sha256": "bb3a3c2713948e99ad91a2e0ad086969836fb22494fc022fc1b6b742f11a7795"
+      "sha256": "f86750596ec09157097d04fa01f5a84ec692435505727e0ecbf9f77c60e0ae7f"
     },
     {
       "subject_id": "polity",
-      "total_questions": 1364,
+      "total_questions": 1363,
       "chapters_count": 8,
       "chapters": [
         "उत्तराखंड राजव्यवस्था एवं पंचायती राज",
@@ -151,7 +151,7 @@
         "स्थानीय स्वशासन (73वाँ व 74वाँ संशोधन) व संघ-राज्य संबंध"
       ],
       "file_path": "v2/subjects/polity.json",
-      "sha256": "86ce1d23aadc5eac80323ad17e5ccff824ed017bdc1ad1738db42afd54e908bb"
+      "sha256": "17abfeec571d94319207a89194e1344fb7da3c0755cd29271964f933ff84f8f8"
     },
     {
       "subject_id": "reasoning",
@@ -168,7 +168,7 @@
         "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
       ],
       "file_path": "v2/subjects/reasoning.json",
-      "sha256": "8dd4e00281fba59356dd24b18f19a7ac3a5fee592c41a2f6ac51070d2e981c77"
+      "sha256": "3b7051c5dc66043ab5fce81643941be2c94410cf62dbdc161eada4b545dca4c0"
     },
     {
       "subject_id": "science",
@@ -182,11 +182,11 @@
         "सामान्य विज्ञान — विविध"
       ],
       "file_path": "v2/subjects/science.json",
-      "sha256": "0978d51505f3cbb1a6c10a33fa0824cc8fee3936c0516c1f16dd243f9819ba87"
+      "sha256": "3b5ecc420e1f277e0f727c61911851561821d2d87b083542f342029284a89d39"
     },
     {
       "subject_id": "uttarakhand_gk",
-      "total_questions": 6708,
+      "total_questions": 6420,
       "chapters_count": 10,
       "chapters": [
         "उत्तराखंड अर्थव्यवस्था, बजट, कृषि व ऊर्जा",
@@ -201,7 +201,7 @@
         "वन, राष्ट्रीय उद्यान, पर्यावरण व आपदा"
       ],
       "file_path": "v2/subjects/uttarakhand_gk.json",
-      "sha256": "ca320461ac223223c12bae7e71c9db74094ddd0b1af4737158f70ab0a71ad752"
+      "sha256": "20670ed3ba7575c1435e8cbb8028bb24c1fe5541bc96078d3c8def2e048a7e87"
     }
   ]
 }

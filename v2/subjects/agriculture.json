@@ -3,12 +3,12 @@
     {
       "question": "धान की खेती के लिए सर्वोत्तम मिट्टी कौन सी है?",
       "options": [
-        "दोमट मिट्टी",
         "काली मिट्टी",
         "चिकनी मिट्टी",
-        "रेतीली मिट्टी"
+        "रेतीली मिट्टी",
+        "दोमट मिट्टी"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "धान के लिए पानी रोकने की क्षमता वाली भारी चिकनी मिट्टी सर्वोत्तम मानी जाती है।",
       "questionType": "mcq",
       "subCategory": "मृदा विज्ञान",
@@ -18,10 +18,10 @@
       "extra_data": {
         "question_en": "Which is the best soil for paddy cultivation?",
         "options_en": [
-          "loamy soil",
           "black soil",
           "Clay",
-          "Sandy soil"
+          "Sandy soil",
+          "loamy soil"
         ],
         "explanation_en": "Heavy clay soil with water holding capacity is considered best for paddy.",
         "raw_topic": "मृदा विज्ञान"
@@ -31,12 +31,12 @@
     {
       "question": "खैरा रोग (Khaira disease) किस तत्व की कमी से होता है?",
       "options": [
-        "मैग्नीशियम",
         "जस्ता (Zinc)",
         "पोटेशियम",
+        "मैग्नीशियम",
         "नाइट्रोजन"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "धान में खैरा रोग जस्ता (Zinc) की कमी के कारण होता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग",
@@ -46,9 +46,9 @@
       "extra_data": {
         "question_en": "Khaira disease is caused by deficiency of which element?",
         "options_en": [
-          "magnesium",
           "Zinc",
           "potassium",
+          "magnesium",
           "Nitrogen"
         ],
         "explanation_en": "Khaira disease in paddy is caused by zinc deficiency.",
@@ -59,12 +59,12 @@
     {
       "question": "फसलों का राजा किसे कहा जाता है?",
       "options": [
-        "गेहूं",
-        "धान",
+        "मक्का",
         "आम",
-        "मक्का"
+        "धान",
+        "गेहूं"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "खाद्यान्न फसलों में गेहूं को फसलों का राजा कहा जाता है।",
       "questionType": "mcq",
       "subCategory": "फसलों का वर्गीकरण",
@@ -74,10 +74,10 @@
       "extra_data": {
         "question_en": "Who is called the king of crops?",
         "options_en": [
-          "Wheat",
-          "Rice ",
+          "Maize",
           "Mango",
-          "Maize"
+          "Rice ",
+          "Wheat"
         ],
         "explanation_en": "Among food grains, wheat is called the king of crops.",
         "raw_topic": "फसलों का वर्गीकरण"
@@ -87,12 +87,12 @@
     {
       "question": "श्वेत क्रांति (White Revolution) का संबंध किससे है?",
       "options": [
-        "दुग्ध उत्पादन",
         "अंडा उत्पादन",
         "गेहूं उत्पादन",
+        "दुग्ध उत्पादन",
         "मछली पालन"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "श्वेत क्रांति का संबंध दुग्ध उत्पादन बढ़ाने से है, जिसके जनक वर्गीज कुरियन थे।",
       "questionType": "mcq",
       "subCategory": "कृषि क्रांतियां",
@@ -102,9 +102,9 @@
       "extra_data": {
         "question_en": "What is White Revolution related to?",
         "options_en": [
-          "milk production",
           "egg production",
           "wheat production",
+          "milk production",
           "fish farming"
         ],
         "explanation_en": "White Revolution is related to increasing milk production, the father of which was Verghese Kurien.",
@@ -115,12 +115,12 @@
     {
       "question": "उत्तराखंड में सेब की सबसे प्रसिद्ध किस्म कौन सी है?",
       "options": [
-        "रेड डिलीशियस",
+        "रॉयल डिलाइट",
         "गोल्डन डिलीशियस",
-        "मैकिन्टोश",
-        "रॉयल डिलाइट"
+        "रेड डिलीशियस",
+        "मैकिन्टोश"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "उत्तराखंड में रेड डिलीशियस किस्म का सेब सर्वाधिक लोकप्रिय है।",
       "questionType": "mcq",
       "subCategory": "बागवानी",
@@ -130,10 +130,10 @@
       "extra_data": {
         "question_en": "Which is the most famous variety of apple in Uttarakhand?",
         "options_en": [
-          "Red Delicious",
+          "Royal Delight",
           "Golden Delicious",
-          "macintosh",
-          "Royal Delight"
+          "Red Delicious",
+          "macintosh"
         ],
         "explanation_en": "Red Delicious variety of apple is most popular in Uttarakhand.",
         "raw_topic": "बागवानी"
@@ -143,12 +143,12 @@
     {
       "question": "कृषि वर्ष (Agricultural Year) की अवधि क्या होती है?",
       "options": [
+        "1 जून से 31 मई",
         "1 अप्रैल से 31 मार्च",
         "1 जुलाई से 30 जून",
-        "1 जनवरी से 31 दिसंबर",
-        "1 जून से 31 मई"
+        "1 जनवरी से 31 दिसंबर"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "भारत में कृषि वर्ष 1 जुलाई से शुरू होकर 30 जून तक चलता है।",
       "questionType": "mcq",
       "subCategory": "कृषि चक्र",
@@ -158,10 +158,10 @@
       "extra_data": {
         "question_en": "What is the duration of the agricultural year?",
         "options_en": [
+          "June 1 to May 31",
           "1 April to 31 March",
           "1st July to 30th June",
-          "1 January to 31 December",
-          "June 1 to May 31"
+          "1 January to 31 December"
         ],
         "explanation_en": "The agricultural year in India starts from 1 July and continues till 30 June.",
         "raw_topic": "कृषि चक्र"
@@ -171,12 +171,12 @@
     {
       "question": "सामान्य परिस्थितियों में धान (सीधी बुवाई) की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "80-100 किग्रा/हेक्टेयर",
         "40-50 किग्रा/हेक्टेयर",
-        "15-20 किग्रा/हेक्टेयर",
-        "120-150 किग्रा/हेक्टेयर"
+        "80-100 किग्रा/हेक्टेयर",
+        "120-150 किग्रा/हेक्टेयर",
+        "15-20 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "धान (सीधी बुवाई) की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 80-100 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -186,10 +186,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing of paddy (direct sowing) under normal circumstances?",
         "options_en": [
-          "80-100 kg/hectare",
           "40-50 kg/hectare",
-          "15-20 kg/hectare",
-          "120-150 kg/hectare"
+          "80-100 kg/hectare",
+          "120-150 kg/hectare",
+          "15-20 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of paddy (direct sowing) and to obtain the desired plant population is 80-100 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -199,12 +199,12 @@
     {
       "question": "सामान्य परिस्थितियों में धान (रोपाई विधि) की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "40-50 किग्रा/हेक्टेयर",
-        "80-100 किग्रा/हेक्टेयर",
         "10-12 किग्रा/हेक्टेयर",
+        "80-100 किग्रा/हेक्टेयर",
+        "40-50 किग्रा/हेक्टेयर",
         "120-150 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "धान (रोपाई विधि) की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 40-50 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -214,9 +214,9 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing of paddy (transplant method) under normal circumstances?",
         "options_en": [
-          "40-50 kg/hectare",
-          "80-100 kg/hectare",
           "10-12 kg/hectare",
+          "80-100 kg/hectare",
+          "40-50 kg/hectare",
           "120-150 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of paddy (planting method) and obtaining the desired plant population is 40-50 kg/hectare.",
@@ -227,12 +227,12 @@
     {
       "question": "सामान्य परिस्थितियों में गेहूं की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "100-125 किग्रा/हेक्टेयर",
-        "50-60 किग्रा/हेक्टेयर",
         "150-180 किग्रा/हेक्टेयर",
-        "15-20 किग्रा/हेक्टेयर"
+        "15-20 किग्रा/हेक्टेयर",
+        "50-60 किग्रा/हेक्टेयर",
+        "100-125 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "गेहूं की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 100-125 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -242,10 +242,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing wheat under normal circumstances?",
         "options_en": [
-          "100-125 kg/hectare",
-          "50-60 kg/hectare",
           "150-180 kg/hectare",
-          "15-20 kg/hectare"
+          "15-20 kg/hectare",
+          "50-60 kg/hectare",
+          "100-125 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful wheat cultivation and achieving desired plant population is 100-125 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -257,8 +257,8 @@
       "options": [
         "75-80 किग्रा/हेक्टेयर",
         "40-50 किग्रा/हेक्टेयर",
-        "100-120 किग्रा/हेक्टेयर",
-        "10-15 किग्रा/हेक्टेयर"
+        "10-15 किग्रा/हेक्टेयर",
+        "100-120 किग्रा/हेक्टेयर"
       ],
       "correctIndex": 0,
       "explanation": "चना की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 75-80 किग्रा/हेक्टेयर है।",
@@ -272,8 +272,8 @@
         "options_en": [
           "75-80 kg/hectare",
           "40-50 kg/hectare",
-          "100-120 kg/hectare",
-          "10-15 kg/hectare"
+          "10-15 kg/hectare",
+          "100-120 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of gram and obtaining the desired plant population is 75-80 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -283,12 +283,12 @@
     {
       "question": "सामान्य परिस्थितियों में सरसों की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
+        "15-20 किग्रा/हेक्टेयर",
         "4-5 किग्रा/हेक्टेयर",
         "10-12 किग्रा/हेक्टेयर",
-        "15-20 किग्रा/हेक्टेयर",
         "1-2 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "सरसों की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 4-5 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -298,9 +298,9 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing mustard under normal circumstances?",
         "options_en": [
+          "15-20 kg/hectare",
           "4-5 kg/hectare",
           "10-12 kg/hectare",
-          "15-20 kg/hectare",
           "1-2 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful mustard cultivation and obtaining the desired plant population is 4-5 kg/hectare.",
@@ -311,12 +311,12 @@
     {
       "question": "सामान्य परिस्थितियों में मक्का की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "18-20 किग्रा/हेक्टेयर",
+        "50-60 किग्रा/हेक्टेयर",
         "8-10 किग्रा/हेक्टेयर",
         "30-40 किग्रा/हेक्टेयर",
-        "50-60 किग्रा/हेक्टेयर"
+        "18-20 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "मक्का की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 18-20 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -326,10 +326,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing maize under normal circumstances?",
         "options_en": [
-          "18-20 kg/hectare",
+          "50-60 kg/hectare",
           "8-10 kg/hectare",
           "30-40 kg/hectare",
-          "50-60 kg/hectare"
+          "18-20 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful maize cultivation and achieving desired plant population is 18-20 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -339,12 +339,12 @@
     {
       "question": "सामान्य परिस्थितियों में सोयाबीन की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "75-80 किग्रा/हेक्टेयर",
-        "30-40 किग्रा/हेक्टेयर",
         "120-150 किग्रा/हेक्टेयर",
-        "10-15 किग्रा/हेक्टेयर"
+        "10-15 किग्रा/हेक्टेयर",
+        "75-80 किग्रा/हेक्टेयर",
+        "30-40 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "सोयाबीन की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 75-80 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -354,10 +354,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing soybean under normal circumstances?",
         "options_en": [
-          "75-80 kg/hectare",
-          "30-40 kg/hectare",
           "120-150 kg/hectare",
-          "10-15 kg/hectare"
+          "10-15 kg/hectare",
+          "75-80 kg/hectare",
+          "30-40 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful soybean cultivation and achieving desired plant population is 75-80 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -368,8 +368,8 @@
       "question": "सामान्य परिस्थितियों में मूंग की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
         "15-20 किग्रा/हेक्टेयर",
-        "40-50 किग्रा/हेक्टेयर",
         "5-8 किग्रा/हेक्टेयर",
+        "40-50 किग्रा/हेक्टेयर",
         "80-100 किग्रा/हेक्टेयर"
       ],
       "correctIndex": 0,
@@ -383,8 +383,8 @@
         "question_en": "What should be the average seed rate per hectare for sowing of moong under normal circumstances?",
         "options_en": [
           "15-20 kg/hectare",
-          "40-50 kg/hectare",
           "5-8 kg/hectare",
+          "40-50 kg/hectare",
           "80-100 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of moong and obtaining the desired plant population is 15-20 kg/hectare.",
@@ -395,12 +395,12 @@
     {
       "question": "सामान्य परिस्थितियों में उड़द की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "15-20 किग्रा/हेक्टेयर",
+        "80-100 किग्रा/हेक्टेयर",
         "40-50 किग्रा/हेक्टेयर",
-        "5-8 किग्रा/हेक्टेयर",
-        "80-100 किग्रा/हेक्टेयर"
+        "15-20 किग्रा/हेक्टेयर",
+        "5-8 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "उड़द की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 15-20 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -410,10 +410,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing urad under normal circumstances?",
         "options_en": [
-          "15-20 kg/hectare",
+          "80-100 kg/hectare",
           "40-50 kg/hectare",
-          "5-8 kg/hectare",
-          "80-100 kg/hectare"
+          "15-20 kg/hectare",
+          "5-8 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of urad and obtaining the desired plant population is 15-20 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -425,8 +425,8 @@
       "options": [
         "4-5 किग्रा/हेक्टेयर",
         "12-15 किग्रा/हेक्टेयर",
-        "20-25 किग्रा/हेक्टेयर",
-        "1-2 किग्रा/हेक्टेयर"
+        "1-2 किग्रा/हेक्टेयर",
+        "20-25 किग्रा/हेक्टेयर"
       ],
       "correctIndex": 0,
       "explanation": "बाजरा की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 4-5 किग्रा/हेक्टेयर है।",
@@ -440,8 +440,8 @@
         "options_en": [
           "4-5 kg/hectare",
           "12-15 kg/hectare",
-          "20-25 kg/hectare",
-          "1-2 kg/hectare"
+          "1-2 kg/hectare",
+          "20-25 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of millet and obtaining the desired plant population is 4-5 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -451,12 +451,12 @@
     {
       "question": "सामान्य परिस्थितियों में आलू की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "25-30 क्विंटल/हेक्टेयर",
-        "10-12 क्विंटल/हेक्टेयर",
         "45-50 क्विंटल/हेक्टेयर",
-        "5-8 क्विंटल/हेक्टेयर"
+        "10-12 क्विंटल/हेक्टेयर",
+        "5-8 क्विंटल/हेक्टेयर",
+        "25-30 क्विंटल/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "आलू की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 25-30 क्विंटल/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -466,10 +466,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing potatoes under normal circumstances?",
         "options_en": [
-          "25-30 quintal/hectare",
-          "10-12 quintal/hectare",
           "45-50 quintal/hectare",
-          "5-8 quintal/hectare"
+          "10-12 quintal/hectare",
+          "5-8 quintal/hectare",
+          "25-30 quintal/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of potato and obtaining the desired plant population is 25-30 quintals/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -479,12 +479,12 @@
     {
       "question": "सामान्य परिस्थितियों में मटर की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "80-100 किग्रा/हेक्टेयर",
         "30-40 किग्रा/हेक्टेयर",
-        "120-150 किग्रा/हेक्टेयर",
-        "10-15 किग्रा/हेक्टेयर"
+        "80-100 किग्रा/हेक्टेयर",
+        "10-15 किग्रा/हेक्टेयर",
+        "120-150 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "मटर की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 80-100 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -494,10 +494,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing peas under normal circumstances?",
         "options_en": [
-          "80-100 kg/hectare",
           "30-40 kg/hectare",
-          "120-150 kg/hectare",
-          "10-15 kg/hectare"
+          "80-100 kg/hectare",
+          "10-15 kg/hectare",
+          "120-150 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful pea cultivation and achieving desired plant population is 80-100 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -507,12 +507,12 @@
     {
       "question": "सामान्य परिस्थितियों में जौ की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
-        "100 किग्रा/हेक्टेयर",
+        "20 किग्रा/हेक्टेयर",
         "50 किग्रा/हेक्टेयर",
-        "150 किग्रा/हेक्टेयर",
-        "20 किग्रा/हेक्टेयर"
+        "100 किग्रा/हेक्टेयर",
+        "150 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "जौ की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 100 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -522,10 +522,10 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing barley under normal circumstances?",
         "options_en": [
-          "100 kg/hectare",
+          "20 kg/hectare",
           "50 kg/hectare",
-          "150 kg/hectare",
-          "20 kg/hectare"
+          "100 kg/hectare",
+          "150 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of barley and achieving the desired plant population is 100 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -535,12 +535,12 @@
     {
       "question": "सामान्य परिस्थितियों में मसूर की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
+        "10-12 किग्रा/हेक्टेयर",
         "30-35 किग्रा/हेक्टेयर",
         "70-80 किग्रा/हेक्टेयर",
-        "10-12 किग्रा/हेक्टेयर",
         "100 किग्रा/हेक्टेयर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "मसूर की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 30-35 किग्रा/हेक्टेयर है।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -550,9 +550,9 @@
       "extra_data": {
         "question_en": "What should be the average seed rate per hectare for sowing lentils under normal circumstances?",
         "options_en": [
+          "10-12 kg/hectare",
           "30-35 kg/hectare",
           "70-80 kg/hectare",
-          "10-12 kg/hectare",
           "100 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful cultivation of lentil and obtaining the desired plant population is 30-35 kg/hectare.",
@@ -564,9 +564,9 @@
       "question": "सामान्य परिस्थितियों में सूरजमुखी की बुवाई के लिए प्रति हेक्टेयर औसत बीज दर (Seed Rate) कितनी होनी चाहिए?",
       "options": [
         "8-10 किग्रा/हेक्टेयर",
+        "40-50 किग्रा/हेक्टेयर",
         "20-25 किग्रा/हेक्टेयर",
-        "2-3 किग्रा/हेक्टेयर",
-        "40-50 किग्रा/हेक्टेयर"
+        "2-3 किग्रा/हेक्टेयर"
       ],
       "correctIndex": 0,
       "explanation": "सूरजमुखी की सफल खेती और वांछित पौध संख्या प्राप्त करने के लिए प्रति हेक्टेयर अनुशंसित बीज दर 8-10 किग्रा/हेक्टेयर है।",
@@ -579,9 +579,9 @@
         "question_en": "What should be the average seed rate per hectare for sowing sunflower under normal circumstances?",
         "options_en": [
           "8-10 kg/hectare",
+          "40-50 kg/hectare",
           "20-25 kg/hectare",
-          "2-3 kg/hectare",
-          "40-50 kg/hectare"
+          "2-3 kg/hectare"
         ],
         "explanation_en": "The recommended seed rate per hectare for successful sunflower cultivation and obtaining the desired plant population is 8-10 kg/hectare.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -592,8 +592,8 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 40 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "87 किग्रा",
-        "117 किग्रा",
         "67 किग्रा",
+        "117 किग्रा",
         "80 किग्रा"
       ],
       "correctIndex": 0,
@@ -607,8 +607,8 @@
         "question_en": "If a farmer has to apply 40 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "87 kg",
-          "117 kg",
           "67 kg",
+          "117 kg",
           "80 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (40 / 46) * 100 = 87 kg approx.",
@@ -619,12 +619,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 45 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "98 किग्रा",
-        "128 किग्रा",
         "78 किग्रा",
-        "90 किग्रा"
+        "98 किग्रा",
+        "90 किग्रा",
+        "128 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (45 / 46) * 100 = 98 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -634,10 +634,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 45 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "98 kg",
-          "128 kg",
           "78 kg",
-          "90 kg"
+          "98 kg",
+          "90 kg",
+          "128 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (45 / 46) * 100 = 98 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -647,12 +647,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 50 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "109 किग्रा",
-        "139 किग्रा",
         "89 किग्रा",
-        "100 किग्रा"
+        "100 किग्रा",
+        "139 किग्रा",
+        "109 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (50 / 46) * 100 = 109 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -662,10 +662,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 50 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "109 kg",
-          "139 kg",
           "89 kg",
-          "100 kg"
+          "100 kg",
+          "139 kg",
+          "109 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (50 / 46) * 100 = 109 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -675,12 +675,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 55 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "120 किग्रा",
-        "150 किग्रा",
         "100 किग्रा",
-        "110 किग्रा"
+        "150 किग्रा",
+        "110 किग्रा",
+        "120 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (55 / 46) * 100 = 120 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -690,10 +690,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 55 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "120 kg",
-          "150 kg",
           "100 kg",
-          "110 kg"
+          "150 kg",
+          "110 kg",
+          "120 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (55 / 46) * 100 = 120 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -703,12 +703,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 60 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "130 किग्रा",
+        "120 किग्रा",
         "160 किग्रा",
-        "110 किग्रा",
-        "120 किग्रा"
+        "130 किग्रा",
+        "110 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (60 / 46) * 100 = 130 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -718,10 +718,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 60 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "130 kg",
+          "120 kg",
           "160 kg",
-          "110 kg",
-          "120 kg"
+          "130 kg",
+          "110 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (60 / 46) * 100 = 130 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -731,12 +731,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 65 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "141 किग्रा",
         "171 किग्रा",
+        "141 किग्रा",
         "121 किग्रा",
         "130 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (65 / 46) * 100 = 141 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -746,8 +746,8 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 65 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "141 kg",
           "171 kg",
+          "141 kg",
           "121 kg",
           "130 kg"
         ],
@@ -759,12 +759,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 70 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
+        "140 किग्रा",
         "152 किग्रा",
-        "182 किग्रा",
         "132 किग्रा",
-        "140 किग्रा"
+        "182 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (70 / 46) * 100 = 152 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -774,10 +774,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 70 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
+          "140 kg",
           "152 kg",
-          "182 kg",
           "132 kg",
-          "140 kg"
+          "182 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (70 / 46) * 100 = 152 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -787,12 +787,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 75 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "163 किग्रा",
         "193 किग्रा",
-        "143 किग्रा",
-        "150 किग्रा"
+        "150 किग्रा",
+        "163 किग्रा",
+        "143 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (75 / 46) * 100 = 163 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -802,10 +802,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 75 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "163 kg",
           "193 kg",
-          "143 kg",
-          "150 kg"
+          "150 kg",
+          "163 kg",
+          "143 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (75 / 46) * 100 = 163 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -815,12 +815,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 80 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "174 किग्रा",
         "204 किग्रा",
-        "154 किग्रा",
-        "160 किग्रा"
+        "160 किग्रा",
+        "174 किग्रा",
+        "154 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (80 / 46) * 100 = 174 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -830,10 +830,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 80 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "174 kg",
           "204 kg",
-          "154 kg",
-          "160 kg"
+          "160 kg",
+          "174 kg",
+          "154 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (80 / 46) * 100 = 174 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -844,9 +844,9 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 85 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "185 किग्रा",
+        "170 किग्रा",
         "215 किग्रा",
-        "165 किग्रा",
-        "170 किग्रा"
+        "165 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (85 / 46) * 100 = 185 किग्रा लगभग।",
@@ -859,9 +859,9 @@
         "question_en": "If a farmer has to apply 85 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "185 kg",
+          "170 kg",
           "215 kg",
-          "165 kg",
-          "170 kg"
+          "165 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (85 / 46) * 100 = 185 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -871,12 +871,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 90 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "196 किग्रा",
-        "226 किग्रा",
+        "180 किग्रा",
         "176 किग्रा",
-        "180 किग्रा"
+        "226 किग्रा",
+        "196 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (90 / 46) * 100 = 196 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -886,10 +886,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 90 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "196 kg",
-          "226 kg",
+          "180 kg",
           "176 kg",
-          "180 kg"
+          "226 kg",
+          "196 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (90 / 46) * 100 = 196 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -899,12 +899,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 95 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "207 किग्रा",
-        "237 किग्रा",
         "187 किग्रा",
-        "190 किग्रा"
+        "237 किग्रा",
+        "190 किग्रा",
+        "207 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (95 / 46) * 100 = 207 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -914,10 +914,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 95 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "207 kg",
-          "237 kg",
           "187 kg",
-          "190 kg"
+          "237 kg",
+          "190 kg",
+          "207 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (95 / 46) * 100 = 207 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -927,12 +927,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 100 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "217 किग्रा",
+        "200 किग्रा",
         "247 किग्रा",
         "197 किग्रा",
-        "200 किग्रा"
+        "217 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (100 / 46) * 100 = 217 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -942,10 +942,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 100 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "217 kg",
+          "200 kg",
           "247 kg",
           "197 kg",
-          "200 kg"
+          "217 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (100 / 46) * 100 = 217 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -956,9 +956,9 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 105 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "228 किग्रा",
-        "258 किग्रा",
+        "210 किग्रा",
         "208 किग्रा",
-        "210 किग्रा"
+        "258 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (105 / 46) * 100 = 228 किग्रा लगभग।",
@@ -971,9 +971,9 @@
         "question_en": "If a farmer has to apply 105 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "228 kg",
-          "258 kg",
+          "210 kg",
           "208 kg",
-          "210 kg"
+          "258 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (105 / 46) * 100 = 228 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -983,12 +983,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 110 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "239 किग्रा",
         "269 किग्रा",
-        "219 किग्रा",
-        "220 किग्रा"
+        "239 किग्रा",
+        "220 किग्रा",
+        "219 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (110 / 46) * 100 = 239 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -998,10 +998,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 110 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "239 kg",
           "269 ​​kg",
-          "219 kg",
-          "220 kg"
+          "239 kg",
+          "220 kg",
+          "219 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (110 / 46) * 100 = 239 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1011,12 +1011,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 120 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
+        "241 किग्रा",
         "261 किग्रा",
         "291 किग्रा",
-        "241 किग्रा",
         "240 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (120 / 46) * 100 = 261 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1026,9 +1026,9 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 120 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
+          "241 kg",
           "261 kg",
           "291 kg",
-          "241 kg",
           "240 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (120 / 46) * 100 = 261 kg approx.",
@@ -1039,12 +1039,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 125 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
+        "252 किग्रा",
         "272 किग्रा",
         "302 किग्रा",
-        "252 किग्रा",
         "250 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (125 / 46) * 100 = 272 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1054,9 +1054,9 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 125 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
+          "252 kg",
           "272 kg",
           "302 kg",
-          "252 kg",
           "250 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (125 / 46) * 100 = 272 kg approx.",
@@ -1067,12 +1067,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 130 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "283 किग्रा",
         "313 किग्रा",
         "263 किग्रा",
-        "260 किग्रा"
+        "260 किग्रा",
+        "283 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (130 / 46) * 100 = 283 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1082,10 +1082,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 130 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "283 kg",
           "313 kg",
           "263 kg",
-          "260 kg"
+          "260 kg",
+          "283 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (130 / 46) * 100 = 283 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1096,9 +1096,9 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 135 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "293 किग्रा",
-        "323 किग्रा",
         "273 किग्रा",
-        "270 किग्रा"
+        "270 किग्रा",
+        "323 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (135 / 46) * 100 = 293 किग्रा लगभग।",
@@ -1111,9 +1111,9 @@
         "question_en": "If a farmer has to apply 135 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "293 kg",
-          "323 kg",
           "273 kg",
-          "270 kg"
+          "270 kg",
+          "323 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (135 / 46) * 100 = 293 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1124,9 +1124,9 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 140 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "304 किग्रा",
+        "280 किग्रा",
         "334 किग्रा",
-        "284 किग्रा",
-        "280 किग्रा"
+        "284 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (140 / 46) * 100 = 304 किग्रा लगभग।",
@@ -1139,9 +1139,9 @@
         "question_en": "If a farmer has to apply 140 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "304 kg",
+          "280 kg",
           "334 kg",
-          "284 kg",
-          "280 kg"
+          "284 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (140 / 46) * 100 = 304 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1151,12 +1151,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 145 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "315 किग्रा",
-        "345 किग्रा",
+        "290 किग्रा",
         "295 किग्रा",
-        "290 किग्रा"
+        "345 किग्रा",
+        "315 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (145 / 46) * 100 = 315 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1166,10 +1166,10 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 145 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "315 kg",
-          "345 kg",
+          "290 kg",
           "295 kg",
-          "290 kg"
+          "345 kg",
+          "315 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (145 / 46) * 100 = 315 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1179,12 +1179,12 @@
     {
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 150 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
-        "326 किग्रा",
-        "356 किग्रा",
         "306 किग्रा",
+        "356 किग्रा",
+        "326 किग्रा",
         "300 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (150 / 46) * 100 = 326 किग्रा लगभग।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1194,9 +1194,9 @@
       "extra_data": {
         "question_en": "If a farmer has to apply 150 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
-          "326 kg",
-          "356 kg",
           "306 kg",
+          "356 kg",
+          "326 kg",
           "300 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (150 / 46) * 100 = 326 kg approx.",
@@ -1208,9 +1208,9 @@
       "question": "यदि एक किसान को अपने 1 हेक्टेयर खेत में 155 किलोग्राम नाइट्रोजन (N) देना है, तो उसे बाजार से कितने किलोग्राम 'यूरिया' (Urea, 46% N) लाकर डालना होगा?",
       "options": [
         "337 किग्रा",
-        "367 किग्रा",
+        "310 किग्रा",
         "317 किग्रा",
-        "310 किग्रा"
+        "367 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "यूरिया में 46% नाइट्रोजन होता है। सूत्र: यूरिया की मात्रा = (वांछित नाइट्रोजन की मात्रा / 46) * 100 = (155 / 46) * 100 = 337 किग्रा लगभग।",
@@ -1223,9 +1223,9 @@
         "question_en": "If a farmer has to apply 155 kg of Nitrogen (N) in his 1 hectare field, then how many kg of 'Urea' (46% N) will he have to bring from the market?",
         "options_en": [
           "337 kg",
-          "367 kg",
+          "310 kg",
           "317 kg",
-          "310 kg"
+          "367 kg"
         ],
         "explanation_en": "Urea contains 46% nitrogen. Formula: Urea quantity = (Desired nitrogen quantity / 46) * 100 = (155 / 46) * 100 = 337 kg approx.",
         "raw_topic": "उर्वरक गणना"
@@ -1235,12 +1235,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 20 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "125 किग्रा",
         "175 किग्रा",
+        "125 किग्रा",
         "85 किग्रा",
         "60 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (20 / 16) * 100 = 125 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1250,8 +1250,8 @@
       "extra_data": {
         "question_en": "If a crop requires 20 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "125 kg",
           "175 kg",
+          "125 kg",
           "85 kg",
           "60 kg"
         ],
@@ -1263,12 +1263,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 25 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
+        "75 किग्रा",
         "156 किग्रा",
-        "206 किग्रा",
         "116 किग्रा",
-        "75 किग्रा"
+        "206 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (25 / 16) * 100 = 156 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1278,10 +1278,10 @@
       "extra_data": {
         "question_en": "If a crop requires 25 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
+          "75 kg",
           "156 kg",
-          "206 kg",
           "116 kg",
-          "75 kg"
+          "206 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (25 / 16) * 100 = 156 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1291,12 +1291,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 30 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "188 किग्रा",
-        "238 किग्रा",
+        "90 किग्रा",
         "148 किग्रा",
-        "90 किग्रा"
+        "188 किग्रा",
+        "238 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (30 / 16) * 100 = 188 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1306,10 +1306,10 @@
       "extra_data": {
         "question_en": "If a crop requires 30 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "188 kg",
-          "238 kg",
+          "90 kg",
           "148 kg",
-          "90 kg"
+          "188 kg",
+          "238 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (30 / 16) * 100 = 188 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1319,12 +1319,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 35 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "219 किग्रा",
         "269 किग्रा",
+        "219 किग्रा",
         "179 किग्रा",
         "105 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (35 / 16) * 100 = 219 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1334,8 +1334,8 @@
       "extra_data": {
         "question_en": "If a crop requires 35 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "219 kg",
           "269 ​​kg",
+          "219 kg",
           "179 kg",
           "105 kg"
         ],
@@ -1347,12 +1347,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 40 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "250 किग्रा",
-        "300 किग्रा",
         "210 किग्रा",
-        "120 किग्रा"
+        "300 किग्रा",
+        "120 किग्रा",
+        "250 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (40 / 16) * 100 = 250 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1362,10 +1362,10 @@
       "extra_data": {
         "question_en": "If a crop requires 40 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "250 kg",
-          "300 kg",
           "210 kg",
-          "120 kg"
+          "300 kg",
+          "120 kg",
+          "250 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (40 / 16) * 100 = 250 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1375,12 +1375,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 45 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "281 किग्रा",
         "331 किग्रा",
-        "241 किग्रा",
-        "135 किग्रा"
+        "281 किग्रा",
+        "135 किग्रा",
+        "241 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (45 / 16) * 100 = 281 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1390,10 +1390,10 @@
       "extra_data": {
         "question_en": "If a crop requires 45 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "281 kg",
           "331 kg",
-          "241 kg",
-          "135 kg"
+          "281 kg",
+          "135 kg",
+          "241 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (45 / 16) * 100 = 281 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1404,9 +1404,9 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 50 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "312 किग्रा",
-        "362 किग्रा",
+        "150 किग्रा",
         "272 किग्रा",
-        "150 किग्रा"
+        "362 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (50 / 16) * 100 = 312 किग्रा।",
@@ -1419,9 +1419,9 @@
         "question_en": "If a crop requires 50 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "312 kg",
-          "362 kg",
+          "150 kg",
           "272 kg",
-          "150 kg"
+          "362 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (50 / 16) * 100 = 312 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1432,8 +1432,8 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 55 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "344 किग्रा",
-        "394 किग्रा",
         "304 किग्रा",
+        "394 किग्रा",
         "165 किग्रा"
       ],
       "correctIndex": 0,
@@ -1447,8 +1447,8 @@
         "question_en": "If a crop requires 55 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "344 kg",
-          "394 kg",
           "304 kg",
+          "394 kg",
           "165 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (55 / 16) * 100 = 344 kg.",
@@ -1459,12 +1459,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 60 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "375 किग्रा",
-        "425 किग्रा",
         "335 किग्रा",
-        "180 किग्रा"
+        "180 किग्रा",
+        "425 किग्रा",
+        "375 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (60 / 16) * 100 = 375 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1474,10 +1474,10 @@
       "extra_data": {
         "question_en": "If a crop requires 60 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "375 kg",
-          "425 kg",
           "335 kg",
-          "180 kg"
+          "180 kg",
+          "425 kg",
+          "375 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (60 / 16) * 100 = 375 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1488,9 +1488,9 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 65 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "406 किग्रा",
+        "195 किग्रा",
         "456 किग्रा",
-        "366 किग्रा",
-        "195 किग्रा"
+        "366 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (65 / 16) * 100 = 406 किग्रा।",
@@ -1503,9 +1503,9 @@
         "question_en": "If a crop requires 65 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "406 kg",
+          "195 kg",
           "456 kg",
-          "366 kg",
-          "195 kg"
+          "366 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (65 / 16) * 100 = 406 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1516,9 +1516,9 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 70 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "438 किग्रा",
-        "488 किग्रा",
+        "210 किग्रा",
         "398 किग्रा",
-        "210 किग्रा"
+        "488 किग्रा"
       ],
       "correctIndex": 0,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (70 / 16) * 100 = 438 किग्रा।",
@@ -1531,9 +1531,9 @@
         "question_en": "If a crop requires 70 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "438 kg",
-          "488 kg",
+          "210 kg",
           "398 kg",
-          "210 kg"
+          "488 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (70 / 16) * 100 = 438 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1543,12 +1543,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 75 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "469 किग्रा",
+        "225 किग्रा",
         "519 किग्रा",
-        "429 किग्रा",
-        "225 किग्रा"
+        "469 किग्रा",
+        "429 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (75 / 16) * 100 = 469 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1558,10 +1558,10 @@
       "extra_data": {
         "question_en": "If a crop requires 75 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "469 kg",
+          "225 kg",
           "519 kg",
-          "429 kg",
-          "225 kg"
+          "469 kg",
+          "429 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (75 / 16) * 100 = 469 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1571,12 +1571,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 80 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "500 किग्रा",
-        "550 किग्रा",
         "460 किग्रा",
-        "240 किग्रा"
+        "240 किग्रा",
+        "500 किग्रा",
+        "550 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (80 / 16) * 100 = 500 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1586,10 +1586,10 @@
       "extra_data": {
         "question_en": "If a crop requires 80 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "500 kg",
-          "550 kg",
           "460 kg",
-          "240 kg"
+          "240 kg",
+          "500 kg",
+          "550 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (80 / 16) * 100 = 500 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1599,12 +1599,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 85 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "531 किग्रा",
-        "581 किग्रा",
         "491 किग्रा",
-        "255 किग्रा"
+        "531 किग्रा",
+        "255 किग्रा",
+        "581 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (85 / 16) * 100 = 531 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1614,10 +1614,10 @@
       "extra_data": {
         "question_en": "If a crop requires 85 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "531 kg",
-          "581 kg",
           "491 kg",
-          "255 kg"
+          "531 kg",
+          "255 kg",
+          "581 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (85 / 16) * 100 = 531 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1628,8 +1628,8 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 90 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "562 किग्रा",
-        "612 किग्रा",
         "522 किग्रा",
+        "612 किग्रा",
         "270 किग्रा"
       ],
       "correctIndex": 0,
@@ -1643,8 +1643,8 @@
         "question_en": "If a crop requires 90 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "562 kg",
-          "612 kg",
           "522 kg",
+          "612 kg",
           "270 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (90 / 16) * 100 = 562 kg.",
@@ -1655,12 +1655,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 95 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "594 किग्रा",
-        "644 किग्रा",
+        "285 किग्रा",
         "554 किग्रा",
-        "285 किग्रा"
+        "594 किग्रा",
+        "644 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (95 / 16) * 100 = 594 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1670,10 +1670,10 @@
       "extra_data": {
         "question_en": "If a crop requires 95 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "594 kg",
-          "644 kg",
+          "285 kg",
           "554 kg",
-          "285 kg"
+          "594 kg",
+          "644 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (95 / 16) * 100 = 594 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1684,8 +1684,8 @@
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 100 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
         "625 किग्रा",
-        "675 किग्रा",
         "585 किग्रा",
+        "675 किग्रा",
         "300 किग्रा"
       ],
       "correctIndex": 0,
@@ -1699,8 +1699,8 @@
         "question_en": "If a crop requires 100 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
           "625 kg",
-          "675 kg",
           "585 kg",
+          "675 kg",
           "300 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (100 / 16) * 100 = 625 kg.",
@@ -1711,12 +1711,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 105 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "656 किग्रा",
-        "706 किग्रा",
+        "315 किग्रा",
         "616 किग्रा",
-        "315 किग्रा"
+        "656 किग्रा",
+        "706 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (105 / 16) * 100 = 656 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1726,10 +1726,10 @@
       "extra_data": {
         "question_en": "If a crop requires 105 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "656 kg",
-          "706 kg",
+          "315 kg",
           "616 kg",
-          "315 kg"
+          "656 kg",
+          "706 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (105 / 16) * 100 = 656 kg.",
         "raw_topic": "उर्वरक गणना"
@@ -1739,12 +1739,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 110 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "688 किग्रा",
         "738 किग्रा",
         "648 किग्रा",
+        "688 किग्रा",
         "330 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (110 / 16) * 100 = 688 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1754,9 +1754,9 @@
       "extra_data": {
         "question_en": "If a crop requires 110 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "688 kg",
           "738 kg",
           "648 kg",
+          "688 kg",
           "330 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (110 / 16) * 100 = 688 kg.",
@@ -1767,12 +1767,12 @@
     {
       "question": "यदि किसी फसल के लिए प्रति हेक्टेयर 115 किलोग्राम फास्फोरस की आवश्यकता है, तो आवश्यक 'सिंगल सुपर फास्फेट' (SSP, 16% P2O5) की मात्रा क्या होगी?",
       "options": [
-        "719 किग्रा",
-        "769 किग्रा",
         "679 किग्रा",
+        "769 किग्रा",
+        "719 किग्रा",
         "345 किग्रा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "SSP में 16% फास्फोरस होता है। सूत्र: आवश्यक SSP = (वांछित फास्फोरस / 16) * 100 = (115 / 16) * 100 = 719 किग्रा।",
       "questionType": "mcq",
       "subCategory": "उर्वरक गणना",
@@ -1782,9 +1782,9 @@
       "extra_data": {
         "question_en": "If a crop requires 115 kg phosphorus per hectare, what will be the quantity of 'single super phosphate' (SSP, 16% P2O5) required?",
         "options_en": [
-          "719 kg",
-          "769 kg",
           "679 kg",
+          "769 kg",
+          "719 kg",
           "345 kg"
         ],
         "explanation_en": "SSP contains 16% phosphorus. Formula: Required SSP = (Desired Phosphorus / 16) * 100 = (115 / 16) * 100 = 719 kg.",
@@ -1795,12 +1795,12 @@
     {
       "question": "अम्लीय मृदा (Acidic Soil) के रासायनिक सुधार के लिए निम्नलिखित में से किस भूमि सुधारक (Soil Conditioner) का मुख्य रूप से उपयोग किया जाता है?",
       "options": [
-        "चूना (Lime)",
-        "जिप्सम",
         "पाइराइट",
+        "जिप्सम",
+        "चूना (Lime)",
         "यूरिया"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "अम्लीय मृदा (Acidic Soil) के सुधार के लिए चूना (Lime) का उपयोग किया जाता है जो मृदा पीएच (pH) को संतुलित करने और उसकी भौतिक संरचना को सुधारने में सहायक है।",
       "questionType": "mcq",
       "subCategory": "मृदा विज्ञान (Soil Science)",
@@ -1810,9 +1810,9 @@
       "extra_data": {
         "question_en": "Which of the following soil conditioners is mainly used for chemical improvement of acidic soil?",
         "options_en": [
-          "Lime",
-          "gypsum",
           "pyrite",
+          "gypsum",
+          "Lime",
           "urea"
         ],
         "explanation_en": "Lime is used to improve acidic soil, which is helpful in balancing soil pH and improving its physical structure.",
@@ -1823,12 +1823,12 @@
     {
       "question": "क्षारीय मृदा (Alkaline Soil) के रासायनिक सुधार के लिए निम्नलिखित में से किस भूमि सुधारक (Soil Conditioner) का मुख्य रूप से उपयोग किया जाता है?",
       "options": [
-        "जिप्सम (Gypsum)",
         "चूना",
         "अमोनियम सल्फेट",
-        "लीचिंग"
+        "लीचिंग",
+        "जिप्सम (Gypsum)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "क्षारीय मृदा (Alkaline Soil) के सुधार के लिए जिप्सम (Gypsum) का उपयोग किया जाता है जो मृदा पीएच (pH) को संतुलित करने और उसकी भौतिक संरचना को सुधारने में सहायक है।",
       "questionType": "mcq",
       "subCategory": "मृदा विज्ञान (Soil Science)",
@@ -1838,10 +1838,10 @@
       "extra_data": {
         "question_en": "Which of the following soil conditioners is mainly used for chemical improvement of alkaline soil?",
         "options_en": [
-          "Gypsum",
           "Lime",
           "ammonium sulphate",
-          "leaching"
+          "leaching",
+          "Gypsum"
         ],
         "explanation_en": "Gypsum is used to improve alkaline soil, which is helpful in balancing soil pH and improving its physical structure.",
         "raw_topic": "मृदा विज्ञान (Soil Science)"
@@ -1851,12 +1851,12 @@
     {
       "question": "लवणीय मृदा (Saline Soil) के रासायनिक सुधार के लिए निम्नलिखित में से किस भूमि सुधारक (Soil Conditioner) का मुख्य रूप से उपयोग किया जाता है?",
       "options": [
+        "उर्वरक डालना",
         "निक्षालन",
         "जिप्सम",
-        "चूना",
-        "उर्वरक डालना"
+        "चूना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "लवणीय मृदा (Saline Soil) के सुधार के लिए निक्षालन (Leaching / जल भराव करके पानी बाहर निकालना) का उपयोग किया जाता है जो मृदा पीएच (pH) को संतुलित करने और उसकी भौतिक संरचना को सुधारने में सहायक है। (Leaching / जल भराव करके पानी बाहर निकालना)",
       "questionType": "mcq",
       "subCategory": "मृदा विज्ञान (Soil Science)",
@@ -1866,10 +1866,10 @@
       "extra_data": {
         "question_en": "Which of the following soil conditioners is mainly used for chemical improvement of saline soil?",
         "options_en": [
+          "applying fertilizer",
           "Leaching (taking out water by flooding)",
           "gypsum",
-          "Lime",
-          "applying fertilizer"
+          "Lime"
         ],
         "explanation_en": "Leaching is used to improve saline soil, which is helpful in balancing the soil pH and improving its physical structure.",
         "raw_topic": "मृदा विज्ञान (Soil Science)"
@@ -1880,8 +1880,8 @@
       "question": "सोडिक मृदा (Sodic Soil) के रासायनिक सुधार के लिए निम्नलिखित में से किस भूमि सुधारक (Soil Conditioner) का मुख्य रूप से उपयोग किया जाता है?",
       "options": [
         "पाइराइट (Pyrite) या जिप्सम",
-        "चूना",
         "पोटाश",
+        "चूना",
         "गोबर की खाद"
       ],
       "correctIndex": 0,
@@ -1895,8 +1895,8 @@
         "question_en": "Which of the following soil conditioners is mainly used for chemical improvement of sodic soil?",
         "options_en": [
           "Pyrite or Gypsum",
-          "Lime",
           "potash",
+          "Lime",
           "cow dung Manure"
         ],
         "explanation_en": "To improve Sodic Soil, Pyrite or Gypsum is used which is helpful in balancing the soil pH and improving its physical structure.",
@@ -1909,8 +1909,8 @@
       "options": [
         "जस्ता (Zinc) की कमी",
         "नाइट्रोजन की कमी",
-        "कवक संक्रमण",
-        "जीवाणु संक्रमण"
+        "जीवाणु संक्रमण",
+        "कवक संक्रमण"
       ],
       "correctIndex": 0,
       "explanation": "धान (Rice) में 'खैरा रोग (Khaira)' रोग मुख्य रूप से जस्ता (Zinc) की कमी के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
@@ -1924,8 +1924,8 @@
         "options_en": [
           "Zinc deficiency",
           "nitrogen deficiency",
-          "fungal infection",
-          "bacterial infection"
+          "bacterial infection",
+          "fungal infection"
         ],
         "explanation_en": "'Khaira disease' in paddy is mainly caused by the deficiency of zinc. To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -1936,8 +1936,8 @@
       "question": "गेहूं (Wheat) की फसल में लगने वाला प्रसिद्ध 'करनाल बंट (Karnal Bunt)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
         "कवक (Tilletia indica)",
-        "जीवाणु",
         "विषाणु",
+        "जीवाणु",
         "जस्ता की कमी"
       ],
       "correctIndex": 0,
@@ -1951,8 +1951,8 @@
         "question_en": "What is the main cause or pathogen of the famous 'Karnal Bunt' disease in wheat crop?",
         "options_en": [
           "Fungus (Tilletia indica)",
-          "bacteria",
           "virus",
+          "bacteria",
           "zinc deficiency"
         ],
         "explanation_en": "'Karnal Bunt' disease in wheat is mainly caused by fungus (Tilletia indica). To control it, fungicide or zinc sulphate is sprayed.",
@@ -1964,8 +1964,8 @@
       "question": "गेहूं (Wheat) की फसल में लगने वाला प्रसिद्ध 'गेरूई/रस्ट (Rust)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
         "कवक (Puccinia recondita)",
-        "जीवाणु",
         "सूत्रकृमि",
+        "जीवाणु",
         "तांबे की कमी"
       ],
       "correctIndex": 0,
@@ -1979,8 +1979,8 @@
         "question_en": "What is the main cause or pathogen of the famous 'Rust' disease in wheat crop?",
         "options_en": [
           "Fungus (Puccinia recondita)",
-          "bacteria",
           "Nematode",
+          "bacteria",
           "copper deficiency"
         ],
         "explanation_en": "'Rust' disease in wheat is mainly caused by fungus (Puccinia recondita). To control it, fungicide or zinc sulphate is sprayed.",
@@ -1991,12 +1991,12 @@
     {
       "question": "गन्ना (Sugarcane) की फसल में लगने वाला प्रसिद्ध 'लाल सड़न रोग (Red Rot)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "कवक (Colletotrichum falcatum)",
         "जीवाणु",
-        "विषाणु",
-        "बोरॉन की कमी"
+        "बोरॉन की कमी",
+        "कवक (Colletotrichum falcatum)",
+        "विषाणु"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "गन्ना (Sugarcane) में 'लाल सड़न रोग (Red Rot)' रोग मुख्य रूप से कवक (Colletotrichum falcatum) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2006,10 +2006,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Red Rot' disease in sugarcane crop?",
         "options_en": [
-          "Fungus (Colletotrichum falcatum)",
           "bacteria",
-          "virus",
-          "boron deficiency"
+          "boron deficiency",
+          "Fungus (Colletotrichum falcatum)",
+          "virus"
         ],
         "explanation_en": "'Red Rot' disease in sugarcane is mainly caused by fungus (Colletotrichum falcatum). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2019,12 +2019,12 @@
     {
       "question": "आलू (Potato) की फसल में लगने वाला प्रसिद्ध 'अगेती झुलसा (Early Blight)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "कवक (Alternaria solani)",
-        "जीवाणु",
+        "पोटाश की कमी",
         "माइकोप्लाज्मा",
-        "पोटाश की कमी"
+        "जीवाणु",
+        "कवक (Alternaria solani)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "आलू (Potato) में 'अगेती झुलसा (Early Blight)' रोग मुख्य रूप से कवक (Alternaria solani) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2034,10 +2034,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Early Blight' disease in potato crop?",
         "options_en": [
-          "Fungus (Alternaria solani)",
-          "bacteria",
+          "potash deficiency",
           "mycoplasma",
-          "potash deficiency"
+          "bacteria",
+          "Fungus (Alternaria solani)"
         ],
         "explanation_en": "'Early Blight' disease in potato is mainly caused by fungus (Alternaria solani). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2047,12 +2047,12 @@
     {
       "question": "आलू (Potato) की फसल में लगने वाला प्रसिद्ध 'पछेती झुलसा (Late Blight)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "कवक (Phytophthora infestans)",
-        "जीवाणु",
         "विषाणु",
-        "सिंचाई की कमी"
+        "जीवाणु",
+        "सिंचाई की कमी",
+        "कवक (Phytophthora infestans)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "आलू (Potato) में 'पछेती झुलसा (Late Blight)' रोग मुख्य रूप से कवक (Phytophthora infestans) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2062,10 +2062,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Late Blight' disease of potato crop?",
         "options_en": [
-          "Fungus (Phytophthora infestans)",
-          "bacteria",
           "virus",
-          "lack of irrigation"
+          "bacteria",
+          "lack of irrigation",
+          "Fungus (Phytophthora infestans)"
         ],
         "explanation_en": "'Late Blight' disease in potato is mainly caused by fungus (Phytophthora infestans). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2075,12 +2075,12 @@
     {
       "question": "चना (Chickpea) की फसल में लगने वाला प्रसिद्ध 'उकठा रोग (Wilt)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
+        "पानी की अधिकता",
         "कवक (Fusarium oxysporum)",
         "जीवाणु",
-        "लोहे की कमी",
-        "पानी की अधिकता"
+        "लोहे की कमी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "चना (Chickpea) में 'उकठा रोग (Wilt)' रोग मुख्य रूप से कवक (Fusarium oxysporum) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2090,10 +2090,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Wilt' disease of chickpea crop?",
         "options_en": [
+          "excess of water",
           "Fungus (Fusarium oxysporum)",
           "bacteria",
-          "iron deficiency",
-          "excess of water"
+          "iron deficiency"
         ],
         "explanation_en": "'Wilt' disease in chickpea is mainly caused by fungus (Fusarium oxysporum). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2103,12 +2103,12 @@
     {
       "question": "सरसों (Mustard) की फसल में लगने वाला प्रसिद्ध 'सफेद गेरूई (White Rust)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "कवक (Albugo candida)",
         "जीवाणु",
-        "विषाणु",
-        "नाइट्रोजन की कमी"
+        "कवक (Albugo candida)",
+        "नाइट्रोजन की कमी",
+        "विषाणु"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "सरसों (Mustard) में 'सफेद गेरूई (White Rust)' रोग मुख्य रूप से कवक (Albugo candida) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2118,10 +2118,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'White Rust' disease in mustard crop?",
         "options_en": [
-          "Fungus (Albugo candida)",
           "bacteria",
-          "virus",
-          "nitrogen deficiency"
+          "Fungus (Albugo candida)",
+          "nitrogen deficiency",
+          "virus"
         ],
         "explanation_en": "'White Rust' disease in mustard is mainly caused by fungus (Albugo candida). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2131,12 +2131,12 @@
     {
       "question": "बाजरा (Bajra) की फसल में लगने वाला प्रसिद्ध 'अरगट रोग (Ergot)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "कवक (Claviceps fusiformis)",
-        "जीवाणु",
+        "फास्फोरस की कमी",
         "विषाणु",
-        "फास्फोरस की कमी"
+        "जीवाणु",
+        "कवक (Claviceps fusiformis)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "बाजरा (Bajra) में 'अरगट रोग (Ergot)' रोग मुख्य रूप से कवक (Claviceps fusiformis) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2146,10 +2146,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Ergot disease' of millet crop?",
         "options_en": [
-          "Fungus (Claviceps fusiformis)",
-          "bacteria",
+          "phosphorus deficiency",
           "virus",
-          "phosphorus deficiency"
+          "bacteria",
+          "Fungus (Claviceps fusiformis)"
         ],
         "explanation_en": "Ergot disease in millet is mainly caused by fungus (Claviceps fusiformis). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2159,12 +2159,12 @@
     {
       "question": "कपास (Cotton) की फसल में लगने वाला प्रसिद्ध 'ब्लैक आर्म (Black Arm)' रोग का मुख्य कारण या रोगजनक (Pathogen) क्या है?",
       "options": [
-        "जीवाणु (Xanthomonas)",
-        "कवक",
         "विषाणु",
-        "सूत्रकृमि"
+        "सूत्रकृमि",
+        "जीवाणु (Xanthomonas)",
+        "कवक"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "कपास (Cotton) में 'ब्लैक आर्म (Black Arm)' रोग मुख्य रूप से जीवाणु (Xanthomonas) के कारण होता है। इसके नियंत्रण के लिए कवकनाशी या जिंक सल्फेट का छिड़काव किया जाता है।",
       "questionType": "mcq",
       "subCategory": "पादप रोग विज्ञान (Plant Pathology)",
@@ -2174,10 +2174,10 @@
       "extra_data": {
         "question_en": "What is the main cause or pathogen of the famous 'Black Arm' disease in cotton crop?",
         "options_en": [
-          "Bacteria (Xanthomonas)",
-          "fungus",
           "virus",
-          "Nematode"
+          "Nematode",
+          "Bacteria (Xanthomonas)",
+          "fungus"
         ],
         "explanation_en": "'Black Arm' disease in cotton is mainly caused by bacteria (Xanthomonas). To control it, fungicide or zinc sulphate is sprayed.",
         "raw_topic": "पादप रोग विज्ञान (Plant Pathology)"
@@ -2188,9 +2188,9 @@
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'अल्फांसो, दशहरी, चौंसा, आम्रपाली' किस फसल से संबंधित हैं?",
       "options": [
         "आम (Mango)",
+        "लीची",
         "सेब",
-        "पपीता",
-        "लीची"
+        "पपीता"
       ],
       "correctIndex": 0,
       "explanation": "ये सभी किस्में 'आम (Mango)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
@@ -2203,9 +2203,9 @@
         "question_en": "Under horticulture, the famous varieties 'Alphonso, Dussehri, Chaunsa, Amrapali' are related to which crop?",
         "options_en": [
           "Mango",
+          "litchi",
           "Apple",
-          "Papaya",
-          "litchi"
+          "Papaya"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Mango', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2215,12 +2215,12 @@
     {
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'कुफरी चंद्रमुखी, कुफरी ज्योति, कुफरी सिंदूरी' किस फसल से संबंधित हैं?",
       "options": [
-        "आलू (Potato)",
         "टमाटर",
+        "शकरकंद",
         "बैंगन",
-        "शकरकंद"
+        "आलू (Potato)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "ये सभी किस्में 'आलू (Potato)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
       "questionType": "mcq",
       "subCategory": "उद्यान विज्ञान (Horticulture)",
@@ -2230,10 +2230,10 @@
       "extra_data": {
         "question_en": "Under horticulture, the famous varieties 'Kufri Chandramukhi, Kufri Jyoti, Kufri Sindoori' are related to which crop?",
         "options_en": [
-          "Potato",
           "Tomato",
+          "sweet potatoes",
           "Eggplant",
-          "sweet potatoes"
+          "Potato"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Potato', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2243,12 +2243,12 @@
     {
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'पूसा रूबी, अर्का विकास, पूसा गौरव' किस फसल से संबंधित हैं?",
       "options": [
-        "टमाटर (Tomato)",
-        "मिर्च",
         "गोभी",
+        "मिर्च",
+        "टमाटर (Tomato)",
         "भिंडी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "ये सभी किस्में 'टमाटर (Tomato)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
       "questionType": "mcq",
       "subCategory": "उद्यान विज्ञान (Horticulture)",
@@ -2258,9 +2258,9 @@
       "extra_data": {
         "question_en": "Under horticulture, the famous varieties 'Pusa Ruby, Arka Vikas, Pusa Gaurav' are related to which crop?",
         "options_en": [
-          "Tomato",
-          "chili",
           "Cauliflower",
+          "chili",
+          "Tomato",
           "ladyfinger"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Tomato', which are grown in different regions of the country.",
@@ -2272,8 +2272,8 @@
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'रेड डिलीशियस, रॉयल डिलीशियस, गोल्डन डिलीशियस' किस फसल से संबंधित हैं?",
       "options": [
         "सेब (Apple)",
-        "नाशपाती",
         "आड़ू",
+        "नाशपाती",
         "खुबानी"
       ],
       "correctIndex": 0,
@@ -2287,8 +2287,8 @@
         "question_en": "Under horticulture, the famous varieties 'Red Delicious, Royal Delicious, Golden Delicious' are related to which crop?",
         "options_en": [
           "Apple",
-          "Pear",
           "peach",
+          "Pear",
           "Apricot"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Apple', which are grown in different regions of the country.",
@@ -2299,12 +2299,12 @@
     {
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'शाही, देहरादून, रोज सेंटेड' किस फसल से संबंधित हैं?",
       "options": [
-        "लीची (Litchi)",
-        "आम",
         "पपीता",
-        "अमरूद"
+        "अमरूद",
+        "आम",
+        "लीची (Litchi)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "ये सभी किस्में 'लीची (Litchi)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
       "questionType": "mcq",
       "subCategory": "उद्यान विज्ञान (Horticulture)",
@@ -2314,10 +2314,10 @@
       "extra_data": {
         "question_en": "Under horticulture, the famous varieties 'Shahi, Dehradun, Rose Scented' are related to which crop?",
         "options_en": [
-          "Litchi",
-          "Mango",
           "Papaya",
-          "Guava"
+          "Guava",
+          "Mango",
+          "Litchi"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Litchi', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2328,9 +2328,9 @@
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'पूसा नन्हा, पूसा ड्वार्फ, हनी ड्यू' किस फसल से संबंधित हैं?",
       "options": [
         "पपीता (Papaya)",
+        "लीची",
         "केला",
-        "अंगूर",
-        "लीची"
+        "अंगूर"
       ],
       "correctIndex": 0,
       "explanation": "ये सभी किस्में 'पपीता (Papaya)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
@@ -2343,9 +2343,9 @@
         "question_en": "Under horticulture, the famous varieties 'Pusa Nanha, Pusa Dwarf, Honey Dew' are related to which crop?",
         "options_en": [
           "Papaya",
+          "litchi",
           "banana",
-          "Grape",
-          "litchi"
+          "Grape"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Papaya', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2355,12 +2355,12 @@
     {
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'इलाहाबाद सफेदा, लखनऊ-49 (सरदार), ललित' किस फसल से संबंधित हैं?",
       "options": [
-        "अमरूद (Guava)",
         "आम",
-        "नींबू",
-        "संतरा"
+        "संतरा",
+        "अमरूद (Guava)",
+        "नींबू"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "ये सभी किस्में 'अमरूद (Guava)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
       "questionType": "mcq",
       "subCategory": "उद्यान विज्ञान (Horticulture)",
@@ -2370,10 +2370,10 @@
       "extra_data": {
         "question_en": "Under horticulture, the famous varieties 'Allahabad Safeda, Lucknow-49 (Sardar), Lalit' are related to which crop?",
         "options_en": [
-          "Guava",
           "Mango",
-          "Lemon",
-          "Orange"
+          "Orange",
+          "Guava",
+          "Lemon"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Guava', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2383,12 +2383,12 @@
     {
       "question": "उद्यानिकी के अंतर्गत प्रसिद्ध किस्में 'अर्का अनामिका, पूसा सावनी' किस फसल से संबंधित हैं?",
       "options": [
-        "भिंडी (Okra)",
-        "बैंगन",
         "मिर्च",
-        "कद्दू"
+        "बैंगन",
+        "कद्दू",
+        "भिंडी (Okra)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "ये सभी किस्में 'भिंडी (Okra)' की व्यावसायिक और उन्नत किस्में हैं, जो देश के विभिन्न क्षेत्रों में उगाई जाती हैं।",
       "questionType": "mcq",
       "subCategory": "उद्यान विज्ञान (Horticulture)",
@@ -2398,10 +2398,10 @@
       "extra_data": {
         "question_en": "Under horticulture, the famous varieties 'Arka Anamika, Pusa Sawani' are related to which crop?",
         "options_en": [
-          "Okra",
-          "Eggplant",
           "chili",
-          "Pumpkin"
+          "Eggplant",
+          "Pumpkin",
+          "Okra"
         ],
         "explanation_en": "All these varieties are commercial and improved varieties of 'Okra', which are grown in different regions of the country.",
         "raw_topic": "उद्यान विज्ञान (Horticulture)"
@@ -2411,12 +2411,12 @@
     {
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'मुर्राह (Murrah)' किस पशु की उन्नत नस्ल है?",
       "options": [
-        "भैंस",
-        "गाय",
         "बकरी",
+        "गाय",
+        "भैंस",
         "भेड़"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "यह भैंस की विश्व प्रसिद्ध नस्ल है जो दूध में उच्च वसा (Fat) और काले रंग के लिए 'ब्लैक गोल्ड' भी कहलाती है।",
       "questionType": "mcq",
       "subCategory": "पशुपालन (Animal Husbandry)",
@@ -2426,9 +2426,9 @@
       "extra_data": {
         "question_en": "'Murrah', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
-          "Buffalo",
-          "Cow",
           "goat",
+          "Cow",
+          "Buffalo",
           "lamb"
         ],
         "explanation_en": "This is a world famous breed of buffalo which is also called 'Black Gold' for the high fat and black color of milk.",
@@ -2439,12 +2439,12 @@
     {
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'साहीवाल (Sahiwal)' किस पशु की उन्नत नस्ल है?",
       "options": [
-        "गाय",
-        "भैंस",
+        "ऊँट",
         "बकरी",
-        "ऊँट"
+        "भैंस",
+        "गाय"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यह भारत की सर्वश्रेष्ठ स्वदेशी दुधारू गाय की नस्ल है, जिसके दूध में सर्वाधिक मिठास होती है।",
       "questionType": "mcq",
       "subCategory": "पशुपालन (Animal Husbandry)",
@@ -2454,10 +2454,10 @@
       "extra_data": {
         "question_en": "'Sahiwal', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
-          "Cow",
-          "Buffalo",
+          "camel",
           "goat",
-          "camel"
+          "Buffalo",
+          "Cow"
         ],
         "explanation_en": "This is the best indigenous milch cow breed of India, whose milk has maximum sweetness.",
         "raw_topic": "पशुपालन (Animal Husbandry)"
@@ -2468,8 +2468,8 @@
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'जमुनापारी (Jamunapari)' किस पशु की उन्नत नस्ल है?",
       "options": [
         "बकरी",
-        "भेड़",
         "भैंस",
+        "भेड़",
         "गाय"
       ],
       "correctIndex": 0,
@@ -2483,8 +2483,8 @@
         "question_en": "'Jamunapari', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
           "goat",
-          "lamb",
           "Buffalo",
+          "lamb",
           "Cow"
         ],
         "explanation_en": "It is an improved dual-purpose (milk and meat) breed of goat with long and hanging ears.",
@@ -2495,12 +2495,12 @@
     {
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'लोही (Lohi)' किस पशु की उन्नत नस्ल है?",
       "options": [
-        "भेड़",
         "बकरी",
+        "भैंस",
         "गाय",
-        "भैंस"
+        "भेड़"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यह भेड़ की एक उत्कृष्ट नस्ल है जो मांस और अच्छी गुणवत्ता वाली ऊन उत्पादन के लिए जानी जाती है।",
       "questionType": "mcq",
       "subCategory": "पशुपालन (Animal Husbandry)",
@@ -2510,10 +2510,10 @@
       "extra_data": {
         "question_en": "'Lohi', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
-          "lamb",
           "goat",
+          "Buffalo",
           "Cow",
-          "Buffalo"
+          "lamb"
         ],
         "explanation_en": "It is an excellent breed of sheep known for meat and good quality wool production.",
         "raw_topic": "पशुपालन (Animal Husbandry)"
@@ -2523,12 +2523,12 @@
     {
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'गीर (Gir)' किस पशु की उन्नत नस्ल है?",
       "options": [
-        "गाय",
         "भैंस",
-        "बकरी",
-        "भेड़"
+        "गाय",
+        "भेड़",
+        "बकरी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "यह गुजरात के गिर वनों से संबंधित गाय की एक प्रमुख दुधारू नस्ल है।",
       "questionType": "mcq",
       "subCategory": "पशुपालन (Animal Husbandry)",
@@ -2538,10 +2538,10 @@
       "extra_data": {
         "question_en": "'Gir', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
-          "Cow",
           "Buffalo",
-          "goat",
-          "lamb"
+          "Cow",
+          "lamb",
+          "goat"
         ],
         "explanation_en": "It is a major milch breed of cow belonging to the Gir forests of Gujarat.",
         "raw_topic": "पशुपालन (Animal Husbandry)"
@@ -2551,12 +2551,12 @@
     {
       "question": "पशुपालन और डेयरी विज्ञान के अंतर्गत प्रसिद्ध 'थारपारकर (Tharparkar)' किस पशु की उन्नत नस्ल है?",
       "options": [
-        "गाय",
-        "भैंस",
         "बकरी",
-        "भेड़"
+        "भेड़",
+        "भैंस",
+        "गाय"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "यह राजस्थान के थार रेगिस्तान से संबंधित गाय की एक प्रसिद्ध द्विप्रयोजनी नस्ल है जो अत्यधिक गर्मी सहने में सक्षम है।",
       "questionType": "mcq",
       "subCategory": "पशुपालन (Animal Husbandry)",
@@ -2566,10 +2566,10 @@
       "extra_data": {
         "question_en": "'Tharparkar', famous under animal husbandry and dairy science, is an advanced breed of which animal?",
         "options_en": [
-          "Cow",
-          "Buffalo",
           "goat",
-          "lamb"
+          "lamb",
+          "Buffalo",
+          "Cow"
         ],
         "explanation_en": "It is a famous dual-purpose breed of cow belonging to the Thar Desert of Rajasthan which is capable of withstanding extreme heat.",
         "raw_topic": "पशुपालन (Animal Husbandry)"
@@ -2609,8 +2609,8 @@
       "options": [
         "200%",
         "100%",
-        "300%",
-        "150%"
+        "150%",
+        "300%"
       ],
       "correctIndex": 0,
       "explanation": "1 वर्ष में 2 फसलें उगाए जाने के कारण फसल चक्र तीव्रता = (2/1) * 100 = 200%।",
@@ -2624,8 +2624,8 @@
         "options_en": [
           "200%",
           "100%",
-          "300%",
-          "150%"
+          "150%",
+          "300%"
         ],
         "explanation_en": "Crop cycle intensity due to 2 crops being grown in 1 year = (2/1) * 100 = 200%.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -2635,12 +2635,12 @@
     {
       "question": "फसल चक्र 'मक्का - आलू - प्याज' की फसल चक्र तीव्रता (Crop Rotation Intensity) कितने प्रतिशत होगी?",
       "options": [
-        "300%",
         "150%",
+        "400%",
         "200%",
-        "400%"
+        "300%"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "1 वर्ष में 3 फसलें उगाई जाती हैं, इसलिए फसल चक्र तीव्रता = (3/1) * 100 = 300%।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -2650,10 +2650,10 @@
       "extra_data": {
         "question_en": "What percent will be the crop rotation intensity of the crop cycle 'Maize-Potato-Onion'?",
         "options_en": [
-          "300%",
           "150%",
+          "400%",
           "200%",
-          "400%"
+          "300%"
         ],
         "explanation_en": "3 crops are grown in 1 year, hence crop cycle intensity = (3/1) * 100 = 300%.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -2663,12 +2663,12 @@
     {
       "question": "फसल चक्र 'धान - सरसों - मूंग' की फसल चक्र तीव्रता (Crop Rotation Intensity) कितने प्रतिशत होगी?",
       "options": [
-        "300%",
-        "100%",
         "200%",
+        "100%",
+        "300%",
         "400%"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "1 वर्ष में 3 फसलें उगाई जाती हैं, इसलिए तीव्रता = (3/1) * 100 = 300%।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -2678,9 +2678,9 @@
       "extra_data": {
         "question_en": "What percent will be the Crop Rotation Intensity of the crop cycle 'Paddy-Mustard-Moong'?",
         "options_en": [
-          "300%",
-          "100%",
           "200%",
+          "100%",
+          "300%",
           "400%"
         ],
         "explanation_en": "3 crops are grown in 1 year, hence intensity = (3/1) * 100 = 300%.",
@@ -2691,12 +2691,12 @@
     {
       "question": "फसल चक्र 'मक्का - गन्ना (दो वर्षीय) - पेड़ी' की फसल चक्र तीव्रता (Crop Rotation Intensity) कितने प्रतिशत होगी?",
       "options": [
+        "100%",
         "150%",
-        "300%",
         "200%",
-        "100%"
+        "300%"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "2 वर्षों में 3 फसलें उगाई जाती हैं (मक्का, गन्ना, पेड़ी), इसलिए तीव्रता = (3/2) * 100 = 150%।",
       "questionType": "mcq",
       "subCategory": "सस्य विज्ञान (Agronomy)",
@@ -2706,10 +2706,10 @@
       "extra_data": {
         "question_en": "What percent will be the crop rotation intensity of the crop cycle 'Maize - Sugarcane (two-year old) - Paddy'?",
         "options_en": [
+          "100%",
           "150%",
-          "300%",
           "200%",
-          "100%"
+          "300%"
         ],
         "explanation_en": "3 crops are grown in 2 years (maize, sugarcane, paddy), hence intensity = (3/2) * 100 = 150%.",
         "raw_topic": "सस्य विज्ञान (Agronomy)"
@@ -2719,12 +2719,12 @@
     {
       "question": "कृषि विज्ञान के अंतर्गत निम्नलिखित में से कौन सा प्राथमिक भूपरिष्करण (Primary Tillage) यंत्र का उदाहरण है?",
       "options": [
-        "मिट्टी पलटने वाला हल (M.B. Plough)",
+        "रोटावेटर",
         "कल्टीवेटर",
         "डिस्क हैरो",
-        "रोटावेटर"
+        "मिट्टी पलटने वाला हल (M.B. Plough)"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "मिट्टी पलटने वाला हल प्राथमिक भूपरिष्करण का यंत्र है जिसका उपयोग खेत की पहली जुताई और मिट्टी को पलटने के लिए किया जाता है। बाकी कल्टीवेटर और डिस्क हैरो द्वितीयक भूपरिष्करण (Secondary Tillage) के यंत्र हैं।",
       "questionType": "mcq",
       "subCategory": "कृषि अभियांत्रिकी (Ag Engineering)",
@@ -2734,10 +2734,10 @@
       "extra_data": {
         "question_en": "Under agricultural science, which of the following is an example of primary tillage device?",
         "options_en": [
-          "M.B. Plough",
+          "rotavator",
           "cultivator",
           "disc harrow",
-          "rotavator"
+          "M.B. Plough"
         ],
         "explanation_en": "The soil turning plow is the primary tillage implement used for the first plowing of the field and turning the soil. Rest of the cultivators and disc harrows are instruments of secondary tillage.",
         "raw_topic": "कृषि अभियांत्रिकी (Ag Engineering)"
@@ -2747,12 +2747,12 @@
     {
       "question": "औली किस गतिविधि के लिए विशेष रूप से प्रसिद्ध है?",
       "options": [
+        "कोयला खनन",
         "स्कीइंग",
-        "समुद्री नौकायन",
         "रेगिस्तानी रैली",
-        "कोयला खनन"
+        "समुद्री नौकायन"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "चमोली का औली हिमालयी ढलानों और बर्फ के कारण स्कीइंग तथा शीतकालीन पर्यटन के लिए प्रसिद्ध है।",
       "subCategory": "उत्तराखंड के पर्यटन स्थल",
       "questionType": "mcq",
@@ -2765,10 +2765,10 @@
       "extra_data": {
         "question_en": "For which activity is Auli especially famous?",
         "options_en": [
+          "coal mining",
           "skiing",
-          "sea ​​sailing",
           "desert rally",
-          "coal mining"
+          "sea ​​sailing"
         ],
         "explanation_en": "Auli of Chamoli is famous for skiing and winter tourism due to the Himalayan slopes and snow.",
         "raw_topic": "उत्तराखंड के पर्यटन स्थल"
@@ -2778,12 +2778,12 @@
     {
       "question": "मुनस्यारी किस जिले में स्थित प्रसिद्ध पर्वतीय स्थल है?",
       "options": [
+        "उत्तरकाशी",
         "पिथौरागढ़",
-        "चमोली",
         "अल्मोड़ा",
-        "उत्तरकाशी"
+        "चमोली"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "मुनस्यारी पिथौरागढ़ जिले में मिलम और पंचाचूली क्षेत्र के निकट स्थित है।",
       "subCategory": "उत्तराखंड के पर्यटन स्थल",
       "questionType": "mcq",
@@ -2796,10 +2796,10 @@
       "extra_data": {
         "question_en": "Munsiyari is a famous hill station located in which district?",
         "options_en": [
+          "Uttarkashi",
           "Pithoragarh",
-          "Chamoli",
           "Almora",
-          "Uttarkashi"
+          "Chamoli"
         ],
         "explanation_en": "Munsiyari is located near Milam and Panchachuli area in Pithoragarh district.",
         "raw_topic": "उत्तराखंड के पर्यटन स्थल"
@@ -2809,12 +2809,12 @@
     {
       "question": "उत्तराखंड की पर्वतीय कृषि की प्रमुख विशेषता क्या है?",
       "options": [
+        "समुद्री ज्वारीय खेती",
         "सीढ़ीदार खेत",
-        "विशाल समतल सिंचित खेत",
         "रेगिस्तानी चरागाह",
-        "समुद्री ज्वारीय खेती"
+        "विशाल समतल सिंचित खेत"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "ढालों पर मिट्टी और पानी को रोकने के लिए सीढ़ीदार खेत बनाए जाते हैं।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -2827,10 +2827,10 @@
       "extra_data": {
         "question_en": "What is the main feature of hill agriculture of Uttarakhand?",
         "options_en": [
+          "sea ​​tide farming",
           "terraced fields",
-          "large flat irrigated fields",
           "desert grassland",
-          "sea ​​tide farming"
+          "large flat irrigated fields"
         ],
         "explanation_en": "Terraced fields are created on the slopes to retain soil and water.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -2871,12 +2871,12 @@
     {
       "question": "उत्तराखंड के मैदानी भागों में निम्न में से कौन-सी फसल प्रमुख है?",
       "options": [
-        "गेहूँ",
-        "केसर",
         "कॉफी",
-        "रबर"
+        "रबर",
+        "केसर",
+        "गेहूँ"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "तराई और मैदानी भागों में गेहूँ, धान और गन्ना जैसी फसलें प्रमुख हैं।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -2889,10 +2889,10 @@
       "extra_data": {
         "question_en": "Which of the following crops is prominent in the plains of Uttarakhand?",
         "options_en": [
-          "wheat",
-          "Saffron",
           "coffee",
-          "Rubber"
+          "Rubber",
+          "Saffron",
+          "wheat"
         ],
         "explanation_en": "In the Terai and plains, crops like wheat, paddy and sugarcane are prominent.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -2904,8 +2904,8 @@
       "options": [
         "सेब",
         "नारियल",
-        "केला",
-        "अनानास"
+        "अनानास",
+        "केला"
       ],
       "correctIndex": 0,
       "explanation": "उच्च और शीतोष्ण पर्वतीय क्षेत्रों में सेब की बागवानी की जाती है।",
@@ -2922,8 +2922,8 @@
         "options_en": [
           "Apple",
           "Coconut",
-          "banana",
-          "Pineapple"
+          "Pineapple",
+          "banana"
         ],
         "explanation_en": "Apple gardening is done in high and temperate mountain areas.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -2933,12 +2933,12 @@
     {
       "question": "देहरादून क्षेत्र किस फल की बागवानी के लिए भी प्रसिद्ध है?",
       "options": [
-        "लीची",
-        "नारियल",
+        "खजूर",
         "काजू",
-        "खजूर"
+        "नारियल",
+        "लीची"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "देहरादून की जलवायु लीची उत्पादन के लिए अनुकूल है।",
       "subCategory": "उत्तराखंड की बागवानी",
       "questionType": "mcq",
@@ -2951,10 +2951,10 @@
       "extra_data": {
         "question_en": "Dehradun region is also famous for the gardening of which fruit?",
         "options_en": [
-          "litchi",
-          "Coconut",
+          "Dates",
           "Cashew",
-          "Dates"
+          "Coconut",
+          "litchi"
         ],
         "explanation_en": "The climate of Dehradun is favorable for litchi production.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -2964,12 +2964,12 @@
     {
       "question": "कौसानी किस कृषि-आधारित उत्पाद के लिए प्रसिद्ध है?",
       "options": [
-        "चाय",
         "कॉफी",
-        "रबर",
-        "नारियल"
+        "चाय",
+        "नारियल",
+        "रबर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "कौसानी क्षेत्र में चाय बागान और प्रसंस्करण की परंपरा विकसित हुई है।",
       "subCategory": "उत्तराखंड की बागवानी",
       "questionType": "mcq",
@@ -2982,10 +2982,10 @@
       "extra_data": {
         "question_en": "Kausani is famous for which agro-based product?",
         "options_en": [
-          "Tea",
           "coffee",
-          "Rubber",
-          "Coconut"
+          "Tea",
+          "Coconut",
+          "Rubber"
         ],
         "explanation_en": "A tradition of tea plantation and processing has developed in the Kausani region.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -2997,8 +2997,8 @@
       "options": [
         "भागीरथी",
         "अलकनंदा",
-        "यमुना",
-        "काली"
+        "काली",
+        "यमुना"
       ],
       "correctIndex": 0,
       "explanation": "टिहरी बाँध भागीरथी और भिलंगना के संगम क्षेत्र के ऊपर भागीरथी नदी पर स्थित है।",
@@ -3015,8 +3015,8 @@
         "options_en": [
           "Bhagirathi",
           "Alaknanda",
-          "Yamuna",
-          "Black"
+          "Black",
+          "Yamuna"
         ],
         "explanation_en": "Tehri Dam is situated on the Bhagirathi River above the confluence area of ​​Bhagirathi and Bhilangana.",
         "raw_topic": "उत्तराखंड की ऊर्जा"
@@ -3026,12 +3026,12 @@
     {
       "question": "रामगंगा बाँध किस नदी परियोजना से संबंधित है?",
       "options": [
-        "रामगंगा",
-        "मंदाकिनी",
         "पिंडर",
-        "टोंस"
+        "टोंस",
+        "रामगंगा",
+        "मंदाकिनी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "कालागढ़ स्थित रामगंगा बाँध रामगंगा बहुउद्देशीय परियोजना का भाग है।",
       "subCategory": "उत्तराखंड की ऊर्जा",
       "questionType": "mcq",
@@ -3044,10 +3044,10 @@
       "extra_data": {
         "question_en": "Ramganga Dam is related to which river project?",
         "options_en": [
-          "Ramganga",
-          "galaxy",
           "pindar",
-          "tons"
+          "tons",
+          "Ramganga",
+          "galaxy"
         ],
         "explanation_en": "Ramganga Dam at Kalagarh is part of the Ramganga Multipurpose Project.",
         "raw_topic": "उत्तराखंड की ऊर्जा"
@@ -3057,12 +3057,12 @@
     {
       "question": "मनेरी-भाली जलविद्युत परियोजना किस नदी पर है?",
       "options": [
-        "भागीरथी",
         "अलकनंदा",
-        "काली",
-        "कोसी"
+        "कोसी",
+        "भागीरथी",
+        "काली"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "मनेरी-भाली परियोजना उत्तरकाशी क्षेत्र में भागीरथी नदी की जलविद्युत क्षमता का उपयोग करती है।",
       "subCategory": "उत्तराखंड की ऊर्जा",
       "questionType": "mcq",
@@ -3075,10 +3075,10 @@
       "extra_data": {
         "question_en": "Maneri-Bhali Hydroelectric Project is on which river?",
         "options_en": [
-          "Bhagirathi",
           "Alaknanda",
-          "Black",
-          "Kosi"
+          "Kosi",
+          "Bhagirathi",
+          "Black"
         ],
         "explanation_en": "The Maneri-Bhali project harnesses the hydroelectric potential of the Bhagirathi river in the Uttarkashi region.",
         "raw_topic": "उत्तराखंड की ऊर्जा"
@@ -3089,9 +3089,9 @@
       "question": "कोटेश्वर बाँध किस नदी पर स्थित है?",
       "options": [
         "भागीरथी",
-        "यमुना",
         "रामगंगा",
-        "सरयू"
+        "सरयू",
+        "यमुना"
       ],
       "correctIndex": 0,
       "explanation": "कोटेश्वर बाँध टिहरी जलविद्युत परियोजना तंत्र में भागीरथी नदी पर स्थित है।",
@@ -3107,9 +3107,9 @@
         "question_en": "Koteshwar Dam is situated on which river?",
         "options_en": [
           "Bhagirathi",
-          "Yamuna",
           "Ramganga",
-          "Sarayu"
+          "Sarayu",
+          "Yamuna"
         ],
         "explanation_en": "Koteshwar Dam is located on the Bhagirathi River in the Tehri Hydroelectric Project system.",
         "raw_topic": "उत्तराखंड की ऊर्जा"
@@ -3119,12 +3119,12 @@
     {
       "question": "उत्तराखंड के पर्वतीय क्षेत्रों में मिश्रित खेती का लाभ क्या है?",
       "options": [
-        "जोखिम बाँटना और विविध खाद्य-चारा उपलब्ध कराना",
-        "केवल एक फसल पर निर्भरता",
         "मिट्टी हटाना",
-        "जलस्रोत सुखाना"
+        "जलस्रोत सुखाना",
+        "जोखिम बाँटना और विविध खाद्य-चारा उपलब्ध कराना",
+        "केवल एक फसल पर निर्भरता"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "मिश्रित खेती विविध फसलों और पशुपालन को जोड़कर भोजन, चारा और आय के जोखिम को बाँटती है।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -3137,10 +3137,10 @@
       "extra_data": {
         "question_en": "What is the advantage of mixed farming in the hilly areas of Uttarakhand?",
         "options_en": [
-          "Sharing risks and providing diverse food and fodder",
-          "Dependence on only one crop",
           "soil removal",
-          "drying up water source"
+          "drying up water source",
+          "Sharing risks and providing diverse food and fodder",
+          "Dependence on only one crop"
         ],
         "explanation_en": "Mixed farming combines different crops and animal husbandry to share the risk of food, fodder and income.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3150,12 +3150,12 @@
     {
       "question": "पारंपरिक झंगोरा किस प्रकार का अनाज है?",
       "options": [
-        "बाजरा समूह का मोटा अनाज",
-        "दलहन",
         "तिलहन",
-        "मसाला"
+        "मसाला",
+        "दलहन",
+        "बाजरा समूह का मोटा अनाज"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "झंगोरा उत्तराखंड में उगाया जाने वाला एक पारंपरिक मोटा अनाज है, जिसे अंग्रेजी में barnyard millet से जोड़ा जाता है।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -3168,10 +3168,10 @@
       "extra_data": {
         "question_en": "What type of grain is traditional Jhangora?",
         "options_en": [
-          "coarse grains of millet group",
-          "pulses",
           "oilseeds",
-          "Spices"
+          "Spices",
+          "pulses",
+          "coarse grains of millet group"
         ],
         "explanation_en": "Jhangora is a traditional millet grown in Uttarakhand, translated as barnyard millet in English.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3181,12 +3181,12 @@
     {
       "question": "पर्वतीय कृषि में वर्षाजल संरक्षण के लिए कौन-सा उपाय उपयोगी है?",
       "options": [
-        "छोटी जल-संरचनाएँ और खेत-मेड़बंदी",
         "ढाल पर खुली नाली",
-        "वन कटाई",
-        "सभी स्रोत पाटना"
+        "सभी स्रोत पाटना",
+        "छोटी जल-संरचनाएँ और खेत-मेड़बंदी",
+        "वन कटाई"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "मेड़बंदी, चेकडैम और छोटी जल-संरचनाएँ पानी रोककर मृदा और नमी का संरक्षण करती हैं।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -3199,10 +3199,10 @@
       "extra_data": {
         "question_en": "Which solution is useful for rainwater conservation in hill agriculture?",
         "options_en": [
-          "Small water structures and field embankments",
           "open drain on slope",
-          "deforestation",
-          "bridging all sources"
+          "bridging all sources",
+          "Small water structures and field embankments",
+          "deforestation"
         ],
         "explanation_en": "Embankments, check dams and small water structures conserve soil and moisture by trapping water.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3212,12 +3212,12 @@
     {
       "question": "उत्तराखंड में जैविक और पारंपरिक खेती को बढ़ावा देने का एक लाभ क्या है?",
       "options": [
-        "मिट्टी, जैव-विविधता और स्थानीय बाजार की रक्षा",
-        "रासायनिक निर्भरता बढ़ाना",
         "जलस्रोतों का प्रदूषण",
-        "एकल फसल जोखिम बढ़ाना"
+        "एकल फसल जोखिम बढ़ाना",
+        "रासायनिक निर्भरता बढ़ाना",
+        "मिट्टी, जैव-विविधता और स्थानीय बाजार की रक्षा"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "स्थानीय बीज और कम रसायन वाली खेती मिट्टी, जैव-विविधता तथा स्थानीय पोषण को सहारा दे सकती है।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -3230,10 +3230,10 @@
       "extra_data": {
         "question_en": "What is one advantage of promoting organic and traditional farming in Uttarakhand?",
         "options_en": [
-          "Protecting soil, biodiversity and local markets",
-          "increasing chemical dependence",
           "pollution of water sources",
-          "increasing single crop risk"
+          "increasing single crop risk",
+          "increasing chemical dependence",
+          "Protecting soil, biodiversity and local markets"
         ],
         "explanation_en": "Farming using local seeds and less chemicals can support soils, biodiversity and local nutrition.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3244,9 +3244,9 @@
       "question": "पर्वतीय क्षेत्रों में कृषि-वनीकरण का अर्थ क्या है?",
       "options": [
         "फसलों और वृक्षों का समन्वित उत्पादन",
-        "केवल पेड़ काटना",
         "केवल शहरी बागवानी",
-        "नदी में खेती"
+        "नदी में खेती",
+        "केवल पेड़ काटना"
       ],
       "correctIndex": 0,
       "explanation": "कृषि-वनीकरण में खेत, चारा-वृक्ष और कभी-कभी पशुपालन को एकीकृत कर आय और पारिस्थितिकी सुधारी जाती है।",
@@ -3262,9 +3262,9 @@
         "question_en": "What is the meaning of agro-afforestation in hilly areas?",
         "options_en": [
           "Integrated production of crops and trees",
-          "just cutting trees",
           "urban gardening only",
-          "river farming"
+          "river farming",
+          "just cutting trees"
         ],
         "explanation_en": "Agro-forestry improves income and ecology by integrating farms, crops and sometimes animal husbandry.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3274,12 +3274,12 @@
     {
       "question": "पर्वतीय बागवानी में शीत-श्रृंखला का उद्देश्य क्या है?",
       "options": [
-        "फल-सब्जियों को बाजार तक गुणवत्ता के साथ पहुँचाना",
         "फसल सुखाना",
         "जलस्रोत रोकना",
-        "वन कटाई"
+        "वन कटाई",
+        "फल-सब्जियों को बाजार तक गुणवत्ता के साथ पहुँचाना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "शीत-श्रृंखला तापमान नियंत्रित रखकर जल्दी खराब होने वाले उत्पादों की क्षति घटाती है।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -3292,10 +3292,10 @@
       "extra_data": {
         "question_en": "What is the purpose of cold-chain in mountain gardening?",
         "options_en": [
-          "Delivering quality fruits and vegetables to the market",
           "crop drying",
           "blocking water source",
-          "deforestation"
+          "deforestation",
+          "Delivering quality fruits and vegetables to the market"
         ],
         "explanation_en": "Cold chain reduces spoilage of perishable products by controlling temperature.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -3307,8 +3307,8 @@
       "options": [
         "यमुनोत्री, गंगोत्री, केदारनाथ और बद्रीनाथ",
         "हरिद्वार, ऋषिकेश, नैनीताल और मसूरी",
-        "जागेश्वर, कटारमल, बैजनाथ और द्वाराहाट",
-        "हेमकुंड, रानीखेत, औली और कौसानी"
+        "हेमकुंड, रानीखेत, औली और कौसानी",
+        "जागेश्वर, कटारमल, बैजनाथ और द्वाराहाट"
       ],
       "correctIndex": 0,
       "explanation": "उत्तराखंड चारधाम यात्रा में यमुनोत्री, गंगोत्री, केदारनाथ और बद्रीनाथ शामिल हैं।",
@@ -3325,8 +3325,8 @@
         "options_en": [
           "Yamunotri, Gangotri, Kedarnath and Badrinath",
           "Haridwar, Rishikesh, Nainital and Mussoorie",
-          "Jageshwar, Katarmal, Baijnath and Dwarahat",
-          "Hemkund, Ranikhet, Auli and Kausani"
+          "Hemkund, Ranikhet, Auli and Kausani",
+          "Jageshwar, Katarmal, Baijnath and Dwarahat"
         ],
         "explanation_en": "Uttarakhand Chardham Yatra includes Yamunotri, Gangotri, Kedarnath and Badrinath.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -3337,9 +3337,9 @@
       "question": "हेमकुंड साहिब किस जिले में स्थित है?",
       "options": [
         "चमोली",
-        "उत्तरकाशी",
         "पिथौरागढ़",
-        "टिहरी"
+        "टिहरी",
+        "उत्तरकाशी"
       ],
       "correctIndex": 0,
       "explanation": "हेमकुंड साहिब चमोली जिले में ऊँचाई पर स्थित सिख तीर्थ है।",
@@ -3355,9 +3355,9 @@
         "question_en": "In which district is Hemkund Sahib located?",
         "options_en": [
           "Chamoli",
-          "Uttarkashi",
           "Pithoragarh",
-          "Tehri"
+          "Tehri",
+          "Uttarkashi"
         ],
         "explanation_en": "Hemkund Sahib is a Sikh pilgrimage situated at a high altitude in Chamoli district.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -3367,12 +3367,12 @@
     {
       "question": "ऋषिकेश किस साहसिक गतिविधि के लिए भी प्रसिद्ध है?",
       "options": [
-        "रिवर राफ्टिंग",
-        "रेगिस्तानी सफारी",
         "समुद्री गोताखोरी",
-        "हिमानी खनन"
+        "हिमानी खनन",
+        "रिवर राफ्टिंग",
+        "रेगिस्तानी सफारी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "गंगा की धारा और घाटियाँ ऋषिकेश को रिवर राफ्टिंग का प्रमुख केंद्र बनाती हैं।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -3385,10 +3385,10 @@
       "extra_data": {
         "question_en": "Rishikesh is also famous for which adventure activity?",
         "options_en": [
-          "River rafting",
-          "desert safari",
           "sea ​​diving",
-          "glacial mining"
+          "glacial mining",
+          "River rafting",
+          "desert safari"
         ],
         "explanation_en": "The stream and valleys of Ganga make Rishikesh a major center for river rafting.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -3398,12 +3398,12 @@
     {
       "question": "उत्तराखंड की पर्वतीय अर्थव्यवस्था में कृषि की प्रमुख विशेषता क्या है?",
       "options": [
-        "छोटी जोत और वर्षा-आधारित सीढ़ीदार खेती",
+        "रेगिस्तानी चराई",
         "विशाल समुद्री कृषि",
         "केवल नकदी फसल",
-        "रेगिस्तानी चराई"
+        "छोटी जोत और वर्षा-आधारित सीढ़ीदार खेती"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "पर्वतीय ढाल और सीमित समतल भूमि के कारण छोटी जोत, सीढ़ीदार खेत और वर्षा-निर्भरता आम हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3416,10 +3416,10 @@
       "extra_data": {
         "question_en": "What is the main feature of agriculture in the hill economy of Uttarakhand?",
         "options_en": [
-          "Small landholdings and rain-fed terraced farming",
+          "desert grazing",
           "mega mariculture",
           "cash crop only",
-          "desert grazing"
+          "Small landholdings and rain-fed terraced farming"
         ],
         "explanation_en": "Due to the mountainous slopes and limited flat land, small landholdings, terraced fields and rain-dependence are common.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3429,12 +3429,12 @@
     {
       "question": "उत्तराखंड में जलविद्युत किस प्राकृतिक संसाधन पर आधारित है?",
       "options": [
+        "कोयला क्षेत्र",
         "पर्वतीय नदियों का प्रवाह और ऊँचाई-अंतर",
         "समुद्री ज्वार",
-        "कोयला क्षेत्र",
         "रेगिस्तानी पवन"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "हिमालयी ढाल और बारहमासी नदियाँ जलविद्युत उत्पादन की प्राकृतिक आधारभूमि हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3447,9 +3447,9 @@
       "extra_data": {
         "question_en": "On which natural resource is hydropower based in Uttarakhand?",
         "options_en": [
+          "coal field",
           "Flow and altitude difference of mountain rivers",
           "Ocean tides",
-          "coal field",
           "desert wind"
         ],
         "explanation_en": "The Himalayan gradient and perennial rivers are the natural basis for hydropower generation.",
@@ -3460,12 +3460,12 @@
     {
       "question": "सिडकुल का संबंध किस क्षेत्र से है?",
       "options": [
-        "औद्योगिक विकास और औद्योगिक अवस्थापना",
-        "वन्यजीव संरक्षण",
         "उच्च न्यायालय",
+        "वन्यजीव संरक्षण",
+        "औद्योगिक विकास और औद्योगिक अवस्थापना",
         "लोकनृत्य"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "सिडकुल उत्तराखंड में औद्योगिक क्षेत्रों और निवेश को विकसित करने वाली संस्था है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3478,9 +3478,9 @@
       "extra_data": {
         "question_en": "SIDCUL is related to which sector?",
         "options_en": [
-          "Industrial development and industrial infrastructure",
-          "wildlife Reserve",
           "high court",
+          "wildlife Reserve",
+          "Industrial development and industrial infrastructure",
           "folk dance"
         ],
         "explanation_en": "SIDCUL is an organization to develop industrial areas and investment in Uttarakhand.",
@@ -3491,12 +3491,12 @@
     {
       "question": "हरिद्वार में स्थित बीएचईएल का प्रमुख क्षेत्र कौन-सा है?",
       "options": [
-        "भारी विद्युत उपकरण",
         "चाय प्रसंस्करण",
-        "ऊन बुनाई",
-        "समुद्री जहाज निर्माण"
+        "भारी विद्युत उपकरण",
+        "समुद्री जहाज निर्माण",
+        "ऊन बुनाई"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "बीएचईएल हरिद्वार भारी विद्युत उपकरण और इंजीनियरी उत्पादन से संबंधित औद्योगिक इकाई है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3509,10 +3509,10 @@
       "extra_data": {
         "question_en": "Which is the main area of ​​BHEL located in Haridwar?",
         "options_en": [
-          "heavy electrical equipment",
           "tea processing",
-          "knitting wool",
-          "shipbuilding"
+          "heavy electrical equipment",
+          "shipbuilding",
+          "knitting wool"
         ],
         "explanation_en": "BHEL Haridwar is an industrial unit involved in the production of heavy electrical equipment and engineering.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3522,12 +3522,12 @@
     {
       "question": "उत्तराखंड में निम्न में से कौन-सा खनिज पाया जाता है?",
       "options": [
-        "चूना पत्थर",
+        "यूरेनियम का प्रमुख वाणिज्यिक क्षेत्र",
         "कच्चा पेट्रोलियम का विशाल भंडार",
         "समुद्री नमक ही",
-        "यूरेनियम का प्रमुख वाणिज्यिक क्षेत्र"
+        "चूना पत्थर"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "उत्तराखंड में चूना पत्थर, मैग्नेसाइट, डोलोमाइट और अन्य खनिज पाए जाते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3540,10 +3540,10 @@
       "extra_data": {
         "question_en": "Which of the following minerals is found in Uttarakhand?",
         "options_en": [
-          "limestone",
+          "Main commercial area of ​​uranium",
           "huge reserves of crude petroleum",
           "sea ​​salt only",
-          "Main commercial area of ​​uranium"
+          "limestone"
         ],
         "explanation_en": "Limestone, magnesite, dolomite and other minerals are found in Uttarakhand.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3553,12 +3553,12 @@
     {
       "question": "उत्तराखंड में पर्यटन का सबसे व्यापक आर्थिक योगदान किससे जुड़ा है?",
       "options": [
-        "मृदा उर्वरता एवं फसल उत्पादकता में सुधार",
         "कीट एवं खरपतवार नियंत्रण में सहायता",
         "अत्यधिक रासायनिक उर्वरकों के प्रयोग को प्रोत्साहन",
-        "पारंपरिक फसलों का पूर्ण उन्मूलन"
+        "पारंपरिक फसलों का पूर्ण उन्मूलन",
+        "मृदा उर्वरता एवं फसल उत्पादकता में सुधार"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "तीर्थ, प्रकृति और साहसिक पर्यटन होटल, परिवहन, गाइड, हस्तशिल्प और स्थानीय सेवाओं में रोजगार बनाते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3571,10 +3571,10 @@
       "extra_data": {
         "question_en": "What is the biggest economic contribution of tourism in Uttarakhand?",
         "options_en": [
-          "Employment, transport, housing and local services",
           "mining only",
           "sea ​​trade only",
-          "government taxes only"
+          "government taxes only",
+          "Employment, transport, housing and local services"
         ],
         "explanation_en": "Pilgrimage, nature and adventure tourism create employment in hotels, transport, guides, handicrafts and local services.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3585,9 +3585,9 @@
       "question": "वन-आधारित अर्थव्यवस्था में गैर-काष्ठ वन उत्पाद का उदाहरण कौन-सा है?",
       "options": [
         "जड़ी-बूटी और शहद",
+        "पेट्रोलियम",
         "सीमेंट",
-        "लौह-इस्पात",
-        "पेट्रोलियम"
+        "लौह-इस्पात"
       ],
       "correctIndex": 0,
       "explanation": "औषधीय पौधे, शहद, रेशा और पत्तियाँ गैर-काष्ठ वन उत्पाद हैं जो स्थानीय आय का स्रोत बन सकते हैं।",
@@ -3603,9 +3603,9 @@
         "question_en": "Which is an example of non-timber forest product in a forest-based economy?",
         "options_en": [
           "Herbs and Honey",
+          "petroleum",
           "cement",
-          "iron Steel",
-          "petroleum"
+          "iron Steel"
         ],
         "explanation_en": "Medicinal plants, honey, fiber and leaves are non-timber forest products that can become sources of local income.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3616,9 +3616,9 @@
       "question": "मनरेगा का मूल उद्देश्य क्या है?",
       "options": [
         "ग्रामीण परिवारों को मजदूरी आधारित रोजगार की गारंटी",
-        "शहरी मेट्रो बनाना",
         "उच्च शिक्षा शुल्क तय करना",
-        "वन्यजीव गणना"
+        "वन्यजीव गणना",
+        "शहरी मेट्रो बनाना"
       ],
       "correctIndex": 0,
       "explanation": "मनरेगा ग्रामीण परिवारों को मांग पर मजदूरी रोजगार और टिकाऊ परिसंपत्तियों के निर्माण का अवसर देता है।",
@@ -3634,9 +3634,9 @@
         "question_en": "What is the basic objective of MNREGA?",
         "options_en": [
           "Guarantee of wage based employment to rural families",
-          "building urban metro",
           "fixing higher education fees",
-          "wildlife census"
+          "wildlife census",
+          "building urban metro"
         ],
         "explanation_en": "MNREGA provides rural households with the opportunity for on-demand wage employment and creation of durable assets.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3646,12 +3646,12 @@
     {
       "question": "प्रधानमंत्री ग्राम सड़क योजना का प्रमुख उद्देश्य क्या है?",
       "options": [
+        "शहरी मॉल निर्माण",
         "ग्रामीण बस्तियों को सर्व-ऋतु सड़क संपर्क",
         "बंदरगाह निर्माण",
-        "शहरी मॉल निर्माण",
         "नदी प्रदूषण नियंत्रण ही"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "पीएमजीएसवाई का उद्देश्य पात्र ग्रामीण बस्तियों को टिकाऊ सड़क संपर्क प्रदान करना है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3664,9 +3664,9 @@
       "extra_data": {
         "question_en": "What is the main objective of Pradhan Mantri Gram Sadak Yojana?",
         "options_en": [
+          "urban mall construction",
           "All-season road connectivity to rural settlements",
           "port construction",
-          "urban mall construction",
           "river pollution control"
         ],
         "explanation_en": "PMGSY aims to provide sustainable road connectivity to eligible rural habitations.",
@@ -3677,12 +3677,12 @@
     {
       "question": "स्वयं सहायता समूहों का प्रमुख आर्थिक लाभ क्या है?",
       "options": [
-        "बचत, ऋण और सामूहिक आजीविका",
-        "केवल सरकारी नौकरी",
+        "नदी पर बाँध",
         "वन कटाई",
-        "नदी पर बाँध"
+        "बचत, ऋण और सामूहिक आजीविका",
+        "केवल सरकारी नौकरी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "स्वयं सहायता समूह छोटे बचत-ऋण, उद्यमिता और महिलाओं की आर्थिक भागीदारी को बढ़ावा देते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3695,10 +3695,10 @@
       "extra_data": {
         "question_en": "What is the main economic benefit of self-help groups?",
         "options_en": [
-          "Savings, Credit and Collective Livelihood",
-          "only government jobs",
+          "dam on the river",
           "deforestation",
-          "dam on the river"
+          "Savings, Credit and Collective Livelihood",
+          "only government jobs"
         ],
         "explanation_en": "Self-help groups promote small savings-credit, entrepreneurship and economic participation of women.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3708,12 +3708,12 @@
     {
       "question": "उत्तराखंड में औषधीय और सुगंधित पौधों का विकास किस क्षेत्र को बढ़ावा दे सकता है?",
       "options": [
-        "कृषि विविधीकरण और ग्रामीण आय",
         "समुद्री मत्स्यन",
+        "कृषि विविधीकरण और ग्रामीण आय",
         "रेगिस्तानी खनन",
         "तटीय बंदरगाह"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "औषधीय पौधे उच्च-मूल्य उत्पाद, प्रसंस्करण और पर्वतीय किसानों की अतिरिक्त आय का आधार बन सकते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3726,8 +3726,8 @@
       "extra_data": {
         "question_en": "Which sector can give a boost to the development of medicinal and aromatic plants in Uttarakhand?",
         "options_en": [
-          "Agricultural diversification and rural income",
           "sea ​​fishing",
+          "Agricultural diversification and rural income",
           "desert mining",
           "coastal port"
         ],
@@ -3739,12 +3739,12 @@
     {
       "question": "होमस्टे नीति का स्थानीय पर्यटन में प्रमुख लाभ क्या है?",
       "options": [
-        "पर्यटन आय को स्थानीय परिवारों तक पहुँचाना",
+        "जल उपयोग बढ़ाना",
         "स्थानीय संस्कृति समाप्त करना",
-        "केवल बड़े होटल बनाना",
-        "जल उपयोग बढ़ाना"
+        "पर्यटन आय को स्थानीय परिवारों तक पहुँचाना",
+        "केवल बड़े होटल बनाना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "होमस्टे स्थानीय घरों को पर्यटन से जोड़ता है और आय, भोजन तथा सांस्कृतिक अनुभव को समुदाय में रखता है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3757,10 +3757,10 @@
       "extra_data": {
         "question_en": "What is the main advantage of homestay policy in local tourism?",
         "options_en": [
-          "Transferring tourism income to local families",
+          "increasing water use",
           "eradicating local culture",
-          "building only big hotels",
-          "increasing water use"
+          "Transferring tourism income to local families",
+          "building only big hotels"
         ],
         "explanation_en": "Homestays connect local homes with tourism and keep income, food and cultural experiences in the community.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3770,12 +3770,12 @@
     {
       "question": "सतत विकास का मूल अर्थ क्या है?",
       "options": [
-        "वर्तमान जरूरतें पूरी करते हुए भविष्य की क्षमता बचाए रखना",
         "प्राकृतिक संसाधनों का असीमित दोहन",
+        "वर्तमान जरूरतें पूरी करते हुए भविष्य की क्षमता बचाए रखना",
         "केवल आर्थिक वृद्धि",
         "पर्यावरण को अनदेखा करना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "सतत विकास आर्थिक, सामाजिक और पर्यावरणीय आवश्यकताओं के बीच दीर्घकालीन संतुलन स्थापित करता है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3788,8 +3788,8 @@
       "extra_data": {
         "question_en": "What is the basic meaning of sustainable development?",
         "options_en": [
-          "Maintaining future capacity while meeting current needs",
           "unlimited exploitation of natural resources",
+          "Maintaining future capacity while meeting current needs",
           "economic growth only",
           "ignore the environment"
         ],
@@ -3801,12 +3801,12 @@
     {
       "question": "पर्यावरण-अनुकूल पर्यटन का एक उदाहरण कौन-सा है?",
       "options": [
+        "नदियों में कचरा",
         "स्थानीय होमस्टे, कचरा प्रबंधन और सीमित वहन क्षमता",
         "बिना योजना बड़े निर्माण",
-        "नदियों में कचरा",
         "वन्यजीवों को खिलाना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "स्थानीय भागीदारी, कम अपशिष्ट और वहन क्षमता का पालन पर्यटन को पर्यावरण-अनुकूल बनाते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3819,9 +3819,9 @@
       "extra_data": {
         "question_en": "Which is an example of eco-friendly tourism?",
         "options_en": [
+          "garbage in rivers",
           "Local homestays, waste management and limited carrying capacity",
           "big construction without planning",
-          "garbage in rivers",
           "feeding wildlife"
         ],
         "explanation_en": "Local participation, low waste and adherence to carrying capacity make tourism eco-friendly.",
@@ -3832,12 +3832,12 @@
     {
       "question": "पर्वतीय क्षेत्रों में मूल्य संवर्धन का उदाहरण कौन-सा है?",
       "options": [
+        "स्रोत बंद करना",
         "फल को जैम या जूस में प्रसंस्कृत करना",
-        "कच्ची उपज बिना पैकिंग बेचना ही",
         "फसल नष्ट करना",
-        "स्रोत बंद करना"
+        "कच्ची उपज बिना पैकिंग बेचना ही"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "प्रसंस्करण, पैकेजिंग और ब्रांडिंग से स्थानीय उपज का मूल्य और किसानों की आय बढ़ सकती है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3850,10 +3850,10 @@
       "extra_data": {
         "question_en": "Which is an example of value addition in hilly areas?",
         "options_en": [
+          "turn off source",
           "processing fruit into jam or juice",
-          "Selling raw produce without packaging",
           "crop destruction",
-          "turn off source"
+          "Selling raw produce without packaging"
         ],
         "explanation_en": "Processing, packaging and branding can increase the value of local produce and farmers' income.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3863,12 +3863,12 @@
     {
       "question": "उत्तराखंड में पलायन कम करने की दीर्घकालीन रणनीति में क्या शामिल होना चाहिए?",
       "options": [
-        "स्थानीय रोजगार, शिक्षा, स्वास्थ्य और बेहतर संपर्क",
         "केवल पर्वतीय कर बढ़ाना",
         "स्रोत क्षेत्र में निर्माण रोकना",
-        "स्थानीय बाजार बंद करना"
+        "स्थानीय बाजार बंद करना",
+        "स्थानीय रोजगार, शिक्षा, स्वास्थ्य और बेहतर संपर्क"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "स्थानीय अवसरों और सेवाओं का विकास युवाओं को अपने क्षेत्र में रहने तथा लौटने के लिए प्रोत्साहित कर सकता है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3881,10 +3881,10 @@
       "extra_data": {
         "question_en": "What should be included in a long-term strategy to reduce migration in Uttarakhand?",
         "options_en": [
-          "Local employment, education, health and better connectivity",
           "increase only hill tax",
           "stop construction in source area",
-          "closure of local market"
+          "closure of local market",
+          "Local employment, education, health and better connectivity"
         ],
         "explanation_en": "Developing local opportunities and services can encourage young people to stay and return to their area.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3894,12 +3894,12 @@
     {
       "question": "आपदा-रोधी अवसंरचना में निवेश का आर्थिक लाभ क्या है?",
       "options": [
-        "भविष्य की क्षति और पुनर्निर्माण लागत घटाना",
-        "जोखिम बढ़ाना",
+        "स्थानीय आय रोकना",
         "सड़कें बंद करना",
-        "स्थानीय आय रोकना"
+        "जोखिम बढ़ाना",
+        "भविष्य की क्षति और पुनर्निर्माण लागत घटाना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "मजबूत भवन, सुरक्षित सड़कें और पूर्व चेतावनी आपदा के बाद होने वाली जन-धन हानि और लागत घटाते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3912,10 +3912,10 @@
       "extra_data": {
         "question_en": "What is the economic benefit of investing in disaster-resilient infrastructure?",
         "options_en": [
-          "Reducing future damage and reconstruction costs",
-          "increase risk",
+          "local income withholding",
           "road closure",
-          "local income withholding"
+          "increase risk",
+          "Reducing future damage and reconstruction costs"
         ],
         "explanation_en": "Strong buildings, safe roads and early warning reduce loss of life and costs after a disaster.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3925,12 +3925,12 @@
     {
       "question": "उत्तराखंड में स्थानीय हस्तशिल्प का संरक्षण किससे जुड़ा है?",
       "options": [
-        "मृदा उर्वरता एवं फसल उत्पादकता में सुधार",
         "कीट एवं खरपतवार नियंत्रण में सहायता",
-        "अत्यधिक रासायनिक उर्वरकों के प्रयोग को प्रोत्साहन",
-        "पारंपरिक फसलों का पूर्ण उन्मूलन"
+        "मृदा उर्वरता एवं फसल उत्पादकता में सुधार",
+        "पारंपरिक फसलों का पूर्ण उन्मूलन",
+        "अत्यधिक रासायनिक उर्वरकों के प्रयोग को प्रोत्साहन"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "ऊन, बाँस, ऐपन और धातु शिल्प स्थानीय पहचान को बनाए रखते हुए आय और रोजगार देते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3943,10 +3943,10 @@
       "extra_data": {
         "question_en": "What is the preservation of local handicrafts in Uttarakhand connected with?",
         "options_en": [
-          "Cultural identity and rural income",
           "mining only",
-          "maritime trade",
-          "wildlife hunting"
+          "Cultural identity and rural income",
+          "wildlife hunting",
+          "maritime trade"
         ],
         "explanation_en": "Wool, bamboo, apan and metal crafts provide income and employment while maintaining local identity.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -3956,12 +3956,12 @@
     {
       "question": "सहकारी संस्थाएँ पर्वतीय अर्थव्यवस्था में किस प्रकार मदद करती हैं?",
       "options": [
-        "सामूहिक विपणन, ऋण और प्रसंस्करण",
-        "केवल कर वसूली",
         "वन कटाई",
+        "केवल कर वसूली",
+        "सामूहिक विपणन, ऋण और प्रसंस्करण",
         "सड़क अवरोध"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "सहकारिता छोटे उत्पादकों को बाजार, वित्त, भंडारण और सामूहिक सौदेबाजी की शक्ति देती है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -3974,9 +3974,9 @@
       "extra_data": {
         "question_en": "How do cooperative institutions help in the hill economy?",
         "options_en": [
-          "Collective Marketing, Credit and Processing",
-          "tax collection only",
           "deforestation",
+          "tax collection only",
+          "Collective Marketing, Credit and Processing",
           "road block"
         ],
         "explanation_en": "Cooperatives give small producers market, finance, storage and collective bargaining power.",
@@ -3987,12 +3987,12 @@
     {
       "question": "पर्वतीय अर्थव्यवस्था में स्थानीय बाजारों को मजबूत करने का एक प्रभावी उपाय क्या है?",
       "options": [
+        "केवल बाहरी वस्तुएँ खरीदना",
         "स्थानीय उत्पादों की ब्रांडिंग और सामूहिक विपणन",
-        "उत्पादों को बिना मूल्य नष्ट करना",
         "गाँवों को बाजार से काटना",
-        "केवल बाहरी वस्तुएँ खरीदना"
+        "उत्पादों को बिना मूल्य नष्ट करना"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "स्थानीय उत्पादों की गुणवत्ता, ब्रांडिंग, प्रसंस्करण और सामूहिक विपणन से किसानों तथा कारीगरों को बेहतर मूल्य मिल सकता है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4005,10 +4005,10 @@
       "extra_data": {
         "question_en": "What is an effective way to strengthen local markets in the mountain economy?",
         "options_en": [
+          "buying only external goods",
           "Branding and mass marketing of local products",
-          "destroying products without value",
           "cutting off villages from the market",
-          "buying only external goods"
+          "destroying products without value"
         ],
         "explanation_en": "Quality, branding, processing and mass marketing of local products can help farmers and artisans get better prices.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -4018,12 +4018,12 @@
     {
       "question": "पर्वतीय ढालों पर सीढ़ीदार खेतों का मुख्य लाभ क्या है?",
       "options": [
-        "जल बहाव तेज करना",
         "मिट्टी हटाना",
         "मृदा और जल संरक्षण",
+        "जल बहाव तेज करना",
         "कृषि समाप्त करना"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "सीढ़ीदार खेत ढाल पर बहाव की गति घटाकर मिट्टी और नमी को बचाते हैं।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -4036,9 +4036,9 @@
       "extra_data": {
         "question_en": "What is the main advantage of terraced fields on mountain slopes?",
         "options_en": [
-          "to accelerate water flow",
           "soil removal",
           "Soil and Water Conservation",
+          "to accelerate water flow",
           "abolish agriculture"
         ],
         "explanation_en": "Terraced fields conserve soil and moisture by reducing the speed of runoff on slopes.",
@@ -4049,12 +4049,12 @@
     {
       "question": "मंडुवा किस वर्ग की फसल है?",
       "options": [
-        "मोटा अनाज",
         "मसाला",
+        "रेशेदार फसल",
         "तिलहन",
-        "रेशेदार फसल"
+        "मोटा अनाज"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "मंडुवा या रागी पर्वतीय क्षेत्रों की पारंपरिक मोटे अनाज की फसल है।",
       "subCategory": "उत्तराखंड की कृषि",
       "questionType": "mcq",
@@ -4067,10 +4067,10 @@
       "extra_data": {
         "question_en": "Which category of crop is Manduwa?",
         "options_en": [
-          "coarse grain",
           "Spices",
+          "fiber crop",
           "oilseeds",
-          "fiber crop"
+          "coarse grain"
         ],
         "explanation_en": "Manduwa or Ragi is a traditional coarse grain crop of the hilly regions.",
         "raw_topic": "उत्तराखंड की कृषि"
@@ -4081,11 +4081,11 @@
       "question": "बीएचईएल की प्रमुख औद्योगिक इकाई उत्तराखंड के किस नगर में है?",
       "options": [
         "पंतनगर",
+        "काशीपुर",
         "हरिद्वार",
-        "रुद्रपुर",
-        "काशीपुर"
+        "रुद्रपुर"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "बीएचईएल हरिद्वार भारी विद्युत उपकरणों के निर्माण से संबंधित है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4099,9 +4099,9 @@
         "question_en": "In which city of Uttarakhand is the major industrial unit of BHEL?",
         "options_en": [
           "Pantnagar",
+          "Kashipur",
           "Haridwar",
-          "Rudrapur",
-          "Kashipur"
+          "Rudrapur"
         ],
         "explanation_en": "BHEL Haridwar deals with the manufacturing of heavy electrical equipment.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -4142,12 +4142,12 @@
     {
       "question": "सेलाकुई औद्योगिक क्षेत्र किस जिले में है?",
       "options": [
+        "देहरादून",
         "हरिद्वार",
         "नैनीताल",
-        "पिथौरागढ़",
-        "देहरादून"
+        "पिथौरागढ़"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "सेलाकुई देहरादून जिले का प्रमुख औद्योगिक क्षेत्र है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4160,10 +4160,10 @@
       "extra_data": {
         "question_en": "In which district is Selaqui Industrial Area?",
         "options_en": [
+          "Dehradun",
           "Haridwar",
           "nainital",
-          "Pithoragarh",
-          "Dehradun"
+          "Pithoragarh"
         ],
         "explanation_en": "Selaqui is a major industrial area of ​​Dehradun district.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -4204,12 +4204,12 @@
     {
       "question": "चारधाम यात्रा में कौन-सा धाम शामिल है?",
       "options": [
-        "हरिद्वार",
         "केदारनाथ",
+        "मसूरी",
         "नैनीताल",
-        "मसूरी"
+        "हरिद्वार"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "उत्तराखंड चारधाम में यमुनोत्री, गंगोत्री, केदारनाथ और बद्रीनाथ शामिल हैं।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4222,10 +4222,10 @@
       "extra_data": {
         "question_en": "Which Dham is included in Chardham Yatra?",
         "options_en": [
-          "Haridwar",
           "Kedarnath",
+          "Mussoorie",
           "nainital",
-          "Mussoorie"
+          "Haridwar"
         ],
         "explanation_en": "Uttarakhand Chardham includes Yamunotri, Gangotri, Kedarnath and Badrinath.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4235,8 +4235,8 @@
     {
       "question": "ऋषिकेश का वैश्विक परिचय किससे जुड़ा है?",
       "options": [
-        "समुद्री व्यापार",
         "रेगिस्तानी सफारी",
+        "समुद्री व्यापार",
         "योग और आध्यात्मिक पर्यटन",
         "चाय नीलामी"
       ],
@@ -4253,8 +4253,8 @@
       "extra_data": {
         "question_en": "The global introduction of Rishikesh is associated with what?",
         "options_en": [
-          "maritime trade",
           "desert safari",
+          "maritime trade",
           "Yoga and Spiritual Tourism",
           "tea auction"
         ],
@@ -4266,12 +4266,12 @@
     {
       "question": "औली किस साहसिक गतिविधि के लिए प्रसिद्ध है?",
       "options": [
-        "समुद्री नौकायन",
-        "रेगिस्तानी रैली",
         "गहरे समुद्र में गोताखोरी",
-        "स्कीइंग"
+        "स्कीइंग",
+        "समुद्री नौकायन",
+        "रेगिस्तानी रैली"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "औली चमोली में हिमालयी ढलानों पर स्कीइंग के लिए प्रसिद्ध है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4284,10 +4284,10 @@
       "extra_data": {
         "question_en": "Auli is famous for which adventure activity?",
         "options_en": [
-          "sea ​​sailing",
-          "desert rally",
           "deep sea diving",
-          "skiing"
+          "skiing",
+          "sea ​​sailing",
+          "desert rally"
         ],
         "explanation_en": "Auli is famous for skiing on the Himalayan slopes in Chamoli.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4297,12 +4297,12 @@
     {
       "question": "ऋषिकेश में लोकप्रिय साहसिक गतिविधि कौन-सी है?",
       "options": [
+        "समुद्री नौकायन",
         "रिवर राफ्टिंग",
-        "ऊँट सफारी",
         "प्रवाल गोताखोरी",
-        "समुद्री नौकायन"
+        "ऊँट सफारी"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "गंगा की तीव्र धारा ऋषिकेश को रिवर राफ्टिंग का प्रमुख केंद्र बनाती है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4315,10 +4315,10 @@
       "extra_data": {
         "question_en": "What is the popular adventure activity in Rishikesh?",
         "options_en": [
+          "sea ​​sailing",
           "River rafting",
-          "camel safari",
           "coral diving",
-          "sea ​​sailing"
+          "camel safari"
         ],
         "explanation_en": "The strong current of Ganga makes Rishikesh a major center for river rafting.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4328,12 +4328,12 @@
     {
       "question": "मसूरी को किस उपनाम से जाना जाता है?",
       "options": [
-        "झीलों की नगरी",
         "पहाड़ों की रानी",
-        "मंदिरों का नगर",
-        "भारत का मरुस्थल"
+        "झीलों की नगरी",
+        "भारत का मरुस्थल",
+        "मंदिरों का नगर"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "मसूरी को उसके पर्वतीय पर्यटन और औपनिवेशिक विरासत के कारण पहाड़ों की रानी कहा जाता है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4346,10 +4346,10 @@
       "extra_data": {
         "question_en": "By what nickname is Mussoorie known?",
         "options_en": [
-          "city ​​of lakes",
           "queen of the mountains",
-          "city ​​of temples",
-          "desert of india"
+          "city ​​of lakes",
+          "desert of india",
+          "city ​​of temples"
         ],
         "explanation_en": "Mussoorie is called the Queen of Hills because of its mountain tourism and colonial heritage.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4359,8 +4359,8 @@
     {
       "question": "नैनीताल को किस उपनाम से जाना जाता है?",
       "options": [
-        "पहाड़ों की रानी",
         "देवदार नगरी",
+        "पहाड़ों की रानी",
         "झीलों की नगरी",
         "फूलों का शहर"
       ],
@@ -4377,8 +4377,8 @@
       "extra_data": {
         "question_en": "By what nickname is Nainital known?",
         "options_en": [
-          "queen of the mountains",
           "cedar city",
+          "queen of the mountains",
           "city ​​of lakes",
           "city ​​of flowers"
         ],
@@ -4390,12 +4390,12 @@
     {
       "question": "कौसानी किस प्राकृतिक दृश्य के लिए प्रसिद्ध है?",
       "options": [
-        "समुद्री तट",
         "मरुस्थलीय टीले",
         "मैंग्रोव वन",
-        "हिमालयी पर्वतों का विहंगम दृश्य"
+        "हिमालयी पर्वतों का विहंगम दृश्य",
+        "समुद्री तट"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "कौसानी से हिमालयी चोटियों का व्यापक दृश्य दिखाई देता है और यह पंत का जन्मस्थान भी है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4408,10 +4408,10 @@
       "extra_data": {
         "question_en": "Kausani is famous for which natural scene?",
         "options_en": [
-          "beach",
           "desert dunes",
           "mangrove forest",
-          "Panoramic view of Himalayan mountains"
+          "Panoramic view of Himalayan mountains",
+          "beach"
         ],
         "explanation_en": "Kausani offers sweeping views of the Himalayan peaks and is also the birthplace of Pant.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4421,12 +4421,12 @@
     {
       "question": "रानीखेत किस जिले में स्थित है?",
       "options": [
-        "अल्मोड़ा",
-        "नैनीताल",
         "बागेश्वर",
-        "चंपावत"
+        "अल्मोड़ा",
+        "चंपावत",
+        "नैनीताल"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "रानीखेत अल्मोड़ा जिले का प्रसिद्ध पर्वतीय छावनी और पर्यटन स्थल है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4439,10 +4439,10 @@
       "extra_data": {
         "question_en": "In which district is Ranikhet located?",
         "options_en": [
-          "Almora",
-          "nainital",
           "Bageshwar",
-          "Champawat"
+          "Almora",
+          "Champawat",
+          "nainital"
         ],
         "explanation_en": "Ranikhet is a famous mountain camp and tourist destination of Almora district.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4452,12 +4452,12 @@
     {
       "question": "जिम कॉर्बेट परिदृश्य किस वन्यजीव के लिए प्रसिद्ध है?",
       "options": [
-        "गैंडा",
         "बाघ",
-        "ऊँट",
-        "कस्तूरी मृग ही"
+        "कस्तूरी मृग ही",
+        "गैंडा",
+        "ऊँट"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "कॉर्बेट राष्ट्रीय उद्यान बाघ संरक्षण और समृद्ध वन्यजीवों के लिए प्रसिद्ध है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4470,10 +4470,10 @@
       "extra_data": {
         "question_en": "Jim Corbett landscape is famous for which wildlife?",
         "options_en": [
-          "Rhinoceros",
           "Tiger",
-          "camel",
-          "musk deer only"
+          "musk deer only",
+          "Rhinoceros",
+          "camel"
         ],
         "explanation_en": "Corbett National Park is famous for tiger conservation and rich wildlife.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4483,12 +4483,12 @@
     {
       "question": "फूलों की घाटी किस प्रकार के पर्यटन के लिए प्रसिद्ध है?",
       "options": [
+        "औद्योगिक पर्यटन",
         "समुद्री पर्यटन",
         "रेगिस्तानी पर्यटन",
-        "प्रकृति और पुष्प पर्यटन",
-        "औद्योगिक पर्यटन"
+        "प्रकृति और पुष्प पर्यटन"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "फूलों की घाटी उच्च हिमालयी पुष्प-विविधता और प्राकृतिक सौंदर्य के लिए प्रसिद्ध है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4501,10 +4501,10 @@
       "extra_data": {
         "question_en": "What type of tourism is Valley of Flowers famous for?",
         "options_en": [
+          "industrial tourism",
           "sea ​​tourism",
           "desert tourism",
-          "Nature and flower tourism",
-          "industrial tourism"
+          "Nature and flower tourism"
         ],
         "explanation_en": "The Valley of Flowers is famous for the high Himalayan floral diversity and natural beauty.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4515,11 +4515,11 @@
       "question": "बिनसर किस प्रकार के पर्यटन के लिए प्रसिद्ध है?",
       "options": [
         "समुद्री मत्स्यन",
+        "वन और हिमालयी दृश्य",
         "रेगिस्तानी सफारी",
-        "बंदरगाह पर्यटन",
-        "वन और हिमालयी दृश्य"
+        "बंदरगाह पर्यटन"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "explanation": "बिनसर अल्मोड़ा में वन, पक्षी और हिमालयी दृश्यों का शांत पर्यटन स्थल है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4533,9 +4533,9 @@
         "question_en": "What type of tourism is Binsar famous for?",
         "options_en": [
           "sea ​​fishing",
+          "Forest and Himalayan Scenery",
           "desert safari",
-          "port tourism",
-          "Forest and Himalayan Scenery"
+          "port tourism"
         ],
         "explanation_en": "Binsar is a quiet tourist destination in Almora with forests, birds and Himalayan views.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4545,12 +4545,12 @@
     {
       "question": "मुनस्यारी किस जिले का पर्वतीय पर्यटन स्थल है?",
       "options": [
-        "पिथौरागढ़",
         "चमोली",
         "अल्मोड़ा",
-        "टिहरी"
+        "टिहरी",
+        "पिथौरागढ़"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "मुनस्यारी पिथौरागढ़ जिले में पंचाचूली और उच्च हिमालयी मार्गों के निकट है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4563,10 +4563,10 @@
       "extra_data": {
         "question_en": "Munsiyari is a mountain tourist destination of which district?",
         "options_en": [
-          "Pithoragarh",
           "Chamoli",
           "Almora",
-          "Tehri"
+          "Tehri",
+          "Pithoragarh"
         ],
         "explanation_en": "Munsiyari is in Pithoragarh district, near Panchachuli and the high Himalayan routes.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4576,12 +4576,12 @@
     {
       "question": "चोपता किस जिले के निकट प्रसिद्ध है?",
       "options": [
+        "ऊधमसिंह नगर",
         "हरिद्वार",
-        "रुद्रप्रयाग",
         "नैनीताल",
-        "ऊधमसिंह नगर"
+        "रुद्रप्रयाग"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "चोपता रुद्रप्रयाग क्षेत्र का उच्च पर्वतीय पर्यटन और ट्रेकिंग स्थल है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4594,10 +4594,10 @@
       "extra_data": {
         "question_en": "Chopta is famous near which district?",
         "options_en": [
+          "Udham Singh Nagar",
           "Haridwar",
-          "Rudraprayag",
           "nainital",
-          "Udham Singh Nagar"
+          "Rudraprayag"
         ],
         "explanation_en": "Chopta is a high mountain tourism and trekking destination of Rudraprayag region.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4607,12 +4607,12 @@
     {
       "question": "पिंडारी हिमनद यात्रा का प्रमुख आधार क्षेत्र कौन-सा है?",
       "options": [
-        "देहरादून",
+        "टिहरी",
         "हरिद्वार",
-        "बागेश्वर",
-        "टिहरी"
+        "देहरादून",
+        "बागेश्वर"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "explanation": "पिंडारी ट्रेक बागेश्वर जिले के कुमाऊँ हिमालय में जाता है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4625,10 +4625,10 @@
       "extra_data": {
         "question_en": "Which is the main base area of ​​Pindari Glacier Yatra?",
         "options_en": [
-          "Dehradun",
+          "Tehri",
           "Haridwar",
-          "Bageshwar",
-          "Tehri"
+          "Dehradun",
+          "Bageshwar"
         ],
         "explanation_en": "Pindari Trek goes into the Kumaon Himalayas of Bageshwar district.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4638,12 +4638,12 @@
     {
       "question": "रूपकुंड यात्रा किस जिले से संबंधित है?",
       "options": [
-        "नैनीताल",
-        "बागेश्वर",
+        "चमोली",
         "उत्तरकाशी",
-        "चमोली"
+        "नैनीताल",
+        "बागेश्वर"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "रूपकुंड चमोली जिले का ऊँचाई वाला ट्रेकिंग और हिमानी झील क्षेत्र है।",
       "subCategory": "उत्तराखंड का पर्यटन",
       "questionType": "mcq",
@@ -4656,10 +4656,10 @@
       "extra_data": {
         "question_en": "Roopkund Yatra is related to which district?",
         "options_en": [
-          "nainital",
-          "Bageshwar",
+          "Chamoli",
           "Uttarkashi",
-          "Chamoli"
+          "nainital",
+          "Bageshwar"
         ],
         "explanation_en": "Roopkund is a high altitude trekking and glacial lake area of ​​Chamoli district.",
         "raw_topic": "उत्तराखंड का पर्यटन"
@@ -4669,12 +4669,12 @@
     {
       "question": "उत्तराखंड की अर्थव्यवस्था में प्राथमिक क्षेत्र का प्रमुख घटक क्या है?",
       "options": [
-        "बैंकिंग",
+        "कृषि और पशुपालन",
         "सॉफ्टवेयर सेवा",
         "बीमा",
-        "कृषि और पशुपालन"
+        "बैंकिंग"
       ],
-      "correctIndex": 3,
+      "correctIndex": 0,
       "explanation": "पर्वतीय और मैदानी क्षेत्रों में कृषि, पशुपालन और वानिकी प्राथमिक क्षेत्र की आधार गतिविधियाँ हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4687,10 +4687,10 @@
       "extra_data": {
         "question_en": "What is the major component of primary sector in the economy of Uttarakhand?",
         "options_en": [
-          "banking",
+          "agriculture and animal husbandry",
           "software service",
           "Insurance",
-          "agriculture and animal husbandry"
+          "banking"
         ],
         "explanation_en": "Agriculture, animal husbandry and forestry are the base activities of the primary sector in the hilly and plain areas.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -4700,12 +4700,12 @@
     {
       "question": "उत्तराखंड की जलविद्युत क्षमता का मुख्य आधार क्या है?",
       "options": [
-        "तेज ढाल वाली पर्वतीय नदियाँ",
         "समुद्री ज्वार",
-        "कोयला खदानें",
-        "रेगिस्तानी पवन"
+        "तेज ढाल वाली पर्वतीय नदियाँ",
+        "रेगिस्तानी पवन",
+        "कोयला खदानें"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "explanation": "ऊँचाई-अंतर और बारहमासी नदियाँ जलविद्युत उत्पादन के लिए अनुकूल हैं।",
       "subCategory": "उत्तराखंड की ऊर्जा",
       "questionType": "mcq",
@@ -4718,10 +4718,10 @@
       "extra_data": {
         "question_en": "What is the main basis of hydropower potential of Uttarakhand?",
         "options_en": [
-          "steep mountain rivers",
           "Ocean tides",
-          "coal mines",
-          "desert wind"
+          "steep mountain rivers",
+          "desert wind",
+          "coal mines"
         ],
         "explanation_en": "Altitude differences and perennial rivers are suitable for hydropower generation.",
         "raw_topic": "उत्तराखंड की ऊर्जा"
@@ -4732,11 +4732,11 @@
       "question": "उत्तराखंड के उच्च पर्वतीय क्षेत्रों का प्रमुख फल कौन-सा है?",
       "options": [
         "नारियल",
+        "अनानास",
         "सेब",
-        "काजू",
-        "अनानास"
+        "काजू"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "explanation": "उच्च और शीतोष्ण पर्वतीय क्षेत्रों में सेब की बागवानी प्रमुख है।",
       "subCategory": "उत्तराखंड की बागवानी",
       "questionType": "mcq",
@@ -4750,9 +4750,9 @@
         "question_en": "Which is the main fruit of high hilly areas of Uttarakhand?",
         "options_en": [
           "Coconut",
+          "Pineapple",
           "Apple",
-          "Cashew",
-          "Pineapple"
+          "Cashew"
         ],
         "explanation_en": "Apple gardening is prominent in high and temperate mountain areas.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -4762,10 +4762,10 @@
     {
       "question": "देहरादून क्षेत्र किस फल के लिए प्रसिद्ध है?",
       "options": [
-        "नारियल",
+        "काजू",
         "खजूर",
         "लीची",
-        "काजू"
+        "नारियल"
       ],
       "correctIndex": 2,
       "explanation": "देहरादून की जलवायु लीची उत्पादन के लिए अनुकूल है।",
@@ -4780,10 +4780,10 @@
       "extra_data": {
         "question_en": "For which fruit is Dehradun region famous?",
         "options_en": [
-          "Coconut",
+          "Cashew",
           "Dates",
           "litchi",
-          "Cashew"
+          "Coconut"
         ],
         "explanation_en": "The climate of Dehradun is favorable for litchi production.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -4794,11 +4794,11 @@
       "question": "कौसानी क्षेत्र किस बागान उत्पाद से भी जुड़ा है?",
       "options": [
         "कॉफी",
-        "रबर",
         "नारियल",
-        "चाय"
+        "चाय",
+        "रबर"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "कौसानी और आसपास के क्षेत्र में चाय बागान विकसित हुए हैं।",
       "subCategory": "उत्तराखंड की बागवानी",
       "questionType": "mcq",
@@ -4812,9 +4812,9 @@
         "question_en": "Kausani region is also associated with which plantation product?",
         "options_en": [
           "coffee",
-          "Rubber",
           "Coconut",
-          "Tea"
+          "Tea",
+          "Rubber"
         ],
         "explanation_en": "Tea gardens have developed in Kausani and the surrounding area.",
         "raw_topic": "उत्तराखंड की बागवानी"
@@ -4824,12 +4824,12 @@
     {
       "question": "उत्तराखंड में प्रमुख खनिज संसाधन कौन-सा है?",
       "options": [
-        "चूना पत्थर",
-        "समुद्री नमक",
         "कच्चा पेट्रोलियम का विशाल क्षेत्र",
+        "समुद्री नमक",
+        "चूना पत्थर",
         "कोयला का प्रमुख मैदान"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "explanation": "राज्य में चूना पत्थर, मैग्नेसाइट और डोलोमाइट जैसे खनिज पाए जाते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4842,9 +4842,9 @@
       "extra_data": {
         "question_en": "Which is the main mineral resource in Uttarakhand?",
         "options_en": [
-          "limestone",
-          "sea ​​salt",
           "vast fields of crude petroleum",
+          "sea ​​salt",
+          "limestone",
           "major coal field"
         ],
         "explanation_en": "Minerals like limestone, magnesite and dolomite are found in the state.",
@@ -4855,12 +4855,12 @@
     {
       "question": "औषधीय पौधों का विकास किसे बढ़ावा दे सकता है?",
       "options": [
-        "समुद्री मत्स्यन",
-        "ग्रामीण आय और कृषि विविधीकरण",
         "रेगिस्तानी खनन",
-        "तटीय बंदरगाह"
+        "तटीय बंदरगाह",
+        "समुद्री मत्स्यन",
+        "ग्रामीण आय और कृषि विविधीकरण"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "explanation": "औषधीय और सुगंधित पौधे पर्वतीय किसानों के लिए उच्च-मूल्य आय का स्रोत बन सकते हैं।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -4873,10 +4873,10 @@
       "extra_data": {
         "question_en": "What can promote the development of medicinal plants?",
         "options_en": [
-          "sea ​​fishing",
-          "Rural Income and Agricultural Diversification",
           "desert mining",
-          "coastal port"
+          "coastal port",
+          "sea ​​fishing",
+          "Rural Income and Agricultural Diversification"
         ],
         "explanation_en": "Medicinal and aromatic plants can become a source of high-value income for hill farmers.",
         "raw_topic": "उत्तराखंड की अर्थव्यवस्था"
@@ -4887,11 +4887,11 @@
       "question": "मनरेगा का प्रमुख उद्देश्य क्या है?",
       "options": [
         "शहरी मेट्रो",
-        "समुद्री बंदरगाह",
         "ग्रामीण मजदूरी रोजगार",
+        "समुद्री बंदरगाह",
         "वन्यजीव गणना"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "मनरेगा ग्रामीण परिवारों को मांग पर मजदूरी रोजगार और परिसंपत्ति निर्माण का अवसर देता है।",
       "subCategory": "उत्तराखंड की योजनाएँ",
       "questionType": "mcq",
@@ -4905,8 +4905,8 @@
         "question_en": "What is the main objective of MNREGA?",
         "options_en": [
           "urban metro",
-          "sea ​​port",
           "rural wage employment",
+          "sea ​​port",
           "wildlife census"
         ],
         "explanation_en": "MNREGA provides opportunities for on-demand wage employment and asset creation to rural households.",
@@ -4917,9 +4917,9 @@
     {
       "question": "प्रधानमंत्री ग्राम सड़क योजना का उद्देश्य क्या है?",
       "options": [
-        "शहरी मॉल",
-        "समुद्री जेट्टी",
         "केवल सिंचाई",
+        "समुद्री जेट्टी",
+        "शहरी मॉल",
         "ग्रामीण सर्व-ऋतु सड़क संपर्क"
       ],
       "correctIndex": 3,
@@ -4935,9 +4935,9 @@
       "extra_data": {
         "question_en": "What is the objective of Pradhan Mantri Gram Sadak Yojana?",
         "options_en": [
-          "urban mall",
-          "sea ​​jetty",
           "irrigation only",
+          "sea ​​jetty",
+          "urban mall",
           "Rural all-season road connectivity"
         ],
         "explanation_en": "PMGSY is a scheme to provide sustainable road connectivity to rural settlements.",
@@ -4948,12 +4948,12 @@
     {
       "question": "राष्ट्रीय ग्रामीण आजीविका मिशन किससे संबंधित है?",
       "options": [
-        "स्वयं सहायता समूह और ग्रामीण आजीविका",
-        "उच्च न्यायालय",
         "वन्यजीव गणना",
-        "रेलवे सुरक्षा"
+        "उच्च न्यायालय",
+        "रेलवे सुरक्षा",
+        "स्वयं सहायता समूह और ग्रामीण आजीविका"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "explanation": "एनआरएलएम स्वयं सहायता समूहों और ग्रामीण गरीबों की आजीविका को मजबूत करता है।",
       "subCategory": "उत्तराखंड की योजनाएँ",
       "questionType": "mcq",
@@ -4966,10 +4966,10 @@
       "extra_data": {
         "question_en": "What is National Rural Livelihood Mission related to?",
         "options_en": [
-          "Self Help Groups and Rural Livelihood",
-          "high court",
           "wildlife census",
-          "railway safety"
+          "high court",
+          "railway safety",
+          "Self Help Groups and Rural Livelihood"
         ],
         "explanation_en": "NRLM strengthens the livelihoods of self-help groups and the rural poor.",
         "raw_topic": "उत्तराखंड की योजनाएँ"
@@ -5010,12 +5010,12 @@
     {
       "question": "होमस्टे नीति से किसे लाभ मिल सकता है?",
       "options": [
-        "केवल बाहरी बड़ी कंपनियों को",
         "केवल खनन उद्योग को",
         "स्थानीय परिवारों को पर्यटन आय",
+        "केवल बाहरी बड़ी कंपनियों को",
         "केवल समुद्री व्यापार को"
       ],
-      "correctIndex": 2,
+      "correctIndex": 1,
       "explanation": "होमस्टे स्थानीय घरों को पर्यटन से जोड़कर आय और सांस्कृतिक अनुभव समुदाय में रखता है।",
       "subCategory": "उत्तराखंड की अर्थव्यवस्था",
       "questionType": "mcq",
@@ -5028,9 +5028,9 @@
       "extra_data": {
         "question_en": "Who can benefit from the homestay policy?",
         "options_en": [
-          "Only outside major companies",
           "mining industry only",
           "Tourism income to local families",
+          "Only outside major companies",
           "sea ​​trade only"
         ],
         "explanation_en": "Homestays keep income and cultural experiences in the community by connecting local households to tourism.",

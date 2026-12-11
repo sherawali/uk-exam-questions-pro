@@ -3889,24 +3889,24 @@
       "subject_id": "reasoning",
       "question": "यदि किसी घड़ी में वास्तविक समय 11:45 हो रहा है, तो दर्पण में देखने पर क्या समय दिखाई देगा?",
       "options": [
-        "0:15",
+        "12:15",
         "3:30",
         "2:25",
         "1:20"
       ],
       "correctIndex": 0,
       "answer": "0:15",
-      "explanation": "दर्पण प्रतिबिंब समय ज्ञात करने के लिए दिए गए समय को 11:60 में से घटाया जाता है: 11:60 - 11:45 = 0:15।",
-      "correctAnswer": "0:15",
+      "explanation": "दर्पण प्रतिबिंब समय ज्ञात करने के लिए दिए गए समय को 11:60 में से घटाया जाता है: 11:60 - 11:45 = 12:15 (0:15)।",
+      "correctAnswer": "12:15",
       "extra_data": {
         "question_en": "If the actual time on a clock is 11:45, what time will be seen when seen in the mirror?",
         "options_en": [
-          "0:15",
+          "12:15",
           "3:30",
           "2:25",
           "1:20"
         ],
-        "explanation_en": "To find the mirror image time the given time is subtracted from 11:60: 11:60 – 11:45 = 0:15",
+        "explanation_en": "To find the mirror image time the given time is subtracted from 11:60: 11:60 – 11:45 = 12:15 (0:15)",
         "exam": "UKPSC State Exam"
       }
     },
