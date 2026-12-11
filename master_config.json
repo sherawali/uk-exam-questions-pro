@@ -1,6 +1,6 @@
 {
-  "version": "5.2.6",
-  "last_sync": "2026-12-10T11:15:44.966646Z",
+  "version": "5.2.7",
+  "last_sync": "2026-12-11T06:00:47.797125Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -111,6 +111,22 @@
     }
   },
   "flash_news": [
+    {
+      "id": "news_ukpsc_lower_mock02_live",
+      "enabled": true,
+      "title": "🎯 UKPSC लोअर पीसीएस: नया 150-प्रश्न फ्री मॉडल मॉक #02 लाइव!",
+      "title_en": "🎯 UKPSC Lower PCS: New 150-Q FREE Model Mock #02 Live!",
+      "message": "UKPSC लोअर पीसीएस प्रारंभिक पैटर्न (100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित) पर आधारित 150 प्रश्नों का नया फ्री मॉडल पेपर #02 द्विभाषी व्याख्या सहित लाइव हो गया है!",
+      "message_en": "New 150-Question FREE Model Mock #02 for UKPSC Lower PCS Prelims (100 GS + 50 Aptitude & Reasoning) with bilingual explanations is now live!",
+      "tag": "🎯 लोअर PCS मॉक #02",
+      "tag_en": "🎯 Lower PCS Mock #02",
+      "post_id": "ukpsc_lower_pcs",
+      "is_vip": false,
+      "action_label": "लोअर PCS मॉक #02 दें ➔",
+      "action_label_en": "Start Lower PCS Mock #02 ➔",
+      "action_route": "mock:ukpsc_lower_pcs",
+      "date": "11 Dec 2026"
+    },
     {
       "id": "news_uksssc_police_mock01_live",
       "enabled": true,
