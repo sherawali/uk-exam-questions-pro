@@ -3418,12 +3418,12 @@
       "question": "संकुचित मुद्रा M1 का सूत्र क्या है?",
       "options": [
         "बैंकों की मांग जमा आरबीआई के साथ + अन्य जमा + बैंकों के साथ समय जमा",
-        "बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा + जनता द्वारा आयोजित मुद्रा नोट और सिक्के की राशि",
-        "आरबीआई के साथ बैंकों के अन्य जमा की +समय जमा",
+        "जनता के पास मुद्रा + बैंकिंग प्रणाली में निवल मांग जमा + RBI के अन्य जमा",
+        "RBI के पास बैंकों की जमा + बैंकों के पास समय जमा",
         "बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा"
       ],
       "correctIndex": 1,
-      "explanation": "सही उत्तर \"बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा + जनता द्वारा आयोजित मुद्रा नोट और सिक्के की राशि\" है। यह प्रश्न राज्य लोक सेवा आयोग (UKPSC) परीक्षा के अद्यतन पाठ्यक्रम एवं तथ्यात्मक विश्लेषण पर आधारित है।",
+      "explanation": "संकुचित मुद्रा M1 = जनता के पास मुद्रा + बैंकिंग प्रणाली में निवल मांग जमा + RBI के अन्य जमा।",
       "subCategory": "भारतीय अर्थव्यवस्था",
       "questionType": "mcq",
       "uuid": "91cc04b2-4f37-4dc7-94d6-921134ae18a1",
@@ -3433,14 +3433,14 @@
         "Economics"
       ],
       "extra_data": {
-        "question_en": "What is the formula for compressed currency M1?",
+        "question_en": "What is the formula for narrow money (M1)?",
         "options_en": [
           "Banks' Demand Deposits with RBI + Other Deposits + Time Deposits with Banks",
-          "Demand deposits of banks + other deposits with RBI + amount of currency notes and coins held by the public",
-          "+Time deposits of other banks with RBI",
+          "Currency with the public + net demand deposits with the banking system + other deposits with the RBI",
+          "Bankers’ deposits with the RBI + time deposits with banks",
           "Demand deposits of banks + other deposits with RBI"
         ],
-        "explanation_en": "The correct answer is “Demand deposits of banks + other deposits with RBI + amount of currency notes and coins held by the public”. This question is based on the updated syllabus and factual analysis of State Public Service Commission (UKPSC) examination.",
+        "explanation_en": "Narrow money M1 = currency with the public + net demand deposits with the banking system + other deposits with the RBI.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
       },
       "topic": "मुद्रा, बैंकिंग व RBI"
