@@ -3950,7 +3950,7 @@
         "देनदार"
       ],
       "correctIndex": 3,
-      "explanation": "बैंक किसी एजेंट या एजेंसी के रूप में कार्य करता है जब वह ग्राहक की तरफ से प्रतिभूतियों को खरीदता है या बेचता है या ग्राहक की तरफ से भुगतान करता है और भुगतान करता है",
+      "explanation": "जब कोई ग्राहक बैंक के बचत खाते में धनराशि जमा करता है, तो बैंक उस जमा राशि का 'देनदार' (Debtor) और ग्राहक 'लेनदार' (Creditor) होता है, क्योंकि मांगने पर बैंक को वह राशि लौटानी होती है।",
       "subCategory": "भारतीय अर्थव्यवस्था",
       "questionType": "mcq",
       "uuid": "981246a7-ed97-4b41-85bc-b1822bce6a3f",
@@ -3967,7 +3967,7 @@
           "creditor",
           "debtor"
         ],
-        "explanation_en": "A bank acts as an agent or agency when it buys or sells securities on behalf of a customer or accepts and makes payments on behalf of the customer.",
+        "explanation_en": "When a customer deposits money into a bank savings account, the bank acts as a debtor and the customer is the creditor, as the bank is obligated to repay the deposit on demand.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
       },
       "topic": "मुद्रा, बैंकिंग व RBI"
