@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T06:23:40.875699Z",
-  "total_mocks": 121,
+  "generated_at": "2026-12-11T06:29:10.976621Z",
+  "total_mocks": 122,
   "mocks": [
     {
       "id": "current_affairs_2026_mega_mock_04",
@@ -254,6 +254,27 @@
       "is_archived": false,
       "file_path": "v2/mocks/uk_police_constable/uk_police_constable_mock_03.json",
       "sha256": "0e632522aab061242dcfa5ad884bf9c57730fa45dffa4379a7e03d7771c85360"
+    },
+    {
+      "id": "uk_police_constable_mock_04",
+      "exam_id": "uk_police_constable",
+      "post_id": "uk_police_constable",
+      "paper_number": 504,
+      "title_hi": "उत्तराखण्ड पुलिस आरक्षी मॉडल पेपर #04 (एडवांस्ड)",
+      "title_en": "UK Police Constable Model Paper #04 (Advanced)",
+      "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + सामान्य अध्ययन/रीजनिंग/कंप्यूटर (40) + उत्तराखण्ड GK (40)",
+      "year_badge": "2026 PRO",
+      "total_questions": 100,
+      "duration_minutes": 120,
+      "negative_marking": 0.25,
+      "is_pro_only": true,
+      "is_booklet_only": false,
+      "access_tier": "pro",
+      "is_new": true,
+      "commission": "uksssc",
+      "is_archived": false,
+      "file_path": "v2/mocks/uk_police_constable/uk_police_constable_mock_04.json",
+      "sha256": "93cd7312a45bc9e25008bc968a7d578889610bffb31d4f2ac3031f00ad81ac39"
     },
     {
       "id": "ukpsc_lower_mock_02",

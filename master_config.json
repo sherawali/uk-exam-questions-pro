@@ -1,6 +1,6 @@
 {
-  "version": "5.2.8",
-  "last_sync": "2026-12-11T06:22:25.964360Z",
+  "version": "5.2.9",
+  "last_sync": "2026-12-11T06:29:10.976621Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -111,6 +111,22 @@
     }
   },
   "flash_news": [
+    {
+      "id": "news_uksssc_police_mock04_pro_live",
+      "enabled": true,
+      "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: एडवांस्ड मॉडल पेपर #04 (PRO) लाइव!",
+      "title_en": "🚓 UK Police Constable: Advanced Model Paper #04 (PRO) Live!",
+      "message": "100 नवीनतम व स्तरीय प्रश्नों (20 हिन्दी + 40 GS/रीजनिंग/कंप्यूटर + 40 उत्तराखण्ड GK) के साथ पुलिस मॉडल पेपर #04 द्विभाषी व्याख्या सहित लाइव हो गया है!",
+      "message_en": "New 100-Q Advanced Police Constable Model Paper #04 (20 Hindi + 40 GS/Reasoning/Computer + 40 UK GK) with bilingual explanations is now live!",
+      "tag": "👑 पुलिस PRO मॉक #04",
+      "tag_en": "👑 Police PRO Mock #04",
+      "post_id": "uk_police_constable",
+      "is_vip": true,
+      "action_label": "पुलिस मॉक #04 देखें ➔",
+      "action_label_en": "View Police Mock #04 ➔",
+      "action_route": "mock:uk_police_constable",
+      "date": "11 Dec 2026"
+    },
     {
       "id": "news_uksssc_police_mock03_pro_live",
       "enabled": true,
