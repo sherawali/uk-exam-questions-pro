@@ -1,6 +1,6 @@
 {
-  "version": "5.3.0",
-  "last_sync": "2026-12-11T06:38:57.132916Z",
+  "version": "5.3.1",
+  "last_sync": "2026-12-11T06:44:15.450174Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -112,6 +112,22 @@
   },
   "flash_news": [
     {
+      "id": "news_ukpsc_lower_3_new_mocks_live",
+      "enabled": true,
+      "title": "🎯 UKPSC लोअर पीसीएस: 3 नए संपूर्ण मॉडल मॉक (#02, #03, #04) लाइव!",
+      "title_en": "🎯 UKPSC Lower PCS: 3 New Full Model Mocks (#02, #03, #04) Live!",
+      "message": "UKPSC लोअर पीसीएस प्रारंभिक पैटर्न (100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित) पर आधारित 3 नए 150-प्रश्नीय मॉडल पेपर (मॉक #02 निःशुल्क, #03–#04 PRO) द्विभाषी व्याख्या सहित लाइव हैं!",
+      "message_en": "3 new 150-Question UKPSC Lower PCS Prelims Model Mocks (#02 FREE, #03–#04 PRO) with bilingual explanations are now live!",
+      "tag": "🎯 लोअर PCS मॉक्स",
+      "tag_en": "🎯 Lower PCS Mocks",
+      "post_id": "ukpsc_lower_pcs",
+      "is_vip": false,
+      "action_label": "लोअर PCS मॉक दें ➔",
+      "action_label_en": "Start Lower PCS Mocks ➔",
+      "action_route": "mock:ukpsc_lower_pcs",
+      "date": "11 Dec 2026"
+    },
+    {
       "id": "news_uksssc_police_5_mocks_live",
       "enabled": true,
       "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: 5 नए एडवांस्ड मॉडल पेपर (500 प्रश्न) लाइव!",
@@ -125,22 +141,6 @@
       "action_label": "पुलिस मॉक टेस्ट दें ➔",
       "action_label_en": "Start Police Mocks ➔",
       "action_route": "mock:uk_police_constable",
-      "date": "11 Dec 2026"
-    },
-    {
-      "id": "news_ukpsc_lower_mock02_live",
-      "enabled": true,
-      "title": "🎯 UKPSC लोअर पीसीएस: नया 150-प्रश्न फ्री मॉडल मॉक #02 लाइव!",
-      "title_en": "🎯 UKPSC Lower PCS: New 150-Q FREE Model Mock #02 Live!",
-      "message": "UKPSC लोअर पीसीएस प्रारंभिक पैटर्न (100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित) पर आधारित 150 प्रश्नों का नया फ्री मॉडल पेपर #02 द्विभाषी व्याख्या सहित लाइव हो गया है!",
-      "message_en": "New 150-Question FREE Model Mock #02 for UKPSC Lower PCS Prelims (100 GS + 50 Aptitude & Reasoning) with bilingual explanations is now live!",
-      "tag": "🎯 लोअर PCS मॉक #02",
-      "tag_en": "🎯 Lower PCS Mock #02",
-      "post_id": "ukpsc_lower_pcs",
-      "is_vip": false,
-      "action_label": "लोअर PCS मॉक #02 दें ➔",
-      "action_label_en": "Start Lower PCS Mock #02 ➔",
-      "action_route": "mock:ukpsc_lower_pcs",
       "date": "11 Dec 2026"
     },
     {
