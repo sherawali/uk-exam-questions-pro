@@ -50601,6 +50601,3344 @@
       ]
     },
     {
+      "id": "uk_police_constable_mock_04",
+      "paper_number": 504,
+      "year_badge": "2026 PRO",
+      "title_hi": "उत्तराखण्ड पुलिस आरक्षी मॉडल पेपर #04 (एडवांस्ड)",
+      "title_en": "UK Police Constable Model Paper #04 (Advanced)",
+      "title": "उत्तराखण्ड पुलिस आरक्षी — मॉडल पेपर 04",
+      "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + सामान्य अध्ययन/रीजनिंग/कंप्यूटर (40) + उत्तराखण्ड GK (40)",
+      "years_covered": "2026",
+      "is_pro_only": true,
+      "is_free": false,
+      "is_booklet_only": false,
+      "is_new": true,
+      "totalQuestions": 100,
+      "durationMinutes": 120,
+      "negativeMarking": 0.25,
+      "sections": [
+        {
+          "name": "खण्ड 1: सामान्य हिन्दी",
+          "range": "1-20",
+          "questionsCount": 20
+        },
+        {
+          "name": "खण्ड 2: सामान्य अध्ययन, रीजनिंग एवं कंप्यूटर",
+          "range": "21-60",
+          "questionsCount": 40
+        },
+        {
+          "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+          "range": "61-100",
+          "questionsCount": 40
+        }
+      ],
+      "questions": [
+        {
+          "uuid": "uk-police-m04-001",
+          "questionNo": 1,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "हिन्दी वर्णमाला में 'य' और 'व' ध्वनियों को व्याकरण की दृष्टि से क्या कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "अर्धस्वर",
+            "पार्श्विक व्यंजन",
+            "उत्क्षिप्त व्यंजन",
+            "लुंठित व्यंजन"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "अर्धस्वर",
+          "correct_answer": "A",
+          "explanation": "हिन्दी वर्णमाला में 'य' और 'व' को अर्धस्वर (Semi-vowels) कहा जाता है क्योंकि इनका उच्चारण स्वर और व्यंजन के मध्य की स्थिति में होता है। 'र' लुंठित, 'ल' पार्श्विक तथा 'ड़, ढ़' उत्क्षिप्त (द्विगुण) व्यंजन कहलाते हैं।",
+          "topic": "वर्णमाला एवं ध्वनि विज्ञान",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In Hindi phonology, what are the sounds 'य' (ya) and 'व' (va) grammatically classified as?",
+            "options_en": [
+              "Semi-vowels (अर्धस्वर)",
+              "Lateral consonants (पार्श्विक)",
+              "Flapped consonants (उत्क्षिप्त)",
+              "Trilled consonants (लुंठित)"
+            ],
+            "explanation_en": "In Hindi grammar, 'य' and 'व' are classified as semi-vowels (अर्धस्वर) because their articulation lies between vowels and consonants. 'र' is trilled, 'ल' is lateral, and 'ड़, ढ़' are flapped consonants."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-002",
+          "questionNo": 2,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'पवित्र' शब्द का शुद्ध संधि-विच्छेद और संधि का प्रकार कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "पव + इत्र (दीर्घ स्वर संधि)",
+            "पव् + इत्र (व्यंजन संधि)",
+            "पौ + इत्र (अयादि स्वर संधि)",
+            "पो + इत्र (अयादि स्वर संधि)"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "पो + इत्र (अयादि स्वर संधि)",
+          "correct_answer": "D",
+          "explanation": "'पवित्र' का सही संधि-विच्छेद 'पो + इत्र' है। अयादि स्वर संधि के नियम के अनुसार 'ओ' के बाद भिन्न स्वर 'इ' आने पर 'ओ' का 'अव्' हो जाता है (पो + इत्र = प् + अव् + इत्र = पवित्र)। वहीं 'पौ + अक' से 'पावक' बनता है।",
+          "topic": "संधि",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which is the correct Sandhi-Vichhed and Sandhi type for the word 'पवित्र'?",
+            "options_en": [
+              "पव + इत्र (Dirgha Swar Sandhi)",
+              "पव् + इत्र (Vyanjan Sandhi)",
+              "पौ + इत्र (Ayadi Swar Sandhi)",
+              "पो + इत्र (Ayadi Swar Sandhi)"
+            ],
+            "explanation_en": "'पवित्र' splits as 'पो + इत्र' under Ayadi Swar Sandhi, where 'ओ' followed by 'इ' transforms into 'अव्' (प् + अव् + इत्र = पवित्र)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-003",
+          "questionNo": 3,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'चक्रपाणि' शब्द में निम्नलिखित में से कौन-सा समास है?",
+          "questionType": "mcq",
+          "options": [
+            "तत्पुरुष समास",
+            "द्विगु समास",
+            "अव्ययीभाव समास",
+            "बहुव्रीहि समास"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "बहुव्रीहि समास",
+          "correct_answer": "D",
+          "explanation": "'चक्रपाणि' का समास-विग्रह 'चक्र है पाणि (हाथ) में जिसके अर्थात् भगवान विष्णु' होता है। यहाँ दोनों पद प्रधान न होकर अन्य (तीसरे) पद की प्रधानता है, अतः इसमें बहुव्रीहि समास है।",
+          "topic": "समास",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Samas (compound) is present in the word 'चक्रपाणि'?",
+            "options_en": [
+              "Tatpurush Samas",
+              "Dvigu Samas",
+              "Avyayibhava Samas",
+              "Bahuvrihi Samas"
+            ],
+            "explanation_en": "'चक्रपाणि' means 'one who holds a chakra in hand', referring to Lord Vishnu. Since an external third entity is dominant, it is Bahuvrihi Samas."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-004",
+          "questionNo": 4,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "वर्तनी की दृष्टि से निम्नलिखित में से कौन-सा शब्द पूर्णतः शुद्ध है?",
+          "questionType": "mcq",
+          "options": [
+            "कवयित्री",
+            "कवियित्री",
+            "कवीयित्री",
+            "कवयीत्री"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "कवयित्री",
+          "correct_answer": "A",
+          "explanation": "'कवि' शब्द का शुद्ध स्त्रीलिंग रूप 'कवयित्री' होता है। परीक्षाओं में 'कवियित्री' या 'कवयीत्री' प्रायः अशुद्ध विकल्प के रूप में दिए जाते हैं।",
+          "topic": "वर्तनी शुद्धिकरण",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which of the following words has the completely correct Hindi spelling?",
+            "options_en": [
+              "कवयित्री",
+              "कवियित्री",
+              "कवीयित्री",
+              "कवयीत्री"
+            ],
+            "explanation_en": "The standard correct feminine spelling of 'कवि' (poet) in Hindi is 'कवयित्री' (poetess)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-005",
+          "questionNo": 5,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "सूची-I (तद्भव शब्द) को सूची-II (तत्सम शब्द) से सुमेलित कीजिए:\n\nसूची-I\nA. नारियल\nB. कंधा\nC. भौंरा\nD. पसीना\n\nसूची-II\n1. भ्रमर\n2. प्रस्वेद\n3. नारिकेल\n4. स्कंध",
+          "questionType": "match_following",
+          "options": [
+            "A-2, B-4, C-1, D-3",
+            "A-3, B-1, C-4, D-2",
+            "A-4, B-3, C-2, D-1",
+            "A-3, B-4, C-1, D-2"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "A-3, B-4, C-1, D-2",
+          "correct_answer": "D",
+          "explanation": "सही सुमेलन: नारियल — नारिकेल (A-3), कंधा — स्कंध (B-4), भौंरा — भ्रमर (C-1), और पसीना — प्रस्वेद/प्रस्विन्न (D-2)।",
+          "topic": "तत्सम-तद्भव",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Tadbhava words) with List-II (Tatsama words):\n\nList-I\nA. नारियल\nB. कंधा\nC. भौंरा\nD. पसीना\n\nList-II\n1. भ्रमर\n2. प्रस्वेद\n3. नारिकेल\n4. स्कंध",
+            "options_en": [
+              "A-2, B-4, C-1, D-3",
+              "A-3, B-1, C-4, D-2",
+              "A-4, B-3, C-2, D-1",
+              "A-3, B-4, C-1, D-2"
+            ],
+            "explanation_en": "Correct matching: नारियल–नारिकेल (A-3), कंधा–स्कंध (B-4), भौंरा–भ्रमर (C-1), पसीना–प्रस्वेद (D-2)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-006",
+          "questionNo": 6,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'प्रत्युत्पन्नमति' शब्द में किन दो उपसर्गों का प्रयोग हुआ है?",
+          "questionType": "mcq",
+          "options": [
+            "प्रत्यु और उत्",
+            "प्र और उत्",
+            "प्रति और उत्",
+            "प्रति और उद्"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "प्रति और उत्",
+          "correct_answer": "C",
+          "explanation": "'प्रत्युत्पन्नमति' का विच्छेद 'प्रति + उत् + पन्न + मति' होता है। इसमें 'प्रति' और 'उत्' (संस्कृत परंपरा में 'उद्' भी प्रयुक्त, किन्तु मानक हिन्दी व्याकरण में 'उत्' उपसर्ग) दो उपसर्ग प्रयुक्त हुए हैं।",
+          "topic": "उपसर्ग एवं प्रत्यय",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which two prefixes (Upsarga) are used in the word 'प्रत्युत्पन्नमति'?",
+            "options_en": [
+              "प्रत्यु and उत्",
+              "प्र and उत्",
+              "प्रति and उत्",
+              "प्रति and उद्"
+            ],
+            "explanation_en": "'प्रत्युत्पन्नमति' breaks down as प्रति + उत् + पन्न + मति, using the standard Hindi prefixes 'प्रति' and 'उत्'."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-007",
+          "questionNo": 7,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'रिक्शा' शब्द किस विदेशी भाषा से हिन्दी में ग्रहण किया गया है?",
+          "questionType": "mcq",
+          "options": [
+            "पुर्तगाली",
+            "जापानी",
+            "तुर्की",
+            "चीनी"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "जापानी",
+          "correct_answer": "B",
+          "explanation": "'रिक्शा' मूलतः जापानी भाषा का शब्द है (जापानी 'जिनरिकिशा' से व्युत्पन्न), जिसे हिन्दी में विदेशज शब्द के रूप में अपनाया गया है।",
+          "topic": "देशज-विदेशज शब्द",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "From which foreign language has the word 'रिक्शा' (Rickshaw) been borrowed into Hindi?",
+            "options_en": [
+              "Portuguese",
+              "Japanese",
+              "Turkish",
+              "Chinese"
+            ],
+            "explanation_en": "'Rickshaw' (रिक्शा) is derived from the Japanese word 'jinrikisha' and is classified as a Japanese loanword in Hindi."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-008",
+          "questionNo": 8,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "निम्नलिखित में से कौन-सा शब्द 'कामदेव' का पर्यायवाची नहीं है?",
+          "questionType": "mcq",
+          "options": [
+            "मदन",
+            "अनंग",
+            "मार",
+            "अश्म"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "अश्म",
+          "correct_answer": "D",
+          "explanation": "'अनंग', 'मदन', 'मार', 'मनसिज' और 'रतिपति' कामदेव के पर्यायवाची हैं, जबकि 'अश्म' पत्थर (पाषाण/प्रस्तर) का पर्यायवाची है।",
+          "topic": "पर्यायवाची शब्द",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which of the following words is NOT a synonym of 'कामदेव' (Kamadeva)?",
+            "options_en": [
+              "मदन",
+              "अनंग",
+              "मार",
+              "अश्म"
+            ],
+            "explanation_en": "'अनंग', 'मदन', and 'मार' are synonyms of Kamadeva, whereas 'अश्म' means stone/rock."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-009",
+          "questionNo": 9,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'तिमिर' शब्द का सही विलोम शब्द क्या है?",
+          "questionType": "mcq",
+          "options": [
+            "अंधकार",
+            "निशा",
+            "आलोक",
+            "तम"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "आलोक",
+          "correct_answer": "C",
+          "explanation": "'तिमिर' का अर्थ अंधकार होता है, अतः इसका सटीक विलोम 'आलोक' (प्रकाश) है। अंधकार और तम इसके समानार्थी हैं।",
+          "topic": "विलोम शब्द",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is the correct antonym of the word 'तिमिर'?",
+            "options_en": [
+              "अंधकार",
+              "निशा",
+              "आलोक",
+              "तम"
+            ],
+            "explanation_en": "'तिमिर' means darkness, so its exact antonym is 'आलोक' (light)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-010",
+          "questionNo": 10,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'जो बहुत अधिक बोलता हो' वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "मितभाषी",
+            "वाचाल",
+            "प्रवक्ता",
+            "वक्ता"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "वाचाल",
+          "correct_answer": "B",
+          "explanation": "जो बहुत अधिक बोलता हो उसे 'वाचाल' कहते हैं, जबकि कम बोलने वाले को 'मितभाषी' या 'अल्पभाषी' कहा जाता है।",
+          "topic": "वाक्यांश के लिए एक शब्द",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is the single-word substitute for 'जो बहुत अधिक बोलता हो' (one who talks too much)?",
+            "options_en": [
+              "मितभाषी",
+              "वाचाल",
+              "प्रवक्ता",
+              "वक्ता"
+            ],
+            "explanation_en": "'वाचाल' denotes a talkative person, whereas 'मितभाषी' refers to someone who speaks very little."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-011",
+          "questionNo": 11,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'राजा ने भिक्षुक को कंबल दिया।' इस वाक्य में 'भिक्षुक को' पद में कौन-सा कारक है?",
+          "questionType": "mcq",
+          "options": [
+            "करण कारक",
+            "संप्रदान कारक",
+            "अपादान कारक",
+            "कर्म कारक"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "संप्रदान कारक",
+          "correct_answer": "B",
+          "explanation": "जब किसी को कोई वस्तु सदा के लिए (दान या उपहार स्वरूप) दी जाती है, तो वहाँ 'को' विभक्ति होने पर भी कर्म कारक न होकर 'संप्रदान कारक' होता है।",
+          "topic": "कारक",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In the sentence 'राजा ने भिक्षुक को कंबल दिया', which Karak (case) is present in 'भिक्षुक को'?",
+            "options_en": [
+              "Karana Karak",
+              "Sampradana Karak",
+              "Apadana Karak",
+              "Karma Karak"
+            ],
+            "explanation_en": "When something is given permanently (as charity or a gift), the recipient takes the Sampradana Karak (dative case) even with the 'को' postposition."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-012",
+          "questionNo": 12,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "चौपाई छंद के प्रत्येक चरण में कुल कितनी मात्राएँ होती हैं?",
+          "questionType": "mcq",
+          "options": [
+            "16 मात्राएँ",
+            "24 मात्राएँ",
+            "13 मात्राएँ",
+            "11 मात्राएँ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "16 मात्राएँ",
+          "correct_answer": "A",
+          "explanation": "चौपाई एक सममात्रिक छंद है। इसमें चार चरण होते हैं और प्रत्येक चरण में 16-16 मात्राएँ होती हैं तथा चरण के अंत में जगण या तगण वर्जित होता है।",
+          "topic": "छंद",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "How many matras (morae) are there in each charan (line) of a Chaupai meter?",
+            "options_en": [
+              "16 matras",
+              "24 matras",
+              "13 matras",
+              "11 matras"
+            ],
+            "explanation_en": "Chaupai is a symmetric quantitative meter (सममात्रिक छंद) consisting of four lines with 16 matras in each line."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-013",
+          "questionNo": 13,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'बिनु पग चलै सुनै बिनु काना। कर बिनु करम करै विधि नाना॥' पंक्ति में कौन-सा अलंकार है?",
+          "questionType": "mcq",
+          "options": [
+            "असंगति अलंकार",
+            "दृष्टांत अलंकार",
+            "विभावना अलंकार",
+            "विशेषोक्ति अलंकार"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "विभावना अलंकार",
+          "correct_answer": "C",
+          "explanation": "जहाँ कारण के बिना ही कार्य के होने का वर्णन किया जाए, वहाँ 'विभावना अलंकार' होता है। यहाँ पैर बिना चलने और कान बिना सुनने का वर्णन है।",
+          "topic": "अलंकार",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Alankar (figure of speech) is used in 'बिनु पग चलै सुनै बिनु काना। कर बिनु करम करै विधि नाना॥'?",
+            "options_en": [
+              "Asangati Alankar",
+              "Drishtanta Alankar",
+              "Vibhavana Alankar",
+              "Visheshokti Alankar"
+            ],
+            "explanation_en": "Vibhavana Alankar occurs when an effect is described as happening without its usual cause (walking without feet, hearing without ears)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-014",
+          "questionNo": 14,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'अंगूठा दिखाना' मुहावरे का सही अर्थ क्या है?",
+          "questionType": "mcq",
+          "options": [
+            "विजय प्राप्त करना",
+            "अत्यधिक प्रसन्न होना",
+            "किसी की प्रशंसा करना",
+            "समय पर सहायता से मना करना"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "समय पर सहायता से मना करना",
+          "correct_answer": "D",
+          "explanation": "'अंगूठा दिखाना' मुहावरे का प्रचलित अर्थ ऐन वक्त पर या समय आने पर साफ इनकार कर देना / सहायता से मना करना होता है।",
+          "topic": "मुहावरे एवं लोकोक्तियाँ",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is the correct meaning of the Hindi idiom 'अंगूठा दिखाना'?",
+            "options_en": [
+              "To achieve victory",
+              "To be extremely happy",
+              "To praise someone",
+              "To refuse help at the crucial moment"
+            ],
+            "explanation_en": "'अंगूठा दिखाना' means to bluntly refuse or deny help right when it is needed."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-015",
+          "questionNo": 15,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "उत्तराखण्ड के प्रसिद्ध रचनाकार शैलेश मटियानी को उनके किस उपन्यास के लिए विशेष ख्याति मिली?",
+          "questionType": "mcq",
+          "options": [
+            "मैला आँचल",
+            "गुनाहों का देवता",
+            "राग दरबारी",
+            "बोरीवली से बोरीबंदर तक"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "बोरीवली से बोरीबंदर तक",
+          "correct_answer": "D",
+          "explanation": "'बोरीवली से बोरीबंदर तक' शैलेश मटियानी (अल्मोड़ा, उत्तराखण्ड) का प्रथम एवं अत्यंत प्रसिद्ध उपन्यास है। 'मैला आँचल' फणीश्वरनाथ रेणु, 'राग दरबारी' श्रीलाल शुक्ल तथा 'गुनाहों का देवता' धर्मवीर भारती की रचनाएँ हैं।",
+          "topic": "हिन्दी साहित्य",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "For which famous novel is Uttarakhand's renowned Hindi writer Shailesh Matiyani widely known?",
+            "options_en": [
+              "Maila Aanchal",
+              "Gunahon Ka Devta",
+              "Raag Darbari",
+              "Borivali se Boribandar Tak"
+            ],
+            "explanation_en": "'Borivali se Boribandar Tak' is the acclaimed debut novel of Shailesh Matiyani from Almora, Uttarakhand."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-016",
+          "questionNo": 16,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "सूची-I (रचना) को सूची-II (रचनाकार) से सुमेलित कीजिए:\n\nसूची-I\nA. कामायनी\nB. यामा\nC. राम की शक्तिपूजा\nD. कुरुक्षेत्र\n\nसूची-II\n1. महादेवी वर्मा\n2. रामधारी सिंह 'दिनकर'\n3. जयशंकर प्रसाद\n4. सूर्यकांत त्रिपाठी 'निराला'",
+          "questionType": "match_following",
+          "options": [
+            "A-3, B-1, C-4, D-2",
+            "A-4, B-1, C-3, D-2",
+            "A-3, B-4, C-1, D-2",
+            "A-1, B-3, C-4, D-2"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "A-3, B-1, C-4, D-2",
+          "correct_answer": "A",
+          "explanation": "सही सुमेलन: कामायनी — जयशंकर प्रसाद (A-3), यामा — महादेवी वर्मा (B-1), राम की शक्तिपूजा — सूर्यकांत त्रिपाठी 'निराला' (C-4), और कुरुक्षेत्र — रामधारी सिंह 'दिनकर' (D-2)।",
+          "topic": "हिन्दी साहित्य",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Literary Work) with List-II (Author):\n\nList-I\nA. Kamayani\nB. Yama\nC. Ram Ki Shaktipuja\nD. Kurukshetra\n\nList-II\n1. Mahadevi Verma\n2. Ramdhari Singh 'Dinkar'\n3. Jaishankar Prasad\n4. Suryakant Tripathi 'Nirala'",
+            "options_en": [
+              "A-3, B-1, C-4, D-2",
+              "A-4, B-1, C-3, D-2",
+              "A-3, B-4, C-1, D-2",
+              "A-1, B-3, C-4, D-2"
+            ],
+            "explanation_en": "Correct matching: Kamayani–Jaishankar Prasad, Yama–Mahadevi Verma, Ram Ki Shaktipuja–Nirala, Kurukshetra–Dinkar."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-017",
+          "questionNo": 17,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "उत्तराखण्ड की लोकभाषाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'खसपरजिया', 'कुमैया' और 'सोरियाली' कुमाऊँनी की प्रमुख उपबोलियाँ हैं।\n2. 'श्रीनगरिया', 'नागपुरिया' और 'दसौल्या' गढ़वाली की प्रमुख उपबोलियाँ हैं।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। कुमाऊँनी की प्रमुख उपबोलियों में खसपरजिया (अल्मोड़ा), कुमैया (काली कुमाऊँ/चंपावत), सोरियाली (पिथौरागढ़) व पछाई शामिल हैं; वहीं श्रीनगरिया, नागपुरिया, दसौल्या, सलाणी व राठी गढ़वाली की प्रमुख उपबोलियाँ हैं।",
+          "topic": "उत्तराखण्ड की बोलियाँ",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding dialects of Uttarakhand:\n1. 'Khasparjiya', 'Kumaiya', and 'Soriyali' are major sub-dialects of Kumaoni.\n2. 'Srinagariya', 'Nagpuriya', and 'Dasaulya' are major sub-dialects of Garhwali.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. Khasparjiya, Kumaiya, and Soriyali belong to Kumaoni, while Srinagariya, Nagpuriya, and Dasaulya are sub-dialects of Garhwali."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-018",
+          "questionNo": 18,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "जब किसी सरकारी विभाग द्वारा अपने अधीनस्थ या समकक्ष अधिकारी को किसी विशेष मामले में व्यक्तिगत ध्यान आकृष्ट कराने हेतु पत्र लिखा जाता है, तो उसे क्या कहते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "अर्ध-शासकीय पत्र (Demi-Official Letter)",
+            "अधिसूचना (Notification)",
+            "प्रेस विज्ञप्ति (Press Release)",
+            "परिपत्र (Circular)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "अर्ध-शासकीय पत्र (Demi-Official Letter)",
+          "correct_answer": "A",
+          "explanation": "अर्ध-शासकीय पत्र (D.O. Letter) एक अधिकारी द्वारा दूसरे अधिकारी को नाम से संबोधित कर व्यक्तिगत ध्यान दिलाने या त्वरित कार्यवाही के लिए लिखा जाता है। इसमें 'प्रिय श्री...' जैसे आत्मीय संबोधन का प्रयोग होता है।",
+          "topic": "पत्र लेखन एवं कार्यालयी हिन्दी",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "When a government official writes to a colleague or subordinate by name to draw personal attention to a specific matter, what is it called?",
+            "options_en": [
+              "Demi-Official Letter (अर्ध-शासकीय पत्र)",
+              "Notification (अधिसूचना)",
+              "Press Release (प्रेस विज्ञप्ति)",
+              "Circular (परिपत्र)"
+            ],
+            "explanation_en": "A Demi-Official (D.O.) letter is addressed personally by name from one official to another to invite personal attention or expedite official action."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-019",
+          "questionNo": 19,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "'मैंने एक ऐसा व्यक्ति देखा जो बहुत ईमानदार था।' रचना के आधार पर यह किस प्रकार का वाक्य है?",
+          "questionType": "mcq",
+          "options": [
+            "सरल वाक्य",
+            "आज्ञार्थक वाक्य",
+            "संयुक्त वाक्य",
+            "मिश्र वाक्य"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "मिश्र वाक्य",
+          "correct_answer": "D",
+          "explanation": "इसमें एक प्रधान उपवाक्य ('मैंने एक ऐसा व्यक्ति देखा') और एक आश्रित विशेषण उपवाक्य ('जो बहुत ईमानदार था') है, जो 'जो' योजक से जुड़ा है। अतः यह मिश्र वाक्य है।",
+          "topic": "वाक्य भेद",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "'मैंने एक ऐसा व्यक्ति देखा जो बहुत ईमानदार था।' Structurally, what type of sentence is this?",
+            "options_en": [
+              "Simple sentence (सरल वाक्य)",
+              "Imperative sentence (आज्ञार्थक वाक्य)",
+              "Compound sentence (संयुक्त वाक्य)",
+              "Complex sentence (मिश्र वाक्य)"
+            ],
+            "explanation_en": "Because it has one principal clause and one subordinate relative clause linked by 'जो', it is a complex sentence (मिश्र वाक्य)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-020",
+          "questionNo": 20,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "general_hindi",
+          "question": "हिन्दी लेखन में किसी शब्द को संक्षिप्त रूप में लिखने (जैसे— डॉ., पं., उ.प्र.) के लिए किस विराम चिह्न का प्रयोग किया जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "लाघव चिह्न",
+            "हंसपद चिह्न",
+            "विवरण चिह्न",
+            "उद्धरण चिह्न"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "लाघव चिह्न",
+          "correct_answer": "A",
+          "explanation": "बड़े शब्द को संक्षिप्त रूप में दर्शाने के लिए 'लाघव चिह्न' (० या .) का प्रयोग किया जाता है। छूटे हुए अंश को जोड़ने के लिए हंसपद (^) चिह्न का उपयोग होता है।",
+          "topic": "विराम चिह्न",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which punctuation mark is used in Hindi to abbreviate words (e.g., डॉ., पं.)?",
+            "options_en": [
+              "Abbreviation mark (लाघव चिह्न)",
+              "Caret mark (हंसपद)",
+              "Colon-dash (विवरण चिह्न)",
+              "Quotation mark (उद्धरण चिह्न)"
+            ],
+            "explanation_en": "The 'लाघव चिह्न' (abbreviation sign) is used in Hindi to shorten standard titles and words."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-021",
+          "questionNo": 21,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "सूची-I (हड़प्पा स्थल) को सूची-II (संबंधित नदी) से सुमेलित कीजिए:\n\nसूची-I\nA. हड़प्पा\nB. मोहनजोदड़ो\nC. कालीबंगा\nD. रोपड़\n\nसूची-II\n1. सिंधु\n2. घग्गर\n3. सतलुज\n4. रावी",
+          "questionType": "match_following",
+          "options": [
+            "A-4, B-2, C-1, D-3",
+            "A-4, B-1, C-2, D-3",
+            "A-3, B-1, C-2, D-4",
+            "A-1, B-4, C-2, D-3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "A-4, B-1, C-2, D-3",
+          "correct_answer": "B",
+          "explanation": "सही सुमेलन: हड़प्पा — रावी नदी (A-4), मोहनजोदड़ो — सिंधु नदी (B-1), कालीबंगा — घग्गर नदी (C-2), और रोपड़ — सतलुज नदी (D-3)।",
+          "topic": "सिंधु घाटी सभ्यता",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Harappan Site) with List-II (River):\n\nList-I\nA. Harappa\nB. Mohenjo-daro\nC. Kalibangan\nD. Ropar\n\nList-II\n1. Indus\n2. Ghaggar\n3. Sutlej\n4. Ravi",
+            "options_en": [
+              "A-4, B-2, C-1, D-3",
+              "A-4, B-1, C-2, D-3",
+              "A-3, B-1, C-2, D-4",
+              "A-1, B-4, C-2, D-3"
+            ],
+            "explanation_en": "Harappa lies on the Ravi, Mohenjo-daro on the Indus, Kalibangan on the Ghaggar, and Ropar on the Sutlej."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-022",
+          "questionNo": 22,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "प्राचीन भारतीय इतिहास में 'मुद्राराक्षस' नाटक के लेखक कौन हैं, जिसमें चंद्रगुप्त मौर्य और चाणक्य की कूटनीति का वर्णन मिलता है?",
+          "questionType": "mcq",
+          "options": [
+            "शूद्रक",
+            "विशाखदत्त",
+            "कालिदास",
+            "बाणभट्ट"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "विशाखदत्त",
+          "correct_answer": "B",
+          "explanation": "'मुद्राराक्षस' संस्कृत का प्रसिद्ध ऐतिहासिक नाटक है, जिसकी रचना विशाखदत्त ने की थी। इसमें नंद वंश के पतन तथा चाणक्य की सहायता से चंद्रगुप्त मौर्य के सत्तारोहण का चित्रण है।",
+          "topic": "प्राचीन भारतीय इतिहास",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Who authored the ancient Sanskrit play 'Mudrarakshasa', depicting the statecraft of Chandragupta Maurya and Chanakya?",
+            "options_en": [
+              "Shudraka",
+              "Vishakhadatta",
+              "Kalidasa",
+              "Banabhatta"
+            ],
+            "explanation_en": "Vishakhadatta authored 'Mudrarakshasa', a historical political drama about Chandragupta Maurya's rise to power with Chanakya."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-023",
+          "questionNo": 23,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "दिल्ली सल्तनत के किस सुल्तान ने कृषि के विकास हेतु 'दीवान-ए-अमीर-कोही' नामक अलग कृषि विभाग की स्थापना की थी?",
+          "questionType": "mcq",
+          "options": [
+            "बलबन",
+            "फिरोजशाह तुगलक",
+            "मुहम्मद बिन तुगलक",
+            "अलाउद्दीन खिलजी"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "मुहम्मद बिन तुगलक",
+          "correct_answer": "C",
+          "explanation": "मुहम्मद बिन तुगलक ने दोआब क्षेत्र में कृषि विस्तार और बंजर भूमि को उपजाऊ बनाने हेतु 'दीवान-ए-अमीर-कोही' नामक विभाग स्थापित किया और किसानों को 'सौंधर' (तकावी) ऋण दिया।",
+          "topic": "दिल्ली सल्तनत",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Delhi Sultan established a separate agriculture department named 'Diwan-i-Amir-Kohi'?",
+            "options_en": [
+              "Balban",
+              "Firuz Shah Tughluq",
+              "Muhammad bin Tughluq",
+              "Alauddin Khalji"
+            ],
+            "explanation_en": "Muhammad bin Tughluq created 'Diwan-i-Amir-Kohi' to expand cultivation and provided 'sondhar' (taccavi) loans to peasants."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-024",
+          "questionNo": 24,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "दक्षिण भारत में 'विशिष्टाद्वैत' दर्शन के प्रतिपादक कौन थे?",
+          "questionType": "mcq",
+          "options": [
+            "शंकराचार्य",
+            "वल्लभाचार्य",
+            "रामानुजाचार्य",
+            "माधवाचार्य"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "रामानुजाचार्य",
+          "correct_answer": "C",
+          "explanation": "रामानुजाचार्य (11वीं-12वीं सदी) ने 'विशिष्टाद्वैत' दर्शन का प्रतिपादन किया। शंकराचार्य ने अद्वैतवाद, माधवाचार्य ने द्वैतवाद तथा वल्लभाचार्य ने शुद्धाद्वैतवाद का प्रतिपादन किया।",
+          "topic": "भक्ति एवं सूफी आंदोलन",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Who propounded the 'Vishishtadvaita' philosophy in South India?",
+            "options_en": [
+              "Shankaracharya",
+              "Vallabhacharya",
+              "Ramanujacharya",
+              "Madhvacharya"
+            ],
+            "explanation_en": "Ramanujacharya propounded Vishishtadvaita (qualified non-dualism), whereas Shankaracharya taught Advaita and Madhvacharya taught Dvaita."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-025",
+          "questionNo": 25,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "लॉर्ड डलहौजी की 'व्यपगत का सिद्धांत' (Doctrine of Lapse) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इस नीति के तहत सर्वप्रथम 1848 ई. में सतारा राज्य का ब्रिटिश साम्राज्य में विलय किया गया।\n2. अवध का विलय 1856 ई. में इसी व्यपगत के सिद्धांत के अंतर्गत गोद निषेध के कारण किया गया था।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "केवल 1",
+          "correct_answer": "A",
+          "explanation": "कथन 1 सही है: सतारा (1848) व्यपगत के सिद्धांत के तहत विलय होने वाला पहला राज्य था। कथन 2 गलत है: अवध का विलय 1856 ई. में गोद निषेध से नहीं, बल्कि 'कुशासन' (Misgovernance) के आरोप में किया गया था।",
+          "topic": "ब्रिटिश भारत",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding Lord Dalhousie's Doctrine of Lapse:\n1. Satara was the first princely state annexed under this policy in 1848.\n2. Awadh was annexed in 1856 under the Doctrine of Lapse due to the absence of a natural heir.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Statement 1 is correct (Satara, 1848). Statement 2 is incorrect because Awadh was annexed in 1856 on grounds of alleged 'misgovernance', not the Doctrine of Lapse."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-026",
+          "questionNo": 26,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "किस गवर्नर-जनरल के शासनकाल में वर्ष 1882 ई. में 'हंटर शिक्षा आयोग' का गठन तथा स्थानीय स्वशासन संबंधी प्रस्ताव पारित हुआ था?",
+          "questionType": "mcq",
+          "options": [
+            "लॉर्ड रिपन",
+            "लॉर्ड कर्जन",
+            "लॉर्ड लिटन",
+            "लॉर्ड मेयो"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "लॉर्ड रिपन",
+          "correct_answer": "A",
+          "explanation": "लॉर्ड रिपन (1880–1884) को भारत में 'स्थानीय स्वशासन का जनक' कहा जाता है। उनके कार्यकाल में 1882 में प्राथमिक शिक्षा की समीक्षा हेतु हंटर आयोग गठित हुआ और वर्नाक्युलर प्रेस एक्ट निरस्त किया गया।",
+          "topic": "आधुनिक भारतीय इतिहास",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "During the tenure of which Viceroy were the Hunter Education Commission and the Local Self-Government Resolution introduced in 1882?",
+            "options_en": [
+              "Lord Ripon",
+              "Lord Curzon",
+              "Lord Lytton",
+              "Lord Mayo"
+            ],
+            "explanation_en": "Lord Ripon (1880–1884), known as the Father of Local Self-Government in India, appointed the Hunter Commission in 1882 and repealed the Vernacular Press Act."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-027",
+          "questionNo": 27,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "वर्ष 1928 में हुए 'बारदोली सत्याग्रह' का सफल नेतृत्व किसने किया था, जिसके बाद वहाँ की महिलाओं की ओर से उन्हें 'सरदार' की उपाधि दी गई?",
+          "questionType": "mcq",
+          "options": [
+            "जवाहरलाल नेहरू",
+            "महात्मा गांधी",
+            "विनोबा भावे",
+            "वल्लभभाई पटेल"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "वल्लभभाई पटेल",
+          "correct_answer": "D",
+          "explanation": "गुजरात के सूरत जिले में लगान वृद्धि के विरुद्ध 1928 ई. में बारदोली सत्याग्रह का नेतृत्व वल्लभभाई पटेल ने किया था। इसकी सफलता के पश्चात बारदोली की महिलाओं की ओर से महात्मा गांधी ने उन्हें 'सरदार' की उपाधि प्रदान की।",
+          "topic": "भारतीय राष्ट्रीय आंदोलन",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Who led the Bardoli Satyagraha of 1928, after which he was conferred the title of 'Sardar'?",
+            "options_en": [
+              "Jawaharlal Nehru",
+              "Mahatma Gandhi",
+              "Vinoba Bhave",
+              "Vallabhbhai Patel"
+            ],
+            "explanation_en": "Vallabhbhai Patel led the 1928 Bardoli Satyagraha against unfair land revenue hikes in Gujarat, earning the title 'Sardar' from the women of Bardoli."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-028",
+          "questionNo": 28,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "history",
+          "question": "वर्ष 1916 के ऐतिहासिक 'लखनऊ अधिवेशन' (जहाँ कांग्रेस और मुस्लिम लीग के बीच लखनऊ समझौता हुआ) की अध्यक्षता किसने की थी?",
+          "questionType": "mcq",
+          "options": [
+            "बाल गंगाधर तिलक",
+            "एनी बेसेंट",
+            "दादाभाई नौरोजी",
+            "अंबिका चरण मजूमदार"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "अंबिका चरण मजूमदार",
+          "correct_answer": "D",
+          "explanation": "दिसंबर 1916 के भारतीय राष्ट्रीय कांग्रेस के लखनऊ अधिवेशन की अध्यक्षता अंबिका चरण मजूमदार ने की थी। इसी अधिवेशन में नरम दल व गरम दल का पुनः एकीकरण तथा कांग्रेस-लीग समझौता संपन्न हुआ।",
+          "topic": "भारतीय राष्ट्रीय आंदोलन",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Who presided over the historic 1916 Lucknow Session of the Indian National Congress where the Lucknow Pact was signed?",
+            "options_en": [
+              "Bal Gangadhar Tilak",
+              "Annie Besant",
+              "Dadabhai Naoroji",
+              "Ambica Charan Mazumdar"
+            ],
+            "explanation_en": "Ambica Charan Mazumdar presided over the 1916 Lucknow Session, which saw the reunion of Moderates and Extremists and the Congress–League Pact."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-029",
+          "questionNo": 29,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संविधान के मौलिक अधिकारों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 15, 16, 19, 29 और 30 केवल भारतीय नागरिकों को ही प्राप्त हैं।\n2. अनुच्छेद 20 और 21 को राष्ट्रीय आपातकाल (अनुच्छेद 352) के दौरान भी निलंबित नहीं किया जा सकता।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। अनुच्छेद 15, 16, 19, 29 और 30 केवल नागरिकों के लिए उपलब्ध हैं। 44वें संविधान संशोधन (1978) द्वारा अनुच्छेद 359 में प्रावधान किया गया कि अनुच्छेद 20 व 21 को आपातकाल में भी निलंबित नहीं किया जा सकता।",
+          "topic": "मौलिक अधिकार",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding Fundamental Rights in the Indian Constitution:\n1. Articles 15, 16, 19, 29, and 30 are available only to Indian citizens.\n2. Articles 20 and 21 cannot be suspended even during a National Emergency.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. Articles 15, 16, 19, 29, and 30 apply exclusively to citizens, and the 44th Amendment (1978) bars suspension of Articles 20 and 21 during emergencies."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-030",
+          "questionNo": 30,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संविधान की किस अनुसूची में असम, मेघालय, त्रिपुरा और मिजोरम राज्यों के जनजातीय क्षेत्रों के प्रशासन से संबंधित विशेष उपबंध दिए गए हैं?",
+          "questionType": "mcq",
+          "options": [
+            "पाँचवीं अनुसूची",
+            "छठी अनुसूची",
+            "आठवीं अनुसूची",
+            "सातवीं अनुसूची"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "छठी अनुसूची",
+          "correct_answer": "B",
+          "explanation": "संविधान की छठी अनुसूची (अनुच्छेद 244(2) व 275(1)) में असम, मेघालय, त्रिपुरा और मिजोरम (AMTM) राज्यों के जनजातीय क्षेत्रों के प्रशासन और स्वायत्त जिला परिषदों का प्रावधान है।",
+          "topic": "संविधान की अनुसूचियाँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Schedule of the Indian Constitution contains special provisions for the administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram?",
+            "options_en": [
+              "Fifth Schedule",
+              "Sixth Schedule",
+              "Eighth Schedule",
+              "Seventh Schedule"
+            ],
+            "explanation_en": "The Sixth Schedule provides for Autonomous District Councils and administration of tribal areas in Assam, Meghalaya, Tripura, and Mizoram."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-031",
+          "questionNo": 31,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संसद की 'लोक लेखा समिति' (Public Accounts Committee) में कुल कितने सदस्य होते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "22 सदस्य (11 लोकसभा + 11 राज्यसभा)",
+            "22 सदस्य (15 लोकसभा + 7 राज्यसभा)",
+            "30 सदस्य (केवल लोकसभा से)",
+            "15 सदस्य (केवल लोकसभा से)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "22 सदस्य (15 लोकसभा + 7 राज्यसभा)",
+          "correct_answer": "B",
+          "explanation": "लोक लेखा समिति (PAC) में कुल 22 सदस्य होते हैं—15 लोकसभा से तथा 7 राज्यसभा से। इसका अध्यक्ष परंपरागत रूप से विपक्ष का सदस्य होता है। वहीं प्राक्कलन समिति में 30 सदस्य (सभी लोकसभा से) होते हैं।",
+          "topic": "संसदीय समितियाँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "How many total members are there in the Public Accounts Committee (PAC) of the Indian Parliament?",
+            "options_en": [
+              "22 members (11 Lok Sabha + 11 Rajya Sabha)",
+              "22 members (15 Lok Sabha + 7 Rajya Sabha)",
+              "30 members (all from Lok Sabha)",
+              "15 members (all from Lok Sabha)"
+            ],
+            "explanation_en": "The Public Accounts Committee comprises 22 members—15 elected from Lok Sabha and 7 from Rajya Sabha."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-032",
+          "questionNo": 32,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राज्य के राज्यपाल को किसी विधेयक को राष्ट्रपति के विचारार्थ आरक्षित (Reserve) रखने की शक्ति प्राप्त है?",
+          "questionType": "mcq",
+          "options": [
+            "अनुच्छेद 163",
+            "अनुच्छेद 213",
+            "अनुच्छेद 161",
+            "अनुच्छेद 200"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "अनुच्छेद 200",
+          "correct_answer": "D",
+          "explanation": "अनुच्छेद 200 के तहत राज्यपाल राज्य विधानमंडल द्वारा पारित विधेयक पर अनुमति दे सकता है, रोक सकता है, पुनर्विचार हेतु लौटा सकता है या राष्ट्रपति के विचारार्थ आरक्षित रख सकता है। अनुच्छेद 213 अध्यादेश तथा अनुच्छेद 161 क्षमादान से संबंधित है।",
+          "topic": "राज्यपाल एवं राज्य कार्यपालिका",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Under which Article of the Indian Constitution does a State Governor have the power to reserve a Bill for the consideration of the President?",
+            "options_en": [
+              "Article 163",
+              "Article 213",
+              "Article 161",
+              "Article 200"
+            ],
+            "explanation_en": "Article 200 empowers the Governor to assent, withhold assent, return a non-money bill, or reserve a bill for the President's consideration."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-033",
+          "questionNo": 33,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "सूची-I (संविधान संशोधन) को सूची-II (प्रमुख विषय) से सुमेलित कीजिए:\n\nसूची-I\nA. 44वाँ संशोधन (1978)\nB. 74वाँ संशोधन (1992)\nC. 86वाँ संशोधन (2002)\nD. 101वाँ संशोधन (2016)\n\nसूची-II\n1. नगरीय स्थानीय निकाय (नगरपालिकाएँ)\n2. वस्तु एवं सेवा कर (GST)\n3. संपत्ति का अधिकार विधिक अधिकार बना\n4. शिक्षा का अधिकार (अनुच्छेद 21A)",
+          "questionType": "match_following",
+          "options": [
+            "A-1, B-3, C-4, D-2",
+            "A-3, B-1, C-4, D-2",
+            "A-2, B-1, C-4, D-3",
+            "A-3, B-4, C-1, D-2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "A-3, B-1, C-4, D-2",
+          "correct_answer": "B",
+          "explanation": "सही सुमेलन: 44वाँ संशोधन — संपत्ति के अधिकार को मौलिक अधिकार से हटाकर अनुच्छेद 300A में विधिक अधिकार बनाया गया (A-3); 74वाँ संशोधन — नगरपालिकाएँ (B-1); 86वाँ संशोधन — अनुच्छेद 21A (C-4); 101वाँ संशोधन — GST (D-2)।",
+          "topic": "संविधान संशोधन",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Constitutional Amendment) with List-II (Subject):\n\nList-I\nA. 44th Amendment (1978)\nB. 74th Amendment (1992)\nC. 86th Amendment (2002)\nD. 101st Amendment (2016)\n\nList-II\n1. Urban Local Bodies (Municipalities)\n2. Goods and Services Tax (GST)\n3. Right to Property made a legal right\n4. Right to Education (Article 21A)",
+            "options_en": [
+              "A-1, B-3, C-4, D-2",
+              "A-3, B-1, C-4, D-2",
+              "A-2, B-1, C-4, D-3",
+              "A-3, B-4, C-1, D-2"
+            ],
+            "explanation_en": "44th moved Right to Property to Art. 300A, 74th gave constitutional status to Municipalities, 86th inserted Art. 21A, and 101st introduced GST."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-034",
+          "questionNo": 34,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत अंतर-राज्यीय परिषद (Inter-State Council) के गठन का प्रावधान किया गया है?",
+          "questionType": "mcq",
+          "options": [
+            "अनुच्छेद 263",
+            "अनुच्छेद 262",
+            "अनुच्छेद 280",
+            "अनुच्छेद 312"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "अनुच्छेद 263",
+          "correct_answer": "A",
+          "explanation": "संविधान के अनुच्छेद 263 के तहत राष्ट्रपति केंद्र और राज्यों के मध्य समन्वय हेतु अंतर-राज्यीय परिषद का गठन कर सकते हैं। सरकारिया आयोग की सिफारिश पर 1990 में इसकी स्थापना हुई। अनुच्छेद 262 अंतर-राज्यीय नदी जल विवाद से संबंधित है।",
+          "topic": "केंद्र-राज्य संबंध",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Under which Article of the Indian Constitution is the provision for establishing an Inter-State Council given?",
+            "options_en": [
+              "Article 263",
+              "Article 262",
+              "Article 280",
+              "Article 312"
+            ],
+            "explanation_en": "Article 263 empowers the President to establish an Inter-State Council for Centre–State coordination (set up in 1990 following the Sarkaria Commission)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-035",
+          "questionNo": 35,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "राज्यसभा को किस अनुच्छेद के अंतर्गत दो-तिहाई बहुमत से प्रस्ताव पारित कर नई अखिल भारतीय सेवा (All India Service) सृजित करने का विशेष अधिकार प्राप्त है?",
+          "questionType": "mcq",
+          "options": [
+            "अनुच्छेद 320",
+            "अनुच्छेद 249",
+            "अनुच्छेद 312",
+            "अनुच्छेद 315"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "अनुच्छेद 312",
+          "correct_answer": "C",
+          "explanation": "अनुच्छेद 312 के अंतर्गत यदि राज्यसभा उपस्थित और मतदान करने वाले सदस्यों के कम से कम दो-तिहाई बहुमत से संकल्प पारित करे, तो संसद राष्ट्रीय हित में नई अखिल भारतीय सेवा का सृजन कर सकती है।",
+          "topic": "अखिल भारतीय सेवाएँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Under which Article does the Rajya Sabha have the exclusive power to authorize the creation of a new All India Service by a two-thirds majority?",
+            "options_en": [
+              "Article 320",
+              "Article 249",
+              "Article 312",
+              "Article 315"
+            ],
+            "explanation_en": "Article 312 empowers Parliament to create a new All India Service if Rajya Sabha passes a resolution supported by at least two-thirds of members present and voting."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-036",
+          "questionNo": 36,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "polity",
+          "question": "भारतीय संविधान के अनुसार संसद के किसी सदन की बैठक हेतु न्यूनतम गणपूर्ति (Quorum) कुल सदस्य संख्या का कितना भाग होती है?",
+          "questionType": "mcq",
+          "options": [
+            "आधा (1/2)",
+            "एक-चौथाई (1/4)",
+            "एक-दसवाँ (1/10)",
+            "एक-तिहाई (1/3)"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "एक-दसवाँ (1/10)",
+          "correct_answer": "C",
+          "explanation": "संविधान के अनुच्छेद 100(3) के अनुसार संसद के प्रत्येक सदन (लोकसभा या राज्यसभा) की कार्यवाही संचालित करने के लिए पीठासीन अधिकारी सहित कुल सदस्य संख्या का दसवाँ भाग (1/10) गणपूर्ति के रूप में आवश्यक है।",
+          "topic": "संसद",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "According to the Indian Constitution, what is the minimum quorum required to constitute a sitting of either House of Parliament?",
+            "options_en": [
+              "One-half (1/2)",
+              "One-fourth (1/4)",
+              "One-tenth (1/10)",
+              "One-third (1/3)"
+            ],
+            "explanation_en": "Under Article 100(3), the quorum for a meeting of either House of Parliament is one-tenth (1/10) of the total membership of the House."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-037",
+          "questionNo": 37,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "प्रायद्वीपीय भारत में पश्चिमी घाट और पूर्वी घाट पर्वत श्रेणियों का मिलन स्थल कौन-सी पहाड़ियाँ हैं?",
+          "questionType": "mcq",
+          "options": [
+            "नीलगिरि पहाड़ियाँ",
+            "कार्डामम पहाड़ियाँ",
+            "अन्नामलाई पहाड़ियाँ",
+            "सतमाला पहाड़ियाँ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "नीलगिरि पहाड़ियाँ",
+          "correct_answer": "A",
+          "explanation": "नीलगिरि पहाड़ियाँ (तमिलनाडु, केरल और कर्नाटक के मिलन बिंदु पर) पश्चिमी घाट और पूर्वी घाट को जोड़ती हैं। इसकी सर्वोच्च चोटी 'दोदाबेट्टा' (2,637 मीटर) है।",
+          "topic": "भारत का भौतिक भूगोल",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which hills mark the meeting point of the Western Ghats and the Eastern Ghats in Peninsular India?",
+            "options_en": [
+              "Nilgiri Hills",
+              "Cardamom Hills",
+              "Anamalai Hills",
+              "Satmala Hills"
+            ],
+            "explanation_en": "The Nilgiri Hills form the junction of the Western and Eastern Ghats, with Doddabetta as their highest peak."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-038",
+          "questionNo": 38,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "निम्नलिखित में से कौन-सी नदी 'वृद्ध गंगा' या 'दक्षिण गंगा' के नाम से जानी जाती है और प्रायद्वीपीय भारत की सबसे लंबी नदी है?",
+          "questionType": "mcq",
+          "options": [
+            "कावेरी",
+            "महानदी",
+            "कृष्णा",
+            "गोदावरी"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "गोदावरी",
+          "correct_answer": "D",
+          "explanation": "गोदावरी (लगभग 1,465 किमी) प्रायद्वीपीय भारत की सबसे लंबी नदी है। यह महाराष्ट्र के नासिक जिले में त्र्यंबकेश्वर से निकलती है और इसे 'दक्षिण गंगा' या 'वृद्ध गंगा' कहा जाता है।",
+          "topic": "भारत का अपवाह तंत्र",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which river is known as 'Vriddha Ganga' or 'Dakshin Ganga' and is the longest river of Peninsular India?",
+            "options_en": [
+              "Kaveri",
+              "Mahanadi",
+              "Krishna",
+              "Godavari"
+            ],
+            "explanation_en": "Originating at Trimbakeshwar in Nashik, Maharashtra, the Godavari (~1,465 km) is the longest peninsular river, called Dakshin Ganga."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-039",
+          "questionNo": 39,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "सूची-I (शीतोष्ण घास का मैदान) को सूची-II (क्षेत्र/देश) से सुमेलित कीजिए:\n\nसूची-I\nA. प्रेयरी (Prairies)\nB. पम्पास (Pampas)\nC. वेल्ड (Veld)\nD. डाउन्स (Downs)\n\nसूची-II\n1. दक्षिण अफ्रीका\n2. ऑस्ट्रेलिया\n3. उत्तरी अमेरिका\n4. अर्जेंटीना (दक्षिण अमेरिका)",
+          "questionType": "match_following",
+          "options": [
+            "A-4, B-3, C-1, D-2",
+            "A-2, B-4, C-1, D-3",
+            "A-3, B-4, C-1, D-2",
+            "A-3, B-1, C-4, D-2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "A-3, B-4, C-1, D-2",
+          "correct_answer": "C",
+          "explanation": "सही सुमेलन: प्रेयरी — उत्तरी अमेरिका (A-3), पम्पास — अर्जेंटीना (B-4), वेल्ड — दक्षिण अफ्रीका (C-1), और डाउन्स — ऑस्ट्रेलिया (D-2)। ये सभी शीतोष्ण कटिबंधीय घास के मैदान हैं।",
+          "topic": "विश्व के घास के मैदान",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Temperate Grassland) with List-II (Region/Country):\n\nList-I\nA. Prairies\nB. Pampas\nC. Veld\nD. Downs\n\nList-II\n1. South Africa\n2. Australia\n3. North America\n4. Argentina (South America)",
+            "options_en": [
+              "A-4, B-3, C-1, D-2",
+              "A-2, B-4, C-1, D-3",
+              "A-3, B-4, C-1, D-2",
+              "A-3, B-1, C-4, D-2"
+            ],
+            "explanation_en": "Prairies are in North America, Pampas in Argentina, Veld in South Africa, and Downs in Australia."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-040",
+          "questionNo": 40,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "वायुमंडल की किस परत में तापमान ऊँचाई के साथ घटकर न्यूनतम (लगभग -80°C से -100°C) हो जाता है और अंतरिक्ष से आने वाले अधिकांश उल्कापिंड जलकर नष्ट हो जाते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "क्षोभमंडल (Troposphere)",
+            "मध्यमंडल (Mesosphere)",
+            "समतापमंडल (Stratosphere)",
+            "आयनमंडल (Ionosphere)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "मध्यमंडल (Mesosphere)",
+          "correct_answer": "B",
+          "explanation": "मध्यमंडल (50 से 80 किमी ऊँचाई) वायुमंडल की सबसे ठंडी परत है। यहाँ घर्षण के कारण अंतरिक्ष से प्रवेश करने वाले अधिकांश उल्कापिंड जलकर भस्म हो जाते हैं।",
+          "topic": "भौतिक भूगोल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which atmospheric layer does temperature drop to its lowest and most meteors burn up upon entry?",
+            "options_en": [
+              "Troposphere",
+              "Mesosphere",
+              "Stratosphere",
+              "Ionosphere"
+            ],
+            "explanation_en": "The Mesosphere (50–80 km altitude) is the coldest layer of Earth's atmosphere, where most meteors disintegrate due to atmospheric friction."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-041",
+          "questionNo": 41,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "सिक्किम राज्य को तिब्बत (चीन) की चुंबी घाटी से जोड़ने वाला प्रसिद्ध व्यापारिक दर्रा कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "बोमडिला दर्रा",
+            "नाथू ला दर्रा",
+            "शिपकी ला दर्रा",
+            "बनिहाल दर्रा"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "नाथू ला दर्रा",
+          "correct_answer": "B",
+          "explanation": "नाथू ला दर्रा (तथा जेलेप ला दर्रा) सिक्किम में स्थित हैं और भारत को तिब्बत की चुंबी घाटी से जोड़ते हैं। शिपकी ला हिमाचल प्रदेश में तथा बोमडिला अरुणाचल प्रदेश में स्थित है।",
+          "topic": "भारत के प्रमुख दर्रे",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which famous mountain pass connects Sikkim with Tibet's Chumbi Valley?",
+            "options_en": [
+              "Bomdi La Pass",
+              "Nathu La Pass",
+              "Shipki La Pass",
+              "Banihal Pass"
+            ],
+            "explanation_en": "Nathu La Pass in Sikkim connects India with the Chumbi Valley of Tibet (China)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-042",
+          "questionNo": 42,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "भारत में 'लेटराइट मृदा' (Laterite Soil) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका निर्माण उच्च तापमान और भारी वर्षा वाले क्षेत्रों में तीव्र निक्षालन (Leaching) की प्रक्रिया से होता है।\n2. यह मृदा काजू, चाय और कॉफी जैसी बागानी फसलों के लिए उपयोगी मानी जाती है।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। लेटराइट मृदा भारी वर्षा से सिलिका के निक्षालन (Leaching) से बनती है; इसमें लौह ऑक्साइड और एल्युमिनियम की अधिकता होती है। उचित खाद के साथ यह काजू, चाय व कॉफी की खेती हेतु उपयुक्त है।",
+          "topic": "भारत की मृदाएँ एवं कृषि",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding Laterite Soil in India:\n1. It develops in areas with high temperature and heavy rainfall due to intense leaching.\n2. It is useful for plantation crops such as cashew nut, tea, and coffee.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. Intense leaching under heavy tropical rainfall forms laterite soil, which supports cashew, tea, and coffee cultivation."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-043",
+          "questionNo": 43,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "geography",
+          "question": "विश्व की सबसे गहरी मीठे पानी की झील 'बैकाल झील' (Lake Baikal) किस देश में स्थित है?",
+          "questionType": "mcq",
+          "options": [
+            "रूस",
+            "कनाडा",
+            "तंजानिया",
+            "कजाखस्तान"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "रूस",
+          "correct_answer": "A",
+          "explanation": "बैकाल झील रूस के साइबेरिया क्षेत्र में स्थित है। यह आयतन और गहराई (लगभग 1,642 मीटर) की दृष्टि से विश्व की सबसे गहरी मीठे पानी की झील है।",
+          "topic": "विश्व का भूगोल",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which country is Lake Baikal, the world's deepest freshwater lake, located?",
+            "options_en": [
+              "Russia",
+              "Canada",
+              "Tanzania",
+              "Kazakhstan"
+            ],
+            "explanation_en": "Lake Baikal is located in Siberia, Russia, and is the deepest freshwater lake on Earth (~1,642 m)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-044",
+          "questionNo": 44,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "economics",
+          "question": "जब किसी देश की सरकार जानबूझकर अपनी मुद्रा का बाह्य विनिमय मूल्य अन्य विदेशी मुद्राओं की तुलना में कम कर देती है, तो इस प्रक्रिया को क्या कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "अवमूल्यन (Devaluation)",
+            "मुद्रास्फीति (Inflation)",
+            "अवस्फीति (Deflation)",
+            "विमुद्रीकरण (Demonetization)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "अवमूल्यन (Devaluation)",
+          "correct_answer": "A",
+          "explanation": "सरकार या केंद्रीय बैंक द्वारा आधिकारिक रूप से घरेलू मुद्रा का बाह्य मूल्य कम करना 'अवमूल्यन' (Devaluation) कहलाता है। इसका मुख्य उद्देश्य देश के निर्यात को सस्ता व प्रतिस्पर्धी बनाना और आयात को कम करना होता है।",
+          "topic": "अंतरराष्ट्रीय व्यापार एवं भुगतान संतुलन",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "When a country's government deliberately lowers the external exchange value of its currency against foreign currencies, what is this process called?",
+            "options_en": [
+              "Devaluation",
+              "Inflation",
+              "Deflation",
+              "Demonetization"
+            ],
+            "explanation_en": "Devaluation is the official reduction in the external value of a domestic currency to make exports cheaper and curb imports."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-045",
+          "questionNo": 45,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "economics",
+          "question": "भारत के केंद्रीय बजट में 'प्राथमिक घाटा' (Primary Deficit) की गणना किस सूत्र द्वारा की जाती है?",
+          "questionType": "mcq",
+          "options": [
+            "राजकोषीय घाटा + ब्याज भुगतान",
+            "राजस्व घाटा − ब्याज भुगतान",
+            "कुल व्यय − कुल प्राप्तियाँ",
+            "राजकोषीय घाटा − ब्याज भुगतान"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "राजकोषीय घाटा − ब्याज भुगतान",
+          "correct_answer": "D",
+          "explanation": "प्राथमिक घाटा = राजकोषीय घाटा (Fiscal Deficit) − ब्याज भुगतान (Interest Payments)। यह दर्शाता है कि पिछले ऋणों के ब्याज को छोड़कर सरकार को चालू वर्ष के व्यय हेतु कितनी उधारी की आवश्यकता है।",
+          "topic": "राजकोषीय नीति एवं बजट",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "By which formula is 'Primary Deficit' calculated in India's Union Budget?",
+            "options_en": [
+              "Fiscal Deficit + Interest Payments",
+              "Revenue Deficit − Interest Payments",
+              "Total Expenditure − Total Receipts",
+              "Fiscal Deficit − Interest Payments"
+            ],
+            "explanation_en": "Primary Deficit equals Fiscal Deficit minus Interest Payments, measuring current-year borrowing needs excluding past debt interest."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-046",
+          "questionNo": 46,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "economics",
+          "question": "भारत में वाणिज्यिक बैंकों को अपनी शुद्ध माँग और सावधि देयताओं (NDTL) का एक निश्चित प्रतिशत नकद रूप में भारतीय रिज़र्व बैंक के पास रखना अनिवार्य होता है; इसे क्या कहते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "रिवर्स रेपो दर (Reverse Repo Rate)",
+            "नकद आरक्षित अनुपात (CRR)",
+            "सांविधिक तरलता अनुपात (SLR)",
+            "बैंक दर (Bank Rate)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "नकद आरक्षित अनुपात (CRR)",
+          "correct_answer": "B",
+          "explanation": "नकद आरक्षित अनुपात (CRR) बैंकों के कुल NDTL का वह हिस्सा है जिसे उन्हें अनिवार्यतः केवल नकद रूप में RBI के पास रखना होता है। वहीं SLR बैंक स्वयं नकद, स्वर्ण या सरकारी प्रतिभूतियों के रूप में रखते हैं।",
+          "topic": "मुद्रा एवं बैंकिंग",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is the mandatory percentage of Net Demand and Time Liabilities (NDTL) that commercial banks in India must keep as cash with the RBI?",
+            "options_en": [
+              "Reverse Repo Rate",
+              "Cash Reserve Ratio (CRR)",
+              "Statutory Liquidity Ratio (SLR)",
+              "Bank Rate"
+            ],
+            "explanation_en": "Cash Reserve Ratio (CRR) is the mandatory share of NDTL that banks must maintain exclusively in cash with the RBI."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-047",
+          "questionNo": 47,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "economics",
+          "question": "राष्ट्रीय आय के लेखांकन में 'शुद्ध राष्ट्रीय उत्पाद' (NNP) प्राप्त करने के लिए सकल राष्ट्रीय उत्पाद (GNP) में से क्या घटाया जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "मूल्यह्रास (Depreciation)",
+            "सब्सिडी",
+            "विदेशों से प्राप्त शुद्ध साधन आय",
+            "अप्रत्यक्ष कर"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "मूल्यह्रास (Depreciation)",
+          "correct_answer": "A",
+          "explanation": "NNP = GNP − मूल्यह्रास (Depreciation / स्थायी पूँजी का उपभोग)। जब NNP की गणना साधन लागत (Factor Cost) पर की जाती है, तो उसे 'राष्ट्रीय आय' कहा जाता है।",
+          "topic": "राष्ट्रीय आय",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In national income accounting, what is subtracted from Gross National Product (GNP) to obtain Net National Product (NNP)?",
+            "options_en": [
+              "Depreciation",
+              "Subsidies",
+              "Net Factor Income from Abroad",
+              "Indirect Taxes"
+            ],
+            "explanation_en": "NNP equals GNP minus Depreciation (consumption of fixed capital)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-048",
+          "questionNo": 48,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "computer",
+          "question": "द्विआधारी संख्या (Binary Number) 101101 का सही दशमलव (Decimal) मान क्या होगा?",
+          "questionType": "mcq",
+          "options": [
+            "43",
+            "41",
+            "47",
+            "45"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "45",
+          "correct_answer": "D",
+          "explanation": "101101₂ का दशमलव रूपांतरण: (1×2⁵) + (0×2⁴) + (1×2³) + (1×2²) + (0×2¹) + (1×2⁰) = 32 + 0 + 8 + 4 + 0 + 1 = 45।",
+          "topic": "नंबर सिस्टम",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is the correct decimal equivalent of the binary number 101101?",
+            "options_en": [
+              "43",
+              "41",
+              "47",
+              "45"
+            ],
+            "explanation_en": "(1×32) + (0×16) + (1×8) + (1×4) + (0×2) + (1×1) = 32 + 8 + 4 + 1 = 45."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-049",
+          "questionNo": 49,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "computer",
+          "question": "सूची-I (OSI मॉडल परत) को सूची-II (प्रमुख प्रोटोकॉल/उपकरण) से सुमेलित कीजिए:\n\nसूची-I\nA. डेटा लिंक लेयर\nB. नेटवर्क लेयर\nC. ट्रांसपोर्ट लेयर\nD. एप्लिकेशन लेयर\n\nसूची-II\n1. TCP / UDP\n2. HTTP / SMTP\n3. IP / राउटर\n4. MAC पता / स्विच",
+          "questionType": "match_following",
+          "options": [
+            "A-3, B-4, C-1, D-2",
+            "A-2, B-3, C-1, D-4",
+            "A-4, B-1, C-3, D-2",
+            "A-4, B-3, C-1, D-2"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "A-4, B-3, C-1, D-2",
+          "correct_answer": "D",
+          "explanation": "सही सुमेलन: डेटा लिंक लेयर — MAC पता व स्विच (A-4), नेटवर्क लेयर — IP व राउटर (B-3), ट्रांसपोर्ट लेयर — TCP व UDP (C-1), और एप्लिकेशन लेयर — HTTP व SMTP (D-2)।",
+          "topic": "कंप्यूटर नेटवर्किंग",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (OSI Model Layer) with List-II (Key Protocol/Device):\n\nList-I\nA. Data Link Layer\nB. Network Layer\nC. Transport Layer\nD. Application Layer\n\nList-II\n1. TCP / UDP\n2. HTTP / SMTP\n3. IP / Router\n4. MAC Address / Switch",
+            "options_en": [
+              "A-3, B-4, C-1, D-2",
+              "A-2, B-3, C-1, D-4",
+              "A-4, B-1, C-3, D-2",
+              "A-4, B-3, C-1, D-2"
+            ],
+            "explanation_en": "Data Link uses MAC/Switch, Network uses IP/Router, Transport uses TCP/UDP, and Application uses HTTP/SMTP."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-050",
+          "questionNo": 50,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "computer",
+          "question": "SQL (Structured Query Language) में निम्नलिखित में से कौन-सा कमांड 'DDL' (Data Definition Language) श्रेणी के अंतर्गत आता है?",
+          "questionType": "mcq",
+          "options": [
+            "ALTER",
+            "INSERT",
+            "UPDATE",
+            "SELECT"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ALTER",
+          "correct_answer": "A",
+          "explanation": "DDL (Data Definition Language) कमांड डेटाबेस की संरचना (Schema) को परिभाषित या संशोधित करते हैं, जिनमें CREATE, ALTER, DROP और TRUNCATE शामिल हैं। INSERT व UPDATE DML (Data Manipulation Language) कमांड हैं।",
+          "topic": "डेटाबेस प्रबंधन (DBMS)",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which of the following SQL commands belongs to the DDL (Data Definition Language) category?",
+            "options_en": [
+              "ALTER",
+              "INSERT",
+              "UPDATE",
+              "SELECT"
+            ],
+            "explanation_en": "ALTER (along with CREATE, DROP, and TRUNCATE) is a DDL command used to modify database schema structures, whereas INSERT and UPDATE are DML."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-051",
+          "questionNo": 51,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "computer",
+          "question": "एमएस एक्सेल (MS Excel) के किसी फ़ॉर्मूले में '$A$1' किस प्रकार के सेल संदर्भ (Cell Reference) को दर्शाता है?",
+          "questionType": "mcq",
+          "options": [
+            "वृत्ताकार संदर्भ (Circular Reference)",
+            "मिश्रित संदर्भ (Mixed Reference)",
+            "सापेक्ष संदर्भ (Relative Reference)",
+            "निरपेक्ष संदर्भ (Absolute Reference)"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "निरपेक्ष संदर्भ (Absolute Reference)",
+          "correct_answer": "D",
+          "explanation": "एक्सेल में कॉलम (A) और पंक्ति (1) दोनों के आगे '$' चिह्न लगाने पर वह 'निरपेक्ष सेल संदर्भ' (Absolute Reference) बन जाता है, जिसे कॉपी करने पर भी उसका पता नहीं बदलता।",
+          "topic": "एमएस ऑफिस (MS Excel)",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In an MS Excel formula, what type of cell reference does '$A$1' represent?",
+            "options_en": [
+              "Circular Reference",
+              "Mixed Reference",
+              "Relative Reference",
+              "Absolute Reference"
+            ],
+            "explanation_en": "Placing '$' before both column and row ($A$1) creates an Absolute Reference that remains fixed when copied across cells."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-052",
+          "questionNo": 52,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "computer",
+          "question": "कंप्यूटर नेटवर्किंग में किसी नेटवर्क इंटरफ़ेस कार्ड (NIC) का मानक 'MAC पता' (Media Access Control Address) कितने बिट्स का होता है?",
+          "questionType": "mcq",
+          "options": [
+            "128 बिट्स",
+            "48 बिट्स",
+            "64 बिट्स",
+            "32 बिट्स"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "48 बिट्स",
+          "correct_answer": "B",
+          "explanation": "एक मानक MAC पता 48 बिट्स (6 बाइट्स) का होता है, जिसे प्रायः 12 हेक्साडेसिमल अंकों (जैसे 00:1A:2B:3C:4D:5E) में दर्शाया जाता है। IPv4 32 बिट्स तथा IPv6 128 बिट्स का होता है।",
+          "topic": "कंप्यूटर नेटवर्किंग",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "How many bits long is a standard MAC (Media Access Control) address of a Network Interface Card?",
+            "options_en": [
+              "128 bits",
+              "48 bits",
+              "64 bits",
+              "32 bits"
+            ],
+            "explanation_en": "A standard MAC address is 48 bits (6 bytes) long, typically written as 12 hexadecimal digits."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-053",
+          "questionNo": 53,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "reasoning",
+          "question": "निम्नलिखित संख्या श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?\n3, 12, 27, 48, 75, ?",
+          "questionType": "mcq",
+          "options": [
+            "108",
+            "114",
+            "96",
+            "102"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "108",
+          "correct_answer": "A",
+          "explanation": "श्रेणी का पैटर्न 3×n² है: 3×1²=3, 3×2²=12, 3×3²=27, 3×4²=48, 3×5²=75। अतः अगला पद 3×6² = 3×36 = 108 होगा। (अंतर क्रमशः +9, +15, +21, +27, +33 है; 75+33=108)।",
+          "topic": "संख्या श्रेणी",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which number will replace the question mark (?) in the following series?\n3, 12, 27, 48, 75, ?",
+            "options_en": [
+              "108",
+              "114",
+              "96",
+              "102"
+            ],
+            "explanation_en": "Each term follows 3×n²: 3×1²=3, 3×2²=12, 3×3²=27, 3×4²=48, 3×5²=75, so the next term is 3×6² = 108."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-054",
+          "questionNo": 54,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "reasoning",
+          "question": "यदि किसी सांकेतिक भाषा में 'GARH' को 34 और 'DOON' को 48 लिखा जाता है, तो उसी सांकेतिक भाषा में 'NITI' को क्या लिखा जाएगा?",
+          "questionType": "mcq",
+          "options": [
+            "50",
+            "56",
+            "48",
+            "52"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "52",
+          "correct_answer": "D",
+          "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों (A=1 से Z=26) का योग: GARH = 7+1+18+8 = 34; DOON = 4+15+15+14 = 48। इसी प्रकार NITI = 14+9+20+9 = 52।",
+          "topic": "कोडिंग-डिकोडिंग",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In a certain code language, if 'GARH' is written as 34 and 'DOON' as 48, how will 'NITI' be written?",
+            "options_en": [
+              "50",
+              "56",
+              "48",
+              "52"
+            ],
+            "explanation_en": "Sum of alphabetical positions (A=1..Z=26): GARH = 7+1+18+8 = 34; DOON = 4+15+15+14 = 48. Therefore, NITI = 14+9+20+9 = 52."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-055",
+          "questionNo": 55,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "reasoning",
+          "question": "पाँच मित्र A, B, C, D और E उत्तर दिशा की ओर मुख करके एक सीधी पंक्ति में बैठे हैं। C, A के ठीक दाएँ बैठा है। B पंक्ति के बाएँ छोर पर बैठा है। E, C और D के बीच में बैठा है। पंक्ति के ठीक मध्य में कौन बैठा है?",
+          "questionType": "mcq",
+          "options": [
+            "D",
+            "C",
+            "A",
+            "E"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "C",
+          "correct_answer": "B",
+          "explanation": "बाएँ से दाएँ बैठने का एकमात्र क्रम: B (बायाँ छोर), A, C (A के ठीक दाएँ), E (C और D के बीच), D। इस प्रकार क्रम B-A-C-E-D बनता है, जिसमें ठीक मध्य (तीसरे स्थान) पर C बैठा है।",
+          "topic": "बैठक व्यवस्था (Seating Arrangement)",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Five friends A, B, C, D, and E sit in a row facing North. C is to the immediate right of A. B is at the extreme left end. E is between C and D. Who sits exactly in the middle?",
+            "options_en": [
+              "D",
+              "C",
+              "A",
+              "E"
+            ],
+            "explanation_en": "The unique left-to-right arrangement is B, A, C, E, D. Therefore, C sits exactly in the middle."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-056",
+          "questionNo": 56,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "reasoning",
+          "question": "राहुल और मोहित की वर्तमान आयु का अनुपात 4 : 5 है। 6 वर्ष पश्चात उनकी आयु का अनुपात 5 : 6 हो जाता है। राहुल की वर्तमान आयु क्या है?",
+          "questionType": "mcq",
+          "options": [
+            "28 वर्ष",
+            "20 वर्ष",
+            "30 वर्ष",
+            "24 वर्ष"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "24 वर्ष",
+          "correct_answer": "D",
+          "explanation": "माना वर्तमान आयु 4x और 5x है। प्रश्नानुसार (4x + 6)/(5x + 6) = 5/6 ⇒ 24x + 36 = 25x + 30 ⇒ x = 6। अतः राहुल की वर्तमान आयु = 4 × 6 = 24 वर्ष।",
+          "topic": "आयु संबंधी प्रश्न",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "The ratio of the present ages of Rahul and Mohit is 4 : 5. After 6 years, the ratio becomes 5 : 6. What is Rahul's present age?",
+            "options_en": [
+              "28 years",
+              "20 years",
+              "30 years",
+              "24 years"
+            ],
+            "explanation_en": "Let present ages be 4x and 5x. Then (4x + 6)/(5x + 6) = 5/6 ⇒ 24x + 36 = 25x + 30 ⇒ x = 6. Rahul's present age = 4 × 6 = 24 years."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-057",
+          "questionNo": 57,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "current_affairs",
+          "question": "8 मार्च 2026 को नरेंद्र मोदी स्टेडियम, अहमदाबाद में खेले गए 'आईसीसी पुरुष टी20 विश्व कप 2026' के फाइनल में भारत ने किस टीम को 96 रनों से पराजित कर खिताब जीता?",
+          "questionType": "mcq",
+          "options": [
+            "ऑस्ट्रेलिया",
+            "दक्षिण अफ्रीका",
+            "इंग्लैंड",
+            "न्यूजीलैंड"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "न्यूजीलैंड",
+          "correct_answer": "D",
+          "explanation": "8 मार्च 2026 को अहमदाबाद के नरेंद्र मोदी स्टेडियम में खेले गए आईसीसी पुरुष टी20 विश्व कप 2026 फाइनल में भारत (255/5) ने न्यूजीलैंड (159 ऑल आउट) को 96 रनों से हराकर खिताब अपने नाम किया।",
+          "topic": "खेल समसामयिकी 2026",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which team did India defeat by 96 runs in the ICC Men's T20 World Cup 2026 Final held at Narendra Modi Stadium, Ahmedabad on 8 March 2026?",
+            "options_en": [
+              "Australia",
+              "South Africa",
+              "England",
+              "New Zealand"
+            ],
+            "explanation_en": "On 8 March 2026 in Ahmedabad, India (255/5) defeated New Zealand (159 all out) by 96 runs to win the ICC Men's T20 World Cup 2026."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-058",
+          "questionNo": 58,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "current_affairs",
+          "question": "गणतंत्र दिवस 2026 के अवसर पर घोषित 'पद्म पुरस्कार 2026' के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. वर्ष 2026 में कुल 131 पद्म पुरस्कारों की घोषणा की गई, जिनमें 5 पद्म विभूषण शामिल हैं।\n2. धर्मेंद्र सिंह देओल (मरणोपरांत) और वी. एस. अच्युतानंदन (मरणोपरांत) को पद्म विभूषण 2026 से सम्मानित किया गया।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। 25 जनवरी 2026 को घोषित कुल 131 पद्म पुरस्कारों में 5 पद्म विभूषण (धर्मेंद्र सिंह देओल, के. टी. थॉमस, एन. राजम, पी. नारायणन और वी. एस. अच्युतानंदन), 13 पद्म भूषण और 113 पद्म श्री शामिल हैं।",
+          "topic": "पुरस्कार एवं सम्मान 2026",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding the Padma Awards 2026 announced on Republic Day 2026:\n1. A total of 131 Padma Awards were announced in 2026, including 5 Padma Vibhushan awards.\n2. Dharmendra Singh Deol (Posthumous) and V. S. Achuthanandan (Posthumous) were conferred the Padma Vibhushan 2026.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. The 131 Padma Awards 2026 comprise 5 Padma Vibhushan (including Dharmendra Singh Deol and V. S. Achuthanandan posthumously), 13 Padma Bhushan, and 113 Padma Shri."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-059",
+          "questionNo": 59,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "current_affairs",
+          "question": "केंद्रीय बजट 2026–27 में 'इंडिया सेमीकंडक्टर मिशन (ISM) 2.0' की घोषणा के साथ 'इलेक्ट्रॉनिक्स कंपोनेंट्स मैन्युफैक्चरिंग स्कीम' (ECMS) का परिव्यय बढ़ाकर कितना कर दिया गया है?",
+          "questionType": "mcq",
+          "options": [
+            "₹20,000 करोड़",
+            "₹40,000 करोड़",
+            "₹50,000 करोड़",
+            "₹30,000 करोड़"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "₹40,000 करोड़",
+          "correct_answer": "B",
+          "explanation": "केंद्रीय बजट 2026–27 में वित्त वर्ष 2026–27 के लिए ₹1,000 करोड़ के प्रावधान के साथ 'इंडिया सेमीकंडक्टर मिशन (ISM) 2.0' की घोषणा की गई तथा इलेक्ट्रॉनिक्स कंपोनेंट्स मैन्युफैक्चरिंग स्कीम (ECMS) का परिव्यय बढ़ाकर ₹40,000 करोड़ कर दिया गया।",
+          "topic": "केंद्रीय बजट 2026-27",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Alongside announcing India Semiconductor Mission (ISM) 2.0 in Union Budget 2026–27, to what amount was the outlay of the Electronics Components Manufacturing Scheme (ECMS) increased?",
+            "options_en": [
+              "₹20,000 crore",
+              "₹40,000 crore",
+              "₹50,000 crore",
+              "₹30,000 crore"
+            ],
+            "explanation_en": "Union Budget 2026–27 announced ISM 2.0 (with ₹1,000 crore for FY 2026–27) and increased the ECMS outlay to ₹40,000 crore."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-060",
+          "questionNo": 60,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "current_affairs",
+          "question": "दिसंबर 2026 में नाबार्ड (NABARD) ने RIDF की 32वीं किस्त के अंतर्गत उत्तराखण्ड के किस जिले की 15 ग्रामीण विकास परियोजनाओं (कैंची धाम पेयजल योजना सहित) के लिए ₹42.58 करोड़ स्वीकृत किए?",
+          "questionType": "mcq",
+          "options": [
+            "नैनीताल",
+            "चंपावत",
+            "अल्मोड़ा",
+            "पौड़ी गढ़वाल"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "नैनीताल",
+          "correct_answer": "A",
+          "explanation": "दिसंबर 2026 में नाबार्ड ने ग्रामीण बुनियादी ढाँचा विकास निधि (RIDF) की 32वीं किस्त के तहत उत्तराखण्ड के नैनीताल जिले की 15 ग्रामीण परियोजनाओं (जिनमें कैंची धाम पेयजल योजना हेतु ₹10.77 करोड़ भी शामिल हैं) के लिए ₹42.58 करोड़ मंजूर किए।",
+          "topic": "उत्तराखण्ड समसामयिकी 2026",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In December 2026, for which district of Uttarakhand did NABARD sanction ₹42.58 crore under the 32nd tranche of RIDF for 15 rural development projects (including the Kainchi Dham drinking water scheme)?",
+            "options_en": [
+              "Nainital",
+              "Champawat",
+              "Almora",
+              "Pauri Garhwal"
+            ],
+            "explanation_en": "In December 2026, NABARD sanctioned ₹42.58 crore under RIDF's 32nd tranche for 15 rural projects in Nainital district, including ₹10.77 crore for the Kainchi Dham drinking water scheme."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-061",
+          "questionNo": 61,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड के किस प्रागैतिहासिक स्थल से 'नीले रंग' के शैलचित्र प्राप्त हुए हैं?",
+          "questionType": "mcq",
+          "options": [
+            "ल्वेथाप (अल्मोड़ा)",
+            "हुडली (उत्तरकाशी)",
+            "फल्सीमा (अल्मोड़ा)",
+            "ग्वारख्या उड्यार (चमोली)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "हुडली (उत्तरकाशी)",
+          "correct_answer": "B",
+          "explanation": "उत्तरकाशी जिले के 'हुडली' शैलचित्र स्थल से नीले रंग के शैलचित्र प्राप्त हुए हैं। ग्वारख्या उड्यार चमोली (अलकनंदा तट) में तथा ल्वेथाप व फल्सीमा अल्मोड़ा में स्थित हैं।",
+          "topic": "उत्तराखण्ड का प्रागैतिहासिक काल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "From which prehistoric site in Uttarakhand have blue-colored rock paintings been discovered?",
+            "options_en": [
+              "Lwethap (Almora)",
+              "Hudli (Uttarkashi)",
+              "Falsima (Almora)",
+              "Gwarakhya Udyar (Chamoli)"
+            ],
+            "explanation_en": "Blue-colored prehistoric rock paintings were discovered at Hudli in Uttarkashi district."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-062",
+          "questionNo": 62,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड में 'बाड़ाहाट त्रिशूल लेख' और 'गोपेश्वर त्रिशूल लेख' किस प्राचीन लिपि में उत्कीर्ण हैं?",
+          "questionType": "mcq",
+          "options": [
+            "ब्राह्मी लिपि",
+            "खरोष्ठी लिपि",
+            "शारदा लिपि",
+            "शंख लिपि"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "शंख लिपि",
+          "correct_answer": "D",
+          "explanation": "उत्तरकाशी (बाड़ाहाट) तथा चमोली (गोपेश्वर) के प्रसिद्ध प्राचीन त्रिशूल अभिलेख 'शंख लिपि' में उत्कीर्ण हैं (गोपेश्वर त्रिशूल पर नागवंशी शासक गणपतिनाग तथा बाद में नेपाल नरेश अशोकचल्ल के लेख भी मिलते हैं)।",
+          "topic": "उत्तराखण्ड के अभिलेख",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which ancient script are the famous Barahat (Uttarkashi) and Gopeshwar (Chamoli) trident inscriptions engraved?",
+            "options_en": [
+              "Brahmi script",
+              "Kharoshthi script",
+              "Sharada script",
+              "Shankha (Conch) script"
+            ],
+            "explanation_en": "The ancient trident inscriptions at Barahat and Gopeshwar are engraved in the Shankha (conch) script."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-063",
+          "questionNo": 63,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "कत्यूरी काल के भूमि वर्गीकरण में 'कर्मांत' किस प्रकार की भूमि को कहा जाता था?",
+          "questionType": "mcq",
+          "options": [
+            "बंजर एवं वन भूमि",
+            "कृषि योग्य सिंचित भूमि",
+            "पशु चरागाह भूमि",
+            "खानों/खनिजों वाली भूमि"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "खानों/खनिजों वाली भूमि",
+          "correct_answer": "D",
+          "explanation": "कत्यूरी काल के भूमि वर्गीकरण में 'कर्मांत' खानों या खनिजों वाली भूमि (Land containing mines/minerals) को कहा जाता था, जबकि कृषि योग्य सिंचित भूमि 'क्षेत्र' और चरागाह/जंगल आदि अलग श्रेणियों में आते थे।",
+          "topic": "कत्यूरी राजवंश",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In the Katyuri-era land classification, what type of land was referred to as 'Karmanta'?",
+            "options_en": [
+              "Barren and forest land",
+              "Irrigated agricultural land",
+              "Pasture/grazing land",
+              "Land containing mines/minerals"
+            ],
+            "explanation_en": "In Katyuri land classification, 'Karmanta' referred to land containing mines or mineral resources."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-064",
+          "questionNo": 64,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "चंद वंश के किस शासक ने कुमाऊँ में सर्वप्रथम 'नियमित भूमि बंदोबस्त' कराया तथा 'चौथानी ब्राह्मणों' की नियुक्ति की थी?",
+          "questionType": "mcq",
+          "options": [
+            "रत्न चंद",
+            "लक्ष्मी चंद",
+            "भारती चंद",
+            "रुद्र चंद"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "रत्न चंद",
+          "correct_answer": "A",
+          "explanation": "राजा रत्न चंद ने सर्वप्रथम कुमाऊँ में व्यवस्थित भूमि बंदोबस्त (जूला पैमाइश की नींव) करवाया और प्रशासन में सहायता हेतु 'चौथानी ब्राह्मणों' की नियुक्ति की।",
+          "topic": "चंद राजवंश",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Chand ruler conducted the first systematic land settlement in Kumaon and appointed the 'Chauthani Brahmins'?",
+            "options_en": [
+              "Ratna Chand",
+              "Lakshmi Chand",
+              "Bharti Chand",
+              "Rudra Chand"
+            ],
+            "explanation_en": "King Ratna Chand initiated the first organized land settlement in Kumaon and appointed the Chauthani Brahmins."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-065",
+          "questionNo": 65,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "किस चंद शासक के शासनकाल को कुमाऊँ के इतिहास का 'स्वर्ण काल' माना जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "जगत चंद",
+            "सोम चंद",
+            "ज्ञान चंद",
+            "बाज बहादुर चंद"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "जगत चंद",
+          "correct_answer": "A",
+          "explanation": "जगत चंद (1708–1720 ई.) के शासनकाल को कुमाऊँ के चंद राजवंश का 'स्वर्ण काल' माना जाता है। उन्होंने जुआरियों पर कर लगाया था और उनका शासन अत्यंत समृद्ध था।",
+          "topic": "चंद राजवंश",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Chand ruler's reign is regarded as the 'Golden Age' of Kumaon's history?",
+            "options_en": [
+              "Jagat Chand",
+              "Som Chand",
+              "Gyan Chand",
+              "Baz Bahadur Chand"
+            ],
+            "explanation_en": "The reign of Jagat Chand (1708–1720 CE) is celebrated as the Golden Age of the Chand dynasty in Kumaon."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-066",
+          "questionNo": 66,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "गढ़वाल के किस पंवार शासक के दरबार में मुगल शहजादे 'सुलेमान शिकोह' (दारा शिकोह के पुत्र) ने वर्ष 1658 में शरण ली थी?",
+          "questionType": "mcq",
+          "options": [
+            "महीपति शाह",
+            "पृथ्वीपति शाह",
+            "फतेहपति शाह",
+            "प्रदीप शाह"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "पृथ्वीपति शाह",
+          "correct_answer": "B",
+          "explanation": "औरंगजेब से बचकर भागे दारा शिकोह के पुत्र सुलेमान शिकोह को गढ़वाल नरेश पृथ्वीपति शाह ने श्रीनगर में शरण दी थी (बाद में उनके पुत्र मेदिनी शाह ने औरंगजेब के दबाव में उन्हें सौंप दिया)।",
+          "topic": "परमार (पंवार) राजवंश",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "At the court of which Panwar ruler of Garhwal did Mughal prince Suleiman Shikoh seek refuge in 1658?",
+            "options_en": [
+              "Mahipati Shah",
+              "Prithvipati Shah",
+              "Fatehpati Shah",
+              "Pradip Shah"
+            ],
+            "explanation_en": "Garhwal ruler Prithvipati Shah granted asylum to Dara Shikoh's son Suleiman Shikoh at Srinagar in 1658."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-067",
+          "questionNo": 67,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "किस पंवार शासक को उनकी दानशीलता, साहित्य प्रेम और दरबार में नवरत्नों के कारण 'गढ़वाल का शिवाजी' अथवा 'गढ़वाल का अकबर' कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "फतेहपति शाह",
+            "बलभद्र शाह",
+            "सुदर्शन शाह",
+            "अजयपाल"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "फतेहपति शाह",
+          "correct_answer": "A",
+          "explanation": "महाराजा फतेहपति शाह (1664–1716 ई.) के दरबार में अकबर और विक्रमादित्य की भाँति नवरत्न (रतन कवि, जटाधर आदि) रहते थे। कवि रतन ने उनकी प्रशस्ति में 'फतेह प्रकाश' की रचना की थी।",
+          "topic": "परमार (पंवार) राजवंश",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which Panwar ruler is known as the 'Akbar of Garhwal' for patronizing Navaratnas (nine gems) at his court?",
+            "options_en": [
+              "Fatehpati Shah",
+              "Balbhadra Shah",
+              "Sudarshan Shah",
+              "Ajaypal"
+            ],
+            "explanation_en": "Maharaja Fatehpati Shah maintained a court of Navaratnas (including poet Ratan Kavi, author of 'Fateh Prakash'), earning him the epithet 'Akbar of Garhwal'."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-068",
+          "questionNo": 68,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "गोरखा शासनकाल में उत्तराखण्ड में प्रचलित 'पुंगाड़ी कर' (Pungadi Tax) किससे संबंधित था?",
+          "questionType": "mcq",
+          "options": [
+            "बुनकर कर",
+            "भूमि कर",
+            "विवाह कर",
+            "पशु चराई कर"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "भूमि कर",
+          "correct_answer": "B",
+          "explanation": "गोरखा शासनकाल में 'पुंगाड़ी' सबसे बड़ा और प्रमुख 'भूमि कर' था। इसके अतिरिक्त 'टाँड' (बुनकर कर), 'टीका भेंट' (शुभ अवसरों पर कर) व 'मरो' (पुत्रहीन व्यक्ति से लिया जाने वाला कर) प्रचलित थे।",
+          "topic": "गोरखा शासनकाल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "During Gorkha rule in Uttarakhand, what was the 'Pungadi Tax' related to?",
+            "options_en": [
+              "Weavers' tax",
+              "Land revenue tax",
+              "Marriage tax",
+              "Grazing tax"
+            ],
+            "explanation_en": "'Pungadi' was the primary land revenue tax levied during Gorkha rule in Uttarakhand."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-069",
+          "questionNo": 69,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "कुमाऊँ के किस ब्रिटिश कमिश्नर ने वर्ष 1819 ई. में 'पटवारी' के पद का सृजन किया और वर्ष 1822 में 'खच्चर सेना' का गठन किया था?",
+          "questionType": "mcq",
+          "options": [
+            "ई. गार्डनर",
+            "हेनरी रैमजे",
+            "जॉर्ज विलियम ट्रेल",
+            "जॉन हैलेट बैटन"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "जॉर्ज विलियम ट्रेल",
+          "correct_answer": "C",
+          "explanation": "कुमाऊँ के द्वितीय कमिश्नर जॉर्ज विलियम ट्रेल (1816–1835) ने 1819 में पटवारी पद सृजित किया, 1822 में आबकारी विभाग व खच्चर सेना की स्थापना की और 1823 का अस्सी साला बंदोबस्त कराया।",
+          "topic": "ब्रिटिश शासनकाल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which British Commissioner of Kumaon created the post of 'Patwari' in 1819 and raised the 'Mule Corps' (Khachchar Sena) in 1822?",
+            "options_en": [
+              "E. Gardner",
+              "Henry Ramsay",
+              "George William Traill",
+              "John Hallet Batten"
+            ],
+            "explanation_en": "George William Traill, Kumaon's second Commissioner, created the Patwari post in 1819 and established the Mule Corps in 1822."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-070",
+          "questionNo": 70,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "कुमाऊँ के किस ब्रिटिश कमिश्नर के कार्यकाल को 'कुमाऊँ में ब्रिटिश शासन का स्वर्ण युग' कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "हेनरी रैमजे",
+            "ई. गार्डनर",
+            "जॉर्ज विलियम ट्रेल",
+            "जॉन हैलेट बैटन"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "जॉन हैलेट बैटन",
+          "correct_answer": "D",
+          "explanation": "जॉन हैलेट बैटन (1848–1856) के कार्यकाल को कुमाऊँ में ब्रिटिश शासन का स्वर्ण युग कहा जाता है; उनके समय में कमिश्नरी मुख्यालय अल्मोड़ा से नैनीताल (1854) स्थानांतरित हुआ। हेनरी रैमजे को 'कुमाऊँ का बेताज बादशाह' कहा जाता था।",
+          "topic": "ब्रिटिश शासनकाल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which British Commissioner's tenure is described as the 'Golden Era of British Rule in Kumaon'?",
+            "options_en": [
+              "Henry Ramsay",
+              "E. Gardner",
+              "George William Traill",
+              "John Hallet Batten"
+            ],
+            "explanation_en": "John Hallet Batten's tenure (1848–1856), during which the headquarters shifted from Almora to Nainital (1854), is termed the Golden Era of British rule in Kumaon."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-071",
+          "questionNo": 71,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड के स्वतंत्रता संग्राम से संबंधित 'डोला-पालकी आंदोलन' के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह आंदोलन शिल्पकारों (दलितों) को विवाह के अवसर पर डोला-पालकी के उपयोग का अधिकार दिलाने हेतु चलाया गया था।\n2. इस आंदोलन का नेतृत्व जयानंद भारती ने किया था।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। 1930 के दशक में गढ़वाल में जयानंद भारती के नेतृत्व में डोला-पालकी आंदोलन चलाया गया ताकि शिल्पकार वर्ग को विवाह में डोला-पालकी प्रयोग करने का सामाजिक अधिकार मिल सके।",
+          "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding the 'Dola-Palki Movement' in Uttarakhand:\n1. It was launched to secure the right of Shilpkars (Dalits) to use palanquins (dola-palki) during weddings.\n2. The movement was led by Jayanand Bharti.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. Led by Jayanand Bharti in the 1930s, the Dola-Palki movement fought for the social equality of Shilpkars in Garhwal."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-072",
+          "questionNo": 72,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "वर्ष 1929 में महात्मा गांधी ने कुमाऊँ प्रवास के दौरान किस स्थान पर 12 दिन ठहरकर 'अनासक्ति योग' टीका लिखी और उस स्थान को 'भारत का स्विट्जरलैंड' कहा?",
+          "questionType": "mcq",
+          "options": [
+            "कौसानी",
+            "भवाली",
+            "ताड़ीखेत",
+            "रानीखेत"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "कौसानी",
+          "correct_answer": "A",
+          "explanation": "जून 1929 में महात्मा गांधी ने बागेश्वर जिले के कौसानी में 12 दिन प्रवास कर गीता पर 'अनासक्ति योग' टीका की भूमिका लिखी और इसकी नैसर्गिक सुंदरता से प्रभावित होकर इसे 'भारत का स्विट्जरलैंड' कहा।",
+          "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "At which place in Kumaon did Mahatma Gandhi stay for 12 days in 1929, write 'Anasakti Yoga', and call it the 'Switzerland of India'?",
+            "options_en": [
+              "Kausani",
+              "Bhowali",
+              "Tarikhet",
+              "Ranikhet"
+            ],
+            "explanation_en": "In June 1929, Mahatma Gandhi stayed at Kausani (Bageshwar), wrote 'Anasakti Yoga', and called Kausani the 'Switzerland of India'."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-073",
+          "questionNo": 73,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "23 जनवरी 1939 को देहरादून में 'टिहरी राज्य प्रजामंडल' की स्थापना किसके प्रयासों से की गई थी?",
+          "questionType": "mcq",
+          "options": [
+            "परिपूर्णानंद पैन्यूली",
+            "बद्रीदत्त पांडे",
+            "नागेंद्र सकलानी",
+            "श्रीदेव सुमन"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "श्रीदेव सुमन",
+          "correct_answer": "D",
+          "explanation": "टिहरी रियासत के कुशासन के विरुद्ध 23 जनवरी 1939 को देहरादून में श्रीदेव सुमन (एवं उनके सहयोगियों) द्वारा 'टिहरी राज्य प्रजामंडल' की स्थापना की गई थी।",
+          "topic": "टिहरी रियासत एवं प्रजामंडल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Through whose efforts was the 'Tehri Rajya Praja Mandal' founded in Dehradun on 23 January 1939?",
+            "options_en": [
+              "Paripurnanand Painuli",
+              "Badridatt Pandey",
+              "Nagendra Saklani",
+              "Sridev Suman"
+            ],
+            "explanation_en": "Tehri Rajya Praja Mandal was established in Dehradun on 23 January 1939 under the leadership of Sridev Suman."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-074",
+          "questionNo": 74,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "2 सितंबर 1994 को उत्तराखण्ड राज्य आंदोलन के दौरान हुए 'मसूरी गोलीकांड' में कौन-सी महिला आंदोलनकारी शहीद हुई थीं?",
+          "questionType": "mcq",
+          "options": [
+            "गौरा देवी और टिंचरी माई",
+            "हंसा धनाई और बेलमती चौहान",
+            "बसंती देवी और राधा भट्ट",
+            "तुलसी देवी और कुंती वर्मा"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "हंसा धनाई और बेलमती चौहान",
+          "correct_answer": "B",
+          "explanation": "2 सितंबर 1994 को मसूरी के झूलाघर में हुए पुलिस गोलीकांड में हंसा धनाई और बेलमती चौहान सहित 6 आंदोलनकारी तथा पुलिस उपाधीक्षक उमाकांत त्रिपाठी शहीद हुए थे।",
+          "topic": "उत्तराखण्ड राज्य आंदोलन",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which women activists were martyred during the Mussoorie firing incident of 2 September 1994 in the Uttarakhand statehood movement?",
+            "options_en": [
+              "Gaura Devi and Tinchari Mai",
+              "Hansa Dhanai and Belmati Chauhan",
+              "Basanti Devi and Radha Bhatt",
+              "Tulsi Devi and Kunti Verma"
+            ],
+            "explanation_en": "Hansa Dhanai and Belmati Chauhan were among the martyrs of the 2 September 1994 Mussoorie firing incident."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-075",
+          "questionNo": 75,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "वर्ष 1979 में मसूरी में गठित 'उत्तराखण्ड क्रांति दल' (UKD) के प्रथम अध्यक्ष कौन थे?",
+          "questionType": "mcq",
+          "options": [
+            "विपिन त्रिपाठी",
+            "देवीदत्त पंत",
+            "इंद्रमणि बडोनी",
+            "काशी सिंह ऐरी"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "देवीदत्त पंत",
+          "correct_answer": "B",
+          "explanation": "24–25 जुलाई 1979 को मसूरी में गठित उत्तराखण्ड क्रांति दल (UKD) के प्रथम अध्यक्ष कुमाऊँ विश्वविद्यालय के पूर्व कुलपति डॉ. देवीदत्त पंत थे। इंद्रमणि बडोनी को 'उत्तराखण्ड का गांधी' कहा जाता है।",
+          "topic": "उत्तराखण्ड राज्य आंदोलन",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Who was the first President of the Uttarakhand Kranti Dal (UKD) founded in Mussoorie in 1979?",
+            "options_en": [
+              "Bipin Tripathi",
+              "Devi Datt Pant",
+              "Indramani Badoni",
+              "Kashi Singh Airi"
+            ],
+            "explanation_en": "Dr. Devi Datt Pant, former Vice-Chancellor of Kumaun University, was elected the first President of UKD in July 1979."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-076",
+          "questionNo": 76,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "सूची-I (पर्वत चोटी) को सूची-II (जिला) से सुमेलित कीजिए:\n\nसूची-I\nA. कामेट (7,756 मी.)\nB. पंचाचूली (6,904 मी.)\nC. बंदरपूँछ (6,320 मी.)\nD. केदारनाथ (6,968 मी.)\n\nसूची-II\n1. उत्तरकाशी\n2. चमोली\n3. रुद्रप्रयाग–उत्तरकाशी\n4. पिथौरागढ़",
+          "questionType": "match_following",
+          "options": [
+            "A-2, B-4, C-1, D-3",
+            "A-4, B-2, C-1, D-3",
+            "A-2, B-1, C-4, D-3",
+            "A-3, B-4, C-1, D-2"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "A-2, B-4, C-1, D-3",
+          "correct_answer": "A",
+          "explanation": "सही सुमेलन: कामेट (उत्तराखण्ड की दूसरी सबसे ऊँची चोटी) — चमोली (A-2), पंचाचूली — पिथौरागढ़ (B-4), बंदरपूँछ — उत्तरकाशी (C-1), तथा केदारनाथ चोटी — रुद्रप्रयाग व उत्तरकाशी सीमा (D-3)।",
+          "topic": "उत्तराखण्ड की पर्वत चोटियाँ",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Mountain Peak) with List-II (District):\n\nList-I\nA. Kamet (7,756 m)\nB. Panchachuli (6,904 m)\nC. Bandarpunch (6,320 m)\nD. Kedarnath (6,968 m)\n\nList-II\n1. Uttarkashi\n2. Chamoli\n3. Rudraprayag–Uttarkashi\n4. Pithoragarh",
+            "options_en": [
+              "A-2, B-4, C-1, D-3",
+              "A-4, B-2, C-1, D-3",
+              "A-2, B-1, C-4, D-3",
+              "A-3, B-4, C-1, D-2"
+            ],
+            "explanation_en": "Kamet is in Chamoli, Panchachuli in Pithoragarh, Bandarpunch in Uttarkashi, and Kedarnath peak on the Rudraprayag–Uttarkashi border."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-077",
+          "questionNo": 77,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "यमुना की सबसे प्रमुख सहायक नदी 'टोंस' (तमसा) किन दो नदियों के संगम से बनती है?",
+          "questionType": "mcq",
+          "options": [
+            "रुपिन और सुपिन",
+            "सरयू और गोमती",
+            "धौलीगंगा और ऋषिगंगा",
+            "जाह्नवी और भिलंगना"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "रुपिन और सुपिन",
+          "correct_answer": "A",
+          "explanation": "टोंस नदी का निर्माण उत्तरकाशी के पुरोला/मोरी क्षेत्र में नेटवाड़ के निकट 'रुपिन' (हिमाचल से आने वाली) और 'सुपिन' (स्वर्गारोहिणी ग्लेशियर से निकलने वाली) नदियों के संगम से होता है। यह कालसी के पास यमुना में मिलती है।",
+          "topic": "उत्तराखण्ड की नदियाँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which two rivers merge to form the Tons (Tamsa) River, the largest tributary of the Yamuna in Uttarakhand?",
+            "options_en": [
+              "Rupin and Supin",
+              "Saryu and Gomti",
+              "Dhauliganga and Rishiganga",
+              "Jahnavi and Bhilangna"
+            ],
+            "explanation_en": "The Tons River is formed by the confluence of the Rupin and Supin rivers near Netwar in Uttarkashi."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-078",
+          "questionNo": 78,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "कुमाऊँ की सबसे पवित्र मानी जाने वाली 'सरयू नदी' का उद्गम स्थल कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "मिलम ग्लेशियर",
+            "पिंडारी ग्लेशियर",
+            "सरमूल (झुंडी, बागेश्वर)",
+            "नामिका ग्लेशियर"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "सरमूल (झुंडी, बागेश्वर)",
+          "correct_answer": "C",
+          "explanation": "सरयू नदी बागेश्वर जिले के दक्षिण-पश्चिम में स्थित 'सरमूल' (झुंडी) पहाड़ी से निकलती है। बागेश्वर में इसमें गोमती नदी मिलती है और अंततः पंचेश्वर (चंपावत) में यह काली (शारदा) नदी में विलीन हो जाती है।",
+          "topic": "उत्तराखण्ड की नदियाँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Where does the Saryu River, considered the most sacred river of Kumaon, originate?",
+            "options_en": [
+              "Milam Glacier",
+              "Pindari Glacier",
+              "Sarmul (Jhundi, Bageshwar)",
+              "Namik Glacier"
+            ],
+            "explanation_en": "The Saryu originates at Sarmul in Bageshwar district, meets the Gomti at Bageshwar, and joins the Kali River at Pancheshwar."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-079",
+          "questionNo": 79,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "निम्नलिखित में से कौन-सा दर्रा उत्तराखण्ड के 'चमोली' और 'पिथौरागढ़' जिलों को आपस में जोड़ता है?",
+          "questionType": "mcq",
+          "options": [
+            "थागला दर्रा",
+            "शृंगकंठ दर्रा",
+            "बाराहोती दर्रा",
+            "सिनला दर्रा"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "बाराहोती दर्रा",
+          "correct_answer": "C",
+          "explanation": "बाराहोती (तथा लातूधुरा, टोपीधुरा व मार्चयोग) दर्रे चमोली और पिथौरागढ़ जिलों को जोड़ते हैं। शृंगकंठ उत्तरकाशी–हिमाचल, थागला उत्तरकाशी–तिब्बत तथा सिनला दारमा–व्यास घाटी (पिथौरागढ़) को जोड़ता है।",
+          "topic": "उत्तराखण्ड के दर्रे",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which of the following passes connects Chamoli and Pithoragarh districts of Uttarakhand?",
+            "options_en": [
+              "Thagla Pass",
+              "Shringkantha Pass",
+              "Barahoti Pass",
+              "Sinla Pass"
+            ],
+            "explanation_en": "Barahoti Pass (along with Latudhura and Topidhura) connects Chamoli and Pithoragarh districts."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-080",
+          "questionNo": 80,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "सूची-I (प्रमुख ताल) को सूची-II (जिला) से सुमेलित कीजिए:\n\nसूची-I\nA. देवरिया ताल\nB. सहस्र ताल\nC. श्यामला ताल\nD. गिरी ताल\n\nसूची-II\n1. चंपावत\n2. ऊधमसिंह नगर (काशीपुर)\n3. टिहरी गढ़वाल\n4. रुद्रप्रयाग",
+          "questionType": "match_following",
+          "options": [
+            "A-4, B-3, C-1, D-2",
+            "A-3, B-4, C-1, D-2",
+            "A-4, B-1, C-3, D-2",
+            "A-2, B-3, C-1, D-4"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "A-4, B-3, C-1, D-2",
+          "correct_answer": "A",
+          "explanation": "सही सुमेलन: देवरिया ताल — रुद्रप्रयाग (A-4), सहस्र ताल (गढ़वाल का सबसे बड़ा व गहरा ताल) — टिहरी गढ़वाल (B-3), श्यामला ताल (झूला मेला प्रसिद्ध) — चंपावत (C-1), और गिरी ताल — ऊधमसिंह नगर/काशीपुर (D-2)।",
+          "topic": "उत्तराखण्ड के ताल एवं झीलें",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Lake/Tal) with List-II (District):\n\nList-I\nA. Deoria Tal\nB. Sahastra Tal\nC. Shyamla Tal\nD. Giri Tal\n\nList-II\n1. Champawat\n2. Udham Singh Nagar (Kashipur)\n3. Tehri Garhwal\n4. Rudraprayag",
+            "options_en": [
+              "A-4, B-3, C-1, D-2",
+              "A-3, B-4, C-1, D-2",
+              "A-4, B-1, C-3, D-2",
+              "A-2, B-3, C-1, D-4"
+            ],
+            "explanation_en": "Deoria Tal is in Rudraprayag, Sahastra Tal in Tehri Garhwal, Shyamla Tal in Champawat, and Giri Tal in Udham Singh Nagar."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-081",
+          "questionNo": 81,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "रुद्रप्रयाग जिले में स्थित कौन-सा बुग्याल मखमली घास और हिमालयी दृश्यों के लिए प्रसिद्ध है तथा इसे 'उत्तराखण्ड का स्विट्जरलैंड' (या मिनी स्विट्जरलैंड) भी कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "बगजी बुग्याल",
+            "औली बुग्याल",
+            "चोपता–तुंगनाथ बुग्याल",
+            "हर की दून बुग्याल"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "चोपता–तुंगनाथ बुग्याल",
+          "correct_answer": "C",
+          "explanation": "चोपता (रुद्रप्रयाग जिले में स्थित अल्पाइन बुग्याल क्षेत्र, तुंगनाथ का प्रवेश द्वार) को 'उत्तराखण्ड का मिनी स्विट्जरलैंड' कहा जाता है। वहीं औली (चमोली) शीतकालीन स्कीइंग के लिए तथा हर की दून (उत्तरकाशी) ट्रैकिंग हेतु प्रसिद्ध है।",
+          "topic": "उत्तराखण्ड के बुग्याल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which alpine meadow (Bugyal) in Uttarakhand is popularly known as the 'Mini Switzerland of Uttarakhand'?",
+            "options_en": [
+              "Bagji Bugyal",
+              "Auli Bugyal",
+              "Chopta–Tungnath Bugyal",
+              "Har Ki Dun Bugyal"
+            ],
+            "explanation_en": "Chopta (gateway to Tungnath) is widely called the 'Mini Switzerland of Uttarakhand' for its lush alpine meadows and Himalayan views."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-082",
+          "questionNo": 82,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "प्रसिद्ध 'खतलिंग ग्लेशियर' (जहाँ से भिलंगना नदी का उद्गम होता है) उत्तराखण्ड के किस जिले में स्थित है?",
+          "questionType": "mcq",
+          "options": [
+            "बागेश्वर",
+            "टिहरी गढ़वाल",
+            "पिथौरागढ़",
+            "चमोली"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "टिहरी गढ़वाल",
+          "correct_answer": "B",
+          "explanation": "खतलिंग ग्लेशियर टिहरी गढ़वाल (एवं रुद्रप्रयाग सीमा) में स्थित है। यहीं से भागीरथी की प्रमुख सहायक नदी 'भिलंगना' का उद्गम होता है।",
+          "topic": "उत्तराखण्ड के ग्लेशियर",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which district of Uttarakhand is the Khatling Glacier (source of the Bhilangna River) located?",
+            "options_en": [
+              "Bageshwar",
+              "Tehri Garhwal",
+              "Pithoragarh",
+              "Chamoli"
+            ],
+            "explanation_en": "Khatling Glacier is located in Tehri Garhwal district and is the source of the Bhilangna River."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-083",
+          "questionNo": 83,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड के 'पंचबदरी' के अंतर्गत निम्नलिखित में से कौन-सा मंदिर शामिल नहीं है?",
+          "questionType": "mcq",
+          "options": [
+            "वृद्ध बदरी",
+            "रुद्र बदरी",
+            "आदि बदरी",
+            "भविष्य बदरी"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "रुद्र बदरी",
+          "correct_answer": "B",
+          "explanation": "उत्तराखण्ड के पंचबदरी (सभी चमोली जिले में स्थित) हैं: विशाल बदरी (बदरीनाथ), आदि बदरी, वृद्ध बदरी, भविष्य बदरी और योगध्यान बदरी। 'रुद्र बदरी' इनमें शामिल नहीं है।",
+          "topic": "पंचबदरी एवं तीर्थ स्थल",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which of the following temples is NOT included among the 'Panch Badri' shrines of Uttarakhand?",
+            "options_en": [
+              "Vriddha Badri",
+              "Rudra Badri",
+              "Adi Badri",
+              "Bhavishya Badri"
+            ],
+            "explanation_en": "The Panch Badri (all in Chamoli) are Vishal Badri (Badrinath), Adi Badri, Vriddha Badri, Bhavishya Badri, and Yogdhyan Badri. 'Rudra Badri' is not one of them."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-084",
+          "questionNo": 84,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड का कौन-सा वन्यजीव अभयारण्य क्षेत्रफल की दृष्टि से राज्य का सबसे बड़ा वन्यजीव अभयारण्य (Wildlife Sanctuary) है?",
+          "questionType": "mcq",
+          "options": [
+            "गोविंद वन्यजीव अभयारण्य",
+            "बिनसर वन्यजीव अभयारण्य",
+            "केदारनाथ वन्यजीव अभयारण्य",
+            "सोनानदी वन्यजीव अभयारण्य"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "केदारनाथ वन्यजीव अभयारण्य",
+          "correct_answer": "C",
+          "explanation": "केदारनाथ वन्यजीव अभयारण्य (स्थापना 1972, क्षेत्रफल लगभग 957 वर्ग किमी, चमोली एवं रुद्रप्रयाग जिले में विस्तृत) उत्तराखण्ड का सबसे बड़ा वन्यजीव अभयारण्य है। सबसे छोटा मसूरी वन्यजीव अभयारण्य (~10.82 वर्ग किमी) है।",
+          "topic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which is the largest Wildlife Sanctuary in Uttarakhand by area?",
+            "options_en": [
+              "Govind Wildlife Sanctuary",
+              "Binsar Wildlife Sanctuary",
+              "Kedarnath Wildlife Sanctuary",
+              "Sonanadi Wildlife Sanctuary"
+            ],
+            "explanation_en": "Kedarnath Wildlife Sanctuary (~957 sq km, spread across Chamoli and Rudraprayag, established 1972) is Uttarakhand's largest wildlife sanctuary."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-085",
+          "questionNo": 85,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "सूची-I (उत्तराखण्ड के पर्यावरण आंदोलन) को सूची-II (प्रमुख प्रणेता/स्थान) से सुमेलित कीजिए:\n\nसूची-I\nA. रक्षासूत्र आंदोलन (1994)\nB. पानी राखो आंदोलन (1989)\nC. झपटो-छीनो आंदोलन (1998)\nD. डूँगी-पैतौली आंदोलन\n\nसूची-II\n1. सच्चिदानंद भारती (उफरैंखाल, पौड़ी)\n2. सुरेश भाई (भिलंगना घाटी, टिहरी)\n3. चमोली (बाँज वन संरक्षण)\n4. लाता गाँव (चमोली, नंदा देवी पार्क)",
+          "questionType": "match_following",
+          "options": [
+            "A-1, B-2, C-4, D-3",
+            "A-3, B-1, C-4, D-2",
+            "A-2, B-1, C-4, D-3",
+            "A-2, B-4, C-1, D-3"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "A-2, B-1, C-4, D-3",
+          "correct_answer": "C",
+          "explanation": "सही सुमेलन: रक्षासूत्र आंदोलन (1994) — सुरेश भाई, टिहरी (A-2); पानी राखो आंदोलन (1989) — सच्चिदानंद भारती, उफरैंखाल/पौड़ी (B-1); झपटो-छीनो आंदोलन (1998) — लाता गाँव, चमोली (C-4); डूँगी-पैतौली आंदोलन — चमोली में बाँज के जंगल बचाने हेतु (D-3)।",
+          "topic": "पर्यावरण आंदोलन",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Environmental Movements of Uttarakhand) with List-II (Leader/Place):\n\nList-I\nA. Rakshasutra Movement (1994)\nB. Pani Rakho Movement (1989)\nC. Jhapto-Chheeno Movement (1998)\nD. Dungi-Paitoli Movement\n\nList-II\n1. Sachidanand Bharti (Ufrainkhal, Pauri)\n2. Suresh Bhai (Bhilangna Valley, Tehri)\n3. Chamoli (Oak forest conservation)\n4. Lata Village (Chamoli, Nanda Devi Park)",
+            "options_en": [
+              "A-1, B-2, C-4, D-3",
+              "A-3, B-1, C-4, D-2",
+              "A-2, B-1, C-4, D-3",
+              "A-2, B-4, C-1, D-3"
+            ],
+            "explanation_en": "Rakshasutra–Suresh Bhai (Tehri), Pani Rakho–Sachidanand Bharti (Pauri), Jhapto-Chheeno–Lata Village (Chamoli), and Dungi-Paitoli–Chamoli oak forest protection."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-086",
+          "questionNo": 86,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड की किस जनजाति में 'बदला विवाह' (तीन टिकठी प्रथा) और 'लठभरवा भोज' (विधवा विवाह के अवसर पर दिया जाने वाला भोज) प्रचलित रहे हैं?",
+          "questionType": "mcq",
+          "options": [
+            "थारू",
+            "जौनसारी",
+            "भोटिया",
+            "राजी"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "थारू",
+          "correct_answer": "A",
+          "explanation": "ऊधमसिंह नगर (खटीमा, सितारगंज, नानकमत्ता) में निवास करने वाली थारू जनजाति में पहले 'बदला विवाह' (दो परिवारों में कन्याओं का आदान-प्रदान) तथा विधवा विवाह के अवसर पर 'लठभरवा भोज' की परंपरा रही है।",
+          "topic": "उत्तराखण्ड की जनजातियाँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which tribe of Uttarakhand are 'Badla Vivah' (exchange marriage) and 'Lathbharwa Bhoj' (feast on widow remarriage) traditionally associated?",
+            "options_en": [
+              "Tharu",
+              "Jaunsari",
+              "Bhotiya",
+              "Raji"
+            ],
+            "explanation_en": "The Tharu tribe of Udham Singh Nagar is traditionally associated with Badla Vivah and the Lathbharwa Bhoj during widow remarriage."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-087",
+          "questionNo": 87,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड की किस जनजाति में ग्राम स्तर की परंपरागत न्याय व प्रशासनिक व्यवस्था को 'खुमरी' (Khumri) और इसके मुखिया को 'ग्राम स्याणा' कहा जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "बोक्सा",
+            "जौनसारी",
+            "भोटिया",
+            "थारू"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "जौनसारी",
+          "correct_answer": "B",
+          "explanation": "देहरादून के जौनसार-बावर क्षेत्र की जौनसारी जनजाति में पारंपरिक ग्राम समिति को 'खुमरी' कहा जाता है, जिसके मुखिया को 'ग्राम स्याणा' तथा पूरे खत (पट्टी) के मुखिया को 'खत स्याणा' कहा जाता है।",
+          "topic": "उत्तराखण्ड की जनजातियाँ",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which tribe of Uttarakhand is the traditional village council called 'Khumri' and its head 'Gram Syana'?",
+            "options_en": [
+              "Boksa",
+              "Jaunsari",
+              "Bhotiya",
+              "Tharu"
+            ],
+            "explanation_en": "Among the Jaunsari tribe of Jaunsar-Bawar (Dehradun), the traditional village council is called 'Khumri', headed by a 'Gram Syana'."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-088",
+          "questionNo": 88,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड की 'राजी' जनजाति में पारंपरिक रूप से प्रचलित 'मूक विनिमय' (Silent Trade / अदृश्य व्यापार) किस वस्तु के विनिमय से जुड़ा था?",
+          "questionType": "mcq",
+          "options": [
+            "औषधीय जड़ी-बूटियाँ",
+            "काष्ठ (लकड़ी) के बर्तन",
+            "ताँबे के बर्तन",
+            "ऊनी कालीन एवं नमक"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "काष्ठ (लकड़ी) के बर्तन",
+          "correct_answer": "B",
+          "explanation": "पिथौरागढ़ जिले में निवास करने वाली राजी (वनरौत) जनजाति काष्ठ शिल्प में निपुण होती है। पूर्व में ये रात के समय गाँवों के बाहर लकड़ी के बर्तन रख आते थे और बदले में ग्रामीण अनाज आदि रख देते थे, जिसे 'मूक विनिमय' कहा जाता था।",
+          "topic": "उत्तराखण्ड की जनजातियाँ",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "The traditional 'Silent Trade' (अदृश्य व्यापार) practiced by Uttarakhand's Raji tribe was associated with exchanging which goods?",
+            "options_en": [
+              "Medicinal herbs",
+              "Wooden vessels and utensils",
+              "Copper utensils",
+              "Woolen carpets and salt"
+            ],
+            "explanation_en": "The Raji (Banraut) tribe of Pithoragarh is skilled in woodcraft and historically practiced silent trade by leaving wooden vessels in exchange for grain."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-089",
+          "questionNo": 89,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड के किस जनपद में प्रसिद्ध 'विश्व मेला' (बिसु मेला) तथा 'महासू देवता मेला' (हनोल) मुख्य रूप से आयोजित किए जाते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "पौड़ी गढ़वाल",
+            "उत्तरकाशी",
+            "टिहरी गढ़वाल",
+            "देहरादून"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "देहरादून",
+          "correct_answer": "D",
+          "explanation": "देहरादून के जौनसार-बावर क्षेत्र में चकराता व हनोल (टोंस नदी तट) में महासू देवता मेला (जागड़ा) तथा बिस्सू के अवसर पर विश्व मेला बड़े हर्षोल्लास से मनाया जाता है।",
+          "topic": "मेले एवं उत्सव",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "In which district of Uttarakhand are the famous Vishu Mela and Mahasu Devta Fair (Hanol) primarily celebrated?",
+            "options_en": [
+              "Pauri Garhwal",
+              "Uttarkashi",
+              "Tehri Garhwal",
+              "Dehradun"
+            ],
+            "explanation_en": "Hanol (on the banks of the Tons River) and the Jaunsar-Bawar region of Dehradun district host the Mahasu Devta Fair (Jagda) and Vishu Mela."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-090",
+          "questionNo": 90,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "पौड़ी गढ़वाल के किस स्थान पर प्रत्येक वर्ष नवंबर माह में 'बैकुंठ चतुर्दशी मेला' आयोजित होता है?",
+          "questionType": "mcq",
+          "options": [
+            "सतपुली",
+            "कोटद्वार",
+            "श्रीनगर (कमलेश्वर महादेव मंदिर)",
+            "लैंसडाउन"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "श्रीनगर (कमलेश्वर महादेव मंदिर)",
+          "correct_answer": "C",
+          "explanation": "पौड़ी गढ़वाल के श्रीनगर स्थित प्राचीन कमलेश्वर महादेव मंदिर में बैकुंठ चतुर्दशी के अवसर पर विशाल मेला लगता है, जहाँ निःसंतान दंपति संतान प्राप्ति हेतु रात भर हाथ में जलता दीया लेकर खड़े रहते हैं।",
+          "topic": "मेले एवं उत्सव",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "At which place in Pauri Garhwal is the annual Vaikuntha Chaturdashi Fair held every November?",
+            "options_en": [
+              "Satpuli",
+              "Kotdwar",
+              "Srinagar (Kamleshwar Mahadev Temple)",
+              "Lansdowne"
+            ],
+            "explanation_en": "The famous Vaikuntha Chaturdashi Fair takes place at the Kamleshwar Mahadev Temple in Srinagar, Pauri Garhwal."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-091",
+          "questionNo": 91,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड में 'हरेला' (Harela) लोकपर्व मुख्यतः किससे संबंधित है?",
+          "questionType": "mcq",
+          "options": [
+            "शरद ऋतु में फसल कटाई और दीपदान",
+            "नववर्ष पर पाषाण युद्ध",
+            "हरियाली, पर्यावरण संरक्षण एवं अच्छी फसल की कामना",
+            "शीतकालीन पशुधन संरक्षण"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "हरियाली, पर्यावरण संरक्षण एवं अच्छी फसल की कामना",
+          "correct_answer": "C",
+          "explanation": "हरेला उत्तराखण्ड (विशेषतः कुमाऊँ) का प्रमुख लोकपर्व है, जो श्रावण मास के प्रारंभ में मनाया जाता है। इसमें नौ दिन पूर्व टोकरी में सात प्रकार के अनाज बोए जाते हैं और यह हरियाली, प्रकृति प्रेम व समृद्ध फसल का प्रतीक है।",
+          "topic": "लोक संस्कृति एवं उत्सव",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "What is Uttarakhand's traditional 'Harela' festival primarily associated with?",
+            "options_en": [
+              "Autumn harvest and lighting lamps",
+              "New Year stone-throwing ritual",
+              "Greenery, environmental conservation, and good harvest",
+              "Winter livestock protection"
+            ],
+            "explanation_en": "Celebrated at the onset of Shravan (monsoon), Harela symbolizes greenery, nature conservation, and agricultural prosperity."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-092",
+          "questionNo": 92,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड की पारंपरिक लोक संस्कृति में 'गुलाबंद' (गुलबंद) और 'चरेऊ' आभूषण शरीर के किस अंग में पहने जाते हैं?",
+          "questionType": "mcq",
+          "options": [
+            "कलाई",
+            "गला",
+            "कान",
+            "पैर"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "गला",
+          "correct_answer": "B",
+          "explanation": "गुलबंद (गले से सटा हुआ स्वर्ण आभूषण), चरेऊ (विवाहित स्त्रियों का पारंपरिक मंगलसूत्र जैसा आभूषण) और हँसुली गले में पहने जाने वाले प्रमुख पारंपरिक आभूषण हैं।",
+          "topic": "उत्तराखण्ड के आभूषण",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "On which part of the body are the traditional Uttarakhand ornaments 'Gulband' and 'Chareu' worn?",
+            "options_en": [
+              "Wrist",
+              "Neck",
+              "Ears",
+              "Feet"
+            ],
+            "explanation_en": "Gulband (a traditional gold choker) and Chareu (a beaded necklace worn by married women) are neck ornaments."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-093",
+          "questionNo": 93,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "सूची-I (संस्थान) को सूची-II (स्थान) से सुमेलित कीजिए:\n\nसूची-I\nA. वाडिया हिमालय भूविज्ञान संस्थान\nB. जी. बी. पंत राष्ट्रीय हिमालयी पर्यावरण संस्थान\nC. भारतीय सुदूर संवेदन संस्थान (IIRS)\nD. राष्ट्रीय दृष्टि दिव्यांगजन सशक्तिकरण संस्थान (NIEPVD)\n\nसूची-II\n1. कोसी-कटारमल (अल्मोड़ा)\n2. देहरादून (जीएमएस रोड)\n3. देहरादून (कालिदास रोड)\n4. देहरादून (राजपुर रोड)",
+          "questionType": "match_following",
+          "options": [
+            "A-4, B-1, C-3, D-2",
+            "A-1, B-2, C-3, D-4",
+            "A-2, B-1, C-3, D-4",
+            "A-2, B-3, C-1, D-4"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "A-2, B-1, C-3, D-4",
+          "correct_answer": "C",
+          "explanation": "सही सुमेलन: वाडिया हिमालय भूविज्ञान संस्थान — देहरादून (जीएमएस रोड, A-2); जी. बी. पंत राष्ट्रीय हिमालयी पर्यावरण संस्थान — कोसी-कटारमल, अल्मोड़ा (B-1); IIRS — देहरादून (कालिदास रोड, C-3); NIEPVD — देहरादून (राजपुर रोड, D-4)।",
+          "topic": "प्रमुख संस्थान",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Match List-I (Institute) with List-II (Location):\n\nList-I\nA. Wadia Institute of Himalayan Geology\nB. G. B. Pant National Institute of Himalayan Environment\nC. Indian Institute of Remote Sensing (IIRS)\nD. National Institute for Empowerment of Persons with Visual Disabilities (NIEPVD)\n\nList-II\n1. Kosi-Katarmal (Almora)\n2. Dehradun (GMS Road)\n3. Dehradun (Kalidas Road)\n4. Dehradun (Rajpur Road)",
+            "options_en": [
+              "A-4, B-1, C-3, D-2",
+              "A-1, B-2, C-3, D-4",
+              "A-2, B-1, C-3, D-4",
+              "A-2, B-3, C-1, D-4"
+            ],
+            "explanation_en": "Wadia Institute is on GMS Road (Dehradun), G. B. Pant NIHE at Kosi-Katarmal (Almora), IIRS on Kalidas Road (Dehradun), and NIEPVD on Rajpur Road (Dehradun)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-094",
+          "questionNo": 94,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "चंपावत में स्थित प्राचीन 'बालेश्वर मंदिर समूह' का निर्माण किस राजवंश के शासकों द्वारा करवाया गया था?",
+          "questionType": "mcq",
+          "options": [
+            "पौरव वंश",
+            "परमार वंश",
+            "कुणिंद वंश",
+            "चंद वंश"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "चंद वंश",
+          "correct_answer": "D",
+          "explanation": "चंपावत का प्रसिद्ध बालेश्वर मंदिर समूह (भगवान शिव को समर्पित) चंद वंश के शासकों (प्रारंभिक निर्माण उद्यान चंद एवं विस्तार विक्रम चंद द्वारा) बनवाया गया था। इसे 1952 में राष्ट्रीय महत्व का स्मारक घोषित किया गया।",
+          "topic": "उत्तराखण्ड के मंदिर एवं स्थापत्य",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "By the rulers of which dynasty was the ancient Baleshwar Temple Group in Champawat built?",
+            "options_en": [
+              "Paurava dynasty",
+              "Panwar dynasty",
+              "Kuninda dynasty",
+              "Chand dynasty"
+            ],
+            "explanation_en": "The Baleshwar Temple Group in Champawat was built by rulers of the Chand dynasty (notably Udyan Chand and Vikram Chand)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-095",
+          "questionNo": 95,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "जनगणना 2011 के अनुसार उत्तराखण्ड का सर्वाधिक जनसंख्या घनत्व (Population Density) वाला जिला कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "देहरादून",
+            "ऊधमसिंह नगर",
+            "हरिद्वार",
+            "नैनीताल"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "हरिद्वार",
+          "correct_answer": "C",
+          "explanation": "जनगणना 2011 के अनुसार हरिद्वार (801 व्यक्ति प्रति वर्ग किमी) उत्तराखण्ड का सर्वाधिक जनसंख्या घनत्व वाला जिला है। इसके बाद ऊधमसिंह नगर (649) और देहरादून (549) हैं। सबसे कम घनत्व उत्तरकाशी (41) का है।",
+          "topic": "उत्तराखण्ड जनगणना 2011",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "According to Census 2011, which district of Uttarakhand has the highest population density?",
+            "options_en": [
+              "Dehradun",
+              "Udham Singh Nagar",
+              "Haridwar",
+              "Nainital"
+            ],
+            "explanation_en": "According to Census 2011, Haridwar (801 persons/sq km) has the highest population density in Uttarakhand, while Uttarkashi (41) has the lowest."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-096",
+          "questionNo": 96,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड विधानसभा में अनुसूचित जाति (SC) और अनुसूचित जनजाति (ST) के लिए क्रमशः कितनी सीटें आरक्षित हैं?",
+          "questionType": "mcq",
+          "options": [
+            "12 और 3",
+            "14 और 1",
+            "15 और 2",
+            "13 और 2"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "13 और 2",
+          "correct_answer": "D",
+          "explanation": "उत्तराखण्ड की 70 निर्वाचित विधानसभा सीटों में से कुल 15 सीटें आरक्षित हैं—13 सीटें अनुसूचित जाति (SC) के लिए तथा 2 सीटें अनुसूचित जनजाति (ST — चकराता व नानकमत्ता) के लिए।",
+          "topic": "उत्तराखण्ड प्रशासन",
+          "difficulty": "easy",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "How many seats are reserved respectively for Scheduled Castes (SC) and Scheduled Tribes (ST) in the Uttarakhand Legislative Assembly?",
+            "options_en": [
+              "12 and 3",
+              "14 and 1",
+              "15 and 2",
+              "13 and 2"
+            ],
+            "explanation_en": "Out of 70 elected seats in the Uttarakhand Assembly, 13 are reserved for SC and 2 for ST (Chakrata and Nanakmatta)."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-097",
+          "questionNo": 97,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड के प्रसिद्ध इतिहासकार और लेखक 'बद्रीदत्त पांडे' द्वारा रचित ऐतिहासिक ग्रंथ कौन-सा है?",
+          "questionType": "mcq",
+          "options": [
+            "कुमाऊँ का इतिहास",
+            "हिमालयन गजेटियर",
+            "ब्रिटिश गढ़वाल गजेटियर",
+            "गढ़वाल का इतिहास"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "कुमाऊँ का इतिहास",
+          "correct_answer": "A",
+          "explanation": "'कुमाऊँ केसरी' बद्रीदत्त पांडे ने बरेली जेल प्रवास के दौरान वर्ष 1937 में प्रसिद्ध ग्रंथ 'कुमाऊँ का इतिहास' की रचना की। 'गढ़वाल का इतिहास' हरिकृष्ण रतूड़ी तथा 'हिमालयन गजेटियर' ई. टी. एटकिंसन की कृति है।",
+          "topic": "उत्तराखण्ड साहित्य एवं व्यक्तित्व",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which historical work was authored by Uttarakhand's renowned freedom fighter and historian Badridatt Pandey?",
+            "options_en": [
+              "Kumaon Ka Itihas",
+              "Himalayan Gazetteer",
+              "British Garhwal Gazetteer",
+              "Garhwal Ka Itihas"
+            ],
+            "explanation_en": "Badridatt Pandey ('Kumaon Kesari') authored 'Kumaon Ka Itihas' (1937), while Harikrishna Raturi wrote 'Garhwal Ka Itihas' and E. T. Atkinson compiled the 'Himalayan Gazetteer'."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-098",
+          "questionNo": 98,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड की किस विभूति को 'पहाड़ का गांधी' (उत्तराखण्ड का गांधी) के नाम से जाना जाता है?",
+          "questionType": "mcq",
+          "options": [
+            "हरगोविंद पंत",
+            "जसवंत सिंह बिष्ट",
+            "इंद्रमणि बडोनी",
+            "एन. डी. तिवारी"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "इंद्रमणि बडोनी",
+          "correct_answer": "C",
+          "explanation": "टिहरी गढ़वाल के अखोड़ी गाँव में जन्मे वरिष्ठ राज्य आंदोलनकारी इंद्रमणि बडोनी को उनके अहिंसक संघर्ष और उत्तराखण्ड राज्य निर्माण में अग्रणी भूमिका के कारण 'उत्तराखण्ड का गांधी' कहा जाता है।",
+          "topic": "उत्तराखण्ड के प्रमुख व्यक्तित्व",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Which prominent personality of Uttarakhand is famously known as the 'Gandhi of Uttarakhand'?",
+            "options_en": [
+              "Hargovind Pant",
+              "Jaswant Singh Bisht",
+              "Indramani Badoni",
+              "N. D. Tiwari"
+            ],
+            "explanation_en": "Indramani Badoni, born in Akhodi village of Tehri Garhwal, is honored as the 'Gandhi of Uttarakhand' for leading the non-violent statehood movement."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-099",
+          "questionNo": 99,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड राज्य के प्रशासनिक ढाँचे के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तराखण्ड में कुल 2 मंडल (गढ़वाल व कुमाऊँ) और 13 जिले हैं।\n2. कुमाऊँ मंडल का मुख्यालय नैनीताल में तथा गढ़वाल मंडल का मुख्यालय पौड़ी में स्थित है।\n\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+          "questionType": "statement_based",
+          "options": [
+            "केवल 1",
+            "केवल 2",
+            "1 और 2 दोनों",
+            "न तो 1 और न ही 2"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1 और 2 दोनों",
+          "correct_answer": "C",
+          "explanation": "दोनों कथन सत्य हैं। उत्तराखण्ड में 2 मंडल (गढ़वाल में 7 जिले और कुमाऊँ में 6 जिले = कुल 13 जिले) हैं। कुमाऊँ मंडल का मुख्यालय नैनीताल में और गढ़वाल मंडल (स्थापना 1969) का मुख्यालय पौड़ी में स्थित है।",
+          "topic": "उत्तराखण्ड प्रशासन एवं विधान",
+          "difficulty": "hard",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "Consider the following statements regarding the administrative structure of Uttarakhand:\n1. Uttarakhand has 2 divisions (Garhwal and Kumaon) and 13 districts.\n2. The headquarters of Kumaon division is in Nainital and that of Garhwal division is in Pauri.\n\nWhich of the statements given above is/are correct?",
+            "options_en": [
+              "Only 1",
+              "Only 2",
+              "Both 1 and 2",
+              "Neither 1 nor 2"
+            ],
+            "explanation_en": "Both statements are correct. Garhwal division (7 districts) is headquartered at Pauri, and Kumaon division (6 districts) is headquartered at Nainital."
+          }
+        },
+        {
+          "uuid": "uk-police-m04-100",
+          "questionNo": 100,
+          "postId": "uk_police_constable",
+          "examId": "uk_police_constable",
+          "subjectId": "uttarakhand_gk",
+          "question": "उत्तराखण्ड सरकार की 'मुख्यमंत्री महालक्ष्मी किट योजना' किस वर्ग के कल्याण हेतु प्रारंभ की गई है?",
+          "questionType": "mcq",
+          "options": [
+            "बेरोजगार युवाओं को स्वरोजगार ऋण देने हेतु",
+            "प्रसव के उपरांत माता और नवजात कन्या (तथा अब शिशु) के पोषण व देखभाल हेतु",
+            "पर्वतीय किसानों को कृषि यंत्र उपलब्ध कराने हेतु",
+            "वरिष्ठ नागरिकों को पेंशन देने हेतु"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "प्रसव के उपरांत माता और नवजात कन्या (तथा अब शिशु) के पोषण व देखभाल हेतु",
+          "correct_answer": "B",
+          "explanation": "उत्तराखण्ड सरकार की मुख्यमंत्री महालक्ष्मी किट योजना का उद्देश्य प्रसव के पश्चात माता और नवजात शिशु (प्रारंभ में प्रथम दो कन्याओं हेतु, बाद में विस्तारित) के स्वास्थ्य, स्वच्छता एवं पोषण के लिए आवश्यक सामग्री की किट निःशुल्क उपलब्ध कराना है।",
+          "topic": "उत्तराखण्ड की प्रमुख योजनाएँ",
+          "difficulty": "medium",
+          "marks": 1,
+          "negativeMarks": 0.25,
+          "extra_data": {
+            "question_en": "For whose welfare was the Uttarakhand government's 'Mukhyamantri Mahalakshmi Kit Yojana' launched?",
+            "options_en": [
+              "Offering self-employment loans to unemployed youth",
+              "Providing nutrition and care kits for mothers and newborns after delivery",
+              "Supplying farm machinery to hill farmers",
+              "Providing pensions to senior citizens"
+            ],
+            "explanation_en": "The Mukhyamantri Mahalakshmi Kit Yojana provides free postnatal nutrition, hygiene, and care kits for mothers and newborns in Uttarakhand."
+          }
+        }
+      ],
+      "post_id": "uk_police_constable",
+      "commission": "uksssc"
+    },
+    {
       "id": "ukpsc_lower_mock_02",
       "paper_number": 38,
       "year_badge": "2026 NEW",
