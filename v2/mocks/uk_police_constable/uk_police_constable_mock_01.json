@@ -15,9 +15,21 @@
   "durationMinutes": 120,
   "negativeMarking": 0.25,
   "sections": [
-    { "name": "खण्ड 1: सामान्य हिन्दी", "range": "1-20", "questionsCount": 20 },
-    { "name": "खण्ड 2: सामान्य अध्ययन, रीजनिंग एवं कंप्यूटर", "range": "21-60", "questionsCount": 40 },
-    { "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान", "range": "61-100", "questionsCount": 40 }
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य अध्ययन, रीजनिंग एवं कंप्यूटर",
+      "range": "21-60",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "61-100",
+      "questionsCount": 40
+    }
   ],
   "questions": [
     {
@@ -28,7 +40,12 @@
       "subjectId": "general_hindi",
       "question": "देवनागरी लिपि का विकास किस प्राचीन लिपि से हुआ है?",
       "questionType": "mcq",
-      "options": ["ब्राह्मी लिपि", "खरोष्ठी लिपि", "शारदा लिपि", "ग्रंथ लिपि"],
+      "options": [
+        "ब्राह्मी लिपि",
+        "खरोष्ठी लिपि",
+        "शारदा लिपि",
+        "ग्रंथ लिपि"
+      ],
       "correctIndex": 0,
       "correctAnswer": "ब्राह्मी लिपि",
       "correct_answer": "A",
@@ -39,7 +56,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "From which ancient script did the Devanagari script evolve?",
-        "options_en": ["Brahmi script", "Kharoshthi script", "Sharada script", "Grantha script"],
+        "options_en": [
+          "Brahmi script",
+          "Kharoshthi script",
+          "Sharada script",
+          "Grantha script"
+        ],
         "explanation_en": "The Devanagari script evolved from the northern branch of the ancient Brahmi script."
       }
     },
@@ -51,7 +73,12 @@
       "subjectId": "general_hindi",
       "question": "हिन्दी वर्णमाला में 'श, ष, स, ह' किस प्रकार के व्यंजन कहलाते हैं?",
       "questionType": "mcq",
-      "options": ["अंतःस्थ व्यंजन", "ऊष्म व्यंजन", "स्पर्श व्यंजन", "संयुक्त व्यंजन"],
+      "options": [
+        "अंतःस्थ व्यंजन",
+        "ऊष्म व्यंजन",
+        "स्पर्श व्यंजन",
+        "संयुक्त व्यंजन"
+      ],
       "correctIndex": 1,
       "correctAnswer": "ऊष्म व्यंजन",
       "correct_answer": "B",
@@ -62,7 +89,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In the Hindi alphabet, what type of consonants are 'श, ष, स, ह' called?",
-        "options_en": ["Antahstha consonants", "Ushma consonants", "Sparsha consonants", "Sanyukta consonants"],
+        "options_en": [
+          "Antahstha consonants",
+          "Ushma consonants",
+          "Sparsha consonants",
+          "Sanyukta consonants"
+        ],
         "explanation_en": "'श, ष, स, ह' are called Ushma (fricative/sibilant) consonants."
       }
     },
@@ -74,7 +106,12 @@
       "subjectId": "general_hindi",
       "question": "निम्नलिखित में से किस शब्द की वर्तनी पूर्णतः शुद्ध है?",
       "questionType": "mcq",
-      "options": ["कवयत्री", "कवियत्री", "कवयित्री", "कवियित्री"],
+      "options": [
+        "कवयत्री",
+        "कवियत्री",
+        "कवयित्री",
+        "कवियित्री"
+      ],
       "correctIndex": 2,
       "correctAnswer": "कवयित्री",
       "correct_answer": "C",
@@ -85,7 +122,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which of the following Hindi words has completely correct spelling?",
-        "options_en": ["कवयत्री", "कवियत्री", "कवयित्री", "कवियित्री"],
+        "options_en": [
+          "कवयत्री",
+          "कवियत्री",
+          "कवयित्री",
+          "कवियित्री"
+        ],
         "explanation_en": "'कवयित्री' is the grammatically correct feminine form of 'कवि'."
       }
     },
@@ -97,7 +139,12 @@
       "subjectId": "general_hindi",
       "question": "'उज्ज्वल' शब्द का सही संधि-विच्छेद क्या होगा?",
       "questionType": "mcq",
-      "options": ["उज् + ज्वल", "उद् + ज्वल", "उत + जवल", "उत् + ज्वल"],
+      "options": [
+        "उज् + ज्वल",
+        "उद् + ज्वल",
+        "उत + जवल",
+        "उत् + ज्वल"
+      ],
       "correctIndex": 3,
       "correctAnswer": "उत् + ज्वल",
       "correct_answer": "D",
@@ -108,7 +155,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the correct Sandhi-Vichchhed of the word 'उज्ज्वल'?",
-        "options_en": ["उज् + ज्वल", "उद् + ज्वल", "उत + जवल", "उत् + ज्वल"],
+        "options_en": [
+          "उज् + ज्वल",
+          "उद् + ज्वल",
+          "उत + जवल",
+          "उत् + ज्वल"
+        ],
         "explanation_en": "'उत् + ज्वल' forms 'उज्ज्वल' by Vyanjan Sandhi."
       }
     },
@@ -120,7 +172,12 @@
       "subjectId": "general_hindi",
       "question": "'नीलकमल' शब्द में कौन-सा समास है?",
       "questionType": "mcq",
-      "options": ["द्वंद्व समास", "अव्ययीभाव समास", "कर्मधारय समास", "द्विगु समास"],
+      "options": [
+        "द्वंद्व समास",
+        "अव्ययीभाव समास",
+        "कर्मधारय समास",
+        "द्विगु समास"
+      ],
       "correctIndex": 2,
       "correctAnswer": "कर्मधारय समास",
       "correct_answer": "C",
@@ -131,7 +188,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Samas is present in the word 'नीलकमल'?",
-        "options_en": ["Dvandva Samas", "Avyayibhava Samas", "Karmadharaya Samas", "Dvigu Samas"],
+        "options_en": [
+          "Dvandva Samas",
+          "Avyayibhava Samas",
+          "Karmadharaya Samas",
+          "Dvigu Samas"
+        ],
         "explanation_en": "'नीलकमल' expresses an adjective-noun relation, making it a Karmadharaya Samas."
       }
     },
@@ -143,7 +205,12 @@
       "subjectId": "general_hindi",
       "question": "'अत्याचार' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
       "questionType": "mcq",
-      "options": ["अति", "अत्य", "अत्", "आ"],
+      "options": [
+        "अति",
+        "अत्य",
+        "अत्",
+        "आ"
+      ],
       "correctIndex": 0,
       "correctAnswer": "अति",
       "correct_answer": "A",
@@ -154,7 +221,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which prefix (Upsarg) is used in the word 'अत्याचार'?",
-        "options_en": ["अति", "अत्य", "अत्", "आ"],
+        "options_en": [
+          "अति",
+          "अत्य",
+          "अत्",
+          "आ"
+        ],
         "explanation_en": "'अत्याचार' is formed from 'अति + आचार' via Yan Sandhi, so the prefix is 'अति'."
       }
     },
@@ -166,7 +238,12 @@
       "subjectId": "general_hindi",
       "question": "निम्नलिखित में से 'तत्सम' शब्द का चयन कीजिए।",
       "questionType": "mcq",
-      "options": ["आग", "खेत", "गाँव", "अट्टालिका"],
+      "options": [
+        "आग",
+        "खेत",
+        "गाँव",
+        "अट्टालिका"
+      ],
       "correctIndex": 3,
       "correctAnswer": "अट्टालिका",
       "correct_answer": "D",
@@ -177,7 +254,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Select the 'Tatsam' word from the following options.",
-        "options_en": ["आग", "खेत", "गाँव", "अट्टालिका"],
+        "options_en": [
+          "आग",
+          "खेत",
+          "गाँव",
+          "अट्टालिका"
+        ],
         "explanation_en": "'अट्टालिका' is a Tatsam word (Tadbhav: अटारी); the other three are Tadbhav words."
       }
     },
@@ -189,7 +271,12 @@
       "subjectId": "general_hindi",
       "question": "'कैंची' शब्द किस भाषा से हिन्दी में आया है?",
       "questionType": "mcq",
-      "options": ["अरबी", "तुर्की", "फारसी", "पुर्तगाली"],
+      "options": [
+        "अरबी",
+        "तुर्की",
+        "फारसी",
+        "पुर्तगाली"
+      ],
       "correctIndex": 1,
       "correctAnswer": "तुर्की",
       "correct_answer": "B",
@@ -200,7 +287,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "From which language has the word 'कैंची' entered Hindi?",
-        "options_en": ["Arabic", "Turkish", "Persian", "Portuguese"],
+        "options_en": [
+          "Arabic",
+          "Turkish",
+          "Persian",
+          "Portuguese"
+        ],
         "explanation_en": "'कैंची' (scissors) is a Turkish loanword in Hindi."
       }
     },
@@ -212,7 +304,12 @@
       "subjectId": "general_hindi",
       "question": "निम्नलिखित में से कौन-सा शब्द 'कमल' का पर्यायवाची नहीं है?",
       "questionType": "mcq",
-      "options": ["पंकज", "जलद", "सरोज", "राजीव"],
+      "options": [
+        "पंकज",
+        "जलद",
+        "सरोज",
+        "राजीव"
+      ],
       "correctIndex": 1,
       "correctAnswer": "जलद",
       "correct_answer": "B",
@@ -223,7 +320,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which of the following words is NOT a synonym of 'कमल' (lotus)?",
-        "options_en": ["पंकज", "जलद", "सरोज", "राजीव"],
+        "options_en": [
+          "पंकज",
+          "जलद",
+          "सरोज",
+          "राजीव"
+        ],
         "explanation_en": "'जलद' means cloud, whereas पंकज, सरोज, and राजीव are synonyms of lotus."
       }
     },
@@ -235,7 +337,12 @@
       "subjectId": "general_hindi",
       "question": "'स्थावर' शब्द का सही विलोम शब्द क्या है?",
       "questionType": "mcq",
-      "options": ["चंचल", "सचल", "चेतन", "जंगम"],
+      "options": [
+        "चंचल",
+        "सचल",
+        "चेतन",
+        "जंगम"
+      ],
       "correctIndex": 3,
       "correctAnswer": "जंगम",
       "correct_answer": "D",
@@ -246,7 +353,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the correct antonym of the word 'स्थावर'?",
-        "options_en": ["चंचल", "सचल", "चेतन", "जंगम"],
+        "options_en": [
+          "चंचल",
+          "सचल",
+          "चेतन",
+          "जंगम"
+        ],
         "explanation_en": "'जंगम' (movable) is the exact antonym of 'स्थावर' (immovable)."
       }
     },
@@ -258,7 +370,12 @@
       "subjectId": "general_hindi",
       "question": "'जो सब कुछ जानता हो' वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
       "questionType": "mcq",
-      "options": ["सर्वज्ञ", "अल्पज्ञ", "मर्मज्ञ", "कृतज्ञ"],
+      "options": [
+        "सर्वज्ञ",
+        "अल्पज्ञ",
+        "मर्मज्ञ",
+        "कृतज्ञ"
+      ],
       "correctIndex": 0,
       "correctAnswer": "सर्वज्ञ",
       "correct_answer": "A",
@@ -269,7 +386,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the one-word substitute for 'जो सब कुछ जानता हो'?",
-        "options_en": ["सर्वज्ञ", "अल्पज्ञ", "मर्मज्ञ", "कृतज्ञ"],
+        "options_en": [
+          "सर्वज्ञ",
+          "अल्पज्ञ",
+          "मर्मज्ञ",
+          "कृतज्ञ"
+        ],
         "explanation_en": "'सर्वज्ञ' (omniscient) denotes one who knows everything."
       }
     },
@@ -281,7 +403,12 @@
       "subjectId": "general_hindi",
       "question": "'पेड़ से पत्ता गिरा' वाक्य में कौन-सा कारक है?",
       "questionType": "mcq",
-      "options": ["करण कारक", "संप्रदान कारक", "अपादान कारक", "अधिकरण कारक"],
+      "options": [
+        "करण कारक",
+        "संप्रदान कारक",
+        "अपादान कारक",
+        "अधिकरण कारक"
+      ],
       "correctIndex": 2,
       "correctAnswer": "अपादान कारक",
       "correct_answer": "C",
@@ -292,7 +419,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which case (Karak) is used in 'पेड़ से पत्ता गिरा'?",
-        "options_en": ["Karan Karak", "Sampradan Karak", "Apadan Karak", "Adhikaran Karak"],
+        "options_en": [
+          "Karan Karak",
+          "Sampradan Karak",
+          "Apadan Karak",
+          "Adhikaran Karak"
+        ],
         "explanation_en": "Apadan Karak is used when separation is indicated."
       }
     },
@@ -304,7 +436,12 @@
       "subjectId": "general_hindi",
       "question": "रचना के आधार पर वाक्य के कितने भेद होते हैं?",
       "questionType": "mcq",
-      "options": ["दो", "चार", "आठ", "तीन"],
+      "options": [
+        "दो",
+        "चार",
+        "आठ",
+        "तीन"
+      ],
       "correctIndex": 3,
       "correctAnswer": "तीन",
       "correct_answer": "D",
@@ -315,7 +452,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "How many types of sentences are there based on structure?",
-        "options_en": ["Two", "Four", "Eight", "Three"],
+        "options_en": [
+          "Two",
+          "Four",
+          "Eight",
+          "Three"
+        ],
         "explanation_en": "Based on structure, Hindi sentences are of three types: simple, compound, and complex."
       }
     },
@@ -327,7 +469,12 @@
       "subjectId": "general_hindi",
       "question": "'काठ की हाँडी बार-बार नहीं चढ़ती' लोकोक्ति का सही अर्थ क्या है?",
       "questionType": "mcq",
-      "options": ["लकड़ी का बर्तन जल जाता है", "बुरे दिन हमेशा नहीं रहते", "छल-कपट का व्यवहार हमेशा नहीं चलता", "दुर्भाग्य की मार बार-बार नहीं होती"],
+      "options": [
+        "लकड़ी का बर्तन जल जाता है",
+        "बुरे दिन हमेशा नहीं रहते",
+        "छल-कपट का व्यवहार हमेशा नहीं चलता",
+        "दुर्भाग्य की मार बार-बार नहीं होती"
+      ],
       "correctIndex": 2,
       "correctAnswer": "छल-कपट का व्यवहार हमेशा नहीं चलता",
       "correct_answer": "C",
@@ -338,7 +485,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the meaning of the proverb 'काठ की हाँडी बार-बार नहीं चढ़ती'?",
-        "options_en": ["A wooden pot burns easily", "Bad days do not last forever", "Deceitful behavior does not work repeatedly", "Misfortune does not strike twice"],
+        "options_en": [
+          "A wooden pot burns easily",
+          "Bad days do not last forever",
+          "Deceitful behavior does not work repeatedly",
+          "Misfortune does not strike twice"
+        ],
         "explanation_en": "It means deception cannot succeed repeatedly."
       }
     },
@@ -350,7 +502,12 @@
       "subjectId": "general_hindi",
       "question": "'कनक-कनक ते सौ गुनी, मादकता अधिकाय' पंक्ति में कौन-सा अलंकार है?",
       "questionType": "mcq",
-      "options": ["अनुप्रास अलंकार", "यमक अलंकार", "श्लेष अलंकार", "उपमा अलंकार"],
+      "options": [
+        "अनुप्रास अलंकार",
+        "यमक अलंकार",
+        "श्लेष अलंकार",
+        "उपमा अलंकार"
+      ],
       "correctIndex": 1,
       "correctAnswer": "यमक अलंकार",
       "correct_answer": "B",
@@ -361,7 +518,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Alankar is used in 'कनक-कनक ते सौ गुनी, मादकता अधिकाय'?",
-        "options_en": ["Anupras Alankar", "Yamak Alankar", "Shlesh Alankar", "Upama Alankar"],
+        "options_en": [
+          "Anupras Alankar",
+          "Yamak Alankar",
+          "Shlesh Alankar",
+          "Upama Alankar"
+        ],
         "explanation_en": "Repetition of 'कनक' with two different meanings (gold and datura) is Yamak Alankar."
       }
     },
@@ -373,7 +535,12 @@
       "subjectId": "general_hindi",
       "question": "'घबराहट' शब्द में कौन-सा प्रत्यय जुड़ा है?",
       "questionType": "mcq",
-      "options": ["आहट", "हट", "राहट", "अट"],
+      "options": [
+        "आहट",
+        "हट",
+        "राहट",
+        "अट"
+      ],
       "correctIndex": 0,
       "correctAnswer": "आहट",
       "correct_answer": "A",
@@ -384,7 +551,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which suffix (Pratyaya) is attached to the word 'घबराहट'?",
-        "options_en": ["आहट", "हट", "राहट", "अट"],
+        "options_en": [
+          "आहट",
+          "हट",
+          "राहट",
+          "अट"
+        ],
         "explanation_en": "The suffix 'आहट' is added to form the abstract noun 'घबराहट'."
       }
     },
@@ -396,7 +568,12 @@
       "subjectId": "general_hindi",
       "question": "'चिदंबरा' काव्य-संग्रह के लिए ज्ञानपीठ पुरस्कार पाने वाले साहित्यकार कौन हैं?",
       "questionType": "mcq",
-      "options": ["सुमित्रानंदन पंत", "जयशंकर प्रसाद", "महादेवी वर्मा", "सूर्यकांत त्रिपाठी 'निराला'"],
+      "options": [
+        "सुमित्रानंदन पंत",
+        "जयशंकर प्रसाद",
+        "महादेवी वर्मा",
+        "सूर्यकांत त्रिपाठी 'निराला'"
+      ],
       "correctIndex": 0,
       "correctAnswer": "सुमित्रानंदन पंत",
       "correct_answer": "A",
@@ -407,7 +584,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who received the Jnanpith Award for the poetry collection 'Chidambara'?",
-        "options_en": ["Sumitranandan Pant", "Jaishankar Prasad", "Mahadevi Verma", "Suryakant Tripathi 'Nirala'"],
+        "options_en": [
+          "Sumitranandan Pant",
+          "Jaishankar Prasad",
+          "Mahadevi Verma",
+          "Suryakant Tripathi 'Nirala'"
+        ],
         "explanation_en": "Sumitranandan Pant won the first Jnanpith Award in Hindi in 1968 for 'Chidambara'."
       }
     },
@@ -419,7 +601,12 @@
       "subjectId": "general_hindi",
       "question": "उत्तराखण्ड के किस कवि को 'पहाड़ पर लालटेन' काव्य-संग्रह के लिए जाना जाता है?",
       "questionType": "mcq",
-      "options": ["शेखर जोशी", "राजेश जोशी", "मंगलेश डबराल", "मनोहर श्याम जोशी"],
+      "options": [
+        "शेखर जोशी",
+        "राजेश जोशी",
+        "मंगलेश डबराल",
+        "मनोहर श्याम जोशी"
+      ],
       "correctIndex": 2,
       "correctAnswer": "मंगलेश डबराल",
       "correct_answer": "C",
@@ -430,7 +617,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which poet from Uttarakhand is known for 'Pahad Par Lalten'?",
-        "options_en": ["Shekhar Joshi", "Rajesh Joshi", "Manglesh Dabral", "Manohar Shyam Joshi"],
+        "options_en": [
+          "Shekhar Joshi",
+          "Rajesh Joshi",
+          "Manglesh Dabral",
+          "Manohar Shyam Joshi"
+        ],
         "explanation_en": "'Pahad Par Lalten' (1981) is a celebrated poetry collection by Manglesh Dabral."
       }
     },
@@ -442,7 +634,12 @@
       "subjectId": "general_hindi",
       "question": "गढ़वाली एवं कुमाऊँनी बोलियाँ हिन्दी की किस उपभाषा वर्ग के अंतर्गत आती हैं?",
       "questionType": "mcq",
-      "options": ["पूर्वी हिन्दी", "पहाड़ी हिन्दी", "पश्चिमी हिन्दी", "बिहारी हिन्दी"],
+      "options": [
+        "पूर्वी हिन्दी",
+        "पहाड़ी हिन्दी",
+        "पश्चिमी हिन्दी",
+        "बिहारी हिन्दी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "पहाड़ी हिन्दी",
       "correct_answer": "B",
@@ -453,7 +650,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Under which sub-language group of Hindi do Garhwali and Kumaoni dialects fall?",
-        "options_en": ["Eastern Hindi", "Pahadi Hindi", "Western Hindi", "Bihari Hindi"],
+        "options_en": [
+          "Eastern Hindi",
+          "Pahadi Hindi",
+          "Western Hindi",
+          "Bihari Hindi"
+        ],
         "explanation_en": "Garhwali and Kumaoni belong to the Pahadi Hindi sub-language group."
       }
     },
@@ -465,7 +667,12 @@
       "subjectId": "general_hindi",
       "question": "जब एक ही सरकारी पत्र एक साथ अनेक कार्यालयों या विभागों को भेजा जाता है, तो उसे क्या कहते हैं?",
       "questionType": "mcq",
-      "options": ["अधिसूचना", "अनुस्मारक", "विज्ञप्ति", "परिपत्र"],
+      "options": [
+        "अधिसूचना",
+        "अनुस्मारक",
+        "विज्ञप्ति",
+        "परिपत्र"
+      ],
       "correctIndex": 3,
       "correctAnswer": "परिपत्र",
       "correct_answer": "D",
@@ -476,7 +683,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "When a single official letter is sent simultaneously to multiple departments or offices, what is it called?",
-        "options_en": ["Notification", "Reminder", "Press Release", "Circular"],
+        "options_en": [
+          "Notification",
+          "Reminder",
+          "Press Release",
+          "Circular"
+        ],
         "explanation_en": "A Circular (परिपत्र) is issued when the same official communication is sent to multiple offices at once."
       }
     },
@@ -488,7 +700,12 @@
       "subjectId": "history",
       "question": "सिंधु घाटी सभ्यता का प्रसिद्ध बंदरगाह नगर 'लोथल' किस नदी के तट पर स्थित था?",
       "questionType": "mcq",
-      "options": ["भोगवा नदी", "रावी नदी", "सिंधु नदी", "घग्गर नदी"],
+      "options": [
+        "भोगवा नदी",
+        "रावी नदी",
+        "सिंधु नदी",
+        "घग्गर नदी"
+      ],
       "correctIndex": 0,
       "correctAnswer": "भोगवा नदी",
       "correct_answer": "A",
@@ -499,7 +716,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "The famous Indus Valley port city 'Lothal' was situated on the banks of which river?",
-        "options_en": ["Bhogava River", "Ravi River", "Indus River", "Ghaggar River"],
+        "options_en": [
+          "Bhogava River",
+          "Ravi River",
+          "Indus River",
+          "Ghaggar River"
+        ],
         "explanation_en": "Lothal in Gujarat stood on the Bhogava River and is known for its ancient dockyard."
       }
     },
@@ -511,7 +733,12 @@
       "subjectId": "history",
       "question": "गौतम बुद्ध ने अपना प्रथम उपदेश (धर्मचक्रप्रवर्तन) किस स्थान पर दिया था?",
       "questionType": "mcq",
-      "options": ["बोधगया", "सारनाथ", "कुशीनगर", "श्रावस्ती"],
+      "options": [
+        "बोधगया",
+        "सारनाथ",
+        "कुशीनगर",
+        "श्रावस्ती"
+      ],
       "correctIndex": 1,
       "correctAnswer": "सारनाथ",
       "correct_answer": "B",
@@ -522,7 +749,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At which place did Gautama Buddha deliver his first sermon (Dhammachakkappavattana)?",
-        "options_en": ["Bodh Gaya", "Sarnath", "Kushinagar", "Shravasti"],
+        "options_en": [
+          "Bodh Gaya",
+          "Sarnath",
+          "Kushinagar",
+          "Shravasti"
+        ],
         "explanation_en": "After attaining enlightenment, Gautama Buddha delivered his first sermon at Sarnath near Varanasi."
       }
     },
@@ -534,7 +766,12 @@
       "subjectId": "history",
       "question": "सम्राट अशोक के किस शिलालेख में कलिंग युद्ध और उसके परिणामों का उल्लेख मिलता है?",
       "questionType": "mcq",
-      "options": ["पाँचवाँ शिलालेख", "आठवाँ शिलालेख", "तेरहवाँ शिलालेख", "पहला शिलालेख"],
+      "options": [
+        "पाँचवाँ शिलालेख",
+        "आठवाँ शिलालेख",
+        "तेरहवाँ शिलालेख",
+        "पहला शिलालेख"
+      ],
       "correctIndex": 2,
       "correctAnswer": "तेरहवाँ शिलालेख",
       "correct_answer": "C",
@@ -545,7 +782,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Major Rock Edict of Emperor Ashoka mentions the Kalinga War and its aftermath?",
-        "options_en": ["Fifth Rock Edict", "Eighth Rock Edict", "Thirteenth Rock Edict", "First Rock Edict"],
+        "options_en": [
+          "Fifth Rock Edict",
+          "Eighth Rock Edict",
+          "Thirteenth Rock Edict",
+          "First Rock Edict"
+        ],
         "explanation_en": "Ashoka's Thirteenth Major Rock Edict describes the Kalinga War (261 BCE) and his shift to Dhamma."
       }
     },
@@ -557,7 +799,12 @@
       "subjectId": "history",
       "question": "दिल्ली सल्तनत में 'इक्ता प्रणाली' (Iqta System) को व्यवस्थित रूप से किस सुल्तान ने प्रारंभ किया था?",
       "questionType": "mcq",
-      "options": ["कुतुबुद्दीन ऐबक", "बलबन", "अलाउद्दीन खिलजी", "इल्तुतमिश"],
+      "options": [
+        "कुतुबुद्दीन ऐबक",
+        "बलबन",
+        "अलाउद्दीन खिलजी",
+        "इल्तुतमिश"
+      ],
       "correctIndex": 3,
       "correctAnswer": "इल्तुतमिश",
       "correct_answer": "D",
@@ -568,7 +815,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Sultan systematically introduced the 'Iqta System' in the Delhi Sultanate?",
-        "options_en": ["Qutb-ud-din Aibak", "Balban", "Alauddin Khalji", "Iltutmish"],
+        "options_en": [
+          "Qutb-ud-din Aibak",
+          "Balban",
+          "Alauddin Khalji",
+          "Iltutmish"
+        ],
         "explanation_en": "Iltutmish organized the Iqta land-assignment system in the Delhi Sultanate."
       }
     },
@@ -580,7 +832,12 @@
       "subjectId": "history",
       "question": "मुगल सम्राट अकबर द्वारा 'दीन-ए-इलाही' की घोषणा किस वर्ष की गई थी?",
       "questionType": "mcq",
-      "options": ["1575 ई.", "1579 ई.", "1582 ई.", "1585 ई."],
+      "options": [
+        "1575 ई.",
+        "1579 ई.",
+        "1582 ई.",
+        "1585 ई."
+      ],
       "correctIndex": 2,
       "correctAnswer": "1582 ई.",
       "correct_answer": "C",
@@ -591,7 +848,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year did Mughal Emperor Akbar promulgate 'Din-i-Ilahi'?",
-        "options_en": ["1575 CE", "1579 CE", "1582 CE", "1585 CE"],
+        "options_en": [
+          "1575 CE",
+          "1579 CE",
+          "1582 CE",
+          "1585 CE"
+        ],
         "explanation_en": "Akbar introduced Din-i-Ilahi (Tauhid-i-Ilahi) in 1582 CE."
       }
     },
@@ -603,7 +865,12 @@
       "subjectId": "history",
       "question": "भारत में 'स्थायी बंदोबस्त' (Permanent Settlement) 1793 में किस गवर्नर-जनरल द्वारा लागू किया गया था?",
       "questionType": "mcq",
-      "options": ["लॉर्ड कॉर्नवालिस", "लॉर्ड वेलेजली", "वॉरेन हेस्टिंग्स", "लॉर्ड डलहौजी"],
+      "options": [
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड वेलेजली",
+        "वॉरेन हेस्टिंग्स",
+        "लॉर्ड डलहौजी"
+      ],
       "correctIndex": 0,
       "correctAnswer": "लॉर्ड कॉर्नवालिस",
       "correct_answer": "A",
@@ -614,7 +881,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Governor-General introduced the 'Permanent Settlement' in India in 1793?",
-        "options_en": ["Lord Cornwallis", "Lord Wellesley", "Warren Hastings", "Lord Dalhousie"],
+        "options_en": [
+          "Lord Cornwallis",
+          "Lord Wellesley",
+          "Warren Hastings",
+          "Lord Dalhousie"
+        ],
         "explanation_en": "Lord Cornwallis introduced the Permanent Settlement in Bengal, Bihar, and Odisha in 1793."
       }
     },
@@ -626,7 +898,12 @@
       "subjectId": "history",
       "question": "वर्ष 1875 में बंबई में 'आर्य समाज' की स्थापना किसने की थी?",
       "questionType": "mcq",
-      "options": ["राजा राममोहन राय", "स्वामी दयानंद सरस्वती", "स्वामी विवेकानंद", "ज्योतिबा फुले"],
+      "options": [
+        "राजा राममोहन राय",
+        "स्वामी दयानंद सरस्वती",
+        "स्वामी विवेकानंद",
+        "ज्योतिबा फुले"
+      ],
       "correctIndex": 1,
       "correctAnswer": "स्वामी दयानंद सरस्वती",
       "correct_answer": "B",
@@ -637,7 +914,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who founded the 'Arya Samaj' in Bombay in 1875?",
-        "options_en": ["Raja Ram Mohan Roy", "Swami Dayananda Saraswati", "Swami Vivekananda", "Jyotiba Phule"],
+        "options_en": [
+          "Raja Ram Mohan Roy",
+          "Swami Dayananda Saraswati",
+          "Swami Vivekananda",
+          "Jyotiba Phule"
+        ],
         "explanation_en": "Swami Dayananda Saraswati founded Arya Samaj in Bombay in 1875."
       }
     },
@@ -649,7 +931,12 @@
       "subjectId": "history",
       "question": "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में 'पूर्ण स्वराज' का प्रस्ताव पारित किया गया था?",
       "questionType": "mcq",
-      "options": ["कलकत्ता अधिवेशन (1928)", "कराची अधिवेशन (1931)", "लखनऊ अधिवेशन (1916)", "लाहौर अधिवेशन (1929)"],
+      "options": [
+        "कलकत्ता अधिवेशन (1928)",
+        "कराची अधिवेशन (1931)",
+        "लखनऊ अधिवेशन (1916)",
+        "लाहौर अधिवेशन (1929)"
+      ],
       "correctIndex": 3,
       "correctAnswer": "लाहौर अधिवेशन (1929)",
       "correct_answer": "D",
@@ -660,7 +947,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which session of the Indian National Congress was the 'Purna Swaraj' resolution passed?",
-        "options_en": ["Calcutta Session (1928)", "Karachi Session (1931)", "Lucknow Session (1916)", "Lahore Session (1929)"],
+        "options_en": [
+          "Calcutta Session (1928)",
+          "Karachi Session (1931)",
+          "Lucknow Session (1916)",
+          "Lahore Session (1929)"
+        ],
         "explanation_en": "The Purna Swaraj resolution was passed at the Lahore Session in December 1929 under Jawaharlal Nehru's presidency."
       }
     },
@@ -672,7 +964,12 @@
       "subjectId": "polity",
       "question": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
       "questionType": "mcq",
-      "options": ["डॉ. राजेंद्र प्रसाद", "डॉ. बी. आर. आंबेडकर", "पं. जवाहरलाल नेहरू", "सरदार वल्लभभाई पटेल"],
+      "options": [
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. बी. आर. आंबेडकर",
+        "पं. जवाहरलाल नेहरू",
+        "सरदार वल्लभभाई पटेल"
+      ],
       "correctIndex": 1,
       "correctAnswer": "डॉ. बी. आर. आंबेडकर",
       "correct_answer": "B",
@@ -683,7 +980,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who was the Chairman of the Drafting Committee of the Indian Constitution?",
-        "options_en": ["Dr. Rajendra Prasad", "Dr. B. R. Ambedkar", "Pt. Jawaharlal Nehru", "Sardar Vallabhbhai Patel"],
+        "options_en": [
+          "Dr. Rajendra Prasad",
+          "Dr. B. R. Ambedkar",
+          "Pt. Jawaharlal Nehru",
+          "Sardar Vallabhbhai Patel"
+        ],
         "explanation_en": "Dr. B. R. Ambedkar chaired the seven-member Drafting Committee formed on 29 August 1947."
       }
     },
@@ -695,7 +997,12 @@
       "subjectId": "polity",
       "question": "भारतीय संविधान के किस अनुच्छेद को डॉ. आंबेडकर ने 'संविधान का हृदय एवं आत्मा' कहा है?",
       "questionType": "mcq",
-      "options": ["अनुच्छेद 14", "अनुच्छेद 19", "अनुच्छेद 21", "अनुच्छेद 32"],
+      "options": [
+        "अनुच्छेद 14",
+        "अनुच्छेद 19",
+        "अनुच्छेद 21",
+        "अनुच्छेद 32"
+      ],
       "correctIndex": 3,
       "correctAnswer": "अनुच्छेद 32",
       "correct_answer": "D",
@@ -706,7 +1013,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Article of the Indian Constitution was called the 'Heart and Soul of the Constitution' by Dr. Ambedkar?",
-        "options_en": ["Article 14", "Article 19", "Article 21", "Article 32"],
+        "options_en": [
+          "Article 14",
+          "Article 19",
+          "Article 21",
+          "Article 32"
+        ],
         "explanation_en": "Article 32 (Right to Constitutional Remedies) was termed the heart and soul of the Constitution by Dr. Ambedkar."
       }
     },
@@ -718,7 +1030,12 @@
       "subjectId": "polity",
       "question": "भारतीय संविधान में 'मौलिक कर्तव्यों' को किस समिति की सिफारिश पर जोड़ा गया था?",
       "questionType": "mcq",
-      "options": ["स्वर्ण सिंह समिति", "सरकारिया आयोग", "बलवंत राय मेहता समिति", "पुंछी आयोग"],
+      "options": [
+        "स्वर्ण सिंह समिति",
+        "सरकारिया आयोग",
+        "बलवंत राय मेहता समिति",
+        "पुंछी आयोग"
+      ],
       "correctIndex": 0,
       "correctAnswer": "स्वर्ण सिंह समिति",
       "correct_answer": "A",
@@ -729,7 +1046,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "On the recommendation of which committee were 'Fundamental Duties' added to the Indian Constitution?",
-        "options_en": ["Swaran Singh Committee", "Sarkaria Commission", "Balwant Rai Mehta Committee", "Punchhi Commission"],
+        "options_en": [
+          "Swaran Singh Committee",
+          "Sarkaria Commission",
+          "Balwant Rai Mehta Committee",
+          "Punchhi Commission"
+        ],
         "explanation_en": "Fundamental Duties were added by the 42nd Amendment Act (1976) on the Swaran Singh Committee's recommendation."
       }
     },
@@ -741,7 +1063,12 @@
       "subjectId": "polity",
       "question": "भारत के राष्ट्रपति को अध्यादेश (Ordinance) जारी करने की शक्ति किस अनुच्छेद के अंतर्गत प्राप्त है?",
       "questionType": "mcq",
-      "options": ["अनुच्छेद 110", "अनुच्छेद 112", "अनुच्छेद 123", "अनुच्छेद 213"],
+      "options": [
+        "अनुच्छेद 110",
+        "अनुच्छेद 112",
+        "अनुच्छेद 123",
+        "अनुच्छेद 213"
+      ],
       "correctIndex": 2,
       "correctAnswer": "अनुच्छेद 123",
       "correct_answer": "C",
@@ -752,7 +1079,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Under which Article does the President of India have the power to promulgate an Ordinance?",
-        "options_en": ["Article 110", "Article 112", "Article 123", "Article 213"],
+        "options_en": [
+          "Article 110",
+          "Article 112",
+          "Article 123",
+          "Article 213"
+        ],
         "explanation_en": "Article 123 empowers the President to issue ordinances when Parliament is not in session (Article 213 is for Governors)."
       }
     },
@@ -764,7 +1096,12 @@
       "subjectId": "polity",
       "question": "भारतीय संविधान में 'धन विधेयक' (Money Bill) की परिभाषा किस अनुच्छेद में दी गई है?",
       "questionType": "mcq",
-      "options": ["अनुच्छेद 108", "अनुच्छेद 112", "अनुच्छेद 117", "अनुच्छेद 110"],
+      "options": [
+        "अनुच्छेद 108",
+        "अनुच्छेद 112",
+        "अनुच्छेद 117",
+        "अनुच्छेद 110"
+      ],
       "correctIndex": 3,
       "correctAnswer": "अनुच्छेद 110",
       "correct_answer": "D",
@@ -775,7 +1112,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which Article of the Indian Constitution is the 'Money Bill' defined?",
-        "options_en": ["Article 108", "Article 112", "Article 117", "Article 110"],
+        "options_en": [
+          "Article 108",
+          "Article 112",
+          "Article 117",
+          "Article 110"
+        ],
         "explanation_en": "Article 110 defines a Money Bill, and the Speaker of the Lok Sabha certifies it."
       }
     },
@@ -787,7 +1129,12 @@
       "subjectId": "polity",
       "question": "संविधान के किस संशोधन द्वारा पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया गया?",
       "questionType": "mcq",
-      "options": ["71वाँ संशोधन", "72वाँ संशोधन", "73वाँ संशोधन", "74वाँ संशोधन"],
+      "options": [
+        "71वाँ संशोधन",
+        "72वाँ संशोधन",
+        "73वाँ संशोधन",
+        "74वाँ संशोधन"
+      ],
       "correctIndex": 2,
       "correctAnswer": "73वाँ संशोधन",
       "correct_answer": "C",
@@ -798,7 +1145,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which Constitutional Amendment granted constitutional status to Panchayati Raj Institutions?",
-        "options_en": ["71st Amendment", "72nd Amendment", "73rd Amendment", "74th Amendment"],
+        "options_en": [
+          "71st Amendment",
+          "72nd Amendment",
+          "73rd Amendment",
+          "74th Amendment"
+        ],
         "explanation_en": "The 73rd Constitutional Amendment Act, 1992 added Part IX and the 11th Schedule for Panchayati Raj."
       }
     },
@@ -810,7 +1162,12 @@
       "subjectId": "polity",
       "question": "भारत के वित्त आयोग (Finance Commission) का गठन किस अनुच्छेद के अंतर्गत किया जाता है?",
       "questionType": "mcq",
-      "options": ["अनुच्छेद 263", "अनुच्छेद 280", "अनुच्छेद 315", "अनुच्छेद 324"],
+      "options": [
+        "अनुच्छेद 263",
+        "अनुच्छेद 280",
+        "अनुच्छेद 315",
+        "अनुच्छेद 324"
+      ],
       "correctIndex": 1,
       "correctAnswer": "अनुच्छेद 280",
       "correct_answer": "B",
@@ -821,7 +1178,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Under which Article is the Finance Commission of India constituted?",
-        "options_en": ["Article 263", "Article 280", "Article 315", "Article 324"],
+        "options_en": [
+          "Article 263",
+          "Article 280",
+          "Article 315",
+          "Article 324"
+        ],
         "explanation_en": "Under Article 280, the President constitutes the Finance Commission every five years."
       }
     },
@@ -833,7 +1195,12 @@
       "subjectId": "polity",
       "question": "राज्य के नीति निदेशक तत्व (DPSP) भारतीय संविधान में किस देश के संविधान से लिए गए हैं?",
       "questionType": "mcq",
-      "options": ["आयरलैंड", "कनाडा", "ऑस्ट्रेलिया", "जर्मनी"],
+      "options": [
+        "आयरलैंड",
+        "कनाडा",
+        "ऑस्ट्रेलिया",
+        "जर्मनी"
+      ],
       "correctIndex": 0,
       "correctAnswer": "आयरलैंड",
       "correct_answer": "A",
@@ -844,7 +1211,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "From which country's constitution were the Directive Principles of State Policy (DPSP) borrowed?",
-        "options_en": ["Ireland", "Canada", "Australia", "Germany"],
+        "options_en": [
+          "Ireland",
+          "Canada",
+          "Australia",
+          "Germany"
+        ],
         "explanation_en": "Directive Principles of State Policy (Part IV) were borrowed from the Irish Constitution."
       }
     },
@@ -856,7 +1228,12 @@
       "subjectId": "geography",
       "question": "भारत की मानक समय रेखा (82°30' पूर्वी देशांतर) निम्नलिखित में से किस राज्य से होकर नहीं गुजरती है?",
       "questionType": "mcq",
-      "options": ["झारखंड", "उत्तर प्रदेश", "छत्तीसगढ़", "ओडिशा"],
+      "options": [
+        "झारखंड",
+        "उत्तर प्रदेश",
+        "छत्तीसगढ़",
+        "ओडिशा"
+      ],
       "correctIndex": 0,
       "correctAnswer": "झारखंड",
       "correct_answer": "A",
@@ -867,7 +1244,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Through which of the following states does the Indian Standard Meridian (82°30' E) NOT pass?",
-        "options_en": ["Jharkhand", "Uttar Pradesh", "Chhattisgarh", "Odisha"],
+        "options_en": [
+          "Jharkhand",
+          "Uttar Pradesh",
+          "Chhattisgarh",
+          "Odisha"
+        ],
         "explanation_en": "The Indian Standard Meridian passes through UP, MP, Chhattisgarh, Odisha, and Andhra Pradesh, not Jharkhand."
       }
     },
@@ -879,7 +1261,12 @@
       "subjectId": "geography",
       "question": "निम्नलिखित में से कौन-सी नदी भ्रंश घाटी (Rift Valley) से होकर पश्चिम की ओर बहती है?",
       "questionType": "mcq",
-      "options": ["गोदावरी", "कृष्णा", "नर्मदा", "कावेरी"],
+      "options": [
+        "गोदावरी",
+        "कृष्णा",
+        "नर्मदा",
+        "कावेरी"
+      ],
       "correctIndex": 2,
       "correctAnswer": "नर्मदा",
       "correct_answer": "C",
@@ -890,7 +1277,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which of the following rivers flows westward through a rift valley?",
-        "options_en": ["Godavari", "Krishna", "Narmada", "Kaveri"],
+        "options_en": [
+          "Godavari",
+          "Krishna",
+          "Narmada",
+          "Kaveri"
+        ],
         "explanation_en": "The Narmada (along with the Tapi) flows westward through a rift valley into the Arabian Sea."
       }
     },
@@ -902,7 +1294,12 @@
       "subjectId": "geography",
       "question": "वायुमंडल की किस परत में ओजोन गैस की सर्वाधिक सांद्रता पाई जाती है?",
       "questionType": "mcq",
-      "options": ["क्षोभमंडल", "समतापमंडल", "मध्यमंडल", "आयनमंडल"],
+      "options": [
+        "क्षोभमंडल",
+        "समतापमंडल",
+        "मध्यमंडल",
+        "आयनमंडल"
+      ],
       "correctIndex": 1,
       "correctAnswer": "समतापमंडल",
       "correct_answer": "B",
@@ -913,7 +1310,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which layer of the atmosphere is the highest concentration of ozone gas found?",
-        "options_en": ["Troposphere", "Stratosphere", "Mesosphere", "Ionosphere"],
+        "options_en": [
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere",
+          "Ionosphere"
+        ],
         "explanation_en": "The ozone layer is concentrated in the Stratosphere, where it absorbs harmful ultraviolet radiation."
       }
     },
@@ -925,7 +1327,12 @@
       "subjectId": "geography",
       "question": "भारत में कपास की खेती के लिए सर्वाधिक उपयुक्त मृदा कौन-सी मानी जाती है?",
       "questionType": "mcq",
-      "options": ["जलोढ़ मृदा", "लाल मृदा", "लैटेराइट मृदा", "काली मृदा"],
+      "options": [
+        "जलोढ़ मृदा",
+        "लाल मृदा",
+        "लैटेराइट मृदा",
+        "काली मृदा"
+      ],
       "correctIndex": 3,
       "correctAnswer": "काली मृदा",
       "correct_answer": "D",
@@ -936,7 +1343,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which soil is considered most suitable for cotton cultivation in India?",
-        "options_en": ["Alluvial soil", "Red soil", "Laterite soil", "Black soil"],
+        "options_en": [
+          "Alluvial soil",
+          "Red soil",
+          "Laterite soil",
+          "Black soil"
+        ],
         "explanation_en": "Black soil (Regur soil) retains moisture well and is ideal for cotton cultivation."
       }
     },
@@ -948,7 +1360,12 @@
       "subjectId": "geography",
       "question": "प्रसिद्ध 'जोजी ला दर्रा' (Zoji La Pass) किन दो क्षेत्रों को आपस में जोड़ता है?",
       "questionType": "mcq",
-      "options": ["श्रीनगर और लेह", "मनाली और लेह", "जम्मू और श्रीनगर", "शिमला और तिब्बत"],
+      "options": [
+        "श्रीनगर और लेह",
+        "मनाली और लेह",
+        "जम्मू और श्रीनगर",
+        "शिमला और तिब्बत"
+      ],
       "correctIndex": 0,
       "correctAnswer": "श्रीनगर और लेह",
       "correct_answer": "A",
@@ -959,7 +1376,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "The famous 'Zoji La Pass' connects which two regions?",
-        "options_en": ["Srinagar and Leh", "Manali and Leh", "Jammu and Srinagar", "Shimla and Tibet"],
+        "options_en": [
+          "Srinagar and Leh",
+          "Manali and Leh",
+          "Jammu and Srinagar",
+          "Shimla and Tibet"
+        ],
         "explanation_en": "Zoji La Pass connects Srinagar with Kargil and Leh in Ladakh."
       }
     },
@@ -971,7 +1393,12 @@
       "subjectId": "geography",
       "question": "निम्नलिखित में से कौन-सी महासागरीय धारा एक 'गर्म धारा' (Warm Current) है?",
       "questionType": "mcq",
-      "options": ["हम्बोल्ट धारा", "गल्फ स्ट्रीम", "लैब्राडोर धारा", "बेंगुएला धारा"],
+      "options": [
+        "हम्बोल्ट धारा",
+        "गल्फ स्ट्रीम",
+        "लैब्राडोर धारा",
+        "बेंगुएला धारा"
+      ],
       "correctIndex": 1,
       "correctAnswer": "गल्फ स्ट्रीम",
       "correct_answer": "B",
@@ -982,7 +1409,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which of the following ocean currents is a 'Warm Current'?",
-        "options_en": ["Humboldt Current", "Gulf Stream", "Labrador Current", "Benguela Current"],
+        "options_en": [
+          "Humboldt Current",
+          "Gulf Stream",
+          "Labrador Current",
+          "Benguela Current"
+        ],
         "explanation_en": "The Gulf Stream is a warm North Atlantic current, whereas Humboldt, Labrador, and Benguela are cold currents."
       }
     },
@@ -994,7 +1426,12 @@
       "subjectId": "geography",
       "question": "'चिल्का झील' (भारत की सबसे बड़ी खारे पानी की लैगून झील) किस राज्य में स्थित है?",
       "questionType": "mcq",
-      "options": ["आंध्र प्रदेश", "तमिलनाडु", "ओडिशा", "केरल"],
+      "options": [
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "ओडिशा",
+        "केरल"
+      ],
       "correctIndex": 2,
       "correctAnswer": "ओडिशा",
       "correct_answer": "C",
@@ -1005,7 +1442,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which state is 'Chilika Lake', India's largest brackish water lagoon, located?",
-        "options_en": ["Andhra Pradesh", "Tamil Nadu", "Odisha", "Kerala"],
+        "options_en": [
+          "Andhra Pradesh",
+          "Tamil Nadu",
+          "Odisha",
+          "Kerala"
+        ],
         "explanation_en": "Chilika Lake is located in Odisha and is India's largest coastal lagoon and a Ramsar wetland."
       }
     },
@@ -1017,7 +1459,12 @@
       "subjectId": "economics",
       "question": "भारतीय रिज़र्व बैंक (RBI) की स्थापना किस वर्ष हुई थी?",
       "questionType": "mcq",
-      "options": ["1930", "1947", "1949", "1935"],
+      "options": [
+        "1930",
+        "1947",
+        "1949",
+        "1935"
+      ],
       "correctIndex": 3,
       "correctAnswer": "1935",
       "correct_answer": "D",
@@ -1028,7 +1475,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year was the Reserve Bank of India (RBI) established?",
-        "options_en": ["1930", "1947", "1949", "1935"],
+        "options_en": [
+          "1930",
+          "1947",
+          "1949",
+          "1935"
+        ],
         "explanation_en": "The RBI was established on 1 April 1935 under the RBI Act, 1934 and nationalized on 1 January 1949."
       }
     },
@@ -1040,7 +1492,12 @@
       "subjectId": "economics",
       "question": "भारत में वस्तु एवं सेवा कर (GST) किस तिथि से लागू किया गया था?",
       "questionType": "mcq",
-      "options": ["1 अप्रैल 2017", "1 जनवरी 2017", "1 जुलाई 2017", "1 नवंबर 2017"],
+      "options": [
+        "1 अप्रैल 2017",
+        "1 जनवरी 2017",
+        "1 जुलाई 2017",
+        "1 नवंबर 2017"
+      ],
       "correctIndex": 2,
       "correctAnswer": "1 जुलाई 2017",
       "correct_answer": "C",
@@ -1051,7 +1508,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "From which date was the Goods and Services Tax (GST) implemented in India?",
-        "options_en": ["1 April 2017", "1 January 2017", "1 July 2017", "1 November 2017"],
+        "options_en": [
+          "1 April 2017",
+          "1 January 2017",
+          "1 July 2017",
+          "1 November 2017"
+        ],
         "explanation_en": "GST came into effect across India on 1 July 2017 through the 101st Constitutional Amendment Act."
       }
     },
@@ -1063,7 +1525,12 @@
       "subjectId": "economics",
       "question": "वह ब्याज दर जिस पर भारतीय रिज़र्व बैंक वाणिज्यिक बैंकों को अल्पकालिक ऋण देता है, क्या कहलाती है?",
       "questionType": "mcq",
-      "options": ["रेपो दर", "रिवर्स रेपो दर", "नकद आरक्षित अनुपात", "सांविधिक तरलता अनुपात"],
+      "options": [
+        "रेपो दर",
+        "रिवर्स रेपो दर",
+        "नकद आरक्षित अनुपात",
+        "सांविधिक तरलता अनुपात"
+      ],
       "correctIndex": 0,
       "correctAnswer": "रेपो दर",
       "correct_answer": "A",
@@ -1074,7 +1541,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the interest rate at which the RBI lends short-term funds to commercial banks called?",
-        "options_en": ["Repo Rate", "Reverse Repo Rate", "Cash Reserve Ratio", "Statutory Liquidity Ratio"],
+        "options_en": [
+          "Repo Rate",
+          "Reverse Repo Rate",
+          "Cash Reserve Ratio",
+          "Statutory Liquidity Ratio"
+        ],
         "explanation_en": "Repo Rate is the rate at which the central bank lends short-term funds to commercial banks."
       }
     },
@@ -1086,7 +1558,12 @@
       "subjectId": "economics",
       "question": "भारत में 'नाबार्ड' (NABARD) की स्थापना किस समिति की सिफारिश पर 1982 में हुई थी?",
       "questionType": "mcq",
-      "options": ["नरसिम्हम समिति", "तेंदुलकर समिति", "रंगराजन समिति", "शिवरामन समिति"],
+      "options": [
+        "नरसिम्हम समिति",
+        "तेंदुलकर समिति",
+        "रंगराजन समिति",
+        "शिवरामन समिति"
+      ],
       "correctIndex": 3,
       "correctAnswer": "शिवरामन समिति",
       "correct_answer": "D",
@@ -1097,7 +1574,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "On the recommendation of which committee was NABARD established in 1982?",
-        "options_en": ["Narasimham Committee", "Tendulkar Committee", "Rangarajan Committee", "Sivaraman Committee"],
+        "options_en": [
+          "Narasimham Committee",
+          "Tendulkar Committee",
+          "Rangarajan Committee",
+          "Sivaraman Committee"
+        ],
         "explanation_en": "NABARD was set up on 12 July 1982 on the recommendation of the B. Sivaraman Committee."
       }
     },
@@ -1109,7 +1591,12 @@
       "subjectId": "computer",
       "question": "कंप्यूटर की किस मेमोरी को 'वोलाटाइल' (अस्थायी) मेमोरी कहा जाता है?",
       "questionType": "mcq",
-      "options": ["ROM", "RAM", "हार्ड डिस्क", "पेन ड्राइव"],
+      "options": [
+        "ROM",
+        "RAM",
+        "हार्ड डिस्क",
+        "पेन ड्राइव"
+      ],
       "correctIndex": 1,
       "correctAnswer": "RAM",
       "correct_answer": "B",
@@ -1120,7 +1607,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which type of computer memory is known as 'Volatile' memory?",
-        "options_en": ["ROM", "RAM", "Hard Disk", "Pen Drive"],
+        "options_en": [
+          "ROM",
+          "RAM",
+          "Hard Disk",
+          "Pen Drive"
+        ],
         "explanation_en": "RAM is volatile memory because its data is lost when power is turned off."
       }
     },
@@ -1132,7 +1624,12 @@
       "subjectId": "computer",
       "question": "कंप्यूटर नेटवर्क के संदर्भ में 'HTTP' का पूर्ण रूप क्या है?",
       "questionType": "mcq",
-      "options": ["HyperText Transmission Program", "HyperText Transfer Protocol", "High Transfer Text Protocol", "Hyperlink Text Transfer Process"],
+      "options": [
+        "HyperText Transmission Program",
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "Hyperlink Text Transfer Process"
+      ],
       "correctIndex": 1,
       "correctAnswer": "HyperText Transfer Protocol",
       "correct_answer": "B",
@@ -1143,7 +1640,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In computer networking, what does 'HTTP' stand for?",
-        "options_en": ["HyperText Transmission Program", "HyperText Transfer Protocol", "High Transfer Text Protocol", "Hyperlink Text Transfer Process"],
+        "options_en": [
+          "HyperText Transmission Program",
+          "HyperText Transfer Protocol",
+          "High Transfer Text Protocol",
+          "Hyperlink Text Transfer Process"
+        ],
         "explanation_en": "HTTP stands for HyperText Transfer Protocol, the foundation of web data communication."
       }
     },
@@ -1155,7 +1657,12 @@
       "subjectId": "computer",
       "question": "एक किलोबाइट (1 KB) में कुल कितने बाइट्स (Bytes) होते हैं?",
       "questionType": "mcq",
-      "options": ["1000 बाइट्स", "512 बाइट्स", "2048 बाइट्स", "1024 बाइट्स"],
+      "options": [
+        "1000 बाइट्स",
+        "512 बाइट्स",
+        "2048 बाइट्स",
+        "1024 बाइट्स"
+      ],
       "correctIndex": 3,
       "correctAnswer": "1024 बाइट्स",
       "correct_answer": "D",
@@ -1166,7 +1673,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "How many bytes are there in one Kilobyte (1 KB)?",
-        "options_en": ["1000 bytes", "512 bytes", "2048 bytes", "1024 bytes"],
+        "options_en": [
+          "1000 bytes",
+          "512 bytes",
+          "2048 bytes",
+          "1024 bytes"
+        ],
         "explanation_en": "In binary computer storage convention, 1 KB equals 2¹⁰ = 1024 bytes."
       }
     },
@@ -1178,7 +1690,12 @@
       "subjectId": "computer",
       "question": "निम्नलिखित में से कौन-सा एक ऑपरेटिंग सिस्टम (Operating System) नहीं है?",
       "questionType": "mcq",
-      "options": ["ओरेकल", "लिनक्स", "विंडोज़", "एंड्रॉइड"],
+      "options": [
+        "ओरेकल",
+        "लिनक्स",
+        "विंडोज़",
+        "एंड्रॉइड"
+      ],
       "correctIndex": 0,
       "correctAnswer": "ओरेकल",
       "correct_answer": "A",
@@ -1189,7 +1706,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which of the following is NOT an Operating System?",
-        "options_en": ["Oracle", "Linux", "Windows", "Android"],
+        "options_en": [
+          "Oracle",
+          "Linux",
+          "Windows",
+          "Android"
+        ],
         "explanation_en": "Oracle is a Relational Database Management System (RDBMS), whereas Linux, Windows, and Android are operating systems."
       }
     },
@@ -1201,7 +1723,12 @@
       "subjectId": "computer",
       "question": "एमएस वर्ड (MS Word) में किसी चयनित टेक्स्ट को 'कॉपी' करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
       "questionType": "mcq",
-      "options": ["Ctrl + X", "Ctrl + V", "Ctrl + C", "Ctrl + Z"],
+      "options": [
+        "Ctrl + X",
+        "Ctrl + V",
+        "Ctrl + C",
+        "Ctrl + Z"
+      ],
       "correctIndex": 2,
       "correctAnswer": "Ctrl + C",
       "correct_answer": "C",
@@ -1212,7 +1739,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which shortcut key is used to copy selected text in MS Word?",
-        "options_en": ["Ctrl + X", "Ctrl + V", "Ctrl + C", "Ctrl + Z"],
+        "options_en": [
+          "Ctrl + X",
+          "Ctrl + V",
+          "Ctrl + C",
+          "Ctrl + Z"
+        ],
         "explanation_en": "Ctrl + C copies selected text; Ctrl + X cuts, Ctrl + V pastes, and Ctrl + Z undoes."
       }
     },
@@ -1224,7 +1756,12 @@
       "subjectId": "reasoning",
       "question": "निम्नलिखित संख्या श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?\n3, 8, 18, 38, 78, ?",
       "questionType": "mcq",
-      "options": ["148", "156", "162", "158"],
+      "options": [
+        "148",
+        "156",
+        "162",
+        "158"
+      ],
       "correctIndex": 3,
       "correctAnswer": "158",
       "correct_answer": "D",
@@ -1235,7 +1772,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which number will replace the question mark (?) in the series: 3, 8, 18, 38, 78, ?",
-        "options_en": ["148", "156", "162", "158"],
+        "options_en": [
+          "148",
+          "156",
+          "162",
+          "158"
+        ],
         "explanation_en": "Each term follows (previous term × 2) + 2, so 78 × 2 + 2 = 158."
       }
     },
@@ -1247,7 +1789,12 @@
       "subjectId": "reasoning",
       "question": "यदि किसी सांकेतिक भाषा में 'POLICE' को 'QPMJDF' लिखा जाता है, तो उसी भाषा में 'GUARD' को कैसे लिखा जाएगा?",
       "questionType": "mcq",
-      "options": ["HVBSE", "HVBRE", "HVBSD", "HWBSE"],
+      "options": [
+        "HVBSE",
+        "HVBRE",
+        "HVBSD",
+        "HWBSE"
+      ],
       "correctIndex": 0,
       "correctAnswer": "HVBSE",
       "correct_answer": "A",
@@ -1258,7 +1805,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "If 'POLICE' is coded as 'QPMJDF' in a certain code language, how will 'GUARD' be coded?",
-        "options_en": ["HVBSE", "HVBRE", "HVBSD", "HWBSE"],
+        "options_en": [
+          "HVBSE",
+          "HVBRE",
+          "HVBSD",
+          "HWBSE"
+        ],
         "explanation_en": "Shifting each letter forward by +1 gives G→H, U→V, A→B, R→S, D→E, yielding 'HVBSE'."
       }
     },
@@ -1270,7 +1822,12 @@
       "subjectId": "reasoning",
       "question": "एक व्यक्ति उत्तर दिशा में 6 किमी चलता है, फिर दाएँ मुड़कर पूर्व दिशा में 8 किमी चलता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी कितनी है?",
       "questionType": "mcq",
-      "options": ["14 किमी", "12 किमी", "10 किमी", "9 किमी"],
+      "options": [
+        "14 किमी",
+        "12 किमी",
+        "10 किमी",
+        "9 किमी"
+      ],
       "correctIndex": 2,
       "correctAnswer": "10 किमी",
       "correct_answer": "C",
@@ -1281,7 +1838,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "A person walks 6 km North, then turns right and walks 8 km East. What is the shortest distance from the starting point?",
-        "options_en": ["14 km", "12 km", "10 km", "9 km"],
+        "options_en": [
+          "14 km",
+          "12 km",
+          "10 km",
+          "9 km"
+        ],
         "explanation_en": "By the Pythagorean theorem, shortest distance = √(6² + 8²) = √100 = 10 km."
       }
     },
@@ -1293,7 +1855,12 @@
       "subjectId": "reasoning",
       "question": "एक पुरुष की ओर इशारा करते हुए एक महिला ने कहा, 'उसकी माता मेरी माता की इकलौती पुत्री है।' वह महिला उस पुरुष से किस प्रकार संबंधित है?",
       "questionType": "mcq",
-      "options": ["बहन", "माता", "बुआ", "पुत्री"],
+      "options": [
+        "बहन",
+        "माता",
+        "बुआ",
+        "पुत्री"
+      ],
       "correctIndex": 1,
       "correctAnswer": "माता",
       "correct_answer": "B",
@@ -1304,7 +1871,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Pointing to a man, a woman said, 'His mother is the only daughter of my mother.' How is the woman related to that man?",
-        "options_en": ["Sister", "Mother", "Aunt", "Daughter"],
+        "options_en": [
+          "Sister",
+          "Mother",
+          "Aunt",
+          "Daughter"
+        ],
         "explanation_en": "The only daughter of the woman's mother is the woman herself; therefore, she is the man's mother."
       }
     },
@@ -1316,7 +1888,12 @@
       "subjectId": "current_affairs",
       "question": "भारत के 77वें गणतंत्र दिवस (26 जनवरी 2026) समारोह के मुख्य अतिथि कौन थे?",
       "questionType": "mcq",
-      "options": ["एंटोनियो कोस्टा एवं उर्सुला वॉन डेर लेयेन", "इमैनुएल मैक्रों एवं जियोर्जिया मेलोनी", "प्रबोवो सुबियांतो एवं जेम्स मारापे", "ओलाफ शोल्ज़ एवं कीर स्टार्मर"],
+      "options": [
+        "एंटोनियो कोस्टा एवं उर्सुला वॉन डेर लेयेन",
+        "इमैनुएल मैक्रों एवं जियोर्जिया मेलोनी",
+        "प्रबोवो सुबियांतो एवं जेम्स मारापे",
+        "ओलाफ शोल्ज़ एवं कीर स्टार्मर"
+      ],
       "correctIndex": 0,
       "correctAnswer": "एंटोनियो कोस्टा एवं उर्सुला वॉन डेर लेयेन",
       "correct_answer": "A",
@@ -1327,7 +1904,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who were the Chief Guests at India's 77th Republic Day celebrations on 26 January 2026?",
-        "options_en": ["Antonio Costa and Ursula von der Leyen", "Emmanuel Macron and Giorgia Meloni", "Prabowo Subianto and James Marape", "Olaf Scholz and Keir Starmer"],
+        "options_en": [
+          "Antonio Costa and Ursula von der Leyen",
+          "Emmanuel Macron and Giorgia Meloni",
+          "Prabowo Subianto and James Marape",
+          "Olaf Scholz and Keir Starmer"
+        ],
         "explanation_en": "European Council President Antonio Costa and European Commission President Ursula von der Leyen were the Chief Guests for Republic Day 2026."
       }
     },
@@ -1339,7 +1921,12 @@
       "subjectId": "current_affairs",
       "question": "गणतंत्र दिवस परेड 2026 (कर्तव्य पथ) की केंद्रीय थीम क्या निर्धारित की गई थी?",
       "questionType": "mcq",
-      "options": ["विकसित भारत 2047", "नारी शक्ति एवं आत्मनिर्भरता", "वंदे मातरम् के 150 वर्ष", "स्वर्णिम भारत: विरासत और विकास"],
+      "options": [
+        "विकसित भारत 2047",
+        "नारी शक्ति एवं आत्मनिर्भरता",
+        "वंदे मातरम् के 150 वर्ष",
+        "स्वर्णिम भारत: विरासत और विकास"
+      ],
       "correctIndex": 2,
       "correctAnswer": "वंदे मातरम् के 150 वर्ष",
       "correct_answer": "C",
@@ -1350,7 +1937,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What was the central theme of the Republic Day Parade 2026 at Kartavya Path?",
-        "options_en": ["Viksit Bharat 2047", "Nari Shakti and Self-Reliance", "150 Years of Vande Mataram", "Swarnim Bharat: Virasat aur Vikas"],
+        "options_en": [
+          "Viksit Bharat 2047",
+          "Nari Shakti and Self-Reliance",
+          "150 Years of Vande Mataram",
+          "Swarnim Bharat: Virasat aur Vikas"
+        ],
         "explanation_en": "The central theme of the Republic Day Parade 2026 was '150 Years of Vande Mataram'."
       }
     },
@@ -1362,7 +1954,12 @@
       "subjectId": "current_affairs",
       "question": "पद्म पुरस्कार 2026 के अंतर्गत उत्तराखण्ड से 'पद्म भूषण' (लोक कार्य) से किसे सम्मानित किया गया है?",
       "questionType": "mcq",
-      "options": ["हरीश रावत", "भगत सिंह कोश्यारी", "रमेश पोखरियाल निशंक", "भुवन चंद्र खंडूरी"],
+      "options": [
+        "हरीश रावत",
+        "भगत सिंह कोश्यारी",
+        "रमेश पोखरियाल निशंक",
+        "भुवन चंद्र खंडूरी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "भगत सिंह कोश्यारी",
       "correct_answer": "B",
@@ -1373,7 +1970,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who from Uttarakhand was awarded the 'Padma Bhushan' (Public Affairs) under Padma Awards 2026?",
-        "options_en": ["Harish Rawat", "Bhagat Singh Koshyari", "Ramesh Pokhriyal Nishank", "Bhuvan Chandra Khanduri"],
+        "options_en": [
+          "Harish Rawat",
+          "Bhagat Singh Koshyari",
+          "Ramesh Pokhriyal Nishank",
+          "Bhuvan Chandra Khanduri"
+        ],
         "explanation_en": "Former Uttarakhand Chief Minister Bhagat Singh Koshyari was conferred the Padma Bhushan in Public Affairs in the 2026 Padma Awards."
       }
     },
@@ -1385,7 +1987,12 @@
       "subjectId": "current_affairs",
       "question": "उत्तराखण्ड सरकार द्वारा वर्ष 2026 में प्रारंभ राज्य-स्तरीय 'बाल वीरता पुरस्कार' के अंतर्गत प्रत्येक चयनित बहादुर बच्चे को कितनी पुरस्कार राशि दी जाएगी?",
       "questionType": "mcq",
-      "options": ["₹21,000", "₹31,000", "₹1,00,000", "₹51,000"],
+      "options": [
+        "₹21,000",
+        "₹31,000",
+        "₹1,00,000",
+        "₹51,000"
+      ],
       "correctIndex": 3,
       "correctAnswer": "₹51,000",
       "correct_answer": "D",
@@ -1396,7 +2003,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Under the state-level 'Bal Veerata Award' introduced by the Uttarakhand Government in 2026, how much prize money is given to each selected child?",
-        "options_en": ["₹21,000", "₹31,000", "₹1,00,000", "₹51,000"],
+        "options_en": [
+          "₹21,000",
+          "₹31,000",
+          "₹1,00,000",
+          "₹51,000"
+        ],
         "explanation_en": "Each of the 13 brave children selected annually (one from each district) receives ₹51,000 and a certificate."
       }
     },
@@ -1408,7 +2020,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड राज्य का गठन भारत के 27वें राज्य के रूप में किस तिथि को हुआ था?",
       "questionType": "mcq",
-      "options": ["9 नवंबर 2000", "1 नवंबर 2000", "15 नवंबर 2000", "9 दिसंबर 2000"],
+      "options": [
+        "9 नवंबर 2000",
+        "1 नवंबर 2000",
+        "15 नवंबर 2000",
+        "9 दिसंबर 2000"
+      ],
       "correctIndex": 0,
       "correctAnswer": "9 नवंबर 2000",
       "correct_answer": "A",
@@ -1419,7 +2036,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "On which date was Uttarakhand formed as the 27th state of India?",
-        "options_en": ["9 November 2000", "1 November 2000", "15 November 2000", "9 December 2000"],
+        "options_en": [
+          "9 November 2000",
+          "1 November 2000",
+          "15 November 2000",
+          "9 December 2000"
+        ],
         "explanation_en": "Uttarakhand was carved out of Uttar Pradesh on 9 November 2000 as India's 27th state."
       }
     },
@@ -1431,7 +2053,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड का राज्य पशु कौन-सा है?",
       "questionType": "mcq",
-      "options": ["हिम तेंदुआ", "कस्तूरी मृग", "भरल", "बारहसिंगा"],
+      "options": [
+        "हिम तेंदुआ",
+        "कस्तूरी मृग",
+        "भरल",
+        "बारहसिंगा"
+      ],
       "correctIndex": 1,
       "correctAnswer": "कस्तूरी मृग",
       "correct_answer": "B",
@@ -1442,7 +2069,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which is the state animal of Uttarakhand?",
-        "options_en": ["Snow Leopard", "Musk Deer", "Bharal", "Barasingha"],
+        "options_en": [
+          "Snow Leopard",
+          "Musk Deer",
+          "Bharal",
+          "Barasingha"
+        ],
         "explanation_en": "The Himalayan Musk Deer (कस्तूरी मृग) is the state animal of Uttarakhand."
       }
     },
@@ -1454,7 +2086,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "कुमाऊँ में चंद राजवंश का संस्थापक किसे माना जाता है?",
       "questionType": "mcq",
-      "options": ["ज्ञानचंद", "बाजबहादुर चंद", "सोमचंद", "कल्याणचंद"],
+      "options": [
+        "ज्ञानचंद",
+        "बाजबहादुर चंद",
+        "सोमचंद",
+        "कल्याणचंद"
+      ],
       "correctIndex": 2,
       "correctAnswer": "सोमचंद",
       "correct_answer": "C",
@@ -1465,7 +2102,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who is considered the founder of the Chand dynasty in Kumaon?",
-        "options_en": ["Gyan Chand", "Baz Bahadur Chand", "Som Chand", "Kalyan Chand"],
+        "options_en": [
+          "Gyan Chand",
+          "Baz Bahadur Chand",
+          "Som Chand",
+          "Kalyan Chand"
+        ],
         "explanation_en": "Som Chand founded the Chand dynasty in Kumaon with Champawat as its early seat."
       }
     },
@@ -1477,7 +2119,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "गढ़वाल में परमार (पंवार) वंश की स्थापना चाँदपुर गढ़ी में किसने की थी?",
       "questionType": "mcq",
-      "options": ["अजयपाल", "बलभद्र शाह", "महीपति शाह", "कनकपाल"],
+      "options": [
+        "अजयपाल",
+        "बलभद्र शाह",
+        "महीपति शाह",
+        "कनकपाल"
+      ],
       "correctIndex": 3,
       "correctAnswer": "कनकपाल",
       "correct_answer": "D",
@@ -1488,7 +2135,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who founded the Parmar (Panwar) dynasty at Chandpur Garhi in Garhwal?",
-        "options_en": ["Ajay Pal", "Balbhadra Shah", "Mahipati Shah", "Kanak Pal"],
+        "options_en": [
+          "Ajay Pal",
+          "Balbhadra Shah",
+          "Mahipati Shah",
+          "Kanak Pal"
+        ],
         "explanation_en": "Kanak Pal founded the Parmar (Panwar) dynasty at Chandpur Garhi in Chamoli."
       }
     },
@@ -1500,7 +2152,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्रसिद्ध ग्रंथ 'गढ़वाल का इतिहास' के लेखक कौन हैं?",
       "questionType": "mcq",
-      "options": ["बद्रीदत्त पाण्डेय", "शिवप्रसाद डबराल", "पं. हरिकृष्ण रतूड़ी", "यशवंत सिंह कटोच"],
+      "options": [
+        "बद्रीदत्त पाण्डेय",
+        "शिवप्रसाद डबराल",
+        "पं. हरिकृष्ण रतूड़ी",
+        "यशवंत सिंह कटोच"
+      ],
       "correctIndex": 2,
       "correctAnswer": "पं. हरिकृष्ण रतूड़ी",
       "correct_answer": "C",
@@ -1511,7 +2168,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who is the author of the famous book 'Garhwal Ka Itihas'?",
-        "options_en": ["Badri Datt Pande", "Shiv Prasad Dabral", "Pt. Harikrishna Raturi", "Yashwant Singh Katoch"],
+        "options_en": [
+          "Badri Datt Pande",
+          "Shiv Prasad Dabral",
+          "Pt. Harikrishna Raturi",
+          "Yashwant Singh Katoch"
+        ],
         "explanation_en": "'Garhwal Ka Itihas' was written by Pt. Harikrishna Raturi (while 'Kumaon Ka Itihas' was written by Badri Datt Pande)."
       }
     },
@@ -1523,7 +2185,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "अंग्रेजों और गोरखाओं के मध्य ऐतिहासिक 'संगौली की संधि' किस वर्ष हुई थी?",
       "questionType": "mcq",
-      "options": ["1815", "1804", "1820", "1835"],
+      "options": [
+        "1815",
+        "1804",
+        "1820",
+        "1835"
+      ],
       "correctIndex": 0,
       "correctAnswer": "1815",
       "correct_answer": "A",
@@ -1534,7 +2201,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year was the historic 'Treaty of Sugauli' signed between the British and the Gorkhas?",
-        "options_en": ["1815", "1804", "1820", "1835"],
+        "options_en": [
+          "1815",
+          "1804",
+          "1820",
+          "1835"
+        ],
         "explanation_en": "The Treaty of Sugauli was signed in December 1815 (ratified in March 1816), ending Gorkha rule in Kumaon and Garhwal."
       }
     },
@@ -1546,7 +2218,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "टिहरी रियासत का भारतीय संघ में विलय किस तिथि को हुआ था?",
       "questionType": "mcq",
-      "options": ["15 अगस्त 1947", "26 जनवरी 1950", "15 अगस्त 1948", "1 अगस्त 1949"],
+      "options": [
+        "15 अगस्त 1947",
+        "26 जनवरी 1950",
+        "15 अगस्त 1948",
+        "1 अगस्त 1949"
+      ],
       "correctIndex": 3,
       "correctAnswer": "1 अगस्त 1949",
       "correct_answer": "D",
@@ -1557,7 +2234,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "On which date did the Tehri Princely State merge with the Indian Union?",
-        "options_en": ["15 August 1947", "26 January 1950", "15 August 1948", "1 August 1949"],
+        "options_en": [
+          "15 August 1947",
+          "26 January 1950",
+          "15 August 1948",
+          "1 August 1949"
+        ],
         "explanation_en": "Tehri Riyasat formally merged with the Indian Union on 1 August 1949."
       }
     },
@@ -1569,7 +2251,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "23 अप्रैल 1930 को हुए ऐतिहासिक 'पेशावर कांड' के नायक कौन थे?",
       "questionType": "mcq",
-      "options": ["श्रीदेव सुमन", "वीर चंद्र सिंह गढ़वाली", "जयनंद भारती", "माधो सिंह भंडारी"],
+      "options": [
+        "श्रीदेव सुमन",
+        "वीर चंद्र सिंह गढ़वाली",
+        "जयनंद भारती",
+        "माधो सिंह भंडारी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "वीर चंद्र सिंह गढ़वाली",
       "correct_answer": "B",
@@ -1580,7 +2267,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who was the hero of the historic 'Peshawar Incident' on 23 April 1930?",
-        "options_en": ["Sridev Suman", "Veer Chandra Singh Garhwali", "Jayanand Bharti", "Madho Singh Bhandari"],
+        "options_en": [
+          "Sridev Suman",
+          "Veer Chandra Singh Garhwali",
+          "Jayanand Bharti",
+          "Madho Singh Bhandari"
+        ],
         "explanation_en": "Veer Chandra Singh Garhwali refused to fire on unarmed protesters in Peshawar on 23 April 1930."
       }
     },
@@ -1592,7 +2284,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "जनवरी 1921 में कुली बेगार प्रथा का अंत बागेश्वर में किस नदी के तट पर किया गया था?",
       "questionType": "mcq",
-      "options": ["कोसी नदी", "सरयू नदी", "रामगंगा नदी", "गोला नदी"],
+      "options": [
+        "कोसी नदी",
+        "सरयू नदी",
+        "रामगंगा नदी",
+        "गोला नदी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "सरयू नदी",
       "correct_answer": "B",
@@ -1603,7 +2300,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "On the banks of which river in Bageshwar was the Coolie Begar system ended in January 1921?",
-        "options_en": ["Kosi River", "Saryu River", "Ramganga River", "Gola River"],
+        "options_en": [
+          "Kosi River",
+          "Saryu River",
+          "Ramganga River",
+          "Gola River"
+        ],
         "explanation_en": "The Coolie Begar registers were immersed in the Saryu River at Bageshwar on 13–14 January 1921."
       }
     },
@@ -1615,7 +2317,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड क्रांति दल (UKD) की स्थापना वर्ष 1979 में किस स्थान पर हुई थी?",
       "questionType": "mcq",
-      "options": ["नैनीताल", "अल्मोड़ा", "देहरादून", "मसूरी"],
+      "options": [
+        "नैनीताल",
+        "अल्मोड़ा",
+        "देहरादून",
+        "मसूरी"
+      ],
       "correctIndex": 3,
       "correctAnswer": "मसूरी",
       "correct_answer": "D",
@@ -1626,7 +2333,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At which place was the Uttarakhand Kranti Dal (UKD) founded in 1979?",
-        "options_en": ["Nainital", "Almora", "Dehradun", "Mussoorie"],
+        "options_en": [
+          "Nainital",
+          "Almora",
+          "Dehradun",
+          "Mussoorie"
+        ],
         "explanation_en": "UKD was founded in July 1979 at Mussoorie under the presidency of Dr. Devi Datt Pant."
       }
     },
@@ -1638,7 +2350,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "'चिपको आंदोलन' की प्रमुख नेत्री गौरा देवी का संबंध चमोली के किस गाँव से था?",
       "questionType": "mcq",
-      "options": ["रैणी गाँव", "माणा गाँव", "गोपेश्वर गाँव", "तपोवन गाँव"],
+      "options": [
+        "रैणी गाँव",
+        "माणा गाँव",
+        "गोपेश्वर गाँव",
+        "तपोवन गाँव"
+      ],
       "correctIndex": 0,
       "correctAnswer": "रैणी गाँव",
       "correct_answer": "A",
@@ -1649,7 +2366,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Gaura Devi, a key leader of the Chipko Movement, belonged to which village in Chamoli?",
-        "options_en": ["Reni village", "Mana village", "Gopeshwar village", "Tapovan village"],
+        "options_en": [
+          "Reni village",
+          "Mana village",
+          "Gopeshwar village",
+          "Tapovan village"
+        ],
         "explanation_en": "Gaura Devi led the women of Reni village in Chamoli in March 1974 to protect trees."
       }
     },
@@ -1661,7 +2383,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड की सबसे ऊँची पर्वत चोटी कौन-सी है?",
       "questionType": "mcq",
-      "options": ["कामेत", "त्रिशूल", "नंदा देवी पश्चिमी", "बद्रीनाथ"],
+      "options": [
+        "कामेत",
+        "त्रिशूल",
+        "नंदा देवी पश्चिमी",
+        "बद्रीनाथ"
+      ],
       "correctIndex": 2,
       "correctAnswer": "नंदा देवी पश्चिमी",
       "correct_answer": "C",
@@ -1672,7 +2399,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which is the highest mountain peak in Uttarakhand?",
-        "options_en": ["Kamet", "Trishul", "Nanda Devi West", "Badrinath"],
+        "options_en": [
+          "Kamet",
+          "Trishul",
+          "Nanda Devi West",
+          "Badrinath"
+        ],
         "explanation_en": "Nanda Devi West (7,816 m) in Chamoli is the highest peak in Uttarakhand."
       }
     },
@@ -1684,7 +2416,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "देवप्रयाग में किन दो पवित्र नदियों का संगम होता है?",
       "questionType": "mcq",
-      "options": ["अलकनंदा और मंदाकिनी", "अलकनंदा और पिंडर", "अलकनंदा और धौलीगंगा", "भागीरथी और अलकनंदा"],
+      "options": [
+        "अलकनंदा और मंदाकिनी",
+        "अलकनंदा और पिंडर",
+        "अलकनंदा और धौलीगंगा",
+        "भागीरथी और अलकनंदा"
+      ],
       "correctIndex": 3,
       "correctAnswer": "भागीरथी और अलकनंदा",
       "correct_answer": "D",
@@ -1695,7 +2432,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which two sacred rivers meet at Devprayag?",
-        "options_en": ["Alaknanda and Mandakini", "Alaknanda and Pindar", "Alaknanda and Dhauliganga", "Bhagirathi and Alaknanda"],
+        "options_en": [
+          "Alaknanda and Mandakini",
+          "Alaknanda and Pindar",
+          "Alaknanda and Dhauliganga",
+          "Bhagirathi and Alaknanda"
+        ],
         "explanation_en": "The Bhagirathi and Alaknanda meet at Devprayag to form the Ganga."
       }
     },
@@ -1707,7 +2449,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "रुद्रप्रयाग में अलकनंदा नदी से कौन-सी नदी आकर मिलती है?",
       "questionType": "mcq",
-      "options": ["नंदाकिनी", "पिंडर", "मंदाकिनी", "धौलीगंगा"],
+      "options": [
+        "नंदाकिनी",
+        "पिंडर",
+        "मंदाकिनी",
+        "धौलीगंगा"
+      ],
       "correctIndex": 2,
       "correctAnswer": "मंदाकिनी",
       "correct_answer": "C",
@@ -1718,7 +2465,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which river joins the Alaknanda at Rudraprayag?",
-        "options_en": ["Nandakini", "Pindar", "Mandakini", "Dhauliganga"],
+        "options_en": [
+          "Nandakini",
+          "Pindar",
+          "Mandakini",
+          "Dhauliganga"
+        ],
         "explanation_en": "The Mandakini River meets the Alaknanda at Rudraprayag."
       }
     },
@@ -1730,7 +2482,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड का सबसे बड़ा हिमनद (ग्लेशियर) कौन-सा है?",
       "questionType": "mcq",
-      "options": ["पिंडारी ग्लेशियर", "गंगोत्री ग्लेशियर", "मिलम ग्लेशियर", "खतलिंग ग्लेशियर"],
+      "options": [
+        "पिंडारी ग्लेशियर",
+        "गंगोत्री ग्लेशियर",
+        "मिलम ग्लेशियर",
+        "खतलिंग ग्लेशियर"
+      ],
       "correctIndex": 1,
       "correctAnswer": "गंगोत्री ग्लेशियर",
       "correct_answer": "B",
@@ -1741,7 +2498,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which is the largest glacier in Uttarakhand?",
-        "options_en": ["Pindari Glacier", "Gangotri Glacier", "Milam Glacier", "Khatling Glacier"],
+        "options_en": [
+          "Pindari Glacier",
+          "Gangotri Glacier",
+          "Milam Glacier",
+          "Khatling Glacier"
+        ],
         "explanation_en": "Gangotri Glacier in Uttarkashi district is the largest glacier in Uttarakhand."
       }
     },
@@ -1753,7 +2515,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "विश्व प्रसिद्ध 'फूलों की घाटी राष्ट्रीय उद्यान' किस जिले में स्थित है?",
       "questionType": "mcq",
-      "options": ["चमोली", "उत्तरकाशी", "पिथौरागढ़", "रुद्रप्रयाग"],
+      "options": [
+        "चमोली",
+        "उत्तरकाशी",
+        "पिथौरागढ़",
+        "रुद्रप्रयाग"
+      ],
       "correctIndex": 0,
       "correctAnswer": "चमोली",
       "correct_answer": "A",
@@ -1764,7 +2531,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district is the world-famous 'Valley of Flowers National Park' located?",
-        "options_en": ["Chamoli", "Uttarkashi", "Pithoragarh", "Rudraprayag"],
+        "options_en": [
+          "Chamoli",
+          "Uttarkashi",
+          "Pithoragarh",
+          "Rudraprayag"
+        ],
         "explanation_en": "Valley of Flowers National Park is located in Chamoli district and was declared a UNESCO World Heritage Site in 2005."
       }
     },
@@ -1776,7 +2548,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "भारत के प्रथम राष्ट्रीय उद्यान 'जिम कॉर्बेट नेशनल पार्क' की स्थापना किस वर्ष हुई थी?",
       "questionType": "mcq",
-      "options": ["1936", "1947", "1952", "1973"],
+      "options": [
+        "1936",
+        "1947",
+        "1952",
+        "1973"
+      ],
       "correctIndex": 0,
       "correctAnswer": "1936",
       "correct_answer": "A",
@@ -1787,7 +2564,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year was India's first national park, 'Jim Corbett National Park', established?",
-        "options_en": ["1936", "1947", "1952", "1973"],
+        "options_en": [
+          "1936",
+          "1947",
+          "1952",
+          "1973"
+        ],
         "explanation_en": "Jim Corbett National Park was established in 1936 as Hailey National Park."
       }
     },
@@ -1799,7 +2581,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "क्षेत्रफल की दृष्टि से उत्तराखण्ड का सबसे बड़ा जिला कौन-सा है?",
       "questionType": "mcq",
-      "options": ["उत्तरकाशी", "पिथौरागढ़", "चमोली", "पौड़ी गढ़वाल"],
+      "options": [
+        "उत्तरकाशी",
+        "पिथौरागढ़",
+        "चमोली",
+        "पौड़ी गढ़वाल"
+      ],
       "correctIndex": 2,
       "correctAnswer": "चमोली",
       "correct_answer": "C",
@@ -1810,7 +2597,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which is the largest district of Uttarakhand by area?",
-        "options_en": ["Uttarkashi", "Pithoragarh", "Chamoli", "Pauri Garhwal"],
+        "options_en": [
+          "Uttarkashi",
+          "Pithoragarh",
+          "Chamoli",
+          "Pauri Garhwal"
+        ],
         "explanation_en": "Chamoli (8,030 sq km) is the largest district of Uttarakhand by area, while Champawat is the smallest."
       }
     },
@@ -1822,7 +2614,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "टिहरी बाँध किन दो नदियों के संगम पर निर्मित किया गया है?",
       "questionType": "mcq",
-      "options": ["भागीरथी और अलकनंदा", "भागीरथी और भिलंगना", "अलकनंदा और मंदाकिनी", "यमुना और टोंस"],
+      "options": [
+        "भागीरथी और अलकनंदा",
+        "भागीरथी और भिलंगना",
+        "अलकनंदा और मंदाकिनी",
+        "यमुना और टोंस"
+      ],
       "correctIndex": 1,
       "correctAnswer": "भागीरथी और भिलंगना",
       "correct_answer": "B",
@@ -1833,7 +2630,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At the confluence of which two rivers is the Tehri Dam constructed?",
-        "options_en": ["Bhagirathi and Alaknanda", "Bhagirathi and Bhilangana", "Alaknanda and Mandakini", "Yamuna and Tons"],
+        "options_en": [
+          "Bhagirathi and Alaknanda",
+          "Bhagirathi and Bhilangana",
+          "Alaknanda and Mandakini",
+          "Yamuna and Tons"
+        ],
         "explanation_en": "Tehri Dam (260.5 m high) is built at the confluence of the Bhagirathi and Bhilangana rivers."
       }
     },
@@ -1845,7 +2647,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्रसिद्ध 'नौकुचियाताल' (नौ कोनों वाली झील) उत्तराखण्ड के किस जिले में स्थित है?",
       "questionType": "mcq",
-      "options": ["अल्मोड़ा", "चंपावत", "बागेश्वर", "नैनीताल"],
+      "options": [
+        "अल्मोड़ा",
+        "चंपावत",
+        "बागेश्वर",
+        "नैनीताल"
+      ],
       "correctIndex": 3,
       "correctAnswer": "नैनीताल",
       "correct_answer": "D",
@@ -1856,7 +2663,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district of Uttarakhand is the famous 'Naukuchiatal' lake located?",
-        "options_en": ["Almora", "Champawat", "Bageshwar", "Nainital"],
+        "options_en": [
+          "Almora",
+          "Champawat",
+          "Bageshwar",
+          "Nainital"
+        ],
         "explanation_en": "Naukuchiatal is located in Nainital district and is the deepest lake in the Kumaon region."
       }
     },
@@ -1868,7 +2680,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "लिपुलेख दर्रा उत्तराखण्ड के किस जिले को तिब्बत से जोड़ता है?",
       "questionType": "mcq",
-      "options": ["पिथौरागढ़", "चमोली", "उत्तरकाशी", "बागेश्वर"],
+      "options": [
+        "पिथौरागढ़",
+        "चमोली",
+        "उत्तरकाशी",
+        "बागेश्वर"
+      ],
       "correctIndex": 0,
       "correctAnswer": "पिथौरागढ़",
       "correct_answer": "A",
@@ -1879,7 +2696,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Lipulekh Pass connects which district of Uttarakhand with Tibet?",
-        "options_en": ["Pithoragarh", "Chamoli", "Uttarkashi", "Bageshwar"],
+        "options_en": [
+          "Pithoragarh",
+          "Chamoli",
+          "Uttarkashi",
+          "Bageshwar"
+        ],
         "explanation_en": "Lipulekh Pass lies in Pithoragarh district and is a key route for the Kailash Mansarovar Yatra."
       }
     },
@@ -1891,7 +2713,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्रसिद्ध 'बग्वाल' (पाषाण युद्ध) मेला उत्तराखण्ड में किस स्थान पर आयोजित होता है?",
       "questionType": "mcq",
-      "options": ["द्वाराहाट", "देवीधुरा", "गौचर", "जौलजीबी"],
+      "options": [
+        "द्वाराहाट",
+        "देवीधुरा",
+        "गौचर",
+        "जौलजीबी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "देवीधुरा",
       "correct_answer": "B",
@@ -1902,7 +2729,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At which place in Uttarakhand is the famous 'Bagwal' fair organized?",
-        "options_en": ["Dwarahat", "Devidhura", "Gauchar", "Jauljibi"],
+        "options_en": [
+          "Dwarahat",
+          "Devidhura",
+          "Gauchar",
+          "Jauljibi"
+        ],
         "explanation_en": "The Bagwal fair is held annually on Raksha Bandhan at Maa Varahi Dham in Devidhura, Champawat."
       }
     },
@@ -1914,7 +2746,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्रसिद्ध 'नंदा देवी राजजात यात्रा' सामान्यतः कितने वर्षों के अंतराल पर आयोजित होती है?",
       "questionType": "mcq",
-      "options": ["6 वर्ष", "10 वर्ष", "12 वर्ष", "15 वर्ष"],
+      "options": [
+        "6 वर्ष",
+        "10 वर्ष",
+        "12 वर्ष",
+        "15 वर्ष"
+      ],
       "correctIndex": 2,
       "correctAnswer": "12 वर्ष",
       "correct_answer": "C",
@@ -1925,7 +2762,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At what interval is the famous 'Nanda Devi Raj Jat Yatra' generally organized?",
-        "options_en": ["6 years", "10 years", "12 years", "15 years"],
+        "options_en": [
+          "6 years",
+          "10 years",
+          "12 years",
+          "15 years"
+        ],
         "explanation_en": "The Nanda Devi Raj Jat Yatra is traditionally held every 12 years from Nauti village to Homkund."
       }
     },
@@ -1937,7 +2779,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड की किस जनजाति में 'बजहर' नामक प्रमुख त्योहार मनाया जाता है?",
       "questionType": "mcq",
-      "options": ["भोटिया", "जौनसारी", "राजी", "थारू"],
+      "options": [
+        "भोटिया",
+        "जौनसारी",
+        "राजी",
+        "थारू"
+      ],
       "correctIndex": 3,
       "correctAnswer": "थारू",
       "correct_answer": "D",
@@ -1948,7 +2795,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which tribe of Uttarakhand celebrates the major festival called 'Bajhar'?",
-        "options_en": ["Bhotiya", "Jaunsari", "Raji", "Tharu"],
+        "options_en": [
+          "Bhotiya",
+          "Jaunsari",
+          "Raji",
+          "Tharu"
+        ],
         "explanation_en": "'Bajhar' is a major festival of the Tharu tribe, the largest tribal community in Uttarakhand."
       }
     },
@@ -1960,7 +2812,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "पिथौरागढ़ में प्रसिद्ध 'जौलजीबी मेला' किन दो नदियों के संगम पर आयोजित होता है?",
       "questionType": "mcq",
-      "options": ["काली और सरयू", "सरयू और गोमती", "काली और गोरी", "गोरी और रामगंगा"],
+      "options": [
+        "काली और सरयू",
+        "सरयू और गोमती",
+        "काली और गोरी",
+        "गोरी और रामगंगा"
+      ],
       "correctIndex": 2,
       "correctAnswer": "काली और गोरी",
       "correct_answer": "C",
@@ -1971,7 +2828,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "At the confluence of which two rivers is the 'Jauljibi Fair' held in Pithoragarh?",
-        "options_en": ["Kali and Saryu", "Saryu and Gomti", "Kali and Gori", "Gori and Ramganga"],
+        "options_en": [
+          "Kali and Saryu",
+          "Saryu and Gomti",
+          "Kali and Gori",
+          "Gori and Ramganga"
+        ],
         "explanation_en": "The Jauljibi Fair is held annually at the confluence of the Kali and Gori rivers in Pithoragarh."
       }
     },
@@ -1983,7 +2845,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड की पारंपरिक 'जागर' लोकगायन शैली मुख्यतः किससे संबंधित है?",
       "questionType": "mcq",
-      "options": ["लोक देवताओं के आह्वान से", "फसल कटाई के उत्सव से", "विवाह के मंगलगीतों से", "वीर सैनिकों की शौर्यगाथा से"],
+      "options": [
+        "लोक देवताओं के आह्वान से",
+        "फसल कटाई के उत्सव से",
+        "विवाह के मंगलगीतों से",
+        "वीर सैनिकों की शौर्यगाथा से"
+      ],
       "correctIndex": 0,
       "correctAnswer": "लोक देवताओं के आह्वान से",
       "correct_answer": "A",
@@ -1994,7 +2861,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Uttarakhand's traditional 'Jagar' folk singing style is primarily associated with what?",
-        "options_en": ["Invocation of folk deities", "Harvest celebrations", "Wedding songs", "Tales of brave soldiers"],
+        "options_en": [
+          "Invocation of folk deities",
+          "Harvest celebrations",
+          "Wedding songs",
+          "Tales of brave soldiers"
+        ],
         "explanation_en": "Jagar is a traditional spiritual folk ritual in Uttarakhand performed to invoke local deities."
       }
     },
@@ -2006,7 +2878,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "यूनेस्को द्वारा अमूर्त सांस्कृतिक विरासत घोषित 'रम्माण' लोक उत्सव किस जिले में मनाया जाता है?",
       "questionType": "mcq",
-      "options": ["उत्तरकाशी", "पिथौरागढ़", "टिहरी गढ़वाल", "चमोली"],
+      "options": [
+        "उत्तरकाशी",
+        "पिथौरागढ़",
+        "टिहरी गढ़वाल",
+        "चमोली"
+      ],
       "correctIndex": 3,
       "correctAnswer": "चमोली",
       "correct_answer": "D",
@@ -2017,7 +2894,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district is the 'Ramman' folk festival, recognized as UNESCO Intangible Cultural Heritage, celebrated?",
-        "options_en": ["Uttarkashi", "Pithoragarh", "Tehri Garhwal", "Chamoli"],
+        "options_en": [
+          "Uttarkashi",
+          "Pithoragarh",
+          "Tehri Garhwal",
+          "Chamoli"
+        ],
         "explanation_en": "Ramman is celebrated in Saloor-Dungra village of Chamoli district and was inscribed by UNESCO in 2009."
       }
     },
@@ -2029,7 +2911,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड उच्च न्यायालय (High Court) कहाँ स्थित है?",
       "questionType": "mcq",
-      "options": ["देहरादून", "नैनीताल", "हल्द्वानी", "हरिद्वार"],
+      "options": [
+        "देहरादून",
+        "नैनीताल",
+        "हल्द्वानी",
+        "हरिद्वार"
+      ],
       "correctIndex": 1,
       "correctAnswer": "नैनीताल",
       "correct_answer": "B",
@@ -2040,7 +2927,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Where is the High Court of Uttarakhand located?",
-        "options_en": ["Dehradun", "Nainital", "Haldwani", "Haridwar"],
+        "options_en": [
+          "Dehradun",
+          "Nainital",
+          "Haldwani",
+          "Haridwar"
+        ],
         "explanation_en": "The High Court of Uttarakhand was established at Nainital on 9 November 2000."
       }
     },
@@ -2052,7 +2944,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड विधानसभा में कुल निर्वाचित सदस्यों की संख्या कितनी है?",
       "questionType": "mcq",
-      "options": ["68", "70", "72", "75"],
+      "options": [
+        "68",
+        "70",
+        "72",
+        "75"
+      ],
       "correctIndex": 1,
       "correctAnswer": "70",
       "correct_answer": "B",
@@ -2063,7 +2960,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "What is the total number of elected members in the Uttarakhand Legislative Assembly?",
-        "options_en": ["68", "70", "72", "75"],
+        "options_en": [
+          "68",
+          "70",
+          "72",
+          "75"
+        ],
         "explanation_en": "The unicameral Uttarakhand Legislative Assembly consists of 70 elected seats."
       }
     },
@@ -2075,7 +2977,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड राज्य से लोकसभा के लिए कितने सदस्य निर्वाचित होते हैं?",
       "questionType": "mcq",
-      "options": ["3", "4", "6", "5"],
+      "options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
       "correctIndex": 3,
       "correctAnswer": "5",
       "correct_answer": "D",
@@ -2086,7 +2993,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "How many members are elected to the Lok Sabha from Uttarakhand?",
-        "options_en": ["3", "4", "6", "5"],
+        "options_en": [
+          "3",
+          "4",
+          "6",
+          "5"
+        ],
         "explanation_en": "Uttarakhand elects 5 members to the Lok Sabha and 3 members to the Rajya Sabha."
       }
     },
@@ -2098,7 +3010,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड का राज्य वृक्ष कौन-सा है?",
       "questionType": "mcq",
-      "options": ["बुरांश", "देवदार", "बाँज", "चीड़"],
+      "options": [
+        "बुरांश",
+        "देवदार",
+        "बाँज",
+        "चीड़"
+      ],
       "correctIndex": 0,
       "correctAnswer": "बुरांश",
       "correct_answer": "A",
@@ -2109,7 +3026,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Which is the state tree of Uttarakhand?",
-        "options_en": ["Buransh", "Deodar", "Banj Oak", "Chir Pine"],
+        "options_en": [
+          "Buransh",
+          "Deodar",
+          "Banj Oak",
+          "Chir Pine"
+        ],
         "explanation_en": "Buransh (Rhododendron arboreum) is the state tree of Uttarakhand."
       }
     },
@@ -2121,7 +3043,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "भारतीय सैन्य अकादमी (IMA) की स्थापना 1 अक्टूबर 1932 को उत्तराखण्ड के किस नगर में हुई थी?",
       "questionType": "mcq",
-      "options": ["रानीखेत", "लैंसडाउन", "देहरादून", "रुड़की"],
+      "options": [
+        "रानीखेत",
+        "लैंसडाउन",
+        "देहरादून",
+        "रुड़की"
+      ],
       "correctIndex": 2,
       "correctAnswer": "देहरादून",
       "correct_answer": "C",
@@ -2132,7 +3059,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which city of Uttarakhand was the Indian Military Academy (IMA) established on 1 October 1932?",
-        "options_en": ["Ranikhet", "Lansdowne", "Dehradun", "Roorkee"],
+        "options_en": [
+          "Ranikhet",
+          "Lansdowne",
+          "Dehradun",
+          "Roorkee"
+        ],
         "explanation_en": "The Indian Military Academy (IMA) was established in Dehradun on 1 October 1932."
       }
     },
@@ -2144,7 +3076,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "वन अनुसंधान संस्थान (FRI) देहरादून की स्थापना किस वर्ष हुई थी?",
       "questionType": "mcq",
-      "options": ["1878", "1894", "1920", "1906"],
+      "options": [
+        "1878",
+        "1894",
+        "1920",
+        "1906"
+      ],
       "correctIndex": 3,
       "correctAnswer": "1906",
       "correct_answer": "D",
@@ -2155,7 +3092,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year was the Forest Research Institute (FRI), Dehradun established?",
-        "options_en": ["1878", "1894", "1920", "1906"],
+        "options_en": [
+          "1878",
+          "1894",
+          "1920",
+          "1906"
+        ],
         "explanation_en": "The Imperial Forest Research Institute (now FRI) in Dehradun was formally established in 1906."
       }
     },
@@ -2167,7 +3109,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "'अस्कॉट वन्यजीव अभयारण्य' (कस्तूरी मृग संरक्षण हेतु प्रसिद्ध) किस जिले में स्थित है?",
       "questionType": "mcq",
-      "options": ["चमोली", "बागेश्वर", "पिथौरागढ़", "अल्मोड़ा"],
+      "options": [
+        "चमोली",
+        "बागेश्वर",
+        "पिथौरागढ़",
+        "अल्मोड़ा"
+      ],
       "correctIndex": 2,
       "correctAnswer": "पिथौरागढ़",
       "correct_answer": "C",
@@ -2178,7 +3125,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district is the 'Askot Wildlife Sanctuary' located?",
-        "options_en": ["Chamoli", "Bageshwar", "Pithoragarh", "Almora"],
+        "options_en": [
+          "Chamoli",
+          "Bageshwar",
+          "Pithoragarh",
+          "Almora"
+        ],
         "explanation_en": "Askot Wildlife Sanctuary was established in 1986 in Pithoragarh district for musk deer conservation."
       }
     },
@@ -2190,7 +3142,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड के प्रथम मुख्यमंत्री (अंतरिम) कौन थे?",
       "questionType": "mcq",
-      "options": ["नारायण दत्त तिवारी", "नित्यानंद स्वामी", "भगत सिंह कोश्यारी", "भुवन चंद्र खंडूरी"],
+      "options": [
+        "नारायण दत्त तिवारी",
+        "नित्यानंद स्वामी",
+        "भगत सिंह कोश्यारी",
+        "भुवन चंद्र खंडूरी"
+      ],
       "correctIndex": 1,
       "correctAnswer": "नित्यानंद स्वामी",
       "correct_answer": "B",
@@ -2201,7 +3158,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "Who was the first (interim) Chief Minister of Uttarakhand?",
-        "options_en": ["Narayan Datt Tiwari", "Nityanand Swami", "Bhagat Singh Koshyari", "Bhuvan Chandra Khanduri"],
+        "options_en": [
+          "Narayan Datt Tiwari",
+          "Nityanand Swami",
+          "Bhagat Singh Koshyari",
+          "Bhuvan Chandra Khanduri"
+        ],
         "explanation_en": "Nityanand Swami became the first (interim) Chief Minister of Uttarakhand in November 2000."
       }
     },
@@ -2213,7 +3175,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड में 'गैरसैंण' (भराड़ीसैंण) को राज्य की ग्रीष्मकालीन राजधानी किस वर्ष घोषित किया गया था?",
       "questionType": "mcq",
-      "options": ["2020", "2018", "2019", "2021"],
+      "options": [
+        "2020",
+        "2018",
+        "2019",
+        "2021"
+      ],
       "correctIndex": 0,
       "correctAnswer": "2020",
       "correct_answer": "A",
@@ -2224,7 +3191,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which year was 'Gairsain' (Bhararisain) formally declared the summer capital of Uttarakhand?",
-        "options_en": ["2020", "2018", "2019", "2021"],
+        "options_en": [
+          "2020",
+          "2018",
+          "2019",
+          "2021"
+        ],
         "explanation_en": "Gairsain (Bhararisain) in Chamoli district was notified as Uttarakhand's summer capital in June 2020."
       }
     },
@@ -2236,7 +3208,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्रसिद्ध प्राचीन 'बैजनाथ मंदिर समूह' उत्तराखण्ड के किस जिले में स्थित है?",
       "questionType": "mcq",
-      "options": ["बागेश्वर", "अल्मोड़ा", "चंपावत", "चमोली"],
+      "options": [
+        "बागेश्वर",
+        "अल्मोड़ा",
+        "चंपावत",
+        "चमोली"
+      ],
       "correctIndex": 0,
       "correctAnswer": "बागेश्वर",
       "correct_answer": "A",
@@ -2247,7 +3224,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district of Uttarakhand is the ancient 'Baijnath Group of Temples' located?",
-        "options_en": ["Bageshwar", "Almora", "Champawat", "Chamoli"],
+        "options_en": [
+          "Bageshwar",
+          "Almora",
+          "Champawat",
+          "Chamoli"
+        ],
         "explanation_en": "Built by the Katyuri rulers, the Baijnath temples are situated on the banks of the Gomti river in Bageshwar district."
       }
     },
@@ -2259,7 +3241,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "प्राचीन शिलालेखों व मंदिरों के लिए प्रसिद्ध 'लाखामंडल' स्थल किस जिले में स्थित है?",
       "questionType": "mcq",
-      "options": ["टिहरी गढ़वाल", "उत्तरकाशी", "देहरादून", "पौड़ी गढ़वाल"],
+      "options": [
+        "टिहरी गढ़वाल",
+        "उत्तरकाशी",
+        "देहरादून",
+        "पौड़ी गढ़वाल"
+      ],
       "correctIndex": 2,
       "correctAnswer": "देहरादून",
       "correct_answer": "C",
@@ -2270,7 +3257,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district is the ancient site of 'Lakhamandal', famous for its inscriptions and temples, located?",
-        "options_en": ["Tehri Garhwal", "Uttarkashi", "Dehradun", "Pauri Garhwal"],
+        "options_en": [
+          "Tehri Garhwal",
+          "Uttarkashi",
+          "Dehradun",
+          "Pauri Garhwal"
+        ],
         "explanation_en": "Lakhamandal lies in the Jaunsar-Bawar region of Dehradun district along the Yamuna River."
       }
     },
@@ -2282,7 +3274,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड सरकार की 'मुख्यमंत्री वात्सल्य योजना' किस उद्देश्य से प्रारंभ की गई थी?",
       "questionType": "mcq",
-      "options": ["गर्भवती महिलाओं के पोषण हेतु", "कोविड-19 से अनाथ हुए बच्चों के भरण-पोषण हेतु", "बालिका उच्च शिक्षा छात्रवृत्ति हेतु", "वृद्धजन पेंशन सहायता हेतु"],
+      "options": [
+        "गर्भवती महिलाओं के पोषण हेतु",
+        "कोविड-19 से अनाथ हुए बच्चों के भरण-पोषण हेतु",
+        "बालिका उच्च शिक्षा छात्रवृत्ति हेतु",
+        "वृद्धजन पेंशन सहायता हेतु"
+      ],
       "correctIndex": 1,
       "correctAnswer": "कोविड-19 से अनाथ हुए बच्चों के भरण-पोषण हेतु",
       "correct_answer": "B",
@@ -2293,7 +3290,12 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "For what purpose was the 'Mukhyamantri Vatsalya Yojana' launched by the Uttarakhand Government?",
-        "options_en": ["Nutrition for pregnant women", "Support for children orphaned due to COVID-19", "Higher education scholarships for girls", "Old-age pension assistance"],
+        "options_en": [
+          "Nutrition for pregnant women",
+          "Support for children orphaned due to COVID-19",
+          "Higher education scholarships for girls",
+          "Old-age pension assistance"
+        ],
         "explanation_en": "Under the Mukhyamantri Vatsalya Yojana, children orphaned by COVID-19 were provided ₹3,000 per month until age 21."
       }
     },
@@ -2305,7 +3307,12 @@
       "subjectId": "uttarakhand_gk",
       "question": "उत्तराखण्ड में प्रसिद्ध 'हिलजात्रा' लोकनाट्य एवं उत्सव मुख्यतः किस जिले में प्रचलित है?",
       "questionType": "mcq",
-      "options": ["अल्मोड़ा", "बागेश्वर", "चंपावत", "पिथौरागढ़"],
+      "options": [
+        "अल्मोड़ा",
+        "बागेश्वर",
+        "चंपावत",
+        "पिथौरागढ़"
+      ],
       "correctIndex": 3,
       "correctAnswer": "पिथौरागढ़",
       "correct_answer": "D",
@@ -2316,9 +3323,16 @@
       "negativeMarks": 0.25,
       "extra_data": {
         "question_en": "In which district of Uttarakhand is the famous 'Hiljatra' folk theatre festival primarily celebrated?",
-        "options_en": ["Almora", "Bageshwar", "Champawat", "Pithoragarh"],
+        "options_en": [
+          "Almora",
+          "Bageshwar",
+          "Champawat",
+          "Pithoragarh"
+        ],
         "explanation_en": "Hiljatra is a renowned mask folk theatre festival of Pithoragarh's Sor Valley linked to agriculture and pastoral traditions."
       }
     }
-  ]
+  ],
+  "post_id": "uk_police_constable",
+  "commission": "uksssc"
 }

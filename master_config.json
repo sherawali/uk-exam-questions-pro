@@ -1,6 +1,6 @@
 {
-  "version": "5.2.9",
-  "last_sync": "2026-12-11T06:29:10.976621Z",
+  "version": "5.3.0",
+  "last_sync": "2026-12-11T06:38:57.132916Z",
   "home_config": {
     "hero_override": {
       "enabled": false,
@@ -112,34 +112,18 @@
   },
   "flash_news": [
     {
-      "id": "news_uksssc_police_mock04_pro_live",
+      "id": "news_uksssc_police_5_mocks_live",
       "enabled": true,
-      "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: एडवांस्ड मॉडल पेपर #04 (PRO) लाइव!",
-      "title_en": "🚓 UK Police Constable: Advanced Model Paper #04 (PRO) Live!",
-      "message": "100 नवीनतम व स्तरीय प्रश्नों (20 हिन्दी + 40 GS/रीजनिंग/कंप्यूटर + 40 उत्तराखण्ड GK) के साथ पुलिस मॉडल पेपर #04 द्विभाषी व्याख्या सहित लाइव हो गया है!",
-      "message_en": "New 100-Q Advanced Police Constable Model Paper #04 (20 Hindi + 40 GS/Reasoning/Computer + 40 UK GK) with bilingual explanations is now live!",
-      "tag": "👑 पुलिस PRO मॉक #04",
-      "tag_en": "👑 Police PRO Mock #04",
+      "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: 5 नए एडवांस्ड मॉडल पेपर (500 प्रश्न) लाइव!",
+      "title_en": "🚓 UK Police Constable: 5 New Advanced Model Papers (500 Qs) Live!",
+      "message": "उत्तराखण्ड पुलिस आरक्षी के लिए 5 पूर्ण मॉडल पेपर (मॉक #01 व #02 निःशुल्क, मॉक #03–#05 PRO/Ultra) कुल 500 द्विभाषी प्रश्नों व विस्तृत व्याख्या सहित लाइव हो गए हैं!",
+      "message_en": "5 full-length UK Police Constable Model Papers (#01 & #02 FREE, #03–#05 PRO/Ultra) with 500 bilingual questions & detailed explanations are now live!",
+      "tag": "🚓 5 पुलिस मॉक लाइव",
+      "tag_en": "🚓 5 Police Mocks Live",
       "post_id": "uk_police_constable",
-      "is_vip": true,
-      "action_label": "पुलिस मॉक #04 देखें ➔",
-      "action_label_en": "View Police Mock #04 ➔",
-      "action_route": "mock:uk_police_constable",
-      "date": "11 Dec 2026"
-    },
-    {
-      "id": "news_uksssc_police_mock03_pro_live",
-      "enabled": true,
-      "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: एडवांस्ड मॉडल पेपर #03 (PRO) लाइव!",
-      "title_en": "🚓 UK Police Constable: Advanced Model Paper #03 (PRO) Live!",
-      "message": "10 सुमेलित (Match-the-Following) और 7 कथन-आधारित प्रश्नों सहित 100 प्रश्नों का नया एडवांस्ड पुलिस मॉडल पेपर #03 द्विभाषी व्याख्या के साथ लाइव है!",
-      "message_en": "New 100-Q Advanced Police Constable Model Paper #03 (featuring 10 Match-the-Following & 7 Statement-Based Qs) with bilingual explanations is now live!",
-      "tag": "👑 पुलिस PRO मॉक #03",
-      "tag_en": "👑 Police PRO Mock #03",
-      "post_id": "uk_police_constable",
-      "is_vip": true,
-      "action_label": "पुलिस मॉक #03 देखें ➔",
-      "action_label_en": "View Police Mock #03 ➔",
+      "is_vip": false,
+      "action_label": "पुलिस मॉक टेस्ट दें ➔",
+      "action_label_en": "Start Police Mocks ➔",
       "action_route": "mock:uk_police_constable",
       "date": "11 Dec 2026"
     },
@@ -157,22 +141,6 @@
       "action_label": "लोअर PCS मॉक #02 दें ➔",
       "action_label_en": "Start Lower PCS Mock #02 ➔",
       "action_route": "mock:ukpsc_lower_pcs",
-      "date": "11 Dec 2026"
-    },
-    {
-      "id": "news_uksssc_police_mock01_live",
-      "enabled": true,
-      "title": "🚓 उत्तराखण्ड पुलिस आरक्षी: नया 100-प्रश्न फ्री मॉडल पेपर #01 लाइव!",
-      "title_en": "🚓 UK Police Constable: New 100-Q FREE Model Paper #01 Live!",
-      "message": "उत्तराखण्ड पुलिस आरक्षी पैटर्न (20 हिन्दी + 40 GS/रीजनिंग/कंप्यूटर + 40 उत्तराखण्ड GK) पर आधारित 100 प्रश्नों का नया फ्री मॉडल पेपर #01 द्विभाषी व्याख्या सहित लाइव हो गया है!",
-      "message_en": "New 100-Question FREE Model Paper #01 for UK Police Constable (20 Hindi + 40 GS/Reasoning/Computer + 40 UK GK) with bilingual explanations is now live!",
-      "tag": "🚓 पुलिस फ्री मॉक",
-      "tag_en": "🚓 Police Free Mock",
-      "post_id": "uk_police_constable",
-      "is_vip": false,
-      "action_label": "पुलिस मॉक #01 दें ➔",
-      "action_label_en": "Start Police Mock #01 ➔",
-      "action_route": "mock:uk_police_constable",
       "date": "11 Dec 2026"
     },
     {

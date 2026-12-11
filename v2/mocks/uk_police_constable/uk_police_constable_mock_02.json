@@ -1,0 +1,3338 @@
+{
+  "id": "uk_police_constable_mock_02",
+  "paper_number": 502,
+  "year_badge": "2026 NEW",
+  "title_hi": "उत्तराखण्ड पुलिस आरक्षी मॉडल पेपर #02",
+  "title_en": "UK Police Constable Model Paper #02",
+  "title": "उत्तराखण्ड पुलिस आरक्षी — मॉडल पेपर 02",
+  "subtitle": "कुल 100 प्रश्न • सामान्य हिन्दी (20) + सामान्य अध्ययन/रीजनिंग/कंप्यूटर (40) + उत्तराखण्ड GK (40)",
+  "years_covered": "2026",
+  "is_pro_only": false,
+  "is_free": true,
+  "is_booklet_only": false,
+  "is_new": true,
+  "totalQuestions": 100,
+  "durationMinutes": 120,
+  "negativeMarking": 0.25,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य हिन्दी",
+      "range": "1-20",
+      "questionsCount": 20
+    },
+    {
+      "name": "खण्ड 2: सामान्य अध्ययन, रीजनिंग एवं कंप्यूटर",
+      "range": "21-60",
+      "questionsCount": 40
+    },
+    {
+      "name": "खण्ड 3: उत्तराखण्ड सामान्य ज्ञान",
+      "range": "61-100",
+      "questionsCount": 40
+    }
+  ],
+  "questions": [
+    {
+      "uuid": "uk-police-m02-001",
+      "questionNo": 1,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "हिन्दी वर्णमाला में 'क, च, ट, त, प' वर्गों के पहले और दूसरे वर्ण किस श्रेणी में आते हैं?",
+      "questionType": "mcq",
+      "options": [
+        "अघोष व्यंजन",
+        "सघोष व्यंजन",
+        "महाप्राण व्यंजन",
+        "अंतःस्थ व्यंजन"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "अघोष व्यंजन",
+      "correct_answer": "A",
+      "explanation": "प्रत्येक वर्ग का पहला और दूसरा वर्ण (तथा श, ष, स) 'अघोष' व्यंजन कहलाता है, क्योंकि इनके उच्चारण में स्वरतंत्रियों में कंपन नहीं होता।",
+      "topic": "वर्णमाला",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In the Hindi alphabet, the first and second letters of each consonant group (क, च, ट, त, प) belong to which category?",
+        "options_en": [
+          "Aghosh consonants",
+          "Saghosh consonants",
+          "Mahapran consonants",
+          "Antahstha consonants"
+        ],
+        "explanation_en": "The first and second consonants of each varga (along with श, ष, स) are Aghosh (voiceless) consonants."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-002",
+      "questionNo": 2,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'मनोरथ' शब्द का सही संधि-विच्छेद कौन-सा है?",
+      "questionType": "mcq",
+      "options": [
+        "मनो + रथ",
+        "मनः + रथ",
+        "मन + ओरथ",
+        "मन् + रथ"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "मनः + रथ",
+      "correct_answer": "B",
+      "explanation": "'मनः + रथ = मनोरथ' में विसर्ग संधि है, जहाँ विसर्ग से पहले 'अ' और बाद में 'र' आने पर विसर्ग 'ओ' में परिवर्तित हो जाता है।",
+      "topic": "संधि",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the correct Sandhi-Vichchhed of the word 'मनोरथ'?",
+        "options_en": [
+          "मनो + रथ",
+          "मनः + रथ",
+          "मन + ओरथ",
+          "मन् + रथ"
+        ],
+        "explanation_en": "'मनः + रथ' forms 'मनोरथ' through Visarga Sandhi."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-003",
+      "questionNo": 3,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'यथाशक्ति' शब्द में निम्नलिखित में से कौन-सा समास है?",
+      "questionType": "mcq",
+      "options": [
+        "तत्पुरुष समास",
+        "द्वंद्व समास",
+        "अव्ययीभाव समास",
+        "बहुव्रीहि समास"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अव्ययीभाव समास",
+      "correct_answer": "C",
+      "explanation": "'यथाशक्ति' (शक्ति के अनुसार) का पूर्वपद 'यथा' एक अव्यय है, अतः इसमें अव्ययीभाव समास है।",
+      "topic": "समास",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Samas is present in the word 'यथाशक्ति'?",
+        "options_en": [
+          "Tatpurusha Samas",
+          "Dvandva Samas",
+          "Avyayibhava Samas",
+          "Bahuvrihi Samas"
+        ],
+        "explanation_en": "Since the first component 'यथा' is an indeclinable (Avyaya), 'यथाशक्ति' is an Avyayibhava Samas."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-004",
+      "questionNo": 4,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "निम्नलिखित विकल्पों में से शुद्ध वर्तनी वाले शब्द की पहचान कीजिए।",
+      "questionType": "mcq",
+      "options": [
+        "उज्वल",
+        "अंताक्षरी",
+        "कलिदास",
+        "शृंगार"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "शृंगार",
+      "correct_answer": "D",
+      "explanation": "'शृंगार' की वर्तनी पूर्णतः शुद्ध है। अन्य के शुद्ध रूप क्रमशः उज्ज्वल, अंत्याक्षरी और कालिदास हैं।",
+      "topic": "वर्तनी शुद्धिकरण",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Identify the word with the correct spelling from the following options.",
+        "options_en": [
+          "उज्वल",
+          "अंताक्षरी",
+          "कलिदास",
+          "शृंगार"
+        ],
+        "explanation_en": "'शृंगार' is spelled correctly; the others should be उज्ज्वल, अंत्याक्षरी, and कालिदास."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-005",
+      "questionNo": 5,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'प्रत्येक' शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+      "questionType": "mcq",
+      "options": [
+        "प्र",
+        "प्रत्य",
+        "प्रति",
+        "प्रत्"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "प्रति",
+      "correct_answer": "C",
+      "explanation": "'प्रत्येक' शब्द 'प्रति + एक' के योग से (यण स्वर संधि द्वारा) बना है, अतः इसमें 'प्रति' उपसर्ग है।",
+      "topic": "उपसर्ग एवं प्रत्यय",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which prefix (Upsarg) is used in the word 'प्रत्येक'?",
+        "options_en": [
+          "प्र",
+          "प्रत्य",
+          "प्रति",
+          "प्रत्"
+        ],
+        "explanation_en": "'प्रत्येक' is formed from 'प्रति + एक' via Yan Sandhi, so the prefix is 'प्रति'."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-006",
+      "questionNo": 6,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'चूर्ण' तत्सम शब्द का सही तद्भव रूप क्या होगा?",
+      "questionType": "mcq",
+      "options": [
+        "चूरन",
+        "चौर",
+        "चर्म",
+        "चक्षु"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "चूरन",
+      "correct_answer": "A",
+      "explanation": "संस्कृत तत्सम शब्द 'चूर्ण' का तद्भव रूप 'चूरन' होता है।",
+      "topic": "तत्सम-तद्भव",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the correct Tadbhav form of the Tatsam word 'चूर्ण'?",
+        "options_en": [
+          "चूरन",
+          "चौर",
+          "चर्म",
+          "चक्षु"
+        ],
+        "explanation_en": "The Tadbhav equivalent of the Sanskrit Tatsam word 'चूर्ण' is 'चूरन'."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-007",
+      "questionNo": 7,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'अलमारी' किस विदेशी भाषा से हिन्दी में आया हुआ शब्द है?",
+      "questionType": "mcq",
+      "options": [
+        "अरबी",
+        "फारसी",
+        "तुर्की",
+        "पुर्तगाली"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "पुर्तगाली",
+      "correct_answer": "D",
+      "explanation": "'अलमारी' पुर्तगाली भाषा का शब्द है। बाल्टी, तौलिया, साबुन, गमला और कमरा भी पुर्तगाली आगत शब्द हैं।",
+      "topic": "देशज-विदेशज शब्द",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "From which foreign language has the word 'अलमारी' (almirah) entered Hindi?",
+        "options_en": [
+          "Arabic",
+          "Persian",
+          "Turkish",
+          "Portuguese"
+        ],
+        "explanation_en": "'अलमारी' is a Portuguese loanword in Hindi."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-008",
+      "questionNo": 8,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'अमृत' शब्द का निम्नलिखित में से कौन-सा पर्यायवाची नहीं है?",
+      "questionType": "mcq",
+      "options": [
+        "पीयूष",
+        "रसाल",
+        "सुधा",
+        "अमिय"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "रसाल",
+      "correct_answer": "B",
+      "explanation": "'रसाल' आम का पर्यायवाची है, जबकि पीयूष, सुधा और अमिय अमृत के पर्यायवाची हैं।",
+      "topic": "पर्यायवाची शब्द",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which of the following is NOT a synonym of 'अमृत' (nectar)?",
+        "options_en": [
+          "पीयूष",
+          "रसाल",
+          "सुधा",
+          "अमिय"
+        ],
+        "explanation_en": "'रसाल' is a synonym for mango, whereas पीयूष, सुधा, and अमिय mean nectar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-009",
+      "questionNo": 9,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'ऋजु' शब्द का सही विलोम शब्द कौन-सा है?",
+      "questionType": "mcq",
+      "options": [
+        "सरल",
+        "वक्र",
+        "सीधा",
+        "त्रिकोण"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "वक्र",
+      "correct_answer": "B",
+      "explanation": "'ऋजु' का अर्थ सीधा होता है, जिसका सही विलोम शब्द 'वक्र' (टेढ़ा) होता है।",
+      "topic": "विलोम शब्द",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the correct antonym of the word 'ऋजु'?",
+        "options_en": [
+          "सरल",
+          "वक्र",
+          "सीधा",
+          "त्रिकोण"
+        ],
+        "explanation_en": "'ऋजु' means straight, and its exact antonym is 'वक्र' (curved/crooked)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-010",
+      "questionNo": 10,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'जिसके पास कुछ भी न हो' वाक्यांश के लिए एक उपयुक्त शब्द कौन-सा है?",
+      "questionType": "mcq",
+      "options": [
+        "अभावग्रस्त",
+        "दरिद्र",
+        "दीनहीन",
+        "अकिंचन"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "अकिंचन",
+      "correct_answer": "D",
+      "explanation": "जिसके पास कुछ भी न हो, उसके लिए मानक एक शब्द 'अकिंचन' है।",
+      "topic": "वाक्यांश के लिए एक शब्द",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the standard one-word substitute for 'जिसके पास कुछ भी न हो'?",
+        "options_en": [
+          "अभावग्रस्त",
+          "दरिद्र",
+          "दीनहीन",
+          "अकिंचन"
+        ],
+        "explanation_en": "'अकिंचन' is the exact one-word substitute for a person who possesses nothing."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-011",
+      "questionNo": 11,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'मुझसे अब चला नहीं जाता' वाक्य में कौन-सा वाच्य है?",
+      "questionType": "mcq",
+      "options": [
+        "भाववाच्य",
+        "कर्तृवाच्य",
+        "कर्मवाच्य",
+        "मिश्रवाच्य"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "भाववाच्य",
+      "correct_answer": "A",
+      "explanation": "जब वाक्य में क्रिया अकर्मक हो और कर्ता या कर्म की अपेक्षा भाव की प्रधानता (असमर्थता का भाव) हो, वहाँ 'भाववाच्य' होता है।",
+      "topic": "वाच्य",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which voice (Vachya) is used in the sentence 'मुझसे अब चला नहीं जाता'?",
+        "options_en": [
+          "Bhavavachya",
+          "Kartrivachya",
+          "Karmavachya",
+          "Mishravachya"
+        ],
+        "explanation_en": "Sentences with intransitive verbs emphasizing inability or feeling are in Bhavavachya."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-012",
+      "questionNo": 12,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'आँख का अंधा गाँठ का पूरा' लोकोक्ति का सही अर्थ क्या है?",
+      "questionType": "mcq",
+      "options": [
+        "दृष्टिहीन किंतु बुद्धिमान",
+        "धनवान किंतु कंजूस",
+        "मूर्ख किंतु धनवान",
+        "निर्धन किंतु स्वाभिमानी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "मूर्ख किंतु धनवान",
+      "correct_answer": "C",
+      "explanation": "'आँख का अंधा गाँठ का पूरा' लोकोक्ति का अर्थ 'मूर्ख किंतु धनवान व्यक्ति' होता है।",
+      "topic": "मुहावरे एवं लोकोक्तियाँ",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the correct meaning of the proverb 'आँख का अंधा गाँठ का पूरा'?",
+        "options_en": [
+          "Blind yet wise",
+          "Wealthy yet miserly",
+          "Foolish yet wealthy",
+          "Poor yet proud"
+        ],
+        "explanation_en": "The proverb refers to a person who is foolish yet wealthy."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-013",
+      "questionNo": 13,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'रहिमन पानी राखिए, बिन पानी सब सून। पानी गए न ऊबरै, मोती, मानुष, चून॥' पंक्ति में कौन-सा अलंकार है?",
+      "questionType": "mcq",
+      "options": [
+        "यमक अलंकार",
+        "उपमा अलंकार",
+        "रूपक अलंकार",
+        "श्लेष अलंकार"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "श्लेष अलंकार",
+      "correct_answer": "D",
+      "explanation": "यहाँ एक ही शब्द 'पानी' के तीन भिन्न अर्थ (मोती के लिए चमक, मानुष के लिए प्रतिष्ठा और चून के लिए जल) चिपके हुए हैं, अतः श्लेष अलंकार है।",
+      "topic": "अलंकार",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Alankar is used in Rahim's couplet 'रहिमन पानी राखिए, बिन पानी सब सून'?",
+        "options_en": [
+          "Yamak Alankar",
+          "Upama Alankar",
+          "Rupak Alankar",
+          "Shlesh Alankar"
+        ],
+        "explanation_en": "A single word 'पानी' carries three distinct meanings (luster, dignity, water), defining Shlesh Alankar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-014",
+      "questionNo": 14,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "निम्नलिखित में से कौन-सा रस 'शृंगार रस' के बाद सबसे प्रमुख स्थायी भाव 'शोक' से संबंधित है?",
+      "questionType": "mcq",
+      "options": [
+        "वीर रस",
+        "रौद्र रस",
+        "करुण रस",
+        "शांत रस"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "करुण रस",
+      "correct_answer": "C",
+      "explanation": "करुण रस का स्थायी भाव 'शोक' होता है। वीर रस का उत्साह, रौद्र रस का क्रोध और शांत रस का निर्वेद स्थायी भाव है।",
+      "topic": "रस",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Rasa is associated with the permanent emotion (Sthayi Bhava) 'Shoka' (grief)?",
+        "options_en": [
+          "Veer Rasa",
+          "Raudra Rasa",
+          "Karuna Rasa",
+          "Shanta Rasa"
+        ],
+        "explanation_en": "Karuna Rasa has 'Shoka' (sorrow/grief) as its Sthayi Bhava."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-015",
+      "questionNo": 15,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "हिन्दी साहित्य में डी.लिट्. की उपाधि प्राप्त करने वाले प्रथम विद्वान डॉ. पीताम्बर दत्त बड़थ्वाल का जन्म उत्तराखण्ड के किस जिले में हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "अल्मोड़ा",
+        "पौड़ी गढ़वाल",
+        "टिहरी गढ़वाल",
+        "नैनीताल"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "पौड़ी गढ़वाल",
+      "correct_answer": "B",
+      "explanation": "डॉ. पीताम्बर दत्त बड़थ्वाल का जन्म 1901 में पौड़ी गढ़वाल के पाली गाँव में हुआ था। वे हिन्दी में डी.लिट्. प्राप्त करने वाले प्रथम व्यक्ति थे।",
+      "topic": "हिन्दी साहित्य",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Dr. Pitambar Datt Barthwal, the first scholar to earn a D.Litt. in Hindi, was born in which district of Uttarakhand?",
+        "options_en": [
+          "Almora",
+          "Pauri Garhwal",
+          "Tehri Garhwal",
+          "Nainital"
+        ],
+        "explanation_en": "Dr. Pitambar Datt Barthwal was born in Pali village of Pauri Garhwal in 1901."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-016",
+      "questionNo": 16,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "प्रसिद्ध कहानी 'कोसी का घटवार' के रचनाकार कौन हैं?",
+      "questionType": "mcq",
+      "options": [
+        "शेखर जोशी",
+        "मनोहर श्याम जोशी",
+        "शैलेश मटियानी",
+        "गौरा पंत 'शिवानी'"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "शेखर जोशी",
+      "correct_answer": "A",
+      "explanation": "'कोसी का घटवार' और 'दाज्यू' अल्मोड़ा में जन्मे प्रसिद्ध कथाकार शेखर जोशी की चर्चित कहानियाँ हैं।",
+      "topic": "हिन्दी साहित्य",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who is the author of the famous Hindi story 'Kosi Ka Ghatwar'?",
+        "options_en": [
+          "Shekhar Joshi",
+          "Manohar Shyam Joshi",
+          "Shailesh Matiyani",
+          "Gaura Pant 'Shivani'"
+        ],
+        "explanation_en": "'Kosi Ka Ghatwar' and 'Dajyu' are celebrated stories by Shekhar Joshi."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-017",
+      "questionNo": 17,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "'क्याप' उपन्यास के लिए वर्ष 2005 का साहित्य अकादमी पुरस्कार किसे प्रदान किया गया था?",
+      "questionType": "mcq",
+      "options": [
+        "मनोहर श्याम जोशी",
+        "मंगलेश डबराल",
+        "वीरेन डंगवाल",
+        "लीलाधर जगूड़ी"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "मनोहर श्याम जोशी",
+      "correct_answer": "A",
+      "explanation": "मनोहर श्याम जोशी को उनके चर्चित उपन्यास 'क्याप' के लिए वर्ष 2005 का साहित्य अकादमी पुरस्कार दिया गया था।",
+      "topic": "हिन्दी साहित्य",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who won the 2005 Sahitya Akademi Award for the novel 'Kyap'?",
+        "options_en": [
+          "Manohar Shyam Joshi",
+          "Manglesh Dabral",
+          "Viren Dangwal",
+          "Leeladhar Jagudi"
+        ],
+        "explanation_en": "Manohar Shyam Joshi received the 2005 Sahitya Akademi Award for his novel 'Kyap'."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-018",
+      "questionNo": 18,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "जौनसारी बोली मुख्यतः उत्तराखण्ड के किस जिले के जनजातीय क्षेत्र में बोली जाती है?",
+      "questionType": "mcq",
+      "options": [
+        "पिथौरागढ़",
+        "चमोली",
+        "देहरादून",
+        "ऊधमसिंह नगर"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "देहरादून",
+      "correct_answer": "C",
+      "explanation": "जौनसारी बोली मुख्यतः देहरादून जिले के चकराता, कालसी और त्यूनी (जौनसार-बावर) क्षेत्र में बोली जाती है।",
+      "topic": "उत्तराखण्ड की बोलियाँ",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "The Jaunsari dialect is primarily spoken in the tribal region of which district of Uttarakhand?",
+        "options_en": [
+          "Pithoragarh",
+          "Chamoli",
+          "Dehradun",
+          "Udham Singh Nagar"
+        ],
+        "explanation_en": "Jaunsari is primarily spoken in the Jaunsar-Bawar region (Chakrata, Kalsi, Tyuni) of Dehradun district."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-019",
+      "questionNo": 19,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "पत्रकारिता में समाचार लेखन की सबसे प्रचलित एवं मानक शैली कौन-सी मानी जाती है?",
+      "questionType": "mcq",
+      "options": [
+        "सीधा पिरामिड शैली",
+        "उल्टा पिरामिड शैली",
+        "संवादात्मक शैली",
+        "कथात्मक शैली"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "उल्टा पिरामिड शैली",
+      "correct_answer": "B",
+      "explanation": "उल्टा पिरामिड शैली (Inverted Pyramid Style) में सबसे महत्वपूर्ण तथ्य प्रारंभ (मुखड़ा/इंट्रो) में और कम महत्वपूर्ण विवरण अंत में दिए जाते हैं।",
+      "topic": "जनसंचार एवं पत्रकारिता",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which is the most standard and widely used style of news writing in journalism?",
+        "options_en": [
+          "Upright Pyramid style",
+          "Inverted Pyramid style",
+          "Conversational style",
+          "Narrative style"
+        ],
+        "explanation_en": "The Inverted Pyramid style places the most important facts at the beginning (lead) followed by supporting details."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-020",
+      "questionNo": 20,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "general_hindi",
+      "question": "किसी पूर्व-प्रेषित सरकारी पत्र का उत्तर समय पर न मिलने पर पुनः स्मरण कराने के लिए भेजा जाने वाला पत्र क्या कहलाता है?",
+      "questionType": "mcq",
+      "options": [
+        "परिपत्र",
+        "अधिसूचना",
+        "कार्यालय आदेश",
+        "अनुस्मारक"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "अनुस्मारक",
+      "correct_answer": "D",
+      "explanation": "पूर्व में भेजे गए पत्र का उत्तर न मिलने पर ध्यान आकृष्ट करने हेतु 'अनुस्मारक' (Reminder) भेजा जाता है।",
+      "topic": "पत्र लेखन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the official letter sent to remind an office about an unanswered earlier communication called?",
+        "options_en": [
+          "Circular",
+          "Notification",
+          "Office Order",
+          "Reminder"
+        ],
+        "explanation_en": "An 'Anusmarak' (Reminder) is sent when no reply is received to an earlier official letter."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-021",
+      "questionNo": 21,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "प्रसिद्ध 'गायत्री मंत्र' ऋग्वेद के किस मंडल से लिया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "तृतीय मंडल",
+        "प्रथम मंडल",
+        "सातवाँ मंडल",
+        "दसवाँ मंडल"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "तृतीय मंडल",
+      "correct_answer": "A",
+      "explanation": "सविता (सूर्य देव) को समर्पित गायत्री मंत्र ऋग्वेद के तृतीय मंडल में संकलित है, जिसके रचयिता महर्षि विश्वामित्र हैं।",
+      "topic": "वैदिक काल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "From which Mandala of the Rigveda is the famous 'Gayatri Mantra' taken?",
+        "options_en": [
+          "Third Mandala",
+          "First Mandala",
+          "Seventh Mandala",
+          "Tenth Mandala"
+        ],
+        "explanation_en": "The Gayatri Mantra, composed by Sage Vishwamitra, appears in the Third Mandala of the Rigveda."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-022",
+      "questionNo": 22,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "समुद्रगुप्त की विजयों का वर्णन करने वाली 'प्रयाग प्रशस्ति' की रचना किसने की थी?",
+      "questionType": "mcq",
+      "options": [
+        "कालिदास",
+        "हरिषेण",
+        "बाणभट्ट",
+        "विशाखदत्त"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "हरिषेण",
+      "correct_answer": "B",
+      "explanation": "समुद्रगुप्त के दरबारी कवि एवं संधिविग्रहिक हरिषेण ने संस्कृत चंपू शैली में प्रयाग प्रशस्ति की रचना की थी।",
+      "topic": "गुप्त साम्राज्य",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who composed the 'Prayag Prashasti' describing the conquests of Samudragupta?",
+        "options_en": [
+          "Kalidasa",
+          "Harishena",
+          "Banabhatta",
+          "Vishakhadatta"
+        ],
+        "explanation_en": "Harishena, Samudragupta's court poet, composed the Prayag Prashasti in Sanskrit."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-023",
+      "questionNo": 23,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "दक्षिण भारत का कौन-सा राजवंश अपनी उत्कृष्ट 'स्थानीय स्वशासन' (ग्राम प्रशासन) प्रणाली के लिए विशेष रूप से प्रसिद्ध था?",
+      "questionType": "mcq",
+      "options": [
+        "पल्लव वंश",
+        "राष्ट्रकूट वंश",
+        "चोल वंश",
+        "पांड्य वंश"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "चोल वंश",
+      "correct_answer": "C",
+      "explanation": "चोल साम्राज्य में 'उर' और 'सभा' जैसी ग्राम समितियों (उत्तरमेरूर अभिलेख से ज्ञात) के माध्यम से उन्नत स्थानीय स्वशासन प्रणाली प्रचलित थी।",
+      "topic": "दक्षिण भारत का इतिहास",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which South Indian dynasty was especially renowned for its advanced 'Local Self-Government' (village administration)?",
+        "options_en": [
+          "Pallava dynasty",
+          "Rashtrakuta dynasty",
+          "Chola dynasty",
+          "Pandya dynasty"
+        ],
+        "explanation_en": "The Chola dynasty was famous for its village self-governance system, documented in the Uttaramerur inscriptions."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-024",
+      "questionNo": 24,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "विजयनगर साम्राज्य की स्थापना वर्ष 1336 ई. में किसके द्वारा की गई थी?",
+      "questionType": "mcq",
+      "options": [
+        "कृष्णदेव राय",
+        "देवराय प्रथम",
+        "सदाशिव राय",
+        "हरिहर एवं बुक्का"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "हरिहर एवं बुक्का",
+      "correct_answer": "D",
+      "explanation": "संगम वंश के दो भाइयों हरिहर और बुक्का ने 1336 ई. में तुंगभद्रा नदी के तट पर विजयनगर साम्राज्य की नींव रखी थी।",
+      "topic": "मध्यकालीन भारतीय इतिहास",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who founded the Vijayanagara Empire in 1336 CE?",
+        "options_en": [
+          "Krishnadevaraya",
+          "Deva Raya I",
+          "Sadasiva Raya",
+          "Harihara and Bukka"
+        ],
+        "explanation_en": "Brothers Harihara and Bukka of the Sangama dynasty founded the Vijayanagara Empire in 1336 CE."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-025",
+      "questionNo": 25,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "1857 के विद्रोह के दौरान बिहार (जगदीशपुर) से क्रांतिकारियों का नेतृत्व किसने किया था?",
+      "questionType": "mcq",
+      "options": [
+        "तात्या टोपे",
+        "बेगम हजरत महल",
+        "कुँवर सिंह",
+        "नाना साहेब"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "कुँवर सिंह",
+      "correct_answer": "C",
+      "explanation": "जगदीशपुर (आरा, बिहार) के जमींदार वीर कुँवर सिंह ने 1857 के स्वतंत्रता संग्राम में बिहार से नेतृत्व किया था।",
+      "topic": "1857 की क्रांति",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who led the 1857 Revolt from Jagdishpur in Bihar?",
+        "options_en": [
+          "Tatya Tope",
+          "Begum Hazrat Mahal",
+          "Kunwar Singh",
+          "Nana Saheb"
+        ],
+        "explanation_en": "Veer Kunwar Singh of Jagdishpur led the 1857 uprising in Bihar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-026",
+      "questionNo": 26,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "वर्ष 1905 में बंगाल विभाजन किस वायसराय के शासनकाल में लागू किया गया था?",
+      "questionType": "mcq",
+      "options": [
+        "लॉर्ड कर्जन",
+        "लॉर्ड हार्डिंग",
+        "लॉर्ड चेम्सफोर्ड",
+        "लॉर्ड इरविन"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "लॉर्ड कर्जन",
+      "correct_answer": "A",
+      "explanation": "लॉर्ड कर्जन ने 16 अक्टूबर 1905 को बंगाल विभाजन लागू किया था, जिसे बाद में 1911 के दिल्ली दरबार में लॉर्ड हार्डिंग के समय रद्द किया गया।",
+      "topic": "भारतीय राष्ट्रीय आंदोलन",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "During the tenure of which Viceroy was the Partition of Bengal implemented in 1905?",
+        "options_en": [
+          "Lord Curzon",
+          "Lord Hardinge",
+          "Lord Chelmsford",
+          "Lord Irwin"
+        ],
+        "explanation_en": "Lord Curzon enforced the Partition of Bengal on 16 October 1905."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-027",
+      "questionNo": 27,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "महात्मा गांधी द्वारा 'भारत छोड़ो आंदोलन' (Quit India Movement) का प्रारंभ किस तिथि को हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "15 अगस्त 1942",
+        "8 अगस्त 1942",
+        "26 जनवरी 1942",
+        "13 अप्रैल 1942"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "8 अगस्त 1942",
+      "correct_answer": "B",
+      "explanation": "8 अगस्त 1942 को बंबई के ग्वालिया टैंक मैदान से कांग्रेस कार्यसमिति ने भारत छोड़ो प्रस्ताव पारित किया और गांधीजी ने 'करो या मरो' का नारा दिया।",
+      "topic": "भारतीय राष्ट्रीय आंदोलन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date did Mahatma Gandhi launch the 'Quit India Movement'?",
+        "options_en": [
+          "15 August 1942",
+          "8 August 1942",
+          "26 January 1942",
+          "13 April 1942"
+        ],
+        "explanation_en": "The Quit India Resolution was passed on 8 August 1942 at Gowalia Tank Maidan in Bombay."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-028",
+      "questionNo": 28,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "history",
+      "question": "वर्ष 1923 में चितरंजन दास और मोतीलाल नेहरू ने किस राजनीतिक दल की स्थापना की थी?",
+      "questionType": "mcq",
+      "options": [
+        "गदर पार्टी",
+        "फॉरवर्ड ब्लॉक",
+        "हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन",
+        "स्वराज पार्टी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "स्वराज पार्टी",
+      "correct_answer": "D",
+      "explanation": "असहयोग आंदोलन की वापसी के बाद 1 जनवरी 1923 को सी.आर. दास और मोतीलाल नेहरू ने इलाहाबाद में स्वराज पार्टी की स्थापना की।",
+      "topic": "भारतीय राष्ट्रीय आंदोलन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which political party was founded by Chittaranjan Das and Motilal Nehru in 1923?",
+        "options_en": [
+          "Ghadar Party",
+          "Forward Bloc",
+          "Hindustan Socialist Republican Association",
+          "Swaraj Party"
+        ],
+        "explanation_en": "C. R. Das and Motilal Nehru founded the Swaraj Party on 1 January 1923."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-029",
+      "questionNo": 29,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारतीय संविधान की प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द किस संशोधन द्वारा जोड़े गए थे?",
+      "questionType": "mcq",
+      "options": [
+        "44वाँ संशोधन",
+        "42वाँ संशोधन",
+        "52वाँ संशोधन",
+        "86वाँ संशोधन"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "42वाँ संशोधन",
+      "correct_answer": "B",
+      "explanation": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा प्रस्तावना में समाजवादी, पंथनिरपेक्ष और अखंडता शब्द जोड़े गए।",
+      "topic": "संविधान की प्रस्तावना",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "By which amendment were the words 'Socialist', 'Secular', and 'Integrity' added to the Preamble of the Indian Constitution?",
+        "options_en": [
+          "44th Amendment",
+          "42nd Amendment",
+          "52nd Amendment",
+          "86th Amendment"
+        ],
+        "explanation_en": "The 42nd Constitutional Amendment Act, 1976 added these three words to the Preamble."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-030",
+      "questionNo": 30,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारतीय संविधान की कौन-सी अनुसूची 'दलबदल विरोधी कानून' (Anti-Defection Law) से संबंधित है?",
+      "questionType": "mcq",
+      "options": [
+        "आठवीं अनुसूची",
+        "नौवीं अनुसूची",
+        "ग्यारहवीं अनुसूची",
+        "दसवीं अनुसूची"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "दसवीं अनुसूची",
+      "correct_answer": "D",
+      "explanation": "52वें संविधान संशोधन अधिनियम, 1985 द्वारा संविधान में दसवीं अनुसूची जोड़कर दलबदल विरोधी कानून लागू किया गया।",
+      "topic": "संविधान की अनुसूचियाँ",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Schedule of the Indian Constitution deals with the 'Anti-Defection Law'?",
+        "options_en": [
+          "Eighth Schedule",
+          "Ninth Schedule",
+          "Eleventh Schedule",
+          "Tenth Schedule"
+        ],
+        "explanation_en": "The Tenth Schedule was inserted by the 52nd Amendment Act (1985) to curb political defections."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-031",
+      "questionNo": 31,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता के अंत' (Abolition of Untouchability) का प्रावधान करता है?",
+      "questionType": "mcq",
+      "options": [
+        "अनुच्छेद 17",
+        "अनुच्छेद 15",
+        "अनुच्छेद 16",
+        "अनुच्छेद 18"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "अनुच्छेद 17",
+      "correct_answer": "A",
+      "explanation": "अनुच्छेद 17 के तहत अस्पृश्यता का अंत किया गया है और इसका किसी भी रूप में आचरण दंडनीय अपराध है।",
+      "topic": "मौलिक अधिकार",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Article of the Indian Constitution provides for the 'Abolition of Untouchability'?",
+        "options_en": [
+          "Article 17",
+          "Article 15",
+          "Article 16",
+          "Article 18"
+        ],
+        "explanation_en": "Article 17 abolishes untouchability and forbids its practice in any form."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-032",
+      "questionNo": 32,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारतीय संविधान में 'वित्तीय आपातकाल' (Financial Emergency) का प्रावधान किस अनुच्छेद में किया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "अनुच्छेद 352",
+        "अनुच्छेद 356",
+        "अनुच्छेद 360",
+        "अनुच्छेद 365"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अनुच्छेद 360",
+      "correct_answer": "C",
+      "explanation": "अनुच्छेद 360 में वित्तीय आपातकाल का प्रावधान है। भारत में अब तक एक बार भी वित्तीय आपातकाल लागू नहीं हुआ है।",
+      "topic": "आपातकालीन उपबंध",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Article of the Indian Constitution provides for a 'Financial Emergency'?",
+        "options_en": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 365"
+        ],
+        "explanation_en": "Article 360 empowers the President to proclaim a Financial Emergency; it has never been invoked in India."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-033",
+      "questionNo": 33,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति का प्रावधान किस अनुच्छेद में है?",
+      "questionType": "mcq",
+      "options": [
+        "अनुच्छेद 76",
+        "अनुच्छेद 143",
+        "अनुच्छेद 165",
+        "अनुच्छेद 148"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "अनुच्छेद 148",
+      "correct_answer": "D",
+      "explanation": "अनुच्छेद 148 के अंतर्गत राष्ट्रपति द्वारा भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति की जाती है।",
+      "topic": "संवैधानिक निकाय",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Article provides for the appointment of the Comptroller and Auditor General (CAG) of India?",
+        "options_en": [
+          "Article 76",
+          "Article 143",
+          "Article 165",
+          "Article 148"
+        ],
+        "explanation_en": "Article 148 establishes the independent office of the CAG, appointed by the President."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-034",
+      "questionNo": 34,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारत के निर्वाचन आयोग (Election Commission of India) का उल्लेख किस अनुच्छेद में किया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "अनुच्छेद 315",
+        "अनुच्छेद 320",
+        "अनुच्छेद 324",
+        "अनुच्छेद 330"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अनुच्छेद 324",
+      "correct_answer": "C",
+      "explanation": "भाग XV के अनुच्छेद 324 में एक स्वतंत्र और स्थायी भारत निर्वाचन आयोग के गठन का प्रावधान है।",
+      "topic": "संवैधानिक निकाय",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Article mentions the Election Commission of India?",
+        "options_en": [
+          "Article 315",
+          "Article 320",
+          "Article 324",
+          "Article 330"
+        ],
+        "explanation_en": "Article 324 (Part XV) provides for the Election Commission of India."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-035",
+      "questionNo": 35,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "संसद के दोनों सदनों की संयुक्त बैठक (Joint Sitting) की अध्यक्षता कौन करता है?",
+      "questionType": "mcq",
+      "options": [
+        "भारत का राष्ट्रपति",
+        "लोकसभा अध्यक्ष",
+        "राज्यसभा सभापति",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "लोकसभा अध्यक्ष",
+      "correct_answer": "B",
+      "explanation": "अनुच्छेद 108 के तहत संयुक्त बैठक राष्ट्रपति बुलाता है, किंतु अनुच्छेद 118(4) के अनुसार इसकी अध्यक्षता लोकसभा अध्यक्ष करता है।",
+      "topic": "संसद",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who presides over the Joint Sitting of both Houses of the Indian Parliament?",
+        "options_en": [
+          "President of India",
+          "Speaker of the Lok Sabha",
+          "Chairman of the Rajya Sabha",
+          "Prime Minister"
+        ],
+        "explanation_en": "The President summons a joint sitting under Article 108, while the Speaker of the Lok Sabha presides over it."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-036",
+      "questionNo": 36,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "polity",
+      "question": "भारतीय संविधान में 'संविधान संशोधन की प्रक्रिया' (अनुच्छेद 368) किस देश के संविधान से ली गई है?",
+      "questionType": "mcq",
+      "options": [
+        "दक्षिण अफ्रीका",
+        "ब्रिटेन",
+        "संयुक्त राज्य अमेरिका",
+        "कनाडा"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "दक्षिण अफ्रीका",
+      "correct_answer": "A",
+      "explanation": "संविधान संशोधन की प्रक्रिया (भाग XX, अनुच्छेद 368) तथा राज्यसभा के सदस्यों का निर्वाचन दक्षिण अफ्रीका के संविधान से लिया गया है।",
+      "topic": "संविधान के स्रोत",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "From which country's constitution was the 'Procedure for Amendment of the Constitution' (Article 368) borrowed?",
+        "options_en": [
+          "South Africa",
+          "United Kingdom",
+          "United States of America",
+          "Canada"
+        ],
+        "explanation_en": "The constitutional amendment procedure under Article 368 was borrowed from South Africa."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-037",
+      "questionNo": 37,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "दक्षिण भारत (प्रायद्वीपीय भारत) की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+      "questionType": "mcq",
+      "options": [
+        "अनाइमुडी",
+        "डोडाबेट्टा",
+        "महेंद्रगिरि",
+        "कलसुबाई"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "अनाइमुडी",
+      "correct_answer": "A",
+      "explanation": "केरल की अन्नामलाई पहाड़ियों में स्थित अनाइमुडी (2,695 मीटर) दक्षिण भारत और पश्चिमी घाट की सबसे ऊँची चोटी है।",
+      "topic": "भारत का भौतिक भूगोल",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which is the highest mountain peak in South India (Peninsular India)?",
+        "options_en": [
+          "Anamudi",
+          "Doddabetta",
+          "Mahendragiri",
+          "Kalsubai"
+        ],
+        "explanation_en": "Anamudi (2,695 m) in the Anaimalai Hills of Kerala is the highest peak in Peninsular India."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-038",
+      "questionNo": 38,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "कर्क रेखा (23°30' उत्तरी अक्षांश) भारत के कुल कितने राज्यों से होकर गुजरती है?",
+      "questionType": "mcq",
+      "options": [
+        "6 राज्य",
+        "7 राज्य",
+        "8 राज्य",
+        "9 राज्य"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "8 राज्य",
+      "correct_answer": "C",
+      "explanation": "कर्क रेखा भारत के 8 राज्यों—गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम—से गुजरती है।",
+      "topic": "भारत का भूगोल",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Through how many Indian states does the Tropic of Cancer (23°30' N) pass?",
+        "options_en": [
+          "6 states",
+          "7 states",
+          "8 states",
+          "9 states"
+        ],
+        "explanation_en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-039",
+      "questionNo": 39,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "भारत का प्रथम जैवमंडल आरक्षित क्षेत्र (Biosphere Reserve) कौन-सा था, जिसे 1986 में स्थापित किया गया?",
+      "questionType": "mcq",
+      "options": [
+        "नंदा देवी",
+        "नीलगिरि",
+        "सुंदरबन",
+        "मन्नार की खाड़ी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "नीलगिरि",
+      "correct_answer": "B",
+      "explanation": "नीलगिरि जैवमंडल आरक्षित क्षेत्र (तमिलनाडु, केरल और कर्नाटक में विस्तृत) 1986 में स्थापित भारत का प्रथम बायोस्फीयर रिजर्व है।",
+      "topic": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which was India's first Biosphere Reserve, established in 1986?",
+        "options_en": [
+          "Nanda Devi",
+          "Nilgiri",
+          "Sundarbans",
+          "Gulf of Mannar"
+        ],
+        "explanation_en": "The Nilgiri Biosphere Reserve (established in 1986) was India's first biosphere reserve."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-040",
+      "questionNo": 40,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "जिब्राल्टर जलसंधि (Strait of Gibraltar) किन दो भूभागों को अलग करती है?",
+      "questionType": "mcq",
+      "options": [
+        "एशिया और उत्तरी अमेरिका",
+        "भारत और श्रीलंका",
+        "ब्रिटेन और फ्रांस",
+        "यूरोप और अफ्रीका"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "यूरोप और अफ्रीका",
+      "correct_answer": "D",
+      "explanation": "जिब्राल्टर जलसंधि यूरोप (स्पेन) को अफ्रीका (मोरक्को) से अलग करती है तथा भूमध्य सागर को अटलांटिक महासागर से जोड़ती है।",
+      "topic": "विश्व का भूगोल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "The Strait of Gibraltar separates which two landmasses?",
+        "options_en": [
+          "Asia and North America",
+          "India and Sri Lanka",
+          "Britain and France",
+          "Europe and Africa"
+        ],
+        "explanation_en": "The Strait of Gibraltar separates Europe (Spain) from Africa (Morocco) and connects the Mediterranean Sea to the Atlantic Ocean."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-041",
+      "questionNo": 41,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "भारत में सर्वाधिक कोयला भंडार किस नदी घाटी क्षेत्र में पाए जाते हैं?",
+      "questionType": "mcq",
+      "options": [
+        "दामोदर घाटी",
+        "कावेरी घाटी",
+        "नर्मदा घाटी",
+        "तापी घाटी"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "दामोदर घाटी",
+      "correct_answer": "A",
+      "explanation": "दामोदर नदी घाटी (झरिया, रानीगंज, बोकारो आदि) भारत का सबसे प्रमुख गोंडवाना कोयला क्षेत्र है, जिसे 'भारत का रूर' भी कहा जाता है।",
+      "topic": "भारत के खनिज संसाधन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which river valley are India's richest coal reserves found?",
+        "options_en": [
+          "Damodar Valley",
+          "Kaveri Valley",
+          "Narmada Valley",
+          "Tapi Valley"
+        ],
+        "explanation_en": "The Damodar River Valley (Jharia, Raniganj, Bokaro) holds India's largest Gondwana coal reserves."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-042",
+      "questionNo": 42,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "सौरमंडल के किस ग्रह को 'भोर का तारा' और 'साँझ का तारा' कहा जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "बुध",
+        "शुक्र",
+        "मंगल",
+        "बृहस्पति"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "शुक्र",
+      "correct_answer": "B",
+      "explanation": "शुक्र (Venus) सौरमंडल का सबसे चमकीला एवं सबसे गर्म ग्रह है, जिसे भोर का तारा, साँझ का तारा तथा पृथ्वी की जुड़वाँ बहन भी कहा जाता है।",
+      "topic": "सौरमंडल",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which planet in the Solar System is known as both the 'Morning Star' and the 'Evening Star'?",
+        "options_en": [
+          "Mercury",
+          "Venus",
+          "Mars",
+          "Jupiter"
+        ],
+        "explanation_en": "Venus is the brightest and hottest planet in the Solar System, called both the Morning Star and Evening Star."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-043",
+      "questionNo": 43,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "geography",
+      "question": "विश्व का सबसे बड़ा नदी द्वीप 'माजुली' भारत के किस राज्य में ब्रह्मपुत्र नदी पर स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "अरुणाचल प्रदेश",
+        "मेघालय",
+        "असम",
+        "पश्चिम बंगाल"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "असम",
+      "correct_answer": "C",
+      "explanation": "माजुली असम राज्य में ब्रह्मपुत्र नदी पर स्थित विश्व का सबसे बड़ा नदी द्वीप है और भारत का पहला द्वीपीय जिला भी है।",
+      "topic": "भारत का भूगोल",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which Indian state is 'Majuli', the world's largest river island on the Brahmaputra, located?",
+        "options_en": [
+          "Arunachal Pradesh",
+          "Meghalaya",
+          "Assam",
+          "West Bengal"
+        ],
+        "explanation_en": "Majuli is located in Assam on the Brahmaputra River and is India's first river-island district."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-044",
+      "questionNo": 44,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "economics",
+      "question": "भारत की कौन-सी पंचवर्षीय योजना 'पी. सी. महालनोबिस मॉडल' पर आधारित थी?",
+      "questionType": "mcq",
+      "options": [
+        "प्रथम पंचवर्षीय योजना",
+        "तृतीय पंचवर्षीय योजना",
+        "चौथी पंचवर्षीय योजना",
+        "द्वितीय पंचवर्षीय योजना"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "द्वितीय पंचवर्षीय योजना",
+      "correct_answer": "D",
+      "explanation": "द्वितीय पंचवर्षीय योजना (1956–61) पी. सी. महालनोबिस मॉडल पर आधारित थी, जिसमें भारी उद्योगों के विकास पर बल दिया गया।",
+      "topic": "आर्थिक नियोजन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Five-Year Plan of India was based on the 'P. C. Mahalanobis Model'?",
+        "options_en": [
+          "First Five-Year Plan",
+          "Third Five-Year Plan",
+          "Fourth Five-Year Plan",
+          "Second Five-Year Plan"
+        ],
+        "explanation_en": "The Second Five-Year Plan (1956–61) was based on the Mahalanobis Model focusing on heavy industrialization."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-045",
+      "questionNo": 45,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "economics",
+      "question": "योजना आयोग के स्थान पर 'नीति आयोग' (NITI Aayog) का गठन किस तिथि को किया गया था?",
+      "questionType": "mcq",
+      "options": [
+        "1 अप्रैल 2015",
+        "15 अगस्त 2014",
+        "1 जनवरी 2015",
+        "26 जनवरी 2015"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "1 जनवरी 2015",
+      "correct_answer": "C",
+      "explanation": "नीति आयोग (National Institution for Transforming India) की स्थापना 1 जनवरी 2015 को हुई थी, जिसके पदेन अध्यक्ष प्रधानमंत्री होते हैं।",
+      "topic": "आर्थिक संस्थाएँ",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date was 'NITI Aayog' established to replace the Planning Commission?",
+        "options_en": [
+          "1 April 2015",
+          "15 August 2014",
+          "1 January 2015",
+          "26 January 2015"
+        ],
+        "explanation_en": "NITI Aayog was constituted on 1 January 2015 with the Prime Minister as its ex-officio Chairperson."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-046",
+      "questionNo": 46,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "economics",
+      "question": "भारत में प्रतिभूति बाजार (शेयर बाजार) का नियामक निकाय 'सेबी' (SEBI) को वैधानिक दर्जा किस वर्ष प्रदान किया गया?",
+      "questionType": "mcq",
+      "options": [
+        "1992",
+        "1988",
+        "1995",
+        "2000"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1992",
+      "correct_answer": "A",
+      "explanation": "SEBI की स्थापना 1988 में हुई थी, किंतु इसे सेबी अधिनियम, 1992 के माध्यम से 30 जनवरी 1992 को वैधानिक (Statutory) दर्जा प्रदान किया गया।",
+      "topic": "वित्तीय बाजार",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which year was statutory status conferred upon SEBI, India's securities market regulator?",
+        "options_en": [
+          "1992",
+          "1988",
+          "1995",
+          "2000"
+        ],
+        "explanation_en": "Though established in 1988, SEBI received statutory status on 30 January 1992 via the SEBI Act, 1992."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-047",
+      "questionNo": 47,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "economics",
+      "question": "भारत में 'हरित क्रांति' (Green Revolution) का जनक किसे माना जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "वर्गीज कुरियन",
+        "नॉर्मन बोरलॉग",
+        "अमर्त्य सेन",
+        "डॉ. एम. एस. स्वामीनाथन"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "डॉ. एम. एस. स्वामीनाथन",
+      "correct_answer": "D",
+      "explanation": "डॉ. एम. एस. स्वामीनाथन को भारत में हरित क्रांति का जनक माना जाता है, जबकि विश्व स्तर पर नॉर्मन बोरलॉग और श्वेत क्रांति के लिए वर्गीज कुरियन प्रसिद्ध हैं।",
+      "topic": "भारतीय कृषि",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who is regarded as the Father of the Green Revolution in India?",
+        "options_en": [
+          "Verghese Kurien",
+          "Norman Borlaug",
+          "Amartya Sen",
+          "Dr. M. S. Swaminathan"
+        ],
+        "explanation_en": "Dr. M. S. Swaminathan is regarded as the Father of the Green Revolution in India (Norman Borlaug globally)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-048",
+      "questionNo": 48,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "computer",
+      "question": "कंप्यूटर की किस पीढ़ी में वैक्यूम ट्यूब के स्थान पर 'ट्रांजिस्टर' का उपयोग प्रारंभ हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "प्रथम पीढ़ी",
+        "द्वितीय पीढ़ी",
+        "तृतीय पीढ़ी",
+        "चतुर्थ पीढ़ी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "द्वितीय पीढ़ी",
+      "correct_answer": "B",
+      "explanation": "प्रथम पीढ़ी में वैक्यूम ट्यूब, द्वितीय पीढ़ी में ट्रांजिस्टर, तृतीय पीढ़ी में इंटीग्रेटेड सर्किट (IC) तथा चतुर्थ पीढ़ी में माइक्रोप्रोसेसर का उपयोग हुआ।",
+      "topic": "कंप्यूटर का विकास",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which generation of computers were vacuum tubes replaced by 'Transistors'?",
+        "options_en": [
+          "First Generation",
+          "Second Generation",
+          "Third Generation",
+          "Fourth Generation"
+        ],
+        "explanation_en": "Second-generation computers used transistors instead of first-generation vacuum tubes."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-049",
+      "questionNo": 49,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "computer",
+      "question": "इंटरनेट पर ईमेल भेजने (Send) के लिए मुख्यतः किस प्रोटोकॉल का उपयोग किया जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "FTP",
+        "SMTP",
+        "DHCP",
+        "SNMP"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "SMTP",
+      "correct_answer": "B",
+      "explanation": "SMTP (Simple Mail Transfer Protocol) का उपयोग ईमेल भेजने के लिए किया जाता है, जबकि POP3 और IMAP ईमेल प्राप्त करने के लिए प्रयुक्त होते हैं।",
+      "topic": "इंटरनेट एवं नेटवर्किंग",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which protocol is primarily used for sending emails over the Internet?",
+        "options_en": [
+          "FTP",
+          "SMTP",
+          "DHCP",
+          "SNMP"
+        ],
+        "explanation_en": "SMTP (Simple Mail Transfer Protocol) is used to send emails, while POP3 and IMAP retrieve them."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-050",
+      "questionNo": 50,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "computer",
+      "question": "एमएस एक्सेल (MS Excel) में किसी भी फ़ॉर्मूले या फ़ंक्शन की शुरुआत किस चिह्न से होती है?",
+      "questionType": "mcq",
+      "options": [
+        "#",
+        "@",
+        "$",
+        "="
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "=",
+      "correct_answer": "D",
+      "explanation": "MS Excel में प्रत्येक फ़ॉर्मूला या फ़ंक्शन (जैसे `=SUM(A1:A5)`) सदैव बराबर (`=`) के चिह्न से शुरू होता है।",
+      "topic": "एमएस ऑफिस",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which symbol must precede any formula or function in MS Excel?",
+        "options_en": [
+          "#",
+          "@",
+          "$",
+          "="
+        ],
+        "explanation_en": "Every formula or function in MS Excel begins with the equals sign ('=')."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-051",
+      "questionNo": 51,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "computer",
+      "question": "OSI नेटवर्क मॉडल (Open Systems Interconnection) में कुल कितनी परतें (Layers) होती हैं?",
+      "questionType": "mcq",
+      "options": [
+        "7 परतें",
+        "4 परतें",
+        "5 परतें",
+        "6 परतें"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "7 परतें",
+      "correct_answer": "A",
+      "explanation": "OSI मॉडल में कुल 7 परतें होती हैं: Physical, Data Link, Network, Transport, Session, Presentation और Application।",
+      "topic": "कंप्यूटर नेटवर्किंग",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "How many layers are there in the OSI (Open Systems Interconnection) networking model?",
+        "options_en": [
+          "7 layers",
+          "4 layers",
+          "5 layers",
+          "6 layers"
+        ],
+        "explanation_en": "The OSI model has 7 layers from Physical (Layer 1) to Application (Layer 7)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-052",
+      "questionNo": 52,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "computer",
+      "question": "फर्जी ईमेल या नकली वेबसाइट के माध्यम से उपयोगकर्ता के पासवर्ड व बैंकिंग विवरण चुराने की साइबर तकनीक क्या कहलाती है?",
+      "questionType": "mcq",
+      "options": [
+        "फायरवॉल",
+        "बफरिंग",
+        "फिशिंग",
+        "डीफ्रैगमेंटेशन"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "फिशिंग",
+      "correct_answer": "C",
+      "explanation": "फिशिंग (Phishing) एक साइबर हमला है जिसमें विश्वसनीय संस्था बनकर नकली ईमेल/वेबसाइट से संवेदनशील जानकारी चुराई जाती है।",
+      "topic": "साइबर सुरक्षा",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the cyberattack technique of stealing passwords and banking details through fake emails or spoofed websites called?",
+        "options_en": [
+          "Firewall",
+          "Buffering",
+          "Phishing",
+          "Defragmentation"
+        ],
+        "explanation_en": "Phishing uses fraudulent emails or fake websites to trick users into revealing sensitive credentials."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-053",
+      "questionNo": 53,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "reasoning",
+      "question": "निम्नलिखित संख्या श्रेणी में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?\n2, 6, 12, 20, 30, ?",
+      "questionType": "mcq",
+      "options": [
+        "38",
+        "40",
+        "44",
+        "42"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "42",
+      "correct_answer": "D",
+      "explanation": "श्रेणी में प्रत्येक पद n(n+1) के रूप में है: 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, अतः अगला पद 6×7 = 42 होगा।",
+      "topic": "संख्या श्रेणी",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which number will replace the question mark (?) in the series: 2, 6, 12, 20, 30, ?",
+        "options_en": [
+          "38",
+          "40",
+          "44",
+          "42"
+        ],
+        "explanation_en": "The series follows n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, so the next term is 6×7 = 42."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-054",
+      "questionNo": 54,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "reasoning",
+      "question": "एक घड़ी में 3 बजकर 30 मिनट (3:30) पर घंटे और मिनट की सुइयों के बीच कितने डिग्री का कोण बनेगा?",
+      "questionType": "mcq",
+      "options": [
+        "75°",
+        "90°",
+        "60°",
+        "85°"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "75°",
+      "correct_answer": "A",
+      "explanation": "कोण सूत्र = |30H - 5.5M| = |30(3) - 5.5(30)| = |90 - 165| = 75°।",
+      "topic": "घड़ी (Clock)",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the angle in degrees between the hour hand and the minute hand of a clock at 3:30?",
+        "options_en": [
+          "75°",
+          "90°",
+          "60°",
+          "85°"
+        ],
+        "explanation_en": "Using the formula |30H - 5.5M| = |30(3) - 5.5(30)| = |90 - 165| = 75°."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-055",
+      "questionNo": 55,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "reasoning",
+      "question": "विद्यार्थियों की एक पंक्ति में अमित बाएँ छोर से 12वें तथा दाएँ छोर से 19वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+      "questionType": "mcq",
+      "options": [
+        "29",
+        "31",
+        "30",
+        "32"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "30",
+      "correct_answer": "C",
+      "explanation": "कुल विद्यार्थी = (बाएँ से स्थान + दाएँ से स्थान) - 1 = (12 + 19) - 1 = 31 - 1 = 30।",
+      "topic": "क्रम व्यवस्था (Ranking)",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In a row of students, Amit is 12th from the left end and 19th from the right end. How many students are in the row?",
+        "options_en": [
+          "29",
+          "31",
+          "30",
+          "32"
+        ],
+        "explanation_en": "Total students = (12 + 19) - 1 = 30."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-056",
+      "questionNo": 56,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "reasoning",
+      "question": "यदि 1 जनवरी 2026 को गुरुवार (Thursday) था, तो 1 फरवरी 2026 को सप्ताह का कौन-सा दिन था?",
+      "questionType": "mcq",
+      "options": [
+        "शनिवार",
+        "रविवार",
+        "सोमवार",
+        "शुक्रवार"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "रविवार",
+      "correct_answer": "B",
+      "explanation": "जनवरी माह में 31 दिन होते हैं। 31 को 7 से भाग देने पर शेषफल 3 विषम दिन प्राप्त होते हैं। गुरुवार + 3 दिन = रविवार।",
+      "topic": "कैलेंडर",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "If 1 January 2026 was a Thursday, what day of the week was 1 February 2026?",
+        "options_en": [
+          "Saturday",
+          "Sunday",
+          "Monday",
+          "Friday"
+        ],
+        "explanation_en": "January has 31 days (31 mod 7 = 3 odd days). Adding 3 days to Thursday gives Sunday."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-057",
+      "questionNo": 57,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "current_affairs",
+      "question": "केंद्रीय बजट 2026–27 (बजट अनुमान) में भारत का राजकोषीय घाटा (Fiscal Deficit) सकल घरेलू उत्पाद (GDP) का कितना प्रतिशत अनुमानित किया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "4.3%",
+        "4.5%",
+        "4.8%",
+        "5.1%"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "4.3%",
+      "correct_answer": "A",
+      "explanation": "1 फरवरी 2026 को प्रस्तुत केंद्रीय बजट 2026–27 में राजकोषीय घाटा GDP का 4.3% अनुमानित किया गया है (संशोधित अनुमान 2025–26 में यह 4.4% था)।",
+      "topic": "केंद्रीय बजट 2026-27",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the estimated Fiscal Deficit as a percentage of GDP in the Union Budget 2026–27 (Budget Estimates)?",
+        "options_en": [
+          "4.3%",
+          "4.5%",
+          "4.8%",
+          "5.1%"
+        ],
+        "explanation_en": "The Union Budget 2026–27 estimated the fiscal deficit at 4.3% of GDP, down from 4.4% in RE 2025–26."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-058",
+      "questionNo": 58,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "current_affairs",
+      "question": "केंद्रीय बजट 2026–27 में घोषित 'बायोफार्मा शक्ति' (Biopharma SHAKTI) पहल के लिए अगले 5 वर्षों हेतु कितना बजटीय परिव्यय निर्धारित किया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "₹5,000 करोड़",
+        "₹7,500 करोड़",
+        "₹10,000 करोड़",
+        "₹15,000 करोड़"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "₹10,000 करोड़",
+      "correct_answer": "C",
+      "explanation": "भारत को वैश्विक बायोफार्मा विनिर्माण केंद्र बनाने हेतु केंद्रीय बजट 2026–27 में 5 वर्षों के लिए ₹10,000 करोड़ के परिव्यय से 'Biopharma SHAKTI' की घोषणा की गई।",
+      "topic": "केंद्रीय बजट 2026-27",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What budgetary outlay over 5 years was announced for the 'Biopharma SHAKTI' initiative in Union Budget 2026–27?",
+        "options_en": [
+          "₹5,000 crore",
+          "₹7,500 crore",
+          "₹10,000 crore",
+          "₹15,000 crore"
+        ],
+        "explanation_en": "Union Budget 2026–27 announced Biopharma SHAKTI with an outlay of ₹10,000 crore over five years."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-059",
+      "questionNo": 59,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "current_affairs",
+      "question": "वर्ष 2026 का 'नोबेल शांति पुरस्कार' (Nobel Peace Prize) किसे प्रदान किया गया है?",
+      "questionType": "mcq",
+      "options": [
+        "नर्गिस मोहम्मदी",
+        "नवी पिल्लै",
+        "अंतोनियो गुटेरेस",
+        "वोलकर तुर्क"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "नवी पिल्लै",
+      "correct_answer": "B",
+      "explanation": "दक्षिण अफ्रीकी न्यायविद एवं पूर्व संयुक्त राष्ट्र मानवाधिकार प्रमुख नवी पिल्लै (Navi Pillay) को अंतरराष्ट्रीय न्याय और मानवाधिकारों के संरक्षण हेतु वर्ष 2026 का नोबेल शांति पुरस्कार दिया गया।",
+      "topic": "अंतरराष्ट्रीय पुरस्कार 2026",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who has been awarded the 2026 Nobel Peace Prize?",
+        "options_en": [
+          "Narges Mohammadi",
+          "Navi Pillay",
+          "Antonio Guterres",
+          "Volker Turk"
+        ],
+        "explanation_en": "South African jurist and former UN Human Rights Chief Navi Pillay won the 2026 Nobel Peace Prize."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-060",
+      "questionNo": 60,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "current_affairs",
+      "question": "नवंबर 2026 में उत्तराखण्ड राज्य स्थापना दिवस समारोह के दौरान कुल कितनी विभूतियों को 'उत्तराखण्ड गौरव सम्मान 2026' से सम्मानित किया गया?",
+      "questionType": "mcq",
+      "options": [
+        "5 विभूतियाँ",
+        "10 विभूतियाँ",
+        "12 विभूतियाँ",
+        "15 विभूतियाँ"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "15 विभूतियाँ",
+      "correct_answer": "D",
+      "explanation": "6 नवंबर 2026 को देहरादून के परेड ग्राउंड में आयोजित राज्योत्सव के दौरान कुल 15 विभूतियों (जिनमें वंदना कटारिया, हिमानी शिवपुरी और मरणोपरांत बी.सी. खंडूरी शामिल हैं) को उत्तराखण्ड गौरव सम्मान 2026 प्रदान किया गया।",
+      "topic": "उत्तराखण्ड समसामयिकी 2026",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "How many distinguished personalities were honoured with the 'Uttarakhand Gaurav Samman 2026' during the November 2026 Rajyotsav celebrations?",
+        "options_en": [
+          "5 personalities",
+          "10 personalities",
+          "12 personalities",
+          "15 personalities"
+        ],
+        "explanation_en": "On 6 November 2026 in Dehradun, 15 achievers (including Vandana Kataria, Himani Shivpuri, and B. C. Khanduri posthumously) received the Uttarakhand Gaurav Samman 2026."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-061",
+      "questionNo": 61,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "सम्राट अशोक का प्रसिद्ध 'कालसी शिलालेख' (257 ई.पू.) उत्तराखण्ड के किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "देहरादून",
+        "हरिद्वार",
+        "उत्तरकाशी",
+        "टिहरी गढ़वाल"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "देहरादून",
+      "correct_answer": "A",
+      "explanation": "कालसी शिलालेख देहरादून जिले में यमुना और टोंस नदियों के संगम के निकट स्थित है। यह प्राकृत भाषा एवं ब्राह्मी लिपि में उत्कीर्ण है।",
+      "topic": "उत्तराखण्ड का प्राचीन इतिहास",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is Emperor Ashoka's famous 'Kalsi Rock Edict' (257 BCE) located?",
+        "options_en": [
+          "Dehradun",
+          "Haridwar",
+          "Uttarkashi",
+          "Tehri Garhwal"
+        ],
+        "explanation_en": "The Kalsi Rock Edict is situated near the Yamuna-Tons confluence in Dehradun district, inscribed in Prakrit and Brahmi."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-062",
+      "questionNo": 62,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "प्रागैतिहासिक शैलचित्रों के लिए प्रसिद्ध 'लाखू उड्यार' गुफा किस नदी के तट पर स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "कोसी नदी",
+        "सुयाल नदी",
+        "रामगंगा नदी",
+        "सरयू नदी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "सुयाल नदी",
+      "correct_answer": "B",
+      "explanation": "अल्मोड़ा जिले के बाड़ेछीना के निकट सुयाल नदी के तट पर स्थित लाखू उड्यार की खोज 1968 में डॉ. एम.पी. जोशी ने की थी।",
+      "topic": "उत्तराखण्ड का प्रागैतिहासिक काल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "The prehistoric rock-art cave 'Lakhu Udyar' is situated on the banks of which river?",
+        "options_en": [
+          "Kosi River",
+          "Suyal River",
+          "Ramganga River",
+          "Saryu River"
+        ],
+        "explanation_en": "Lakhu Udyar lies on the banks of the Suyal River in Almora district and was discovered in 1968 by Dr. M. P. Joshi."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-063",
+      "questionNo": 63,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड के प्रथम ऐतिहासिक राजवंश 'कत्यूरी वंश' की प्रारंभिक राजधानी कहाँ थी?",
+      "questionType": "mcq",
+      "options": [
+        "चंपावत",
+        "अल्मोड़ा",
+        "जोशीमठ (कार्तिकेयपुर)",
+        "श्रीनगर"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "जोशीमठ (कार्तिकेयपुर)",
+      "correct_answer": "C",
+      "explanation": "कत्यूरी (कार्तिकेयपुर) वंश की प्रारंभिक राजधानी जोशीमठ के निकट कार्तिकेयपुर थी, जिसे बाद में बैजनाथ (बागेश्वर) स्थानांतरित किया गया।",
+      "topic": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Where was the initial capital of the Katyuri dynasty, the first historical dynasty of Uttarakhand?",
+        "options_en": [
+          "Champawat",
+          "Almora",
+          "Joshimath (Kartikeyapura)",
+          "Srinagar"
+        ],
+        "explanation_en": "The Katyuri dynasty initially ruled from Kartikeyapura near Joshimath before shifting to Baijnath."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-064",
+      "questionNo": 64,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "किस चंद शासक ने अपनी राजधानी चंपावत से स्थानांतरित कर अल्मोड़ा में स्थापित की थी?",
+      "questionType": "mcq",
+      "options": [
+        "सोमचंद",
+        "रुद्रचंद",
+        "बाजबहादुर चंद",
+        "बालो कल्याणचंद"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "बालो कल्याणचंद",
+      "correct_answer": "D",
+      "explanation": "बालो कल्याणचंद ने 1560–63 ई. के मध्य चंद वंश की राजधानी चंपावत से अल्मोड़ा (आलमनगर) स्थानांतरित की थी।",
+      "topic": "चंद राजवंश",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Chand ruler shifted the capital from Champawat to Almora?",
+        "options_en": [
+          "Som Chand",
+          "Rudra Chand",
+          "Baz Bahadur Chand",
+          "Balo Kalyan Chand"
+        ],
+        "explanation_en": "Balo Kalyan Chand shifted the Chand dynasty capital from Champawat to Almora around 1560–63 CE."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-065",
+      "questionNo": 65,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "गढ़वाल के 52 गढ़ों को विजित कर एकीकृत गढ़वाल राज्य की स्थापना किस परमार शासक ने की थी?",
+      "questionType": "mcq",
+      "options": [
+        "कनकपाल",
+        "मानशाह",
+        "अजयपाल",
+        "फतेहपति शाह"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "अजयपाल",
+      "correct_answer": "C",
+      "explanation": "परमार वंश के 37वें शासक अजयपाल ने 52 गढ़ों को जीतकर एकीकृत गढ़वाल राज्य की स्थापना की और 1517 ई. में श्रीनगर को राजधानी बनाया।",
+      "topic": "परमार राजवंश",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Parmar ruler conquered the 52 forts (Garhs) to establish a unified Garhwal kingdom?",
+        "options_en": [
+          "Kanak Pal",
+          "Man Shah",
+          "Ajay Pal",
+          "Fatehpati Shah"
+        ],
+        "explanation_en": "Ajay Pal, the 37th Parmar ruler, unified the 52 garhs and made Srinagar his capital in 1517 CE."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-066",
+      "questionNo": 66,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "मुगल सैनिकों की नाक कटवाने के कारण इतिहास में 'नाक कटी रानी' के नाम से कौन प्रसिद्ध हुईं?",
+      "questionType": "mcq",
+      "options": [
+        "रानी कर्णावती",
+        "रानी जिया",
+        "तिलू रौतेली",
+        "रानी गुलेरिया"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "रानी कर्णावती",
+      "correct_answer": "A",
+      "explanation": "महीपति शाह की पत्नी एवं पृथ्वीपति शाह की संरक्षिका रानी कर्णावती ने शाहजहाँ के सेनापति नवाजत खाँ की सेना को परास्त कर सैनिकों की नाक कटवा दी थी।",
+      "topic": "परमार राजवंश",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who became famous in history as 'Naak Kati Rani' for cutting off the noses of invading Mughal soldiers?",
+        "options_en": [
+          "Rani Karnavati",
+          "Rani Jiya",
+          "Tilu Rauteli",
+          "Rani Guleria"
+        ],
+        "explanation_en": "Rani Karnavati, regent of Garhwal, defeated Shah Jahan's general Najabat Khan and earned the sobriquet 'Naak Kati Rani'."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-067",
+      "questionNo": 67,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "28 दिसंबर 1815 को टिहरी नगर की स्थापना किस पंवार शासक द्वारा की गई थी?",
+      "questionType": "mcq",
+      "options": [
+        "प्रद्युम्न शाह",
+        "प्रताप शाह",
+        "कीर्ति शाह",
+        "सुदर्शन शाह"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "सुदर्शन शाह",
+      "correct_answer": "D",
+      "explanation": "संगौली की संधि के बाद अंग्रेजों ने अलकनंदा के पूर्वी भाग को अपने पास रखा, तब राजा सुदर्शन शाह ने 28 दिसंबर 1815 को टिहरी को अपनी राजधानी बनाया।",
+      "topic": "टिहरी रियासत",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which Panwar ruler founded the town of Tehri on 28 December 1815?",
+        "options_en": [
+          "Pradyumna Shah",
+          "Pratap Shah",
+          "Kirti Shah",
+          "Sudarshan Shah"
+        ],
+        "explanation_en": "Raja Sudarshan Shah founded Tehri on 28 December 1815 as the new capital of Tehri Garhwal."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-068",
+      "questionNo": 68,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "वर्ष 1857 की क्रांति के समय कुमाऊँ के ब्रिटिश कमिश्नर कौन थे?",
+      "questionType": "mcq",
+      "options": [
+        "ई. गार्डनर",
+        "सर हेनरी रैमजे",
+        "जॉर्ज विलियम ट्रेल",
+        "जे. एच. बैटन"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "सर हेनरी रैमजे",
+      "correct_answer": "B",
+      "explanation": "1857 की क्रांति के समय सर हेनरी रैमजे (कार्यकाल 1856–1884) कुमाऊँ के कमिश्नर थे, जिन्हें 'कुमाऊँ का बेताज बादशाह' कहा जाता था।",
+      "topic": "ब्रिटिश शासनकाल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who was the British Commissioner of Kumaon during the Revolt of 1857?",
+        "options_en": [
+          "E. Gardner",
+          "Sir Henry Ramsay",
+          "George William Traill",
+          "J. H. Batten"
+        ],
+        "explanation_en": "Sir Henry Ramsay (1856–1884), known as the 'King of Kumaon', was the Commissioner during the 1857 Revolt."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-069",
+      "questionNo": 69,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड से प्रकाशित होने वाला प्रथम समाचार पत्र 'द हिल्स' (1842) किस स्थान से निकला था?",
+      "questionType": "mcq",
+      "options": [
+        "नैनीताल",
+        "मसूरी",
+        "अल्मोड़ा",
+        "देहरादून"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "मसूरी",
+      "correct_answer": "B",
+      "explanation": "अंग्रेजी समाचार पत्र 'द हिल्स' (The Hills) का प्रकाशन 1842 में जॉन मैकिनन द्वारा मसूरी से किया गया था।",
+      "topic": "उत्तराखण्ड में पत्रकारिता",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "From which place was 'The Hills' (1842), the first newspaper from Uttarakhand, published?",
+        "options_en": [
+          "Nainital",
+          "Mussoorie",
+          "Almora",
+          "Dehradun"
+        ],
+        "explanation_en": "'The Hills' was published in 1842 from Mussoorie by John Mackinnon."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-070",
+      "questionNo": 70,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "वर्ष 1871 में प्रकाशित 'अल्मोड़ा अखबार' के प्रथम संपादक कौन थे?",
+      "questionType": "mcq",
+      "options": [
+        "बद्रीदत्त पाण्डेय",
+        "सदानंद सनवाल",
+        "जीवानंद जोशी",
+        "बुद्धिबल्लभ पंत"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "बुद्धिबल्लभ पंत",
+      "correct_answer": "D",
+      "explanation": "1871 में डिबेटिंग क्लब के प्रयास से शुरू हुए 'अल्मोड़ा अखबार' के प्रथम संपादक बुद्धिबल्लभ पंत थे।",
+      "topic": "उत्तराखण्ड में पत्रकारिता",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Who was the first editor of 'Almora Akhbar' started in 1871?",
+        "options_en": [
+          "Badri Datt Pande",
+          "Sadanand Sanwal",
+          "Jeevanand Joshi",
+          "Buddhi Ballabh Pant"
+        ],
+        "explanation_en": "Buddhi Ballabh Pant was the first editor of 'Almora Akhbar' launched in 1871."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-071",
+      "questionNo": 71,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड में 'कुमाऊँ परिषद' की स्थापना किस वर्ष की गई थी?",
+      "questionType": "mcq",
+      "options": [
+        "1916",
+        "1912",
+        "1918",
+        "1920"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "1916",
+      "correct_answer": "A",
+      "explanation": "कुमाऊँ परिषद की स्थापना सितंबर 1916 में नैनीताल में हुई थी और इसका प्रथम अधिवेशन 1917 में अल्मोड़ा में जयदत्त जोशी की अध्यक्षता में हुआ।",
+      "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which year was the 'Kumaon Parishad' established in Uttarakhand?",
+        "options_en": [
+          "1916",
+          "1912",
+          "1918",
+          "1920"
+        ],
+        "explanation_en": "The Kumaon Parishad was formed in 1916 in Nainital to address regional political and social issues."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-072",
+      "questionNo": 72,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "टिहरी रियासत में प्रसिद्ध 'तिलाड़ी कांड' (रवाईं कांड) किस तिथि को घटित हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "23 अप्रैल 1930",
+        "13 अप्रैल 1930",
+        "30 मई 1930",
+        "25 जुलाई 1930"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "30 मई 1930",
+      "correct_answer": "C",
+      "explanation": "30 मई 1930 को रवाईं क्षेत्र के तिलाड़ी मैदान में वन अधिकारों हेतु एकत्र किसानों पर दीवान चक्रधर जुयाल के आदेश से गोली चलाई गई थी।",
+      "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date did the historic 'Tiladi Incident' (Rawain Massacre) occur in Tehri Riyasat?",
+        "options_en": [
+          "23 April 1930",
+          "13 April 1930",
+          "30 May 1930",
+          "25 July 1930"
+        ],
+        "explanation_en": "The Tiladi Incident occurred on 30 May 1930 when Tehri forces fired on protesting villagers."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-073",
+      "questionNo": 73,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "महात्मा गांधी द्वारा 'कुमाऊँ का बारदोली' कहा गया 'सल्ट (खुमाड़) कांड' किस तिथि को हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "8 अगस्त 1942",
+        "18 अगस्त 1942",
+        "25 अगस्त 1942",
+        "5 सितंबर 1942"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "5 सितंबर 1942",
+      "correct_answer": "D",
+      "explanation": "भारत छोड़ो आंदोलन के दौरान 5 सितंबर 1942 को अल्मोड़ा के सल्ट (खुमाड़) में गोलीकांड हुआ, जिसमें गंगाराम व खीमादेव शहीद हुए थे।",
+      "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date did the 'Salt (Khumad) Incident', called the 'Bardoli of Kumaon' by Mahatma Gandhi, take place?",
+        "options_en": [
+          "8 August 1942",
+          "18 August 1942",
+          "25 August 1942",
+          "5 September 1942"
+        ],
+        "explanation_en": "The Salt Incident occurred on 5 September 1942 during the Quit India Movement in Almora."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-074",
+      "questionNo": 74,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "टिहरी रियासत में 84 दिनों की ऐतिहासिक भूख हड़ताल के पश्चात 25 जुलाई 1944 को किस क्रांतिकारी का बलिदान हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "नागेंद्र सकलानी",
+        "मोलू भरदारी",
+        "श्रीदेव सुमन",
+        "इंद्रमणि बडोनी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "श्रीदेव सुमन",
+      "correct_answer": "C",
+      "explanation": "टिहरी राज्य प्रजामंडल के संस्थापक श्रीदेव सुमन ने नागरिक अधिकारों हेतु 84 दिनों का आमरण अनशन किया और 25 जुलाई 1944 को शहीद हो गए।",
+      "topic": "उत्तराखण्ड स्वतंत्रता संग्राम",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which revolutionary attained martyrdom on 25 July 1944 after an 84-day hunger strike in Tehri Riyasat?",
+        "options_en": [
+          "Nagendra Saklani",
+          "Molu Bhardari",
+          "Sridev Suman",
+          "Indramani Badoni"
+        ],
+        "explanation_en": "Sridev Suman, founder of the Tehri Rajya Praja Mandal, died on 25 July 1944 after an 84-day hunger strike."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-075",
+      "questionNo": 75,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड राज्य आंदोलन के दौरान 'खटीमा गोलीकांड' किस तिथि को घटित हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "2 सितंबर 1994",
+        "1 सितंबर 1994",
+        "2 अक्टूबर 1994",
+        "10 नवंबर 1995"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "1 सितंबर 1994",
+      "correct_answer": "B",
+      "explanation": "1 सितंबर 1994 को खटीमा गोलीकांड, 2 सितंबर 1994 को मसूरी गोलीकांड तथा 2 अक्टूबर 1994 को रामपुर तिराहा (मुजफ्फरनगर) कांड हुआ था।",
+      "topic": "उत्तराखण्ड राज्य आंदोलन",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date did the 'Khatima Firing Incident' take place during the Uttarakhand statehood movement?",
+        "options_en": [
+          "2 September 1994",
+          "1 September 1994",
+          "2 October 1994",
+          "10 November 1995"
+        ],
+        "explanation_en": "The Khatima firing took place on 1 September 1994, followed by Mussoorie (2 Sep) and Rampur Tiraha (2 Oct)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-076",
+      "questionNo": 76,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड राज्य आंदोलन के दौरान 'मुजफ्फरनगर (रामपुर तिराहा) कांड' किस तिथि को हुआ था?",
+      "questionType": "mcq",
+      "options": [
+        "2 अक्टूबर 1994",
+        "1 सितंबर 1994",
+        "2 सितंबर 1994",
+        "15 अगस्त 1994"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "2 अक्टूबर 1994",
+      "correct_answer": "A",
+      "explanation": "दिल्ली रैली में जा रहे उत्तराखण्ड आंदोलनकारियों पर 2 अक्टूबर 1994 को मुजफ्फरनगर के रामपुर तिराहा में पुलिस गोलीबारी हुई थी।",
+      "topic": "उत्तराखण्ड राज्य आंदोलन",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "On which date did the 'Muzaffarnagar (Rampur Tiraha) Incident' occur during the Uttarakhand statehood movement?",
+        "options_en": [
+          "2 October 1994",
+          "1 September 1994",
+          "2 September 1994",
+          "15 August 1994"
+        ],
+        "explanation_en": "The Rampur Tiraha (Muzaffarnagar) incident took place on 2 October 1994."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-077",
+      "questionNo": 77,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "हिमालय के प्रादेशिक विभाजन के अनुसार 'कुमाऊँ हिमालय' का विस्तार किन दो नदियों के मध्य है?",
+      "questionType": "mcq",
+      "options": [
+        "सतलज और काली नदी",
+        "सिंधु और सतलज नदी",
+        "काली और तीस्ता नदी",
+        "तीस्ता और दिहांग नदी"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "सतलज और काली नदी",
+      "correct_answer": "A",
+      "explanation": "सर सिडनी बुरार्ड के प्रादेशिक विभाजन के अनुसार सतलज से काली नदी के मध्य लगभग 320 किमी का भाग 'कुमाऊँ हिमालय' कहलाता है।",
+      "topic": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "According to the regional division of the Himalayas, 'Kumaon Himalaya' lies between which two rivers?",
+        "options_en": [
+          "Satluj and Kali rivers",
+          "Indus and Satluj rivers",
+          "Kali and Teesta rivers",
+          "Teesta and Dihang rivers"
+        ],
+        "explanation_en": "Kumaon Himalaya stretches about 320 km between the Satluj and Kali rivers."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-078",
+      "questionNo": 78,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड के कुल कितने जिले अंतरराष्ट्रीय सीमा (चीन एवं नेपाल) को स्पर्श करते हैं?",
+      "questionType": "mcq",
+      "options": [
+        "3 जिले",
+        "4 जिले",
+        "5 जिले",
+        "6 जिले"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "5 जिले",
+      "correct_answer": "C",
+      "explanation": "उत्तराखण्ड के 5 जिले अंतरराष्ट्रीय सीमा बनाते हैं: उत्तरकाशी, चमोली, पिथौरागढ़ (चीन से) तथा पिथौरागढ़, चंपावत, ऊधमसिंह नगर (नेपाल से)।",
+      "topic": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "How many districts of Uttarakhand share an international border (with China or Nepal)?",
+        "options_en": [
+          "3 districts",
+          "4 districts",
+          "5 districts",
+          "6 districts"
+        ],
+        "explanation_en": "Five districts touch international borders: Uttarkashi, Chamoli, Pithoragarh, Champawat, and Udham Singh Nagar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-079",
+      "questionNo": 79,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड का कौन-सा एकमात्र जिला चीन (तिब्बत) और नेपाल दोनों देशों के साथ अंतरराष्ट्रीय सीमा साझा करता है?",
+      "questionType": "mcq",
+      "options": [
+        "चमोली",
+        "पिथौरागढ़",
+        "चंपावत",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "पिथौरागढ़",
+      "correct_answer": "B",
+      "explanation": "पिथौरागढ़ उत्तराखण्ड का एकमात्र जिला है जिसकी अंतरराष्ट्रीय सीमा उत्तर में चीन (तिब्बत) तथा पूर्व में नेपाल दोनों से लगती है।",
+      "topic": "उत्तराखण्ड का भूगोल",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which is the only district of Uttarakhand that shares international borders with both China (Tibet) and Nepal?",
+        "options_en": [
+          "Chamoli",
+          "Pithoragarh",
+          "Champawat",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Pithoragarh borders Tibet (China) to the north and Nepal to the east."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-080",
+      "questionNo": 80,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "पंचप्रयाग में से 'कर्णप्रयाग' किन दो नदियों का संगम स्थल है?",
+      "questionType": "mcq",
+      "options": [
+        "अलकनंदा और नंदाकिनी",
+        "अलकनंदा और मंदाकिनी",
+        "अलकनंदा और धौलीगंगा",
+        "अलकनंदा और पिंडर"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "अलकनंदा और पिंडर",
+      "correct_answer": "D",
+      "explanation": "कर्णप्रयाग (चमोली) में अलकनंदा और पिंडारी ग्लेशियर से निकलने वाली पिंडर (कर्णगंगा) नदी का संगम होता है।",
+      "topic": "उत्तराखण्ड की नदियाँ",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Among the Panch Prayags, 'Karnaprayag' is the confluence of which two rivers?",
+        "options_en": [
+          "Alaknanda and Nandakini",
+          "Alaknanda and Mandakini",
+          "Alaknanda and Dhauliganga",
+          "Alaknanda and Pindar"
+        ],
+        "explanation_en": "Karnaprayag in Chamoli is the confluence of the Alaknanda and Pindar rivers."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-081",
+      "questionNo": 81,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "'विष्णुप्रयाग' में अलकनंदा नदी से कौन-सी नदी आकर मिलती है?",
+      "questionType": "mcq",
+      "options": [
+        "पश्चिमी धौलीगंगा",
+        "नंदाकिनी",
+        "पिंडर",
+        "मंदाकिनी"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "पश्चिमी धौलीगंगा",
+      "correct_answer": "A",
+      "explanation": "पंचप्रयाग के प्रथम प्रयाग विष्णुप्रयाग (चमोली) में अलकनंदा और पश्चिमी धौलीगंगा का संगम होता है।",
+      "topic": "उत्तराखण्ड की नदियाँ",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which river joins the Alaknanda at 'Vishnuprayag'?",
+        "options_en": [
+          "Western Dhauliganga",
+          "Nandakini",
+          "Pindar",
+          "Mandakini"
+        ],
+        "explanation_en": "At Vishnuprayag, the Western Dhauliganga meets the Alaknanda River."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-082",
+      "questionNo": 82,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड राज्य के भीतर प्रवाहित होने वाली सबसे लंबी नदी कौन-सी है?",
+      "questionType": "mcq",
+      "options": [
+        "भागीरथी",
+        "काली नदी",
+        "अलकनंदा",
+        "कोसी नदी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "काली नदी",
+      "correct_answer": "B",
+      "explanation": "काली नदी (शारदा) की उत्तराखण्ड में लंबाई लगभग 252 किमी है, जो राज्य की सबसे लंबी नदी है। इसके बाद भागीरथी (205 किमी) और अलकनंदा (195 किमी) हैं।",
+      "topic": "उत्तराखण्ड की नदियाँ",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which is the longest river flowing within the state of Uttarakhand?",
+        "options_en": [
+          "Bhagirathi",
+          "Kali River",
+          "Alaknanda",
+          "Kosi River"
+        ],
+        "explanation_en": "The Kali River (252 km within Uttarakhand) is the longest river in the state, followed by Bhagirathi (205 km) and Alaknanda (195 km)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-083",
+      "questionNo": 83,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "प्राचीन मानव कंकालों के कारण 'रहस्यमयी ताल' के नाम से प्रसिद्ध 'रूपकुंड' किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "उत्तरकाशी",
+        "पिथौरागढ़",
+        "चमोली",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "चमोली",
+      "correct_answer": "C",
+      "explanation": "रूपकुंड चमोली जिले में त्रिशूल पर्वत की तलहटी में स्थित उच्च हिमालयी झील है, जिसे 'कंकाल झील' भी कहा जाता है।",
+      "topic": "उत्तराखण्ड के ताल एवं झीलें",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district is 'Roopkund', known as the Mystery Lake or Skeleton Lake, located?",
+        "options_en": [
+          "Uttarkashi",
+          "Pithoragarh",
+          "Chamoli",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Roopkund is a high-altitude glacial lake in Chamoli district famous for ancient skeletal remains."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-084",
+      "questionNo": 84,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "छह कोनों वाली सुंदर झील 'डोडीताल' उत्तराखण्ड के किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "टिहरी गढ़वाल",
+        "चमोली",
+        "नैनीताल",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "उत्तरकाशी",
+      "correct_answer": "D",
+      "explanation": "डोडीताल उत्तरकाशी जिले में स्थित एक छह कोनों वाली झील है, जहाँ से असी गंगा नदी निकलती है।",
+      "topic": "उत्तराखण्ड के ताल एवं झीलें",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is the six-cornered lake 'Dodital' located?",
+        "options_en": [
+          "Tehri Garhwal",
+          "Chamoli",
+          "Nainital",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Dodital is located in Uttarkashi district and is the source of the Asi Ganga river."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-085",
+      "questionNo": 85,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "मसूरी के निकट स्थित प्रसिद्ध 'केम्पटी जलप्रपात' (Kempty Falls) प्रशासनिक रूप से किस जिले में आता है?",
+      "questionType": "mcq",
+      "options": [
+        "देहरादून",
+        "पौड़ी गढ़वाल",
+        "टिहरी गढ़वाल",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "टिहरी गढ़वाल",
+      "correct_answer": "C",
+      "explanation": "यद्यपि केम्पटी जलप्रपात मसूरी के निकट है, किंतु प्रशासनिक रूप से यह टिहरी गढ़वाल जिले (जौनपुर ब्लॉक) के अंतर्गत आता है।",
+      "topic": "उत्तराखण्ड का भूगोल",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "The famous 'Kempty Falls' near Mussoorie falls administratively in which district?",
+        "options_en": [
+          "Dehradun",
+          "Pauri Garhwal",
+          "Tehri Garhwal",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Although close to Mussoorie, Kempty Falls lies administratively within Tehri Garhwal district."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-086",
+      "questionNo": 86,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "वर्ष 1983 में स्थापित 'राजाजी राष्ट्रीय उद्यान' का विस्तार उत्तराखण्ड के किन तीन जिलों में है?",
+      "questionType": "mcq",
+      "options": [
+        "देहरादून, हरिद्वार और पौड़ी गढ़वाल",
+        "नैनीताल, पौड़ी और अल्मोड़ा",
+        "देहरादून, टिहरी और उत्तरकाशी",
+        "हरिद्वार, ऊधमसिंह नगर और नैनीताल"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "देहरादून, हरिद्वार और पौड़ी गढ़वाल",
+      "correct_answer": "A",
+      "explanation": "राजाजी, मोतीचूर और चीला अभयारण्यों को मिलाकर 1983 में स्थापित राजाजी राष्ट्रीय उद्यान देहरादून, हरिद्वार और पौड़ी गढ़वाल जिलों में फैला है।",
+      "topic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Established in 1983, 'Rajaji National Park' spans across which three districts of Uttarakhand?",
+        "options_en": [
+          "Dehradun, Haridwar, and Pauri Garhwal",
+          "Nainital, Pauri, and Almora",
+          "Dehradun, Tehri, and Uttarkashi",
+          "Haridwar, Udham Singh Nagar, and Nainital"
+        ],
+        "explanation_en": "Rajaji National Park spreads across Dehradun, Haridwar, and Pauri Garhwal districts."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-087",
+      "questionNo": 87,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "क्षेत्रफल की दृष्टि से उत्तराखण्ड का सबसे बड़ा राष्ट्रीय उद्यान 'गंगोत्री राष्ट्रीय उद्यान' किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "चमोली",
+        "रुद्रप्रयाग",
+        "टिहरी गढ़वाल",
+        "उत्तरकाशी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "उत्तरकाशी",
+      "correct_answer": "D",
+      "explanation": "1989 में स्थापित गंगोत्री राष्ट्रीय उद्यान (2,390 वर्ग किमी) उत्तरकाशी जिले में स्थित है और यह राज्य का सबसे बड़ा राष्ट्रीय उद्यान है।",
+      "topic": "राष्ट्रीय उद्यान एवं अभयारण्य",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district is 'Gangotri National Park', the largest national park in Uttarakhand by area, located?",
+        "options_en": [
+          "Chamoli",
+          "Rudraprayag",
+          "Tehri Garhwal",
+          "Uttarkashi"
+        ],
+        "explanation_en": "Gangotri National Park (2,390 sq km), established in 1989, is located in Uttarkashi district."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-088",
+      "questionNo": 88,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड का प्रसिद्ध अल्पाइन घास का मैदान 'बेदनी बुग्याल' किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "उत्तरकाशी",
+        "चमोली",
+        "पिथौरागढ़",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "चमोली",
+      "correct_answer": "B",
+      "explanation": "बेदनी बुग्याल चमोली जिले में रूपकुंड मार्ग पर स्थित है और यह राज्य के सबसे बड़े व सुंदर बुग्यालों में से एक है।",
+      "topic": "उत्तराखण्ड के बुग्याल",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district is the famous alpine meadow 'Bedni Bugyal' located?",
+        "options_en": [
+          "Uttarkashi",
+          "Chamoli",
+          "Pithoragarh",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Bedni Bugyal is situated in Chamoli district along the trekking route to Roopkund."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-089",
+      "questionNo": 89,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "'माणा दर्रा' (डूंगरीला दर्रा) उत्तराखण्ड के किस जिले को तिब्बत से जोड़ता है?",
+      "questionType": "mcq",
+      "options": [
+        "पिथौरागढ़",
+        "चमोली",
+        "उत्तरकाशी",
+        "बागेश्वर"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "चमोली",
+      "correct_answer": "B",
+      "explanation": "माणा दर्रा (तथा नीति व किंगरी-बिंगरी दर्रे) चमोली जिले को तिब्बत से जोड़ते हैं।",
+      "topic": "उत्तराखण्ड के दर्रे",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "'Mana Pass' (Dungri La) connects which district of Uttarakhand with Tibet?",
+        "options_en": [
+          "Pithoragarh",
+          "Chamoli",
+          "Uttarkashi",
+          "Bageshwar"
+        ],
+        "explanation_en": "Mana Pass (along with Niti Pass) connects Chamoli district with Tibet."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-090",
+      "questionNo": 90,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड की किस जनजाति को 'वनरौत' या 'जंगल के राजा' के नाम से जाना जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "थारू",
+        "बोक्सा",
+        "भोटिया",
+        "राजी"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "राजी",
+      "correct_answer": "D",
+      "explanation": "पिथौरागढ़ जिले में मुख्यतः निवास करने वाली राजी जनजाति को 'वनरौत' या 'जंगल का राजा' कहा जाता है। यह राज्य की सबसे कम जनसंख्या वाली जनजाति है।",
+      "topic": "उत्तराखण्ड की जनजातियाँ",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which tribe of Uttarakhand is known as 'Vanraut' or 'King of the Forest'?",
+        "options_en": [
+          "Tharu",
+          "Boksa",
+          "Bhotiya",
+          "Raji"
+        ],
+        "explanation_en": "The Raji tribe, concentrated mainly in Pithoragarh, is known as 'Vanraut' and is the smallest tribal group in Uttarakhand."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-091",
+      "questionNo": 91,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "जौनसारी जनजाति का प्रमुख त्योहार 'बिस्सू' किस माह में मनाया जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "वैशाख (अप्रैल)",
+        "माघ (जनवरी)",
+        "श्रावण (जुलाई)",
+        "कार्तिक (नवंबर)"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "वैशाख (अप्रैल)",
+      "correct_answer": "A",
+      "explanation": "बिस्सू जौनसारी जनजाति का सबसे बड़ा उत्सव है, जो वैशाख माह (अप्रैल) में फसल कटाई के उपलक्ष्य में मनाया जाता है।",
+      "topic": "उत्तराखण्ड की जनजातियाँ",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which month is 'Bissu', a major festival of the Jaunsari tribe, celebrated?",
+        "options_en": [
+          "Vaishakh (April)",
+          "Magh (January)",
+          "Shravan (July)",
+          "Kartik (November)"
+        ],
+        "explanation_en": "Bissu is celebrated in the month of Vaishakh (April) by the Jaunsari tribe to mark the harvest."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-092",
+      "questionNo": 92,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "मकर संक्रांति के अवसर पर प्रसिद्ध 'उत्तरायणी मेला' मुख्यतः किस स्थान पर आयोजित होता है?",
+      "questionType": "mcq",
+      "options": [
+        "हरिद्वार",
+        "चंपावत",
+        "बागेश्वर",
+        "गौचर"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "बागेश्वर",
+      "correct_answer": "C",
+      "explanation": "बागेश्वर में सरयू और गोमती नदियों के संगम पर प्रतिवर्ष मकर संक्रांति को ऐतिहासिक उत्तरायणी मेला लगता है।",
+      "topic": "मेले एवं उत्सव",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "At which place is the famous 'Uttarayani Fair' primarily held on Makar Sankranti?",
+        "options_en": [
+          "Haridwar",
+          "Champawat",
+          "Bageshwar",
+          "Gauchar"
+        ],
+        "explanation_en": "The Uttarayani Fair is held every Makar Sankranti at the confluence of the Saryu and Gomti rivers in Bageshwar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-093",
+      "questionNo": 93,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "कुमाऊँ क्षेत्र की पारंपरिक लोकचित्रकला शैली (जो त्योहारों व शुभ अवसरों पर देहरी और आँगन में बनाई जाती है) क्या कहलाती है?",
+      "questionType": "mcq",
+      "options": [
+        "थापा",
+        "पट्टचित्र",
+        "मधुबनी",
+        "ऐपण"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "ऐपण",
+      "correct_answer": "D",
+      "explanation": "'ऐपण' उत्तराखण्ड (विशेषतः कुमाऊँ) की पारंपरिक लोकचित्रकला है, जिसे गेरू और चावल के घोल (बिस्वार) से बनाया जाता है। इसे GI टैग भी प्राप्त है।",
+      "topic": "लोक संस्कृति एवं कला",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "What is the traditional folk art form of the Kumaon region drawn on thresholds and courtyards during auspicious occasions called?",
+        "options_en": [
+          "Thapa",
+          "Pattachitra",
+          "Madhubani",
+          "Aipan"
+        ],
+        "explanation_en": "Aipan is Uttarakhand's GI-tagged traditional ritual folk art made with red ochre (geru) and rice paste (biswar)."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-094",
+      "questionNo": 94,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "'थड़िया', 'चौफुला' और 'झुमैलो' मुख्यतः उत्तराखण्ड के किस क्षेत्र के प्रमुख लोकनृत्य हैं?",
+      "questionType": "mcq",
+      "options": [
+        "जौनसार क्षेत्र",
+        "तराई क्षेत्र",
+        "गढ़वाल क्षेत्र",
+        "भाबर क्षेत्र"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "गढ़वाल क्षेत्र",
+      "correct_answer": "C",
+      "explanation": "थड़िया, चौफुला और झुमैलो गढ़वाल क्षेत्र के प्रमुख पारंपरिक लोकनृत्य एवं लोकगीत हैं, जबकि छोलिया कुमाऊँ का प्रसिद्ध युद्ध नृत्य है।",
+      "topic": "लोक संस्कृति एवं नृत्य",
+      "difficulty": "medium",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "'Thadiya', 'Chaufala', and 'Jhumailo' are prominent folk dances primarily of which region of Uttarakhand?",
+        "options_en": [
+          "Jaunsar region",
+          "Terai region",
+          "Garhwal region",
+          "Bhabar region"
+        ],
+        "explanation_en": "Thadiya, Chaufala, and Jhumailo are traditional folk dances of the Garhwal region."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-095",
+      "questionNo": 95,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "प्रसिद्ध चूना-पत्थर गुफा मंदिर 'पाताल भुवनेश्वर' उत्तराखण्ड के किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "अल्मोड़ा",
+        "पिथौरागढ़",
+        "बागेश्वर",
+        "चंपावत"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "पिथौरागढ़",
+      "correct_answer": "B",
+      "explanation": "पाताल भुवनेश्वर गुफा मंदिर पिथौरागढ़ जिले की गंगोलीहाट तहसील में स्थित एक प्रसिद्ध पौराणिक शैव तीर्थ है।",
+      "topic": "उत्तराखण्ड के मंदिर",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is the famous limestone cave temple 'Patal Bhuvaneshwar' located?",
+        "options_en": [
+          "Almora",
+          "Pithoragarh",
+          "Bageshwar",
+          "Champawat"
+        ],
+        "explanation_en": "Patal Bhuvaneshwar is a renowned limestone cave temple located in Gangolihat tehsil of Pithoragarh district."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-096",
+      "questionNo": 96,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "124 छोटे-बड़े प्राचीन मंदिरों वाला प्रसिद्ध 'जागेश्वर धाम' उत्तराखण्ड के किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "अल्मोड़ा",
+        "बागेश्वर",
+        "चमोली",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "अल्मोड़ा",
+      "correct_answer": "A",
+      "explanation": "जागेश्वर मंदिर समूह अल्मोड़ा जिले में जटागंगा नदी के किनारे स्थित है। यह उत्तराखण्ड का सबसे बड़ा मंदिर समूह है।",
+      "topic": "उत्तराखण्ड के मंदिर",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is the famous 'Jageshwar Dham', comprising 124 ancient temples, located?",
+        "options_en": [
+          "Almora",
+          "Bageshwar",
+          "Chamoli",
+          "Rudraprayag"
+        ],
+        "explanation_en": "Jageshwar Dham is located along the Jataganga river in Almora district and is Uttarakhand's largest temple complex."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-097",
+      "questionNo": 97,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "प्रसिद्ध 'टपकेश्वर महादेव मंदिर' उत्तराखण्ड के किस जिले में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "देहरादून",
+        "हरिद्वार",
+        "पौड़ी गढ़वाल",
+        "टिहरी गढ़वाल"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "देहरादून",
+      "correct_answer": "A",
+      "explanation": "टपकेश्वर महादेव मंदिर देहरादून में देवधारा (तमसा/टोंस की सहायक धारा) के तट पर स्थित प्रसिद्ध गुफा शिव मंदिर है।",
+      "topic": "उत्तराखण्ड के मंदिर",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is the famous 'Tapkeshwar Mahadev Temple' located?",
+        "options_en": [
+          "Dehradun",
+          "Haridwar",
+          "Pauri Garhwal",
+          "Tehri Garhwal"
+        ],
+        "explanation_en": "Tapkeshwar Mahadev Temple is a famous cave shrine of Lord Shiva located in Dehradun."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-098",
+      "questionNo": 98,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड का राज्य पुष्प 'ब्रह्मकमल' (Saussurea obvallata) वनस्पति विज्ञान के किस कुल (Family) से संबंधित है?",
+      "questionType": "mcq",
+      "options": [
+        "रोजेसी (Rosaceae)",
+        "फैबेसी (Fabaceae)",
+        "एस्टरेसी (Asteraceae)",
+        "सोलेनेसी (Solanaceae)"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "एस्टरेसी (Asteraceae)",
+      "correct_answer": "C",
+      "explanation": "ब्रह्मकमल (स्थानीय नाम 'कौल पद्म') एस्टरेसी (Asteraceae) कुल का पौधा है, जो मुख्यतः 4,800 से 6,000 मीटर की ऊँचाई पर पाया जाता है।",
+      "topic": "उत्तराखण्ड राज्य प्रतीक",
+      "difficulty": "hard",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Uttarakhand's state flower 'Brahmakamal' (Saussurea obvallata) belongs to which botanical family?",
+        "options_en": [
+          "Rosaceae",
+          "Fabaceae",
+          "Asteraceae",
+          "Solanaceae"
+        ],
+        "explanation_en": "Brahmakamal (Saussurea obvallata) belongs to the Asteraceae family."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-099",
+      "questionNo": 99,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड लोक सेवा आयोग (UKPSC) का मुख्यालय किस नगर में स्थित है?",
+      "questionType": "mcq",
+      "options": [
+        "देहरादून",
+        "हरिद्वार",
+        "नैनीताल",
+        "हल्द्वानी"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "हरिद्वार",
+      "correct_answer": "B",
+      "explanation": "उत्तराखण्ड लोक सेवा आयोग (UKPSC) की स्थापना अप्रैल 2001 में हुई थी और इसका मुख्यालय हरिद्वार (गुरुकुल कांगड़ी) में स्थित है।",
+      "topic": "उत्तराखण्ड प्रशासन",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "In which city is the headquarters of the Uttarakhand Public Service Commission (UKPSC) located?",
+        "options_en": [
+          "Dehradun",
+          "Haridwar",
+          "Nainital",
+          "Haldwani"
+        ],
+        "explanation_en": "UKPSC was established in April 2001 with its headquarters in Haridwar."
+      }
+    },
+    {
+      "uuid": "uk-police-m02-100",
+      "questionNo": 100,
+      "postId": "uk_police_constable",
+      "examId": "uk_police_constable",
+      "subjectId": "uttarakhand_gk",
+      "question": "उत्तराखण्ड के किस नगर को 'विश्व की योग राजधानी' के रूप में जाना जाता है?",
+      "questionType": "mcq",
+      "options": [
+        "हरिद्वार",
+        "अल्मोड़ा",
+        "उत्तरकाशी",
+        "ऋषिकेश"
+      ],
+      "correctIndex": 3,
+      "correctAnswer": "ऋषिकेश",
+      "correct_answer": "D",
+      "explanation": "गंगा नदी के तट पर स्थित ऋषिकेश को 'विश्व की योग राजधानी' (Yoga Capital of the World) तथा 'संत नगरी' के रूप में जाना जाता है।",
+      "topic": "उत्तराखण्ड के प्रमुख नगर",
+      "difficulty": "easy",
+      "marks": 1,
+      "negativeMarks": 0.25,
+      "extra_data": {
+        "question_en": "Which city in Uttarakhand is globally known as the 'Yoga Capital of the World'?",
+        "options_en": [
+          "Haridwar",
+          "Almora",
+          "Uttarkashi",
+          "Rishikesh"
+        ],
+        "explanation_en": "Rishikesh, situated on the banks of the Ganga, is internationally renowned as the Yoga Capital of the World."
+      }
+    }
+  ],
+  "post_id": "uk_police_constable",
+  "commission": "uksssc"
+}
