@@ -49,6 +49,8 @@ jobs:
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/v2/bank_manifest.json"
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/ukpsc_real_pyq_papers.json"
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/content_manifest.json"
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/questions_pack.sqlite.gz"
+          curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/pro_mocks_manifest.json"
           for f in *_questions.json; do
             curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/${f}" >/dev/null
           done
