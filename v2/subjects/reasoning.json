@@ -3766,7 +3766,7 @@
         "23"
       ],
       "correctIndex": 0,
-      "explanation": "16 अभाज्य संख्या नहीं है जबकि बाकी सभी अभाज्य हैं।",
+      "explanation": "16 विषम संख्या भी नहीं है और अभाज्य संख्या भी नहीं है (16 = 2⁴, सम एवं भाज्य), जबकि 23, 29 और 43 तीनों विषम तथा अभाज्य संख्याएँ हैं। दोनों ही आधारों (सम/विषम तथा अभाज्य/भाज्य) से विषम पद एक ही निकलता है — 16।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -6592,15 +6592,15 @@
       "topic": "रक्त संबंध, दिशा एवं दूरी"
     },
     {
-      "question": "एक महिला ने एक पुरुष का परिचय कराते हुए कहा, \"इनकी सास और मेरी सास आपस में माँ-बेटी हैं।\" वह पुरुष उस महिला से किस प्रकार संबंधित हो सकता है?",
+      "question": "एक महिला ने एक पुरुष की ओर इशारा करते हुए कहा, \"इनकी सास की इकलौती संतान मेरी सास हैं।\" वह पुरुष उस महिला से किस प्रकार संबंधित है?",
       "options": [
-        "ससुर / दामाद",
+        "ससुर",
         "भाई",
         "पति",
         "पुत्र"
       ],
       "correctIndex": 0,
-      "explanation": "महिला की सास उस पुरुष की सास की माँ है। अर्थात उस पुरुष का विवाह महिला की पुत्री से हुआ है या वे ससुर-दामाद की पीढ़ी के संबंध में हैं। यहाँ सही उत्तर दामाद या ससुर का विकल्प होगा।",
+      "explanation": "मान लीजिए महिला के पति H हैं। 'मेरी सास' = H की माँ (A)। अब उस पुरुष की सास की इकलौती संतान A है, अर्थात् उस पुरुष की पत्नी ही A है। इसलिए वह पुरुष A का पति है, और A, H की माँ है — अतः वह पुरुष H का पिता अर्थात् उस महिला का ससुर है।",
       "subCategory": "तर्कशक्ति",
       "difficulty": "medium",
       "questionType": "mcq",
@@ -6610,14 +6610,14 @@
         "Reasoning"
       ],
       "extra_data": {
-        "question_en": "Introducing a man, a woman said, \"His mother-in-law and my mother-in-law are mother and daughter respectively.\" How is the man related to the woman?",
+        "question_en": "Pointing to a man, a woman said, \"The only child of his mother-in-law is my mother-in-law.\" How is the man related to the woman?",
         "options_en": [
-          "Son-in-law / Father-in-law",
+          "Father-in-law",
           "Brother",
           "Husband",
           "Son"
         ],
-        "explanation_en": "The woman's mother-in-law is the mother of the man's mother-in-law. This forms a generation link where the man is son-in-law (or related via in-laws).",
+        "explanation_en": "Let the woman's husband be H. 'My mother-in-law' is H's mother (A). The man's mother-in-law has A as her only child, so the man's wife is A herself. Hence the man is A's husband, and since A is H's mother, the man is H's father — that is, the woman's father-in-law.",
         "raw_topic": "Reasoning"
       },
       "topic": "रक्त संबंध, दिशा एवं दूरी"

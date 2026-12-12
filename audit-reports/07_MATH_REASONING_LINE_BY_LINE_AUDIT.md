@@ -16,7 +16,7 @@ checked by hand. On top of the manual pass, six mechanical checks were run over 
 | Duplicate option *value* (e.g. `2/4` ≡ `1/2`) | **4 defects** | 0 |
 | Keyed option text absent from explanation | 0 | 39 (36 are formula/item-series cases, verified fine) |
 | Numeric answer implied by explanation ≠ keyed option | 0 real | 0 real |
-| `total_questions` field vs actual length | 524 = 524 ✅ | **525 ≠ 516 ❌** |
+| `total_questions` field vs actual length | 524 = 524 ✅ | 525 ≠ 516 → **fixed to 516** ✅ |
 
 ---
 
@@ -36,14 +36,25 @@ checked by hand. On top of the manual pass, six mechanical checks were run over 
    rule: each **row** sums to 15 ⇒ ? = 6, and to note explicitly that it is not a complete magic square.
    Key unchanged (6) — the answer was right, only the justification was wrong.
 
-3. **Q161 (`123a43a9`) — ambiguous, flagged not changed.** `16, 29, 43, 23 → odd one out`. Explanation says
-   "16 is not prime". But 16 is the only **even** number too, and 29/43/23 are all odd primes, so both the
-   "prime vs composite" rule and the "even vs odd" rule give 16. Answer is defensible; item is just
-   over-determined. Left as-is (changing it would be a rewrite, not a correction).
+3. **Q161 (`123a43a9`) — FIXED (explanation).** `16, 29, 43, 23 → odd one out`. The keyed answer 16 is
+   correct, but the old explanation only cited "16 is not prime" — and 16 is also the only **even** number
+   while 23/29/43 are all odd primes, so a candidate could not tell which rule was intended. Explanation now
+   states both grounds explicitly (16 = 2⁴, i.e. even *and* composite; the other three are odd *and* prime),
+   so both valid rules converge on the single answer 16 with no ambiguity. Answer/index unchanged.
 
-4. **Q284 (`dfa2cdcf`) — unclear option, flagged not changed.** The options include `ससुर / दामाद` as one
-   merged choice, and the relation ("इनकी सास और मेरी सास आपस में माँ-बेटी हैं") does not pin the man down to a
-   single relation. Recommended rewrite by the author, but no safe mechanical fix exists.
+4. **Q284 (`dfa2cdcf`) — FIXED (broken item rebuilt).** This one was genuinely unsolvable as written. The
+   statement was *"इनकी सास और मेरी सास आपस में माँ-बेटी हैं"* — that only establishes a mother-daughter link
+   between two in-laws, which fits **both** "daughter-in-law" and "father-in-law", so neither could be singled
+   out; and option A merged the two relations into one `ससुर / दामाद` choice, so even the merged option was not
+   uniquely derivable. Rebuilt as a determinate item:
+
+   - Stem: *"इनकी सास की इकलौती संतान मेरी सास हैं।"* / *"The only child of his mother-in-law is my
+     mother-in-law."*
+   - Options: `ससुर | भाई | पति | पुत्र` (merged option split; only `ससुर` survives the derivation).
+   - Derivation: woman's mother-in-law = H's mother (A); the man's mother-in-law's only child is A, so the
+     man's wife is A ⇒ the man is A's husband and H's father = the woman's father-in-law.
+   - Hindi + English question, options and explanation all rewritten; verified the new stem does not collide
+     with any of the other 515 Reasoning items.
 
 5. **Q515 (`d2dc4223`) — checked specifically, NOT a bug.** Option index 2 holds the text `"D"`, and the key is
    index 2, so the app displays "D". The Hindi explanation independently derives `D → E → F → A → C → B` and
@@ -104,4 +115,5 @@ checked by hand. On top of the manual pass, six mechanical checks were run over 
   changed here.
 - Only 5% of Math and 15% of Reasoning items carry English sidecars. That is a translation-coverage gap, not a
   wrong-answer defect; no keyed answer depends on it.
-- Q161 and Q284 above need an author decision, not an automated fix.
+- Q161 and Q284 were the two items previously left for author review; both are now fixed (see items 3 and 4
+  above). No open question-level defects remain in either bank.
