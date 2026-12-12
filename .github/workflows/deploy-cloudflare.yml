@@ -4,7 +4,20 @@ on:
   push:
     branches:
       - main
+    # Content pushes are handled (and deployed) by content_autopilot.yml, which
+    # rebuilds the v2 indexes + master_config.json and then publishes to Pages.
+    # Non-content changes (e.g. _headers, config edits) still deploy from here.
+    paths-ignore:
+      - 'v2/mocks/**'
+      - 'v2/subjects/**'
+      - '*_questions.json'
+      - 'scripts/autopilot_build.py'
   workflow_dispatch:
+
+# Shared with content_autopilot.yml so Cloudflare Pages deployments never race.
+concurrency:
+  group: cf-pages-deploy
+  cancel-in-progress: false
 
 jobs:
   deploy:
