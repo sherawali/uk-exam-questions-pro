@@ -12,6 +12,11 @@ on:
 permissions:
   contents: write
 
+# Shared with deploy-cloudflare.yml so Cloudflare Pages deployments never race.
+concurrency:
+  group: cf-pages-deploy
+  cancel-in-progress: false
+
 jobs:
   build-and-purge:
     runs-on: ubuntu-latest
@@ -47,3 +52,26 @@ jobs:
           for f in *_questions.json; do
             curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/${f}" >/dev/null
           done
+
+      # The rebuilt indexes are committed with [skip ci], so deploy-cloudflare.yml
+      # never runs for that commit. Deploy the fresh bundle from this run instead.
+      - name: Prepare Cloudflare Pages bundle (files <= 20MB)
+        run: |
+          mkdir -p cf_dist
+          rsync -a \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='audit-reports/' \
+            --exclude='scripts/' \
+            --exclude='cf_dist/' \
+            --exclude='README.md' \
+            --exclude='ukpsc_real_pyq_papers.json' \
+            ./ cf_dist/
+          find cf_dist -type f -size +20M -delete
+
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy cf_dist --project-name=uk-exam-questions-pro --branch=main
