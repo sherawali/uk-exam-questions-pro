@@ -3311,10 +3311,10 @@
       "extra_data": {
         "question_en": "The grains received by the government through FCI are distributed to the poor section of the society through ration shops. What are ration shops called?",
         "options_en": [
-          "fair price shop",
-          "lowest price shop",
-          "public shop",
-          "public shop"
+          "Fair price shop",
+          "Lowest price shop",
+          "Janata shop",
+          "Public shop"
         ],
         "explanation_en": "Fair Price Shop means a shop which has been licensed to distribute the essential commodities to ration cardholders under the Targeted Public Distribution System by an order issued under Section 3 of the Essential Commodities Act, 1955.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3417,13 +3417,13 @@
     {
       "question": "संकुचित मुद्रा M1 का सूत्र क्या है?",
       "options": [
-        "बैंकों की मांग जमा आरबीआई के साथ + अन्य जमा + बैंकों के साथ समय जमा",
-        "बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा + जनता द्वारा आयोजित मुद्रा नोट और सिक्के की राशि",
-        "आरबीआई के साथ बैंकों के अन्य जमा की +समय जमा",
-        "बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा"
+        "बैंकों में मांग जमा + बैंकों के साथ सावधि जमा + RBI के पास अन्य जमा",
+        "जनता के पास मुद्रा (नोट व सिक्के) + बैंकिंग प्रणाली में निवल मांग जमा + RBI के पास अन्य जमा",
+        "RBI के पास अन्य जमा + बैंकों के साथ सावधि जमा",
+        "बैंकों में मांग जमा + RBI के पास अन्य जमा"
       ],
       "correctIndex": 1,
-      "explanation": "सही उत्तर \"बैंकों की मांग जमा + आरबीआई के साथ अन्य जमा + जनता द्वारा आयोजित मुद्रा नोट और सिक्के की राशि\" है। यह प्रश्न राज्य लोक सेवा आयोग (UKPSC) परीक्षा के अद्यतन पाठ्यक्रम एवं तथ्यात्मक विश्लेषण पर आधारित है।",
+      "explanation": "संकुचित मुद्रा (M1) = जनता के पास मुद्रा (नोट व सिक्के) + बैंकिंग प्रणाली में निवल मांग जमा + RBI के पास अन्य जमा।",
       "subCategory": "भारतीय अर्थव्यवस्था",
       "questionType": "mcq",
       "uuid": "91cc04b2-4f37-4dc7-94d6-921134ae18a1",
@@ -3433,14 +3433,14 @@
         "Economics"
       ],
       "extra_data": {
-        "question_en": "What is the formula for compressed currency M1?",
+        "question_en": "What is the formula for narrow money (M1)?",
         "options_en": [
-          "Banks' Demand Deposits with RBI + Other Deposits + Time Deposits with Banks",
-          "Demand deposits of banks + other deposits with RBI + amount of currency notes and coins held by the public",
-          "+Time deposits of other banks with RBI",
-          "Demand deposits of banks + other deposits with RBI"
+          "Demand deposits with banks + Time deposits with banks + Other deposits with RBI",
+          "Currency notes and coins held by the public + Net demand deposits with the banking system + Other deposits with RBI",
+          "Other deposits with RBI + Time deposits with banks",
+          "Demand deposits with banks + Other deposits with RBI"
         ],
-        "explanation_en": "The correct answer is “Demand deposits of banks + other deposits with RBI + amount of currency notes and coins held by the public”. This question is based on the updated syllabus and factual analysis of State Public Service Commission (UKPSC) examination.",
+        "explanation_en": "Narrow money (M1) = Currency with the public (notes and coins) + Net demand deposits with the banking system + Other deposits with RBI.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
       },
       "topic": "मुद्रा, बैंकिंग व RBI"
@@ -3499,8 +3499,8 @@
         "options_en": [
           "Its face value is higher than its metallic value.",
           "Its metallic value is more than its face value.",
-          "none of these",
-          "Its metallic value and face value are same."
+          "Its metallic value and face value are same.",
+          "None of these"
         ],
         "explanation_en": "The correct answer is \"Its face value is greater than its metallic value.\" Is. This question is based on the updated syllabus and factual analysis of State Public Service Commission (UKPSC) examination.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3529,9 +3529,9 @@
         "question_en": "Which of the following statements is incorrect regarding Prime Loan Rate (PLR) in India?",
         "options_en": [
           "Loans are generally higher than the PLR",
-          "RBI has the sole authority to announce PLR ​​for public sector banks in India",
-          "none of these",
-          "This is the lowest rate of interest that the bank charges its best customers."
+          "RBI has the sole authority to announce PLR for public sector banks in India",
+          "This is the lowest rate of interest that the bank charges its best customers.",
+          "None of these"
         ],
         "explanation_en": "PLR is the rate at which a bank gives loans to its most reliable customers. Public sector banks can issue PLR ​​only with the permission of RBI.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3559,10 +3559,10 @@
       "extra_data": {
         "question_en": "Which government bears the expenses of Pradhan Mantri Gram Sadak Yojana?",
         "options_en": [
-          "state government",
+          "State government",
           "Central government",
-          "neither of the above",
-          "Both central government and state government"
+          "Both central government and state government",
+          "None of the above"
         ],
         "explanation_en": "Pradhan Mantri Gram Sadak Yojana is to provide roads to all the villages of India. It started in 2000. Its expenses are borne only by the central government.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3590,10 +3590,10 @@
       "extra_data": {
         "question_en": "What is SBI Gilts Limited primarily concerned with?",
         "options_en": [
-          "government protections",
-          "mutual fund",
-          "none of these",
-          "stock"
+          "Government securities",
+          "Mutual fund",
+          "Stock",
+          "None of these"
         ],
         "explanation_en": "SBI Gilts Limited is a government securities company. It was established on 7 March 1996.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3621,10 +3621,10 @@
       "extra_data": {
         "question_en": "A strategy that involves the concurrent buying and selling of identical or comparable securities in at least two markets in order to profit from variations in their prices is called?",
         "options_en": [
-          "none of these",
-          "business block",
-          "panchayat",
-          "financial intermediation"
+          "Business block",
+          "Panchayat",
+          "Financial intermediation",
+          "None of these"
         ],
         "explanation_en": "The correct answer is \"Panchayat\". This question is based on the updated syllabus and factual analysis of State Public Service Commission (UKPSC) examination.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3714,10 +3714,10 @@
       "extra_data": {
         "question_en": "What is the definition of dynamic tax?",
         "options_en": [
-          "rate of tax increase for increased value or quantity",
-          "none of these",
-          "these two",
-          "Surcharge on taxes for development works"
+          "Rate of tax increase for increased value or quantity",
+          "Both of these",
+          "Surcharge on taxes for development works",
+          "None of these"
         ],
         "explanation_en": "A dynamic tax is obtained by adding the rate of tax increase to the tax for the increased price or quantity.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3745,10 +3745,10 @@
       "extra_data": {
         "question_en": "Pollution generated by a factory comes under which of the following?",
         "options_en": [
-          "none of these",
-          "fixed cost",
-          "social cost",
-          "variable cost"
+          "Fixed cost",
+          "Social cost",
+          "Variable cost",
+          "None of these"
         ],
         "explanation_en": "Factory pollution comes at a social cost.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3776,10 +3776,10 @@
       "extra_data": {
         "question_en": "A system in which a society consisting of many farmers owns land that is divided into small holdings and then leased to individual members of the society is which of the following?",
         "options_en": [
-          "none of these",
-          "cooperative joint farming",
-          "cooperative tenant farming",
-          "cooperative collective farming"
+          "Cooperative joint farming",
+          "Cooperative tenant farming",
+          "Cooperative collective farming",
+          "None of these"
         ],
         "explanation_en": "The correct answer is “Cooperative Tenant Farming”. This question is based on the updated syllabus and factual analysis of State Public Service Commission (UKPSC) examination.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
@@ -3950,7 +3950,7 @@
         "देनदार"
       ],
       "correctIndex": 3,
-      "explanation": "बैंक किसी एजेंट या एजेंसी के रूप में कार्य करता है जब वह ग्राहक की तरफ से प्रतिभूतियों को खरीदता है या बेचता है या ग्राहक की तरफ से भुगतान करता है और भुगतान करता है",
+      "explanation": "जब कोई ग्राहक बैंक के बचत खाते में धनराशि जमा करता है, तो बैंक उस जमा राशि का 'देनदार' (Debtor) और ग्राहक 'लेनदार' (Creditor) होता है, क्योंकि मांगने पर बैंक को वह राशि लौटानी होती है।",
       "subCategory": "भारतीय अर्थव्यवस्था",
       "questionType": "mcq",
       "uuid": "981246a7-ed97-4b41-85bc-b1822bce6a3f",
@@ -3967,7 +3967,7 @@
           "creditor",
           "debtor"
         ],
-        "explanation_en": "A bank acts as an agent or agency when it buys or sells securities on behalf of a customer or accepts and makes payments on behalf of the customer.",
+        "explanation_en": "When a customer deposits money into a bank savings account, the bank acts as a debtor and the customer is the creditor, as the bank is obligated to repay the deposit on demand.",
         "raw_topic": "भारतीय अर्थव्यवस्था"
       },
       "topic": "मुद्रा, बैंकिंग व RBI"

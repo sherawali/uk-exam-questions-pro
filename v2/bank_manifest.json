@@ -1,7 +1,7 @@
 {
-  "version": 63,
-  "generated_at": "2026-12-11T14:28:06.702746Z",
-  "total_questions": 16403,
+  "version": 64,
+  "generated_at": "2026-12-12T05:38:26.586996Z",
+  "total_questions": 16375,
   "subjects": [
     {
       "subject_id": "agriculture",
@@ -29,11 +29,11 @@
         "सॉफ्टवेयर, ऑपरेटिंग सिस्टम व MS Office"
       ],
       "file_path": "v2/subjects/computer.json",
-      "sha256": "9ee5a8548f0b44d34ca0a60f17ca89646e917a8c8c36d0cb8c2db2b00b9e3e81"
+      "sha256": "31987b9049a7cde232cb323a3b125a80d63a2b7dbbbdcb3049620f99ad88e315"
     },
     {
       "subject_id": "current_affairs",
-      "total_questions": 3014,
+      "total_questions": 3013,
       "chapters_count": 7,
       "chapters": [
         "अंतर्राष्ट्रीय घटनाक्रम, शिखर सम्मेलन व कूटनीति",
@@ -45,7 +45,7 @@
         "राष्ट्रीय समसामयिकी, योजनाएं, नियुक्तियाँ व अर्थव्यवस्था"
       ],
       "file_path": "v2/subjects/current_affairs.json",
-      "sha256": "870b8560f5fdc8b13e7d13ec8025a04034e56f0c80f3ad563694c65b580c117a"
+      "sha256": "910a16e0b861abedb6c386f2f201a68327d38f8ac24c30e1b529ad56b5e4de1e"
     },
     {
       "subject_id": "economics",
@@ -59,7 +59,7 @@
         "राष्ट्रीय आय, पंचवर्षीय योजना व नीति आयोग"
       ],
       "file_path": "v2/subjects/economics.json",
-      "sha256": "d920186e94076cab1c47cdf19a21ef33d698bad5486ec0607c38cbf3a758df7c"
+      "sha256": "5ea47cec3f43baff8bdeb4564f4e1bcbdef1012b763457127a2ac0dfea9ce1d3"
     },
     {
       "subject_id": "environment",
@@ -77,7 +77,7 @@
     },
     {
       "subject_id": "general_hindi",
-      "total_questions": 908,
+      "total_questions": 903,
       "chapters_count": 8,
       "chapters": [
         "तत्सम-तद्भव, देशज-विदेशज व शब्द भेद",
@@ -90,11 +90,11 @@
         "सामान्य हिंदी — विविध"
       ],
       "file_path": "v2/subjects/general_hindi.json",
-      "sha256": "063997c55f9eb9f5731301d1f6bc3651c18e6f7ec7db48bc5dc34ef2b9c0e257"
+      "sha256": "d52883d7431a19e95714d4c30b096df1865a79cfd83c988eb1007b44a290d2e3"
     },
     {
       "subject_id": "geography",
-      "total_questions": 332,
+      "total_questions": 331,
       "chapters_count": 4,
       "chapters": [
         "भारत का भौतिक भूगोल (पर्वत, नदियाँ व जलवायु)",
@@ -103,11 +103,11 @@
         "विश्व भूगोल (महाद्वीप, महासागर, जलधाराएँ व वायुमंडल)"
       ],
       "file_path": "v2/subjects/geography.json",
-      "sha256": "bd42455852cb61b3615d59299f2470d77d72b46adb42e2ed3feef5f585c73945"
+      "sha256": "f8c3ca0fed088161c504613fc4abaa64a49533bb4053193b58b9a327947b3b68"
     },
     {
       "subject_id": "history",
-      "total_questions": 1766,
+      "total_questions": 1765,
       "chapters_count": 6,
       "chapters": [
         "आधुनिक भारत एवं स्वतंत्रता संग्राम",
@@ -118,7 +118,7 @@
         "विश्व इतिहास"
       ],
       "file_path": "v2/subjects/history.json",
-      "sha256": "73df77949e32ea4c839dc7f68deaef8084c25f3e90f4bf5607764766f0127d1b"
+      "sha256": "049dcac103123bc93e53caf56fe0d2b7f4148173154e619e18f029b59751b43b"
     },
     {
       "subject_id": "math",
@@ -138,7 +138,7 @@
     },
     {
       "subject_id": "polity",
-      "total_questions": 1363,
+      "total_questions": 1361,
       "chapters_count": 8,
       "chapters": [
         "उत्तराखंड राजव्यवस्था एवं पंचायती राज",
@@ -151,11 +151,11 @@
         "स्थानीय स्वशासन (73वाँ व 74वाँ संशोधन) व संघ-राज्य संबंध"
       ],
       "file_path": "v2/subjects/polity.json",
-      "sha256": "17abfeec571d94319207a89194e1344fb7da3c0755cd29271964f933ff84f8f8"
+      "sha256": "9a1cb80423c23aef052650d46e09155a0e8382661121ee6fcd20d23537a438d6"
     },
     {
       "subject_id": "reasoning",
-      "total_questions": 528,
+      "total_questions": 516,
       "chapters_count": 8,
       "chapters": [
         "कोडिंग-डिकोडिंग व वर्णमाला परीक्षण",
@@ -168,7 +168,7 @@
         "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
       ],
       "file_path": "v2/subjects/reasoning.json",
-      "sha256": "f5e4abb1cd81e23cc4c49f6be6265d4a84d3ac9db470da36d2e0e0b14c9d0778"
+      "sha256": "d22f502436e859e2dc4288acb89f8cc989136dfac35bec54feacbdc10f0abe40"
     },
     {
       "subject_id": "science",
@@ -182,11 +182,11 @@
         "सामान्य विज्ञान — विविध"
       ],
       "file_path": "v2/subjects/science.json",
-      "sha256": "3b5ecc420e1f277e0f727c61911851561821d2d87b083542f342029284a89d39"
+      "sha256": "f9ef593be3bfac3cf9e9836e01afc4997d465b689b76fc4711badf1f3bdcd2e7"
     },
     {
       "subject_id": "uttarakhand_gk",
-      "total_questions": 6420,
+      "total_questions": 6414,
       "chapters_count": 10,
       "chapters": [
         "उत्तराखंड अर्थव्यवस्था, बजट, कृषि व ऊर्जा",
@@ -201,7 +201,7 @@
         "वन, राष्ट्रीय उद्यान, पर्यावरण व आपदा"
       ],
       "file_path": "v2/subjects/uttarakhand_gk.json",
-      "sha256": "20670ed3ba7575c1435e8cbb8028bb24c1fe5541bc96078d3c8def2e048a7e87"
+      "sha256": "132b0e3ee746ca33174479c5f2fe8c4b17a005993ca3e89aef48201d4379c1ca"
     }
   ]
 }
