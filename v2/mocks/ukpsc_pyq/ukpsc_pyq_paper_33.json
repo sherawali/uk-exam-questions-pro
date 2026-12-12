@@ -3686,15 +3686,15 @@
       }
     },
     {
-      "question": "दी गई आकृति में कुल कितने त्रिभुज हैं ?",
+      "question": "एक आयत ABCD के दोनों विकर्ण AC और BD खींचे गए हैं जो बिंदु O पर प्रतिच्छेद करते हैं। इस पूरे आरेख में कुल कितने त्रिभुज बनते हैं?",
       "options": [
-        "9",
-        "10",
-        "12",
-        "इनमें से कोई नहीं"
+        "4",
+        "6",
+        "8",
+        "12"
       ],
-      "correctIndex": 3,
-      "explanation": "छोटे त्रिभुजों के साथ दो या अधिक खंडों को मिलाकर बने त्रिभुज भी गिनने हैं; कुल गणना आकृति में 12 आती है।",
+      "correctIndex": 2,
+      "explanation": "4 छोटे त्रिभुज (AOB, BOC, COD, DOA) तथा 4 बड़े त्रिभुज (ABC, BCD, CDA, DAB) मिलाकर कुल 8 त्रिभुज बनते हैं।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock02-q112",
@@ -3708,15 +3708,14 @@
         "Original Q112"
       ],
       "extra_data": {
-        "question_en": "How many triangles are there in the following figure ?",
+        "question_en": "Both diagonals AC and BD of a rectangle ABCD are drawn intersecting at O. How many triangles are formed in total?",
         "options_en": [
-          "9",
-          "10",
-          "12",
-          "None of these"
+          "4",
+          "6",
+          "8",
+          "12"
         ],
-        "explanation_en": "Count both the smallest triangles and those formed by combining adjacent regions; the figure contains 12 triangles.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock02_q112.png"
+        "explanation_en": "There are 4 small triangles (AOB, BOC, COD, DOA) and 4 larger triangles (ABC, BCD, CDA, DAB), making 8 triangles in total."
       }
     },
     {
@@ -3984,15 +3983,15 @@
       }
     },
     {
-      "question": "आकृति में B व्यवसायियों, R धनी व्यक्तियों और H ईमानदार व्यक्तियों को दर्शाता है। कौन-सी संख्या धनी व्यवसायियों को दर्शाएगी ?",
+      "question": "50 व्यक्तियों के एक समूह में 30 व्यक्ति हिंदी बोलते हैं, 25 व्यक्ति अंग्रेज़ी बोलते हैं और 10 व्यक्ति दोनों भाषाएँ बोलते हैं। कितने व्यक्ति दोनों में से कोई भी भाषा नहीं बोलते?",
       "options": [
         "5",
-        "3",
-        "2",
-        "4"
+        "10",
+        "15",
+        "20"
       ],
-      "correctIndex": 2,
-      "explanation": "B और R के उभयनिष्ठ क्षेत्र की संख्या 2 धनी व्यवसायी दर्शाती है।",
+      "correctIndex": 0,
+      "explanation": "कम से कम एक भाषा बोलने वाले = 30 + 25 − 10 = 45। अतः कोई भी भाषा न बोलने वाले = 50 − 45 = 5।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock02-q121",
@@ -4006,15 +4005,14 @@
         "Original Q121"
       ],
       "extra_data": {
-        "question_en": "In the following figure, B represents businessmen, R represents rich men, and H represents honest men. Which number will represent rich businessmen ? B 1 2 3 4 5 R H",
+        "question_en": "In a group of 50 people, 30 speak Hindi, 25 speak English, and 10 speak both. How many speak neither language?",
         "options_en": [
           "5",
-          "3",
-          "2",
-          "4"
+          "10",
+          "15",
+          "20"
         ],
-        "explanation_en": "Number 2 lies in the overlap of B and R, representing rich businessmen.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock02_q121.png"
+        "explanation_en": "People speaking at least one language = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5."
       }
     },
     {

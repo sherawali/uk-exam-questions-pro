@@ -1,7 +1,7 @@
 {
-  "version": 64,
-  "generated_at": "2026-12-12T05:39:58.848700Z",
-  "total_questions": 16375,
+  "version": 65,
+  "generated_at": "2026-12-12T06:03:32.581400Z",
+  "total_questions": 16062,
   "subjects": [
     {
       "subject_id": "agriculture",
@@ -29,7 +29,7 @@
         "सॉफ्टवेयर, ऑपरेटिंग सिस्टम व MS Office"
       ],
       "file_path": "v2/subjects/computer.json",
-      "sha256": "38ba4638469a4d1cdfbcdcc364da2e8fea32f5cd4ad9753a2f0637ae19c15272"
+      "sha256": "cb0a8f3293f4eb6ab34a041ea5f721a286316ebb9de797547a96b697b92731dd"
     },
     {
       "subject_id": "current_affairs",
@@ -45,11 +45,11 @@
         "राष्ट्रीय समसामयिकी, योजनाएं, नियुक्तियाँ व अर्थव्यवस्था"
       ],
       "file_path": "v2/subjects/current_affairs.json",
-      "sha256": "701c4bc9cbbd6753581965d7678ef20a8d3d3b4723a2f1ba7f3b226cc70096b4"
+      "sha256": "951d5137f124abf4bc9b68df7f487864d60a2787f5e60c0228697e4708c14752"
     },
     {
       "subject_id": "economics",
-      "total_questions": 225,
+      "total_questions": 192,
       "chapters_count": 5,
       "chapters": [
         "अर्थव्यवस्था — विविध",
@@ -59,7 +59,7 @@
         "राष्ट्रीय आय, पंचवर्षीय योजना व नीति आयोग"
       ],
       "file_path": "v2/subjects/economics.json",
-      "sha256": "79704495608d68a278d9c99f8d63d4efa009ed95c1907a036a369a136f82b4d0"
+      "sha256": "0f094416e61f110ca3d25c70bc6a2290ec6f7f4d2a7e3aa07739a667d0173598"
     },
     {
       "subject_id": "environment",
@@ -90,11 +90,11 @@
         "सामान्य हिंदी — विविध"
       ],
       "file_path": "v2/subjects/general_hindi.json",
-      "sha256": "18214b63788f6df12b46691736e838bde23d62a106b07ad39eae2520b6a842d1"
+      "sha256": "ac30427b879e942a79040eb8fd64caff2738f973782e6d614e6cfaa74483c10c"
     },
     {
       "subject_id": "geography",
-      "total_questions": 331,
+      "total_questions": 260,
       "chapters_count": 4,
       "chapters": [
         "भारत का भौतिक भूगोल (पर्वत, नदियाँ व जलवायु)",
@@ -103,11 +103,11 @@
         "विश्व भूगोल (महाद्वीप, महासागर, जलधाराएँ व वायुमंडल)"
       ],
       "file_path": "v2/subjects/geography.json",
-      "sha256": "be36830dcfebec3a274d7742b6d60d1c062cdc63d55a8d40ea27461533257da6"
+      "sha256": "d8b393cfed91e16cea193836bf8d1e374f17ba62d27d490ff102f3dea0e8dc07"
     },
     {
       "subject_id": "history",
-      "total_questions": 1765,
+      "total_questions": 1635,
       "chapters_count": 6,
       "chapters": [
         "आधुनिक भारत एवं स्वतंत्रता संग्राम",
@@ -118,7 +118,7 @@
         "विश्व इतिहास"
       ],
       "file_path": "v2/subjects/history.json",
-      "sha256": "25b0cb2da4b43e4fc03a917461cfa77284aad8948d9f16cf3742ccea0f1ce77f"
+      "sha256": "145aaf5bd00ca0abf692b3c354577f4b38df63cfa6c3a0a8b1e01dd94c3fcc5a"
     },
     {
       "subject_id": "math",
@@ -138,7 +138,7 @@
     },
     {
       "subject_id": "polity",
-      "total_questions": 1361,
+      "total_questions": 1282,
       "chapters_count": 8,
       "chapters": [
         "उत्तराखंड राजव्यवस्था एवं पंचायती राज",
@@ -151,7 +151,7 @@
         "स्थानीय स्वशासन (73वाँ व 74वाँ संशोधन) व संघ-राज्य संबंध"
       ],
       "file_path": "v2/subjects/polity.json",
-      "sha256": "a5ded6e51221c64a866c6cf6aee147420bd45f2efbada26acdb416cab4860fcf"
+      "sha256": "e0bb1bd0d51bd58c563141e741557055dabf39e692935baa9dc1cf545f3c6447"
     },
     {
       "subject_id": "reasoning",
@@ -168,7 +168,7 @@
         "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
       ],
       "file_path": "v2/subjects/reasoning.json",
-      "sha256": "10596c55fbe5cde433c91a68fd00829d21f9aa9d4f371a1d97d2600409aed40c"
+      "sha256": "d22f502436e859e2dc4288acb89f8cc989136dfac35bec54feacbdc10f0abe40"
     },
     {
       "subject_id": "science",
@@ -182,7 +182,7 @@
         "सामान्य विज्ञान — विविध"
       ],
       "file_path": "v2/subjects/science.json",
-      "sha256": "91133c098f1ca5efcfb044e9a792fccc5e1da9af469d47c2411db2d032ae015a"
+      "sha256": "fcce90c40414e420017523cb6b3d1632f609c42a9d25c47a794da9cee6b5babf"
     },
     {
       "subject_id": "uttarakhand_gk",
@@ -201,7 +201,7 @@
         "वन, राष्ट्रीय उद्यान, पर्यावरण व आपदा"
       ],
       "file_path": "v2/subjects/uttarakhand_gk.json",
-      "sha256": "95ba184f4d6bc51f0fef4c12e420517aa4c531b527b1016116d53fee34416643"
+      "sha256": "cdb2a6c49e70eaf8a3505569df880e2a1d6437505046f31427880eb54c40db44"
     }
   ]
 }

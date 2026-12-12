@@ -3763,7 +3763,7 @@
       "questionNo": 110
     },
     {
-      "question": "दी गई आकृति में लुप्त पद (?) ज्ञात कीजिए।",
+      "question": "निम्नलिखित संख्या श्रेणी में लुप्त पद (?) ज्ञात कीजिए: 4, 8, 24, 96, 480, ?, 20160",
       "options": [
         "860",
         "1140",
@@ -3771,7 +3771,7 @@
         "3240"
       ],
       "correctIndex": 2,
-      "explanation": "आकृति में प्रत्येक चरण में पिछली संख्या को बढ़ते क्रम में गुणा किया गया है; 480×6=2880।",
+      "explanation": "प्रत्येक चरण में पिछली संख्या को क्रमशः 2, 3, 4, 5, 6, 7 से गुणा किया गया है; अतः 480 × 6 = 2880।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock01-q112",
@@ -3785,15 +3785,14 @@
         "Original Q112"
       ],
       "extra_data": {
-        "question_en": "Find the missing term (?) in the given figure : 20160 ? 4 4 480 96 8 24",
+        "question_en": "Find the missing term (?) in the number series: 4, 8, 24, 96, 480, ?, 20160",
         "options_en": [
           "860",
           "1140",
           "2880",
           "3240"
         ],
-        "explanation_en": "The figure multiplies successive terms by increasing factors; 480×6=2880.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock01_q112.png"
+        "explanation_en": "Each step multiplies by consecutive integers 2, 3, 4, 5, 6, 7; hence 480 × 6 = 2880."
       },
       "questionNo": 111
     },
@@ -3866,15 +3865,15 @@
       "questionNo": 113
     },
     {
-      "question": "दी गई आकृति में कुल कितने आयत हैं ?",
+      "question": "एक 2 × 2 वर्ग ग्रिड (2 पंक्तियाँ और 2 स्तंभ) में कुल कितने आयत (वर्गों सहित) होते हैं?",
       "options": [
-        "8",
+        "4",
         "9",
         "7",
         "10"
       ],
       "correctIndex": 1,
-      "explanation": "दी गई आकृति में सभी छोटे और संयुक्त आयत गिनने पर कुल 9 आयत मिलते हैं।",
+      "explanation": "m × n ग्रिड में आयतों की संख्या = [m(m+1)/2] × [n(n+1)/2]। अतः 2 × 2 ग्रिड में (2×3/2) × (2×3/2) = 3 × 3 = 9 आयत होते हैं।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock01-q115",
@@ -3888,15 +3887,14 @@
         "Original Q115"
       ],
       "extra_data": {
-        "question_en": "How many rectangles are in the given figure ?",
+        "question_en": "How many total rectangles (including squares) are there in a 2 × 2 grid?",
         "options_en": [
-          "8",
+          "4",
           "9",
           "7",
           "10"
         ],
-        "explanation_en": "Counting all small and composite rectangles in the figure gives 9 rectangles.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock01_q115.png"
+        "explanation_en": "In an m × n grid, total rectangles = [m(m+1)/2] × [n(n+1)/2] = 3 × 3 = 9."
       },
       "questionNo": 114
     },

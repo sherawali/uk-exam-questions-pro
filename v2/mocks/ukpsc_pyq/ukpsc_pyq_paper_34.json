@@ -3398,15 +3398,15 @@
       "questionNo": 100
     },
     {
-      "question": "दिये गये चित्र में विलुप्त संख्या (?) है :",
+      "question": "निम्नलिखित संख्या श्रेणी में विलुप्त संख्या (?) ज्ञात कीजिए: 4, 10, 22, 46, ?, 190",
       "options": [
-        "65",
-        "70",
-        "75",
-        "60"
+        "82",
+        "94",
+        "96",
+        "88"
       ],
       "correctIndex": 1,
-      "explanation": "प्रत्येक चरण में पिछली संख्या को दोगुना कर 2 जोड़ा गया है: 34×2+2=70।",
+      "explanation": "प्रत्येक चरण में पिछली संख्या को 2 से गुणा करके 2 जोड़ा गया है: 46 × 2 + 2 = 94।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock03-q101",
@@ -3420,15 +3420,14 @@
         "Original Q101"
       ],
       "extra_data": {
-        "question_en": "The missing number (?) in the given figure is :",
+        "question_en": "Find the missing number (?) in the series: 4, 10, 22, 46, ?, 190",
         "options_en": [
-          "65",
-          "70",
-          "75",
-          "60"
+          "82",
+          "94",
+          "96",
+          "88"
         ],
-        "explanation_en": "At each step, double the previous number and add 2: 34×2+2=70.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock03_q101.jpg"
+        "explanation_en": "At each step, double the previous number and add 2: 46 × 2 + 2 = 94."
       },
       "questionNo": 101
     },
@@ -3910,15 +3909,15 @@
       "questionNo": 115
     },
     {
-      "question": "दी गयी आकृति में कुल कितने त्रिभुज हैं ?",
+      "question": "एक त्रिभुज के शीर्ष से सामने की भुजा पर 3 रेखाखंड खींचे गए हैं, जिससे आधार 4 भागों में बँटता है। कुल कितने त्रिभुज बनेंगे?",
       "options": [
-        "15",
-        "16",
-        "17",
-        "18"
+        "8",
+        "10",
+        "12",
+        "15"
       ],
-      "correctIndex": 2,
-      "explanation": "आकृति में एकल छोटे त्रिभुज, दो खंडों के संयोजन और बड़े बाहरी त्रिभुज मिलाकर कुल 17 त्रिभुज बनते हैं।",
+      "correctIndex": 1,
+      "explanation": "शीर्ष से आधार को n भागों में बाँटने पर कुल त्रिभुज = n(n+1)/2। यहाँ n = 4 होने से 4×5/2 = 10 त्रिभुज बनते हैं।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock03-q116",
@@ -3932,15 +3931,14 @@
         "Original Q116"
       ],
       "extra_data": {
-        "question_en": "How many triangles are there in the given figure ?",
+        "question_en": "Three line segments are drawn from a vertex of a triangle to the opposite side, dividing the base into 4 parts. How many triangles are formed in total?",
         "options_en": [
-          "15",
-          "16",
-          "17",
-          "18"
+          "8",
+          "10",
+          "12",
+          "15"
         ],
-        "explanation_en": "Counting unit triangles, combinations of adjacent regions and the larger enclosing triangles gives 17.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock03_q116.jpg"
+        "explanation_en": "Dividing the base into n parts from a vertex yields n(n+1)/2 triangles; for n = 4, total = 4×5/2 = 10."
       },
       "questionNo": 116
     },
@@ -4013,7 +4011,7 @@
       "questionNo": 118
     },
     {
-      "question": "दी गई आकृति में लुप्त संख्या (?) ज्ञात कीजिये :",
+      "question": "पाइथागोरस त्रिक समूहों में लुप्त संख्या (?) ज्ञात कीजिए: (5, 12, 13), (8, 15, 17), (?, 24, 25), (20, 21, 29)",
       "options": [
         "7",
         "9",
@@ -4021,7 +4019,7 @@
         "15"
       ],
       "correctIndex": 0,
-      "explanation": "पाइथागोरस त्रिक 5-12-13 और 15-8-17 के बाद 7-24-25 है; अतः 7²+24²=25² से ?=7।",
+      "explanation": "पाइथागोरस त्रिक 7-24-25 के अनुसार 7² + 24² = 49 + 576 = 625 = 25²; अतः ? = 7।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock03-q119",
@@ -4035,15 +4033,14 @@
         "Original Q119"
       ],
       "extra_data": {
-        "question_en": "Find the missing number (?) in the given figure : 13 12 5 17 15 8 25 24 ? 29 21 20",
+        "question_en": "Find the missing number (?) in the Pythagorean triples: (5, 12, 13), (8, 15, 17), (?, 24, 25), (20, 21, 29)",
         "options_en": [
           "7",
           "9",
           "11",
           "15"
         ],
-        "explanation_en": "The Pythagorean triples are 5-12-13, 8-15-17 and 7-24-25; hence 7²+24²=25².",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock03_q119.jpg"
+        "explanation_en": "For the Pythagorean triple (7, 24, 25), 7² + 24² = 49 + 576 = 625 = 25²; hence ? = 7."
       },
       "questionNo": 119
     },
@@ -4901,15 +4898,15 @@
       "questionNo": 144
     },
     {
-      "question": "दी गयी आकृति में कुल कितने आयत हैं ?",
+      "question": "एक 3 × 2 ग्रिड (3 स्तंभ और 2 पंक्तियाँ) में कुल कितने आयत (वर्गों सहित) होते हैं?",
       "options": [
-        "15",
-        "20",
+        "12",
+        "18",
         "16",
-        "23"
+        "20"
       ],
       "correctIndex": 1,
-      "explanation": "आकृति में विभिन्न ऊँचाई और चौड़ाई के आयतों को क्रमबद्ध गिनने पर कुल 20 आयत मिलते हैं।",
+      "explanation": "3 × 2 ग्रिड में आयतों की कुल संख्या = [3×4/2] × [2×3/2] = 6 × 3 = 18।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock03-q145",
@@ -4923,15 +4920,14 @@
         "Original Q145"
       ],
       "extra_data": {
-        "question_en": "How many rectangles are there in the given figure ?",
+        "question_en": "How many total rectangles (including squares) are there in a 3 × 2 grid?",
         "options_en": [
-          "15",
-          "20",
+          "12",
+          "18",
           "16",
-          "23"
+          "20"
         ],
-        "explanation_en": "Systematically counting rectangles of all widths and heights gives 20.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/ukpsc_lpcs_mock03_q145.jpg"
+        "explanation_en": "In a 3 × 2 grid, total rectangles = [3×4/2] × [2×3/2] = 6 × 3 = 18."
       },
       "questionNo": 145
     },

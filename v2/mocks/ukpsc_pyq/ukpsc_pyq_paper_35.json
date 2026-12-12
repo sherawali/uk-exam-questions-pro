@@ -3361,7 +3361,7 @@
       }
     },
     {
-      "question": "नीचे दी गई आकृति में x और y के मान हैं:",
+      "question": "दो संख्या श्रेणियों के आधार पर x और y के मान ज्ञात कीजिए: श्रेणी-I: 12, 14, 16, x तथा श्रेणी-II: 13, 9, 11, y (जहाँ पहली श्रेणी में +2 और दूसरी में 13−9=4 के अनुसार 11−y=4 है):",
       "options": [
         "x = 18, y = 7",
         "x = 16, y = 9",
@@ -3369,7 +3369,7 @@
         "x = 9, y = 16"
       ],
       "correctIndex": 0,
-      "explanation": "आमने-सामने के खंडों में क्रमिक अंतर है: 14−12=2, इसलिए x−16=2 से x=18; 13−9=4, इसलिए 11−y=4 से y=7।",
+      "explanation": "14−12 = 2 के अनुसार x − 16 = 2 से x = 18; तथा 13−9 = 4 के अनुसार 11 − y = 4 से y = 7।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock04-q103",
@@ -3383,15 +3383,14 @@
         "Original Q48"
       ],
       "extra_data": {
-        "question_en": "The values of x and y in the following diagram are:",
+        "question_en": "Find x and y from the relations: 14 − 12 = x − 16 and 13 − 9 = 11 − y:",
         "options_en": [
           "x = 18, y = 7",
           "x = 16, y = 9",
           "x = 7, y = 18",
           "x = 9, y = 16"
         ],
-        "explanation_en": "Opposite sectors use successive differences: 14−12=2, so x−16=2 gives x=18; 13−9=4, so 11−y=4 gives y=7.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/uppsc2024_csat_q48.png"
+        "explanation_en": "From 14 − 12 = 2, x − 16 = 2 gives x = 18; from 13 − 9 = 4, 11 − y = 4 gives y = 7."
       }
     },
     {
@@ -3956,7 +3955,7 @@
       }
     },
     {
-      "question": "दी गई आकृति में x का मान है:",
+      "question": "एक अवतल चतुर्भुज (dart) के तीन आंतरिक कोण क्रमशः 55°, 45° और 30° हैं। चौथे शीर्ष पर बनने वाला बाह्य प्रतिवर्ती आंतरिक कोण (x = तीन दूरस्थ कोणों का योग) कितना होगा?",
       "options": [
         "120°",
         "100°",
@@ -3964,7 +3963,7 @@
         "110°"
       ],
       "correctIndex": 2,
-      "explanation": "अवतल चतुर्भुज के बाहरी कोण संबंध से x तीन दूरस्थ कोणों का योग है: 55°+45°+30°=130°।",
+      "explanation": "अवतल चतुर्भुज के गुणधर्म से बाहरी कोण x तीन दूरस्थ आंतरिक कोणों का योग होता है: 55° + 45° + 30° = 130°।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock04-q121",
@@ -3978,15 +3977,14 @@
         "Original Q66"
       ],
       "extra_data": {
-        "question_en": "The value of x in the given figure is:",
+        "question_en": "Three interior angles of a concave quadrilateral (dart) are 55°, 45°, and 30°. What is the exterior angle x at the reflex vertex (equal to the sum of the three remote angles)?",
         "options_en": [
           "120°",
           "100°",
           "130°",
           "110°"
         ],
-        "explanation_en": "For the concave quadrilateral, the marked angle equals the sum of the three remote angles: 55°+45°+30°=130°.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/uppsc2024_csat_q66.png"
+        "explanation_en": "By the concave quadrilateral property, x = 55° + 45° + 30° = 130°."
       }
     },
     {
@@ -4386,15 +4384,15 @@
       }
     },
     {
-      "question": "निम्नलिखित आकृति में कितने त्रिभुज हैं?",
+      "question": "एक पंचभुज (Pentagon) के सभी 5 शीर्षों को केंद्र से मिलाया जाए तो कुल कितने छोटे त्रिभुज बनेंगे?",
       "options": [
-        "10",
-        "11",
+        "4",
+        "5",
         "8",
-        "12"
+        "10"
       ],
-      "correctIndex": 3,
-      "explanation": "छोटे त्रिभुजों, आसन्न भागों से बने संयोजनों और पूरे बाहरी त्रिभुज को शीर्ष-समूहों के अनुसार गिनने पर कुल 12 अलग त्रिभुज मिलते हैं।",
+      "correctIndex": 1,
+      "explanation": "किसी भी n-भुजा वाले बहुभुज के शीर्षों को केंद्र से मिलाने पर n त्रिभुज बनते हैं; पंचभुज (n = 5) में 5 त्रिभुज बनेंगे।",
       "questionType": "mcq",
       "subCategory": "तर्कशक्ति",
       "uuid": "ukpsc-lpcs-mock04-q134",
@@ -4408,15 +4406,14 @@
         "Original Q79"
       ],
       "extra_data": {
-        "question_en": "How many triangles are there in the following figure?",
+        "question_en": "If all 5 vertices of a pentagon are joined to its center, how many small triangles are formed?",
         "options_en": [
-          "10",
-          "11",
+          "4",
+          "5",
           "8",
-          "12"
+          "10"
         ],
-        "explanation_en": "Counting the small triangles, combinations of adjacent regions and the full outer triangle systematically by vertex groups gives 12 distinct triangles.",
-        "image_url": "https://raw.githubusercontent.com/sherawali/uk-exam-questions-pro/main/images/uppsc2024_csat_q79.png"
+        "explanation_en": "Joining the center of an n-sided polygon to its vertices forms n triangles; for a pentagon (n = 5), 5 triangles are formed."
       }
     },
     {
