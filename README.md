@@ -6,6 +6,7 @@ Premium Question Bank & Cloud Synchronization Engine for Devbhoomi Guru App (UKP
 ## 🏛️ Audit Reports
 
 - 📚 **[Question-bank content audit (2026-12-02)](./audit-reports/06_QUESTION_CONTENT_AUDIT.md)** — factual corrections, source checks, coverage, and limitations.
+- 🔍 **[Math + Reasoning line-by-line audit (2026-12-12)](./audit-reports/07_MATH_REASONING_LINE_BY_LINE_AUDIT.md)** — every one of the 1,040 Math/Reasoning questions read individually; 6 defects fixed, 2 flagged for author review.
 
 The application also underwent a 360-degree architectural, security, database, and UI/UX audit on 2026-11-16:
 
