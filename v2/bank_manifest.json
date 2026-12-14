@@ -1,7 +1,7 @@
 {
-  "version": 73,
-  "generated_at": "2026-12-13T23:54:39.290640Z",
-  "total_questions": 16061,
+  "version": 74,
+  "generated_at": "2026-12-14T02:22:23.330210Z",
+  "total_questions": 16072,
   "subjects": [
     {
       "subject_id": "agriculture",
@@ -15,7 +15,7 @@
         "सस्य व मृदा विज्ञान (Agronomy & Soil Science)"
       ],
       "file_path": "v2/subjects/agriculture.json",
-      "sha256": "087b2fb0f44929f36c623d6545810a885dc1232d717d98f7dce5df09e6725e24"
+      "sha256": "8d6a3307f7fb59117c41e5f9e047b1aaf8d03e9e678e2b85a21f3999076d3512"
     },
     {
       "subject_id": "computer",
@@ -29,7 +29,7 @@
         "सॉफ्टवेयर, ऑपरेटिंग सिस्टम व MS Office"
       ],
       "file_path": "v2/subjects/computer.json",
-      "sha256": "cb0a8f3293f4eb6ab34a041ea5f721a286316ebb9de797547a96b697b92731dd"
+      "sha256": "3af4f5d74841454027ac421959da683d60b6351bd11bc6213f1a9c337bb1ff6c"
     },
     {
       "subject_id": "current_affairs",
@@ -45,7 +45,7 @@
         "राष्ट्रीय समसामयिकी, योजनाएं, नियुक्तियाँ व अर्थव्यवस्था"
       ],
       "file_path": "v2/subjects/current_affairs.json",
-      "sha256": "a6300789c5e438a76711f8210048f5941ba222b686a50f9e91e71382f5e7c8b4"
+      "sha256": "74ffb36b2e919939485a8b6c84f274e3f107d526ded1fbb2aecfaa157a3240ec"
     },
     {
       "subject_id": "economics",
@@ -59,7 +59,7 @@
         "राष्ट्रीय आय, पंचवर्षीय योजना व नीति आयोग"
       ],
       "file_path": "v2/subjects/economics.json",
-      "sha256": "0f094416e61f110ca3d25c70bc6a2290ec6f7f4d2a7e3aa07739a667d0173598"
+      "sha256": "23840f5829188e28cead762c2480934df10d44b7079930e03fa5f41bb2ec2dd8"
     },
     {
       "subject_id": "environment",
@@ -90,7 +90,7 @@
         "सामान्य हिंदी — विविध"
       ],
       "file_path": "v2/subjects/general_hindi.json",
-      "sha256": "ac30427b879e942a79040eb8fd64caff2738f973782e6d614e6cfaa74483c10c"
+      "sha256": "de9a42e8bfb9c4b3196effc1ce2c2af82375d4a8cc6383a88146e928a746e54b"
     },
     {
       "subject_id": "geography",
@@ -103,7 +103,7 @@
         "विश्व भूगोल (महाद्वीप, महासागर, जलधाराएँ व वायुमंडल)"
       ],
       "file_path": "v2/subjects/geography.json",
-      "sha256": "d8b393cfed91e16cea193836bf8d1e374f17ba62d27d490ff102f3dea0e8dc07"
+      "sha256": "699a5ed9235a4ee11a73916ac23b8ebbd09972dc79ca55bd29a20731f08cf7d0"
     },
     {
       "subject_id": "history",
@@ -118,7 +118,7 @@
         "विश्व इतिहास"
       ],
       "file_path": "v2/subjects/history.json",
-      "sha256": "aae7ca973f311c385884b4b89063b9965937eeac0cff723de526230b0492c22e"
+      "sha256": "aa4d958540763b4995c9b3440679d0e594692502d38a0e8cdd726db9cd3b0d14"
     },
     {
       "subject_id": "math",
@@ -134,7 +134,7 @@
         "समय, कार्य, पाइप-टंकी व चाल-दूरी-रेलगाड़ी"
       ],
       "file_path": "v2/subjects/math.json",
-      "sha256": "403d8fa6b26a7f2f88c19004061ef669165a9bcd395ffce2fd5a0d3b67adbb95"
+      "sha256": "0639642d8788b08a8b6af57ccee6f0d6a80b15241c494de1c0ac74eab63f4cf7"
     },
     {
       "subject_id": "polity",
@@ -151,28 +151,33 @@
         "स्थानीय स्वशासन (73वाँ व 74वाँ संशोधन) व संघ-राज्य संबंध"
       ],
       "file_path": "v2/subjects/polity.json",
-      "sha256": "830652694467d569f684b6efccd8039ef8fdaf609063d65bc60211cd6e5369b9"
+      "sha256": "d4694c34de6e12dcf6a5494f1140a24514936fd641c9cc7fbf7a04fb8efef0f2"
     },
     {
       "subject_id": "reasoning",
-      "total_questions": 516,
-      "chapters_count": 8,
+      "total_questions": 616,
+      "chapters_count": 13,
       "chapters": [
         "कोडिंग-डिकोडिंग व वर्णमाला परीक्षण",
         "क्रम व्यवस्था, बैठक व्यवस्था व पहेली",
+        "घड़ी, कैलेंडर एवं गणितीय संक्रियाएँ",
         "घड़ी, कैलेंडर व गणितीय संक्रियाएँ",
         "तर्कशक्ति — विविध अभ्यास",
         "न्याय निगमन (Syllogism), वेन आरेख व कथन-निष्कर्ष",
+        "न्याय निगमन, कथन व तार्किक निष्कर्ष",
         "पासा, घन, दर्पण व आकृति गणना (Non-Verbal)",
         "रक्त संबंध, दिशा एवं दूरी",
+        "वर्गीकरण एवं शब्द क्रम",
+        "वर्णमाला एवं कूटलेखन (Coding-Decoding)",
+        "शृंखला एवं सादृश्यता",
         "श्रृंखला व सादृश्य (Series, Analogy & Odd One Out)"
       ],
       "file_path": "v2/subjects/reasoning.json",
-      "sha256": "c3a66a288baf9bc2aab47e0f843ca0eeffa8289cd0263e65e428219d816e6f41"
+      "sha256": "01b7b0312c177554cabaf99983ed6bfed6a1db12716336809e2881e6d07a8217"
     },
     {
       "subject_id": "science",
-      "total_questions": 696,
+      "total_questions": 607,
       "chapters_count": 5,
       "chapters": [
         "अंतरिक्ष, रक्षा एवं आधुनिक प्रौद्योगिकी",
@@ -182,7 +187,7 @@
         "सामान्य विज्ञान — विविध"
       ],
       "file_path": "v2/subjects/science.json",
-      "sha256": "cb104205b0c7b0f69f453c8ef52ef38b3771505df7bfd716ae32164c42f310b8"
+      "sha256": "ce40eb48bef218e0246c48882763d8ba14940ac963c647e077defafa93c3127d"
     },
     {
       "subject_id": "uttarakhand_gk",
@@ -201,7 +206,7 @@
         "वन, राष्ट्रीय उद्यान, पर्यावरण व आपदा"
       ],
       "file_path": "v2/subjects/uttarakhand_gk.json",
-      "sha256": "74452296f7f3afb97a0ea72ffb1577ebf42d14684aab580efc9f40585c8976c7"
+      "sha256": "169c7dc31f819a550f0a5d1acdb6270d89546574a2870781370d81f88595ef8b"
     }
   ]
 }
