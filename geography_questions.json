@@ -5156,12 +5156,12 @@
     {
       "question": "भारत में 'नीली क्रांति' (Blue Revolution), 'श्वेत क्रांति' (White Revolution) और 'पीली क्रांति' (Yellow Revolution) का संबंध क्रमशः किससे है?",
       "options": [
-        "कोई नहीं",
         "नीली: मत्स्य उत्पादन, श्वेत: दुग्ध उत्पादन (ऑपरेशन फ्लड), पीली: तिलहन उत्पादन",
         "नीली: पेट्रोलियम, श्वेत: कपास",
-        "नीली: जल संरक्षण, श्वेत: चावल, पीली: दालें"
+        "नीली: जल संरक्षण, श्वेत: चावल, पीली: दालें",
+        "कोई नहीं"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "explanation": "मत्स्य उत्पादन में वृद्धि हेतु नीली क्रांति (डॉ. हीरालाल चौधरी), दुग्ध उत्पादन हेतु श्वेत क्रांति (डॉ. वर्गीज कुरियन), और तिलहन/सरसों उत्पादन हेतु पीली क्रांति (सैम पित्रोदा) शुरू की गई।",
       "subCategory": "भारत का भूगोल",
       "questionType": "mcq",
@@ -5174,10 +5174,10 @@
       "extra_data": {
         "question_en": "'Blue Revolution', 'White Revolution' and 'Yellow Revolution' in India are related to what respectively?",
         "options_en": [
-          "nobody",
           "Blue: Fisheries Production, White: Milk Production (Operation Flood), Yellow: Oilseeds Production",
           "Blue: Petroleum, White: Cotton",
-          "Blue: Water Conservation, White: Rice, Yellow: Pulses"
+          "Blue: Water Conservation, White: Rice, Yellow: Pulses",
+          "nobody"
         ],
         "explanation_en": "Blue Revolution (Dr. Hiralal Chaudhary) for increase in fish production, White Revolution (Dr. Verghese Kurien) for milk production, and Yellow Revolution (Sam Pitroda) for oilseed/mustard production were started.",
         "raw_topic": "भारत का भूगोल"
@@ -5621,12 +5621,12 @@
     {
       "question": "भारत का भूगोल गहन तथ्य प्रश्न 1: भारतीय भौतिक संरचना, अपवाह तंत्र व खनिजों के संदर्भ में कौन सा तथ्य प्रामाणिक है?",
       "options": [
-        "कोई नहीं",
         "भारत में केवल एक प्रकार की मृदा है",
         "मानसून केवल शीतकाल में आता है",
-        "हिमालयी नदियां (सदावाहिनी) और प्रायद्वीपीय नदियां (मौसमी) भारत के विशाल जल व ऊर्जा संसाधन का निर्माण करती हैं"
+        "हिमालयी नदियां (सदावाहिनी) और प्रायद्वीपीय नदियां (मौसमी) भारत के विशाल जल व ऊर्जा संसाधन का निर्माण करती हैं",
+        "कोई नहीं"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "भारत की भू-आकृतिक विविधता (हिमालय, विशाल मैदान, प्रायद्वीपीय पठार, तटीय मैदान व द्वीप) देश को समृद्ध जलवायु और कृषि उत्पादकता प्रदान करती है।",
       "subCategory": "भारत का भूगोल",
       "questionType": "mcq",
@@ -5639,10 +5639,10 @@
       "extra_data": {
         "question_en": "India's Geography Deep Facts Question 1: Which fact is authentic regarding Indian physical structure, drainage system and minerals?",
         "options_en": [
-          "nobody",
           "There is only one type of soil in India",
           "Monsoon comes only in winter",
-          "Himalayan rivers (perennial) and peninsular rivers (seasonal) constitute India's vast water and energy resources."
+          "Himalayan rivers (perennial) and peninsular rivers (seasonal) constitute India's vast water and energy resources.",
+          "nobody"
         ],
         "explanation_en": "India's geomorphic diversity (Himalayas, vast plains, peninsular plateau, coastal plains and islands) provides the country with a rich climate and agricultural productivity.",
         "raw_topic": "भारत का भूगोल"
@@ -7266,10 +7266,10 @@
       "options": [
         "वायुदाब पेटियां स्थिर रहती हैं",
         "सभी महासागरीय धाराएं ठंडी हैं",
-        "कोई नहीं",
-        "गल्फ स्ट्रीम (गर्म धारा) और लैब्राडोर (ठंडी धारा) का मिलन स्थल न्यूफाउंडलैंड में विश्वप्रसिद्ध मत्स्य क्षेत्र (ग्रैंड बैंक) बनाता है"
+        "गल्फ स्ट्रीम (गर्म धारा) और लैब्राडोर (ठंडी धारा) का मिलन स्थल न्यूफाउंडलैंड में विश्वप्रसिद्ध मत्स्य क्षेत्र (ग्रैंड बैंक) बनाता है",
+        "कोई नहीं"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "गर्म और ठंडी महासागरीय धाराओं के संगम पर प्लवक (Plankton) प्रचुर मात्रा में पनपते हैं जो मत्स्य उद्योग के लिए सर्वोत्तम होते हैं।",
       "subCategory": "विश्व भूगोल",
       "questionType": "mcq",
@@ -7284,8 +7284,8 @@
         "options_en": [
           "air pressure belts remain stable",
           "all ocean currents are cold",
-          "nobody",
-          "The meeting of the Gulf Stream (warm current) and Labrador (cold current) forms the world-famous Grand Banks fishery in Newfoundland"
+          "The meeting of the Gulf Stream (warm current) and Labrador (cold current) forms the world-famous Grand Banks fishery in Newfoundland",
+          "nobody"
         ],
         "explanation_en": "Plankton grow in abundance at the confluence of hot and cold ocean currents which are best for the fishing industry.",
         "raw_topic": "विश्व भूगोल"
