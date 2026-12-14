@@ -512,11 +512,11 @@
       "options": [
         "केवल (1) ही सत्य है",
         "केवल (2) ही सत्य है",
-        "और (2) दोनों ही सत्य हैं",
-        "और (2) दोनों झूठी हैं"
+        "(1) और (2) दोनों ही सत्य हैं",
+        "(1) और (2) दोनों झूठी हैं"
       ],
       "correctIndex": 2,
-      "correctAnswer": "और (2) दोनों ही सत्य हैं",
+      "correctAnswer": "(1) और (2) दोनों ही सत्य हैं",
       "explanation": "व्याख्या: प्रश्न में दोनों कथन सही हैं क्योंकि खाद्य सुरक्षा अधिनियम का उद्देश्य जरूरतमंद लोगों को भोजन प्रदान करना है, ताकि देश में भूख से होने वाली मौतों को रोका जा सके। इसके लिए संसद ने राष्ट्रीय खाद्य सुरक्षा अधिनियम 2013 पारित किया।",
       "subCategory": "आर्थिक नियोजन राष्ट्रीय आय और बजट",
       "difficulty": "medium",
@@ -3128,7 +3128,8 @@
         ],
         "explanation_en": "28 ÷ 7 = remainder 0",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "202b9323-a5f0-4f92-af4e-a5f85908d423"
     },
     {
       "id": "ukpsc_7b11dcc0bc12",
@@ -3154,7 +3155,8 @@
         ],
         "explanation_en": "Total balls = 16",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "215ae1df-b200-4c64-94e6-6a4d7d2af93c"
     },
     {
       "id": "ukpsc_159eb72dd659",
@@ -3180,7 +3182,8 @@
         ],
         "explanation_en": "Just as tomato is related to vegetable, apple is related to fruit.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "4eda0c08-537f-4d51-8197-2c33d4d4f2c1"
     },
     {
       "id": "ukpsc_8b60e34e6c7b",
@@ -3206,7 +3209,8 @@
         ],
         "explanation_en": "Combined rate = 1/12 + 1/22 = (12+22)/(12×22). Time = (12×22)/(12+22) = 132/17 ≈ 7.76 days.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "4b7af569-b1d7-4c76-8469-8607849dcc34"
     },
     {
       "id": "ukpsc_apt_rank_56",
@@ -3232,7 +3236,8 @@
         ],
         "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (18 + 27) – 1 = 45 – 1 = 44",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "8d9d0728-daf1-4c64-a772-f0e1acb06b65"
     },
     {
       "id": "ukpsc_e593eae57711",
@@ -3258,7 +3263,8 @@
         ],
         "explanation_en": "424 ÷ 23 = 18 remainder 10",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "9b07384e-9bd9-4160-b911-27d85ad9a563"
     },
     {
       "id": "ukpsc_3c96f22b24b6",
@@ -3284,7 +3290,8 @@
         ],
         "explanation_en": "43 is an odd number while all the rest are even.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "ceeca51d-8efc-4557-a714-410dfe4ad3c2"
     },
     {
       "id": "ukpsc_apt_si_29",
@@ -3310,7 +3317,8 @@
         ],
         "explanation_en": "Principal (P) = (Simple Interest × 100) / (Rate × Time) = (360 × 100) / (6 × 2) = 36000 / 12 = Rs 3000",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "cb8943fa-8045-4a16-8f50-4fae551865d0"
     },
     {
       "id": "ukpsc_70eb7c86b750",
@@ -3336,7 +3344,8 @@
         ],
         "explanation_en": "R is to the left of S, S is to the left of Q, P is to the right of Q, and T is to the right of P. Left-to-right order: R, S, Q, P, T. T is on the far right.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "d4e11c54-5878-4ad1-b1bf-fcd34e35fefd"
     },
     {
       "id": "ukpsc_b412689722d3",
@@ -3362,7 +3371,8 @@
         ],
         "explanation_en": "CI = P[(1+R/100)^T - 1] = 6000[(1+8/100)^3 - 1] = Rs 1558.27",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "ebd80a7d-11ac-44bf-a401-f84ec8081c00"
     },
     {
       "id": "ukpsc_998372abaaa8",
@@ -3388,7 +3398,8 @@
         ],
         "explanation_en": "60 ÷ 7 = remainder 4",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "b8f369c4-a61e-40e4-a903-e0e9b7c8f184"
     },
     {
       "id": "ukpsc_f3ad3526a013",
@@ -3414,7 +3425,8 @@
         ],
         "explanation_en": "Working capacity of A and B for one day = 1/15",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "7ebda9ea-e914-40b6-afb6-484c5fee1ae5"
     },
     {
       "id": "ukpsc_apt_cal_7",
@@ -3440,7 +3452,8 @@
         ],
         "explanation_en": "According to the calculation of odd days of the calendar: The first day of the year 2024 (leap year) was Monday.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "6152c22b-8f69-4740-b6c9-bbcf80ad3ffc"
     },
     {
       "id": "ukpsc_9051cf467f18",
@@ -3466,7 +3479,8 @@
         ],
         "explanation_en": "Time = distance ÷ speed = 360 ÷ 72 = 5 hours",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "aed69938-6a60-4d89-83bf-c29bb38fc309"
     },
     {
       "id": "ukpsc_78b48c29467c",
@@ -3492,7 +3506,8 @@
         ],
         "explanation_en": "16 is not a prime number while all others are prime",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "92ba558a-1214-4380-a80f-b378c8d6ad57"
     },
     {
       "id": "ukpsc_a9b9840e70f0",
@@ -3518,7 +3533,8 @@
         ],
         "explanation_en": "Average = Sum ÷ 6 = 76",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "430805e3-1d98-4677-8369-7d31c8bf7d20"
     },
     {
       "id": "ukpsc_74604075fe1e",
@@ -3544,7 +3560,8 @@
         ],
         "explanation_en": "Each number is double the previous: 9×2=18, 18×2=36, 36×2=72, 72×2=144",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "1ecd1622-b27c-4da0-bc95-2969e83c7bd5"
     },
     {
       "id": "ukpsc_b7585b9694ff",
@@ -3570,7 +3587,8 @@
         ],
         "explanation_en": "Sum of 9 numbers = 9 × 50 = 450. Sum of given 8 numbers = 388. Ninth number = 450 − 388 = 62.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "9ca9c690-e7b4-4e20-a0c6-0b0a2c8a4ad5"
     },
     {
       "id": "ukpsc_apt_rank_51",
@@ -3596,7 +3614,8 @@
         ],
         "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (20 + 15) – 1 = 35 – 1 = 34",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "939194d3-ace5-4f4e-8618-d39858c8cbec"
     },
     {
       "id": "ukpsc_09ffb6143f16",
@@ -3622,7 +3641,8 @@
         ],
         "explanation_en": "Work efficiency of A = 1/8, of B = 1/12",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "77aeda71-f138-48e8-b67b-0d453db8f218"
     },
     {
       "id": "ukpsc_39a7297cdc21",
@@ -3648,7 +3668,8 @@
         ],
         "explanation_en": "Changing signs: 18 × 12 ÷ 4 + 5 – 6 = 18 × 3 + 5 – 6 = 54 + 5 – 6 = 53",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "1b464cb4-094b-4197-bc91-bbf7f0304075"
     },
     {
       "id": "ukpsc_7f6bdc76ba35",
@@ -3674,7 +3695,8 @@
         ],
         "explanation_en": "Area = length × breadth = 25 × 6 = 150 square meters",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "4908c8d3-2bda-4a5c-9a3d-e5ce539a2fd4"
     },
     {
       "id": "ukpsc_cbc810ae6821",
@@ -3700,7 +3722,8 @@
         ],
         "explanation_en": "This square series is: 2², 3²,... Next = 7² = 49",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "f6020fa8-5ec7-4c00-95ec-8f292ddd3fcc"
     },
     {
       "id": "ukpsc_4085bea0ba1a",
@@ -3726,7 +3749,8 @@
         ],
         "explanation_en": "SI = (P × R × T) ÷ 100 = (7000 × 6 × 5) ÷ 100 = Rs 2100",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "c867c199-b466-4a58-955b-2b3db73c343f"
     },
     {
       "id": "ukpsc_6afa7ddea9c6",
@@ -3752,7 +3776,8 @@
         ],
         "explanation_en": "Mirror reflection: 11:60 – 11:45 = 12:15",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "210913f6-163c-43c2-b8e4-820762154ac4"
     },
     {
       "id": "ukpsc_5edf83c994f5",
@@ -3778,7 +3803,8 @@
         ],
         "explanation_en": "HCF(108, 144) = 36 (by Euclid method)",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "bc5fdeb5-01eb-45ce-92dd-4cc9b5a81487"
     },
     {
       "id": "ukpsc_5540ae855115",
@@ -3804,7 +3830,8 @@
         ],
         "explanation_en": "Places from right = Total – From left + 1 = 26 – 14 + 1 = 13",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "f08a1841-58ea-4e16-a796-cb8251bb539f"
     },
     {
       "id": "ukpsc_a831d310c32d",
@@ -3830,7 +3857,8 @@
         ],
         "explanation_en": "SP = CP × (100 − 10)/100 → 640 = CP × 90/100 → CP = 6400/9 ≈ ₹711.11.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "c99b9c73-18fc-4138-bdad-56214f2bd971"
     },
     {
       "id": "ukpsc_dd1cb763dc13",
@@ -3856,7 +3884,8 @@
         ],
         "explanation_en": "Students who work hard are all successful",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "3cbed26c-17e0-4fba-bcda-dd48db759c80"
     },
     {
       "id": "ukpsc_apt_train_31",
@@ -3882,7 +3911,8 @@
         ],
         "explanation_en": "Speed ​​of train in meters/second = 90 × (5/18) = 25 m/second",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "70d787b7-453e-4c55-950a-20529429b2e6"
     },
     {
       "id": "ukpsc_03853d221cb7",
@@ -3908,7 +3938,8 @@
         ],
         "explanation_en": "100 ÷ 7 = remainder 2",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "c8b7f8bd-fa49-4f54-a1d4-13eccd490e92"
     },
     {
       "id": "ukpsc_0790e0007f14",
@@ -3934,7 +3965,8 @@
         ],
         "explanation_en": "SI = (P × R × T) ÷ 100 = (10000 × 5 × 2) ÷ 100 = Rs 1000",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "70064abf-8931-4a92-b5b4-d17919743c29"
     },
     {
       "id": "ukpsc_apt_letser_29",
@@ -3960,7 +3992,8 @@
         ],
         "explanation_en": "Each letter in alphabetical order has a displacement of +4",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "b692085d-a677-43fe-bb23-97fe1caffaf6"
     },
     {
       "id": "ukpsc_f1a797ce9b2d",
@@ -3986,7 +4019,8 @@
         ],
         "explanation_en": "numbers 2x and 3x",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "0b87e8a9-bd47-4777-8545-38cc8044beff"
     },
     {
       "id": "ukpsc_e824d5ef5118",
@@ -4012,7 +4046,8 @@
         ],
         "explanation_en": "Just as a bird is related to its nest, man is related to his home.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "a06cbf3f-e16e-4788-bb2e-f4f1a112d740"
     },
     {
       "id": "ukpsc_2e4e37f3c873",
@@ -4038,7 +4073,8 @@
         ],
         "explanation_en": "CI = P[(1+R/100)^T - 1] = 12000[(1+8/100)^3 - 1] = Rs 3116.54",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "7120d662-6d69-42c5-a9f2-e3d5f58eae92"
     },
     {
       "id": "ukpsc_apt_dice_16",
@@ -4064,7 +4100,8 @@
         ],
         "explanation_en": "In a standard dice the sum of the numbers on any two opposite faces is always 7.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "c9e5a41a-ed1e-4cf6-b9c1-fe567f64c439"
     },
     {
       "id": "ukpsc_apt_si_25",
@@ -4090,7 +4127,8 @@
         ],
         "explanation_en": "Principal (P) = (Simple Interest × 100) / (Rate × Time) = (720 × 100) / (6 × 3) = 72000 / 18 = Rs 4000",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "ce839291-2daf-4886-b046-4d5abe1f230f"
     },
     {
       "id": "ukpsc_af32c9781ed3",
@@ -4116,7 +4154,8 @@
         ],
         "explanation_en": "The difference is increasing: +3, +6, +9,... Next = 48",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "815a3ccb-cf20-4904-8e01-e0d3a30c5b22"
     },
     {
       "id": "ukpsc_2710ae078861",
@@ -4142,7 +4181,8 @@
         ],
         "explanation_en": "SP = CP × (100 + Profit%)/100",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "6cb82613-e0be-4a4e-839a-4f31439feeae"
     },
     {
       "id": "ukpsc_apt_rank_1",
@@ -4168,7 +4208,8 @@
         ],
         "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (8 + 9) – 1 = 17 – 1 = 16",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "5685e912-52bd-4ac5-8547-65f8750c6418"
     },
     {
       "id": "ukpsc_1c8ce16d30c4",
@@ -4194,7 +4235,8 @@
         ],
         "explanation_en": "The difference is increasing: +2, +4, +6,... Next = 32",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "6d332599-5c99-4ed1-842f-5af27158eafe"
     },
     {
       "id": "ukpsc_575e375464ab",
@@ -4220,7 +4262,8 @@
         ],
         "explanation_en": "Each letter is moved forward 1 space",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "d4abb2d3-1c66-4228-9042-90acf9ea15fc"
     },
     {
       "id": "ukpsc_19ef9098721b",
@@ -4246,7 +4289,8 @@
         ],
         "explanation_en": "The code is the sum of alphabetical positions: CAT = 3 + 1 + 20 = 24. Similarly, MOBILE = 13 + 15 + 2 + 9 + 12 + 5 = 56.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "880c45e9-b38b-40f2-8a22-c60a825b0804"
     },
     {
       "id": "ukpsc_apt_dir_61",
@@ -4272,7 +4316,8 @@
         ],
         "explanation_en": "According to Pythagoras theorem: Required straight distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "9243bb0a-d96b-4fe1-8242-c575066e74ec"
     },
     {
       "id": "ukpsc_apt_rank_46",
@@ -4298,7 +4343,8 @@
         ],
         "explanation_en": "Total number of persons in the row = (position from left + position from right) – 1 = (22 + 15) – 1 = 37 – 1 = 36",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "0e0bea99-6693-4769-afc9-354222b2c71f"
     },
     {
       "id": "ukpsc_30b6251d1321",
@@ -4324,7 +4370,8 @@
         ],
         "explanation_en": "Just as a library is related to a book, a hospital is related to a patient.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "503b4e18-1e96-46d6-bbf3-f02a8d6dbf02"
     },
     {
       "id": "ukpsc_93f2e27e6648",
@@ -4350,7 +4397,8 @@
         ],
         "explanation_en": "27 is not a prime number while all others are prime",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "a7dedb84-3a77-4adc-bfc1-f07b9fc95a4d"
     },
     {
       "id": "ukpsc_9637ff3482bf",
@@ -4376,7 +4424,8 @@
         ],
         "explanation_en": "The difference is increasing: +1, +2, +3,... Next = 20",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "5125a311-7ae8-48fd-b186-a42ada5c53b4"
     },
     {
       "id": "ukpsc_c9ceeac1c234",
@@ -4402,7 +4451,8 @@
         ],
         "explanation_en": "This is a magic square of 3×3.",
         "exam": "UKPSC State Exam"
-      }
+      },
+      "uuid": "39c1a52d-a2e8-4b92-93dd-af87954b78ce"
     }
   ],
   "paperNumber": 2,
