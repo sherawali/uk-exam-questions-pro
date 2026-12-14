@@ -1,8 +1,10 @@
 import glob
+import gzip
 import hashlib
 import json
 import os
 import shutil
+import sqlite3
 from datetime import datetime, timezone
 
 REPO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -78,12 +80,20 @@ def bootstrap_v2_from_legacy():
                 json.dump(paper, f, ensure_ascii=False, indent=2)
         print(f"Bootstrapped {len(legacy.get('papers', []))} mocks into v2/mocks/")
 
-    # 2. Seed v2/subjects/ from cleaned root *_questions.json if missing
+    # 2. Keep root *_questions.json mirrored from canonical v2/subjects/*.json
     for root_fn, subj_id in FILE_TO_SUBJ.items():
-        src = os.path.join(REPO_DIR, root_fn)
-        dst = os.path.join(V2_SUBJECTS_DIR, f"{subj_id}.json")
-        if os.path.exists(src) and not os.path.exists(dst):
-            shutil.copy2(src, dst)
+        v2_fp = os.path.join(V2_SUBJECTS_DIR, f"{subj_id}.json")
+        root_fp = os.path.join(REPO_DIR, root_fn)
+        if os.path.exists(v2_fp):
+            with open(v2_fp, "rb") as f:
+                v2_bytes = f.read()
+            root_bytes = open(root_fp, "rb").read() if os.path.exists(root_fp) else b""
+            if v2_bytes != root_bytes:
+                shutil.copy2(v2_fp, root_fp)
+                print(f"Mirrored v2/subjects/{subj_id}.json -> {root_fn}")
+        elif os.path.exists(root_fp):
+            shutil.copy2(root_fp, v2_fp)
+            print(f"Seeded {root_fn} -> v2/subjects/{subj_id}.json")
 
 
 def validate_and_build_mocks():
@@ -249,15 +259,168 @@ def sync_master_config_manifest():
     mc["total_questions"] = total_q
     mc["last_updated"] = now_iso
     mc["last_sync"] = now_iso
+    if isinstance(mc.get("home_config"), dict):
+        badges = mc["home_config"].get("badges")
+        if isinstance(badges, dict) and isinstance(badges.get("subject_bank"), dict):
+            badges["subject_bank"]["tag"] = f"{total_q:,}"
 
-    with open(mc_path, "w", encoding="utf-8") as f:
+    with open(mc_path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(mc, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print(f"Updated master_config.json manifest ({len(files_counts)} files, {total_q} total Qs).")
 
 
+def build_sqlite_pack():
+    """Rebuild questions_pack.sqlite.gz and content_manifest.json from v2/subjects/*.json if content changed."""
+    gz_path = os.path.join(REPO_DIR, "questions_pack.sqlite.gz")
+    cm_path = os.path.join(REPO_DIR, "content_manifest.json")
+    hc_path = os.path.join(REPO_DIR, "high_court_mock_01.json")
+
+    subj_files = sorted(glob.glob(os.path.join(V2_SUBJECTS_DIR, "*.json")))
+    if not subj_files:
+        return
+
+    # Compute deterministic content fingerprint of all rows before rebuilding
+    row_fingerprints = []
+    rows_to_insert = []
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    for fp in subj_files:
+        subj_id = os.path.splitext(os.path.basename(fp))[0]
+        raw = json.load(open(fp, "r", encoding="utf-8"))
+        qs = raw if isinstance(raw, list) else raw.get("questions", [])
+        for q in qs:
+            opts = q.get("options", [])
+            ci = q.get("correctIndex", 0)
+            ca = opts[ci] if isinstance(opts, list) and isinstance(ci, int) and 0 <= ci < len(opts) else ""
+            ed = q.get("extra_data")
+            ed_str = json.dumps(ed, ensure_ascii=False, sort_keys=True) if isinstance(ed, (dict, list)) else (ed or "{}")
+            opts_str = json.dumps(opts, ensure_ascii=False)
+            uid = str(q.get("uuid") or "").strip()
+            q_txt = q.get("question") or ""
+            exp = q.get("explanation") or ""
+            diff = q.get("difficulty") or "medium"
+            topic = q.get("topic") or ""
+            qtype = q.get("questionType") or "mcq"
+            marks = float(q.get("marks") or 1.0)
+            neg = float(q.get("negativeMarks") or 0.25)
+            row_fingerprints.append(f"{uid}|{subj_id}|{q_txt}|{opts_str}|{ca}|{exp}|{ed_str}")
+            rows_to_insert.append((
+                uid, "generic", "generic", subj_id, q_txt, None, qtype,
+                opts_str, ca, exp, diff, topic, marks, neg, 60, ed_str,
+                0, 0, 1, 1, now_iso, "cdn"
+            ))
+
+    if os.path.exists(hc_path):
+        hc_raw = json.load(open(hc_path, "r", encoding="utf-8"))
+        for q in hc_raw.get("questions", []):
+            opts = q.get("options", [])
+            ci = q.get("correctIndex", 0)
+            ca = opts[ci] if isinstance(opts, list) and isinstance(ci, int) and 0 <= ci < len(opts) else ""
+            ed = q.get("extra_data")
+            ed_str = json.dumps(ed, ensure_ascii=False, sort_keys=True) if isinstance(ed, (dict, list)) else (ed or "{}")
+            opts_str = json.dumps(opts, ensure_ascii=False)
+            uid = str(q.get("uuid") or "").strip()
+            q_txt = q.get("question") or ""
+            exp = q.get("explanation") or ""
+            row_fingerprints.append(f"{uid}|high_court_clerk|{q_txt}|{opts_str}|{ca}|{exp}|{ed_str}")
+            rows_to_insert.append((
+                uid, "uk_high_court_clerk", "high_court_clerk", "high_court_clerk",
+                q_txt, None, q.get("questionType") or "mcq", opts_str, ca, exp,
+                q.get("difficulty") or "medium", q.get("topic") or "",
+                float(q.get("marks") or 1.0), float(q.get("negativeMarks") or 0.25),
+                60, ed_str, 0, 0, 1, 1, now_iso, "cdn"
+            ))
+
+    content_sig = hashlib.sha256("\n".join(row_fingerprints).encode("utf-8")).hexdigest()
+    old_cm = json.load(open(cm_path, "r", encoding="utf-8")) if os.path.exists(cm_path) else {}
+    if old_cm.get("content_signature") == content_sig and os.path.exists(gz_path):
+        print("questions_pack.sqlite.gz content unchanged; skipping rebuild.")
+        return
+
+    temp_db = os.path.join(REPO_DIR, "_temp_pack.sqlite")
+    if os.path.exists(temp_db):
+        os.remove(temp_db)
+
+    conn = sqlite3.connect(temp_db)
+    cur = conn.cursor()
+    cur.execute("""
+        CREATE TABLE questions (
+            q_id INTEGER PRIMARY KEY AUTOINCREMENT,
+            uuid TEXT UNIQUE NOT NULL,
+            exam_id TEXT,
+            post_id TEXT,
+            subject_id TEXT,
+            question_text TEXT NOT NULL,
+            question_text_hindi TEXT,
+            question_type TEXT,
+            options_json TEXT,
+            correct_answer TEXT NOT NULL,
+            explanation TEXT NOT NULL,
+            difficulty TEXT,
+            topic TEXT,
+            marks REAL DEFAULT 1,
+            negative_marks REAL DEFAULT 0.25,
+            time_weight REAL DEFAULT 1.0,
+            extra_data TEXT,
+            is_premium INTEGER DEFAULT 0,
+            is_bookmarked INTEGER DEFAULT 0,
+            is_active INTEGER DEFAULT 1,
+            version TEXT,
+            last_sync TEXT,
+            source TEXT DEFAULT 'cdn'
+        )
+    """)
+    cur.executemany("""
+        INSERT OR REPLACE INTO questions (
+            uuid, exam_id, post_id, subject_id,
+            question_text, question_text_hindi, question_type,
+            options_json, correct_answer, explanation,
+            difficulty, topic, marks, negative_marks,
+            time_weight, extra_data, is_premium, is_bookmarked,
+            is_active, version, last_sync, source
+        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, rows_to_insert)
+    cur.execute("CREATE INDEX idx_q_subject ON questions(subject_id)")
+    cur.execute("CREATE INDEX idx_q_topic ON questions(topic)")
+    cur.execute("CREATE INDEX idx_q_difficulty ON questions(difficulty)")
+    cur.execute("CREATE INDEX idx_q_uuid ON questions(uuid)")
+    conn.commit()
+    breakdown = dict(cur.execute("SELECT subject_id, COUNT(*) FROM questions GROUP BY subject_id ORDER BY subject_id").fetchall())
+    total_q = sum(breakdown.values())
+    conn.execute("VACUUM")
+    conn.close()
+
+    raw_size = os.path.getsize(temp_db)
+    with open(temp_db, "rb") as f_in, gzip.open(gz_path, "wb", compresslevel=9) as f_out:
+        shutil.copyfileobj(f_in, f_out)
+    os.remove(temp_db)
+
+    comp_bytes = open(gz_path, "rb").read()
+    comp_size = len(comp_bytes)
+    sha256 = hashlib.sha256(comp_bytes).hexdigest()
+
+    new_ver = int(old_cm.get("content_version", 72)) + 1
+    new_cm = {
+        "content_version": new_ver,
+        "total_questions": total_q,
+        "raw_size_bytes": raw_size,
+        "compressed_size_bytes": comp_size,
+        "sha256": sha256,
+        "content_signature": content_sig,
+        "pack_filename": "questions_pack.sqlite.gz",
+        "subject_breakdown": breakdown,
+        "generated_at": now_iso,
+    }
+    with open(cm_path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(new_cm, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"Rebuilt questions_pack.sqlite.gz v{new_ver}: {total_q} Qs, sha256={sha256[:12]}")
+
+
 if __name__ == "__main__":
     bootstrap_v2_from_legacy()
+    build_sqlite_pack()
     validate_and_build_mocks()
     build_bank_manifest()
     sync_master_config_manifest()

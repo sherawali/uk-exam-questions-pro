@@ -63,12 +63,14 @@ def text_values(value):
 
 
 def main() -> int:
+    pr_mode = "--pr" in sys.argv[1:]
     structural_errors: list[str] = []
     hygiene_errors: list[str] = []
     total_subject_questions = 0
     total_paper_questions = 0
     source_breakdown: dict[str, int] = {}
     subject_question_records = []
+    seen_subject_uuids: set[str] = set()
 
     for path in sorted(SUBJECTS.glob("*.json")):
         data = read_json(path)
@@ -77,7 +79,14 @@ def main() -> int:
         total_subject_questions += len(questions)
         subject_question_records.extend((path.stem, q) for q in questions)
         for index, q in enumerate(questions, start=1):
-            label = f"{path.relative_to(ROOT)} Q{index} ({q.get('uuid', 'no-uuid')})"
+            uid = str(q.get("uuid") or "").strip()
+            label = f"{path.relative_to(ROOT)} Q{index} ({uid or 'no-uuid'})"
+            if not uid:
+                structural_errors.append(f"{label}: missing/empty uuid")
+            elif uid in seen_subject_uuids:
+                structural_errors.append(f"{label}: duplicate uuid in v2/subjects")
+            else:
+                seen_subject_uuids.add(uid)
             options = q.get("options")
             correct = q.get("correctIndex")
             if not isinstance(q.get("question"), str) or not q["question"].strip():
@@ -263,8 +272,8 @@ def main() -> int:
             print(f"\n{heading} ({len(errors)}):", file=sys.stderr)
             for error in errors[:100]:
                 print(f"- {error}", file=sys.stderr)
-    return 1 if (structural_errors or hygiene_errors or mirror_mismatches
-                 or manifest_mismatches or pack_errors) else 0
+    return 1 if (structural_errors or hygiene_errors or (not pr_mode and (mirror_mismatches
+                 or manifest_mismatches or pack_errors))) else 0
 
 
 if __name__ == "__main__":
