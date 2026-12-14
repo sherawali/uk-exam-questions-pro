@@ -1,0 +1,4231 @@
+{
+  "id": "ukpsc_lower_mock_05",
+  "exam_id": "ukpsc_lower_pcs",
+  "post_id": "ukpsc_lower_pcs",
+  "paper_number": 41,
+  "commission": "ukpsc",
+  "year_badge": "2026 PRO",
+  "title_hi": "UKPSC लोअर पीसीएस संपूर्ण मॉडल मॉक 05 (2026)",
+  "title_en": "UKPSC Lower PCS Full Model Mock 05 (2026)",
+  "subtitle": "कुल 150 प्रश्न • 100 GS + 50 सामान्य बुद्धिमत्ता एवं गणित (150 अंक, 120 मिनट) • PRO",
+  "total_questions": 150,
+  "duration_minutes": 120,
+  "negative_marking": 0.25,
+  "is_pro_only": true,
+  "is_booklet_only": false,
+  "is_new": true,
+  "sections": [
+    {
+      "name": "खण्ड 1: सामान्य अध्ययन एवं उत्तराखण्ड GK",
+      "range": "1-100",
+      "questionsCount": 100
+    },
+    {
+      "name": "खण्ड 2: सामान्य बुद्धिमत्ता एवं गणित",
+      "range": "101-150",
+      "questionsCount": 50
+    }
+  ],
+  "questions": [
+    {
+      "uuid": "c7ad516e-fd83-4c63-bf92-3caa186b48f7",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कुणिन्द वंश के सबसे शक्तिशाली शासक अमोघभूति की रजत मुद्राओं पर किस लिपि का प्रयोग किया गया है?",
+      "options": [
+        "केवल ब्राह्मी लिपि",
+        "ब्राह्मी एवं खरोष्ठी दोनों लिपियाँ",
+        "केवल शारदा लिपि",
+        "देवनागरी एवं पाली लिपि"
+      ],
+      "correctIndex": 1,
+      "explanation": "अमोघभूति की रजत मुद्राओं के अग्रभाग पर ब्राह्मी लिपि तथा पृष्ठभाग पर खरोष्ठी लिपि में 'राज्ञः कुणिन्दस अमोघभूतिस महारजस' अंकित है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which script was used on the silver coins of Amoghabhuti, the most powerful ruler of the Kuninda dynasty?",
+        "options_en": [
+          "Brahmi script only",
+          "Both Brahmi and Kharoshthi scripts",
+          "Sharada script only",
+          "Devanagari and Pali scripts"
+        ],
+        "explanation_en": "Amoghabhuti's silver coins bear inscriptions in Brahmi script on the obverse and Kharoshthi script on the reverse."
+      }
+    },
+    {
+      "uuid": "1cdc1736-9c25-4968-9525-891b7946135d",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (उत्तराखण्ड के पुरास्थल) को सूची-II (संबंधित जनपद) से सुमेलित कीजिए:\nसूची-I:\nA. लाखू उडियार\nB. ग्वारख्या उडियार\nC. हुडली\nD. किमनी गाँव\nसूची-II:\n1. उत्तरकाशी\n2. चमोली\n3. अल्मोड़ा\n4. चमोली (पिण्डर घाटी)\nकूट (A-B-C-D):",
+      "options": [
+        "2-3-1-4",
+        "3-2-1-4",
+        "3-1-2-4",
+        "1-2-3-4"
+      ],
+      "correctIndex": 1,
+      "explanation": "लाखू उडियार अल्मोड़ा (सुयाल नदी), ग्वारख्या उडियार चमोली (अलकनंदा घाटी), हुडली उत्तरकाशी (नीले रंग के शैलचित्र) तथा किमनी गाँव चमोली की पिण्डर घाटी में स्थित है।",
+      "questionType": "match_following",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Match List-I (Archaeological Sites of Uttarakhand) with List-II (Districts):\nList-I:\nA. Lakhudiyar\nB. Gwarkhya Udiyar\nC. Hudali\nD. Kimni Village\nList-II:\n1. Uttarkashi\n2. Chamoli\n3. Almora\n4. Chamoli (Pindar Valley)\nCode (A-B-C-D):",
+        "options_en": [
+          "2-3-1-4",
+          "3-2-1-4",
+          "3-1-2-4",
+          "1-2-3-4"
+        ],
+        "explanation_en": "Lakhudiyar is in Almora, Gwarkhya Udiyar in Chamoli (Alaknanda valley), Hudali in Uttarkashi, and Kimni village in Chamoli's Pindar valley."
+      }
+    },
+    {
+      "uuid": "20151e50-4139-4b75-8e5e-3c213bb11b3b",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कत्यूरी प्रशासन में तहसील स्तर की प्रशासनिक इकाई को किस नाम से जाना जाता था?",
+      "options": [
+        "भुक्ति",
+        "प्रान्त",
+        "विषय",
+        "कर्मांत"
+      ],
+      "correctIndex": 3,
+      "explanation": "उत्तराखण्ड के मानक इतिहास ग्रंथों के अनुसार कत्यूरी प्रशासन में तहसील स्तर की प्रशासनिक इकाई को 'कर्मांत' कहा जाता था, जबकि जिला स्तर की इकाई को 'विषय' कहते थे।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the Katyuri administration, what was the tehsil-level administrative unit called?",
+        "options_en": [
+          "Bhukti",
+          "Pranta",
+          "Vishaya",
+          "Karmanta"
+        ],
+        "explanation_en": "According to standard Uttarakhand historical texts, 'Karmanta' was the tehsil-level administrative unit under Katyuri rule, while 'Vishaya' denoted a district."
+      }
+    },
+    {
+      "uuid": "9585fca2-3f8a-4d62-80e7-563bcb70051b",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित कथनों पर विचार कीजिए:\n1. चन्द शासक भारतीचन्द ने डोटी राज्य के विरुद्ध बारह वर्षीय युद्ध लड़ा था।\n2. रुद्रचन्द ने अल्मोड़ा में मल्ला महल तथा रुद्रपुर नगर की स्थापना की थी।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "भारतीचन्द (1437–1450 ई.) ने डोटी की अधीनता समाप्त करने हेतु 12 वर्षों तक युद्ध लड़ा। रुद्रचन्द ने तराई में रुद्रपुर नगर तथा अल्मोड़ा में मल्ला महल का निर्माण करवाया।",
+      "questionType": "statement",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements:\n1. Chand ruler Bharati Chand fought a twelve-year war against the Doti kingdom.\n2. Rudra Chand founded Rudrapur town and built Malla Mahal in Almora.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Bharati Chand fought a 12-year war to end Doti's suzerainty, and Rudra Chand founded Rudrapur in the Terai and built Malla Mahal in Almora."
+      }
+    },
+    {
+      "uuid": "884c8787-2f99-4eab-ad80-56c5452616b2",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "पंवार वंश के किस शासक के दरबार में नवरत्न रहते थे और जिसे 'गढ़वाल का शिवाजी' भी कहा जाता है?",
+      "options": [
+        "अजयपाल",
+        "फतेहपति शाह",
+        "महीपति शाह",
+        "प्रदीप शाह"
+      ],
+      "correctIndex": 1,
+      "explanation": "फतेहपति शाह (1664–1716 ई.) के दरबार में नवरत्न सुशोभित थे और उनकी वीरता तथा कला संरक्षण के कारण उन्हें गढ़वाल का शिवाजी एवं अकबर कहा जाता है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Panwar dynasty ruler maintained Navaratnas (nine gems) in his court and is also called the 'Shivaji of Garhwal'?",
+        "options_en": [
+          "Ajay Pal",
+          "Fatehpati Shah",
+          "Mahipati Shah",
+          "Pradip Shah"
+        ],
+        "explanation_en": "Fatehpati Shah (1664–1716 CE) patronized nine eminent scholars (Navaratnas) in his court and is hailed as the Shivaji of Garhwal."
+      }
+    },
+    {
+      "uuid": "8f46a2b2-1209-4422-b1fe-14d52cc4868b",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड इतिहास के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "खुलबुड़ा का युद्ध — 14 मई 1804",
+        "संगौली की संधि — 28 नवम्बर 1815",
+        "टिहरी रियासत का भारत में विलय — 1 अगस्त 1949",
+        "पेशावर काण्ड — 23 अप्रैल 1932"
+      ],
+      "correctIndex": 3,
+      "explanation": "पेशावर काण्ड 23 अप्रैल 1930 को हुआ था, जब वीर चन्द्रसिंह गढ़वाली ने निहत्थे पठानों पर गोली चलाने से इनकार किया था। शेष तीनों युग्म सही सुमेलित हैं।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the context of Uttarakhand history, which of the following pairs is NOT correctly matched?",
+        "options_en": [
+          "Battle of Khurbura — 14 May 1804",
+          "Treaty of Sugauli — 28 November 1815",
+          "Merger of Tehri State into India — 1 August 1949",
+          "Peshawar Incident — 23 April 1932"
+        ],
+        "explanation_en": "The Peshawar Incident occurred on 23 April 1930, when Veer Chandra Singh Garhwali refused to fire upon unarmed Pathan demonstrators."
+      }
+    },
+    {
+      "uuid": "43921f5c-82f3-45d7-8ffb-7232bf733b89",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "गोरखा शासनकाल में 'पुंगाड़ी' किस प्रकार का कर था?",
+      "options": [
+        "विवाह कर",
+        "भूमि कर",
+        "व्यापार कर",
+        "पशुचारण कर"
+      ],
+      "correctIndex": 1,
+      "explanation": "गोरखा शासन के दौरान 'पुंगाड़ी' एक प्रमुख भूमि कर था। इसके अतिरिक्त 'टीका भेंट' शुभ अवसरों पर लिया जाने वाला कर था।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "During the Gorkha rule in Uttarakhand, what type of tax was 'Pungadi'?",
+        "options_en": [
+          "Marriage tax",
+          "Land tax",
+          "Trade tax",
+          "Grazing tax"
+        ],
+        "explanation_en": "Under Gorkha administration, 'Pungadi' was a primary land revenue tax levied on agricultural holdings."
+      }
+    },
+    {
+      "uuid": "d729d975-4432-4952-b8a4-057864290bb8",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कुमाऊँ में 'सालम की क्रांति' तथा 'सल्ट की क्रांति' किस राष्ट्रीय आंदोलन के दौरान घटित हुई थी?",
+      "options": [
+        "असहयोग आंदोलन",
+        "सविनय अवज्ञा आंदोलन",
+        "स्वदेशी आंदोलन",
+        "भारत छोड़ो आंदोलन"
+      ],
+      "correctIndex": 3,
+      "explanation": "अगस्त–सितम्बर 1942 के भारत छोड़ो आंदोलन के दौरान अल्मोड़ा जनपद में सालम (25 अगस्त 1942) तथा सल्ट (5 सितम्बर 1942) की ऐतिहासिक क्रांतियाँ हुईं।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "During which national movement did the 'Salam Revolution' and 'Salt Revolution' take place in Kumaon?",
+        "options_en": [
+          "Non-Cooperation Movement",
+          "Civil Disobedience Movement",
+          "Swadeshi Movement",
+          "Quit India Movement"
+        ],
+        "explanation_en": "Both the Salam (25 August 1942) and Salt (5 September 1942) uprisings in Almora occurred during the Quit India Movement."
+      }
+    },
+    {
+      "uuid": "6abb0c36-ba5d-4392-bb35-2cb0b47b865c",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "ब्रिटिश कुमाऊँ में 'कुली बेगार प्रथा' का विधिवत अंत 13–14 जनवरी 1921 को किस नदी के तट पर किया गया था?",
+      "options": [
+        "सरयू नदी",
+        "कोसी नदी",
+        "रामगंगा नदी",
+        "गोमती नदी"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तरायणी मेले के अवसर पर 13–14 जनवरी 1921 को बागेश्वर में सरयू नदी के तट पर बद्रीदत्त पाण्डे के नेतृत्व में कुली बेगार के रजिस्टर बहाकर इस प्रथा का अंत किया गया।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "On the banks of which river was the 'Coolie Begar' system formally ended on 13–14 January 1921 in British Kumaon?",
+        "options_en": [
+          "Saryu River",
+          "Kosi River",
+          "Ramganga River",
+          "Gomti River"
+        ],
+        "explanation_en": "During the Uttarayani fair at Bageshwar on 13–14 January 1921, Coolie Begar registers were cast into the Saryu River under Badri Datt Pandey's leadership."
+      }
+    },
+    {
+      "uuid": "79aa04fb-b6c2-4981-b6a2-9f105374de29",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "टिहरी राज्य प्रजामण्डल के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसकी स्थापना 23 जनवरी 1939 को देहरादून में श्रीदेव सुमन द्वारा की गई थी।\n2. इसका मुख्य उद्देश्य टिहरी रियासत के अंतर्गत उत्तरदायी शासन की स्थापना करना था।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "टिहरी राज्य प्रजामण्डल की स्थापना 23 जनवरी 1939 को देहरादून में श्रीदेव सुमन के प्रयासों से हुई थी, जिसका लक्ष्य टिहरी में नागरिक अधिकार व उत्तरदायी शासन स्थापित करना था।",
+      "questionType": "statement",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding Tehri Rajya Praja Mandal:\n1. It was founded on 23 January 1939 in Dehradun by Sridev Suman.\n2. Its primary objective was to establish responsible governance within Tehri princely state.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Tehri Rajya Praja Mandal was established in Dehradun on 23 January 1939 by Sridev Suman to secure civil liberties and responsible government in Tehri."
+      }
+    },
+    {
+      "uuid": "8239006b-235a-4c6e-bfb6-b07c40c22266",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड क्रांति दल (UKD) की स्थापना 24–25 जुलाई 1979 को मसूरी में किसकी अध्यक्षता में हुई थी?",
+      "options": [
+        "इन्द्रमणि बडोनी",
+        "देवीदत्त पंत",
+        "काशी सिंह ऐरी",
+        "जसवंत सिंह बिष्ट"
+      ],
+      "correctIndex": 1,
+      "explanation": "उत्तराखण्ड क्रांति दल की स्थापना 24–25 जुलाई 1979 को मसूरी में कुमाऊँ विश्वविद्यालय के पूर्व कुलपति डॉ. देवीदत्त पंत की अध्यक्षता में हुई थी।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Under whose presidency was the Uttarakhand Kranti Dal (UKD) founded in Mussoorie on 24–25 July 1979?",
+        "options_en": [
+          "Indramani Badoni",
+          "Devi Datt Pant",
+          "Kashi Singh Airi",
+          "Jaswant Singh Bisht"
+        ],
+        "explanation_en": "UKD was founded in Mussoorie on 24–25 July 1979 under the chairmanship of Dr. Devi Datt Pant, former Vice-Chancellor of Kumaun University."
+      }
+    },
+    {
+      "uuid": "bbaca63a-0504-4fa8-a3f3-178252a3a906",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कुमाऊँ कमिश्नरी में 'अस्सी साला बंदोबस्त' (1823 ई.) किस ब्रिटिश कमिश्नर द्वारा कराया गया था?",
+      "options": [
+        "ई. गार्डनर",
+        "जे. एच. बैटन",
+        "हेनरी रैम्जे",
+        "जॉर्ज विलियम ट्रेल"
+      ],
+      "correctIndex": 3,
+      "explanation": "विक्रम संवत् 1880 (1823 ई.) में जॉर्ज विलियम ट्रेल ने प्रसिद्ध 'अस्सी साला बंदोबस्त' कराया था, जिसमें पहली बार गाँवों की सीमाओं का निर्धारण किया गया।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which British Commissioner conducted the 'Assi Sala Settlement' (1823 CE) in Kumaon Commissionery?",
+        "options_en": [
+          "E. Gardner",
+          "J. H. Batten",
+          "Henry Ramsay",
+          "George William Traill"
+        ],
+        "explanation_en": "George William Traill conducted the famous Assi Sala land settlement in 1823 CE (Vikram Samvat 1880), demarcating village boundaries for the first time."
+      }
+    },
+    {
+      "uuid": "2a424cab-7159-4907-9c4f-63320fea3c0b",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (प्रयाग) को सूची-II (नदियों का संगम) से सुमेलित कीजिए:\nसूची-I:\nA. विष्णुप्रयाग\nB. नन्दप्रयाग\nC. कर्णप्रयाग\nD. रुद्रप्रयाग\nसूची-II:\n1. अलकनंदा एवं मंदाकिनी\n2. अलकनंदा एवं पिण्डर\n3. अलकनंदा एवं नंदाकिनी\n4. अलकनंदा एवं पश्चिमी धौलीगंगा\nकूट (A-B-C-D):",
+      "options": [
+        "4-3-2-1",
+        "3-4-2-1",
+        "4-2-3-1",
+        "1-2-3-4"
+      ],
+      "correctIndex": 0,
+      "explanation": "विष्णुप्रयाग में अलकनंदा-पश्चिमी धौलीगंगा, नन्दप्रयाग में अलकनंदा-नंदाकिनी, कर्णप्रयाग में अलकनंदा-पिण्डर तथा रुद्रप्रयाग में अलकनंदा-मंदाकिनी का संगम होता है।",
+      "questionType": "match_following",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Prayag) with List-II (Confluence of Rivers):\nList-I:\nA. Vishnuprayag\nB. Nandaprayag\nC. Karnaprayag\nD. Rudraprayag\nList-II:\n1. Alaknanda and Mandakini\n2. Alaknanda and Pindar\n3. Alaknanda and Nandakini\n4. Alaknanda and Western Dhauliganga\nCode (A-B-C-D):",
+        "options_en": [
+          "4-3-2-1",
+          "3-4-2-1",
+          "4-2-3-1",
+          "1-2-3-4"
+        ],
+        "explanation_en": "Vishnuprayag meets Western Dhauliganga, Nandaprayag meets Nandakini, Karnaprayag meets Pindar, and Rudraprayag meets Mandakini with Alaknanda."
+      }
+    },
+    {
+      "uuid": "4b8ef2fb-6eee-4363-8487-9f87edb71148",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत वन स्थिति रिपोर्ट 2023 (ISFR 2023) के अनुसार उत्तराखण्ड के किस जनपद में भौगोलिक क्षेत्रफल के प्रतिशत के रूप में सर्वाधिक वनावरण है?",
+      "options": [
+        "नैनीताल",
+        "चम्पावत",
+        "पौड़ी गढ़वाल",
+        "रुद्रप्रयाग"
+      ],
+      "correctIndex": 1,
+      "explanation": "ISFR 2023 (दिसम्बर 2024 में जारी) के अनुसार चम्पावत 69.06% वनावरण के साथ उत्तराखण्ड में प्रथम स्थान पर है, जबकि नैनीताल 67.43% के साथ दूसरे स्थान पर है। (ISFR 2021 में नैनीताल प्रथम था)।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "According to the India State of Forest Report 2023 (ISFR 2023), which district of Uttarakhand has the highest percentage of geographical area under forest cover?",
+        "options_en": [
+          "Nainital",
+          "Champawat",
+          "Pauri Garhwal",
+          "Rudraprayag"
+        ],
+        "explanation_en": "In ISFR 2023 (released December 2024), Champawat leads Uttarakhand with 69.06% forest cover, surpassing Nainital at 67.43%."
+      }
+    },
+    {
+      "uuid": "2e21e39b-ac7a-41bb-b428-1ec2bcfe5cdc",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा दर्रा पिथौरागढ़ और चम्पावत जनपदों को आपस में जोड़ता है?",
+      "options": [
+        "सिंला दर्रा",
+        "ट्रेल पास",
+        "शृंगकण्ठ दर्रा",
+        "लास्पा दर्रा"
+      ],
+      "correctIndex": 3,
+      "explanation": "लास्पा दर्रा पिथौरागढ़ और चम्पावत को जोड़ता है। ट्रेल पास बागेश्वर-पिथौरागढ़ को, शृंगकण्ठ उत्तरकाशी-हिमाचल को तथा सिंला दर्रा दारमा व ब्यास घाटी को जोड़ता है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following mountain passes connects Pithoragarh and Champawat districts?",
+        "options_en": [
+          "Sinla Pass",
+          "Traill's Pass",
+          "Shringkantha Pass",
+          "Laspa Pass"
+        ],
+        "explanation_en": "Laspa Pass links Pithoragarh and Champawat, whereas Traill's Pass links Bageshwar and Pithoragarh, and Sinla Pass links Darma and Byans valleys."
+      }
+    },
+    {
+      "uuid": "cbb2ca44-43c6-4966-bba1-c3238cc0f042",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा ग्लेशियर-जनपद युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "सतोपंथ ग्लेशियर — उत्तरकाशी",
+        "पिण्डारी ग्लेशियर — बागेश्वर",
+        "खतलिंग ग्लेशियर — टिहरी गढ़वाल",
+        "मिलम ग्लेशियर — पिथौरागढ़"
+      ],
+      "correctIndex": 0,
+      "explanation": "सतोपंथ ग्लेशियर चमोली जनपद में स्थित है, जहाँ से अलकनंदा नदी का उद्गम होता है। अन्य तीनों युग्म सही सुमेलित हैं।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following glacier-district pairs is NOT correctly matched?",
+        "options_en": [
+          "Satopanth Glacier — Uttarkashi",
+          "Pindari Glacier — Bageshwar",
+          "Khatling Glacier — Tehri Garhwal",
+          "Milam Glacier — Pithoragarh"
+        ],
+        "explanation_en": "Satopanth Glacier is located in Chamoli district (the source of the Alaknanda River), not Uttarkashi."
+      }
+    },
+    {
+      "uuid": "f1a5ca9d-c984-49c4-b73d-419515bb1c8a",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड में 'असन वेटलैंड कंजर्वेशन रिजर्व' (राज्य का प्रथम रामसर स्थल) किस जनपद में स्थित है?",
+      "options": [
+        "हरिद्वार",
+        "देहरादून",
+        "ऊधमसिंह नगर",
+        "नैनीताल"
+      ],
+      "correctIndex": 1,
+      "explanation": "देहरादून जनपद में यमुना और असन नदी के संगम पर स्थित असन बैराज को अक्टूबर 2020 में उत्तराखण्ड का पहला रामसर स्थल घोषित किया गया था।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand is the 'Asan Wetland Conservation Reserve' (the state's first Ramsar site) located?",
+        "options_en": [
+          "Haridwar",
+          "Dehradun",
+          "Udham Singh Nagar",
+          "Nainital"
+        ],
+        "explanation_en": "Located at the confluence of the Yamuna and Asan rivers in Dehradun district, Asan Conservation Reserve was designated Uttarakhand's first Ramsar site in October 2020."
+      }
+    },
+    {
+      "uuid": "8c7c4eb7-b118-46aa-898e-85fce16778af",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड में सर्वाधिक क्षेत्रफल वाला राष्ट्रीय उद्यान कौन-सा है?",
+      "options": [
+        "जिम कॉर्बेट राष्ट्रीय उद्यान",
+        "नन्दा देवी राष्ट्रीय उद्यान",
+        "राजाजी राष्ट्रीय उद्यान",
+        "गंगोत्री राष्ट्रीय उद्यान"
+      ],
+      "correctIndex": 3,
+      "explanation": "उत्तरकाशी में स्थित गंगोत्री राष्ट्रीय उद्यान (स्थापना 1989) लगभग 2,390 वर्ग किमी क्षेत्रफल के साथ उत्तराखण्ड का सबसे बड़ा राष्ट्रीय उद्यान है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which is the largest National Park by area in Uttarakhand?",
+        "options_en": [
+          "Jim Corbett National Park",
+          "Nanda Devi National Park",
+          "Rajaji National Park",
+          "Gangotri National Park"
+        ],
+        "explanation_en": "Gangotri National Park in Uttarkashi (established 1989) is Uttarakhand's largest national park, covering approximately 2,390 sq km."
+      }
+    },
+    {
+      "uuid": "edf55fc8-d920-4104-b843-361be9c974fb",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड की प्रमुख झीलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सहस्रताल गढ़वाल क्षेत्र का सबसे बड़ा व गहरा ताल है, जो टिहरी जनपद में स्थित है।\n2. भीमताल कुमाऊँ क्षेत्र का सबसे बड़ा ताल है और इसका आकार त्रिभुजाकार है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "सहस्रताल टिहरी में स्थित गढ़वाल का सबसे बड़ा एवं गहरा ताल है, जबकि भीमताल (नैनीताल) कुमाऊँ का सबसे बड़ा तथा त्रिभुजाकार ताल है।",
+      "questionType": "statement",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding major lakes of Uttarakhand:\n1. Sahastratal is the largest and deepest lake in the Garhwal region, located in Tehri district.\n2. Bhimtal is the largest lake in the Kumaon region and is triangular in shape.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Sahastratal in Tehri is the largest and deepest lake in Garhwal, while triangular-shaped Bhimtal in Nainital is the largest lake in Kumaon."
+      }
+    },
+    {
+      "uuid": "57c0f887-77c8-48bd-af8c-b9f85a2194ad",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड के किस जनपद की सीमा न तो किसी अंतर्राष्ट्रीय देश से लगती है और न ही किसी अन्य भारतीय राज्य से?",
+      "options": [
+        "अल्मोड़ा",
+        "चम्पावत",
+        "पौड़ी गढ़वाल",
+        "देहरादून"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तराखण्ड के चार जनपद पूर्णतः आंतरिक (भू-आबद्ध) हैं—टिहरी, रुद्रप्रयाग, बागेश्वर और अल्मोड़ा। चम्पावत नेपाल से, पौड़ी उत्तर प्रदेश से तथा देहरादून हिमाचल व उत्तर प्रदेश से सीमा साझा करता है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which district of Uttarakhand shares neither an international border nor a border with any other Indian state?",
+        "options_en": [
+          "Almora",
+          "Champawat",
+          "Pauri Garhwal",
+          "Dehradun"
+        ],
+        "explanation_en": "Four Uttarakhand districts are completely landlocked: Tehri, Rudraprayag, Bageshwar, and Almora."
+      }
+    },
+    {
+      "uuid": "89f774b3-fbf2-412d-b43d-c6fdb92a446e",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "प्रसिद्ध 'दयारा बुग्याल' (जिसे विश्व मानचित्र पर लाने का श्रेय चन्द्रप्रभा ऐतवाल को जाता है) किस जनपद में स्थित है?",
+      "options": [
+        "चमोली",
+        "उत्तरकाशी",
+        "रुद्रप्रयाग",
+        "टिहरी गढ़वाल"
+      ],
+      "correctIndex": 1,
+      "explanation": "दयारा बुग्याल उत्तरकाशी जनपद में स्थित है, जहाँ प्रसिद्ध मक्खन होली (अढूड़ी उत्सव) भी मनाई जाती है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which district is the famous 'Dayara Bugyal' (popularized globally by Chandraprabha Aitwal) located?",
+        "options_en": [
+          "Chamoli",
+          "Uttarkashi",
+          "Rudraprayag",
+          "Tehri Garhwal"
+        ],
+        "explanation_en": "Dayara Bugyal is situated in Uttarkashi district and is also renowned for the traditional Butter Festival (Anduri Utsav)."
+      }
+    },
+    {
+      "uuid": "e71bf8be-3fdb-4e3e-9ba3-dfc0dd6c2fce",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "नीचे दो कथन दिए गए हैं, एक को कथन (A) तथा दूसरे को कारण (R) कहा गया है:\nकथन (A): उत्तराखण्ड के भाबर क्षेत्र की नदियाँ प्रायः सतह से लुप्त होकर तराई क्षेत्र में पुनः प्रकट होती हैं।\nकारण (R): भाबर क्षेत्र में कंकड़-पत्थरों एवं मोटी बजरी के अत्यधिक पारगम्य निक्षेप पाए जाते हैं।\nसही उत्तर का चयन कीजिए:",
+      "options": [
+        "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है, किंतु (R) गलत है",
+        "(A) गलत है, किंतु (R) सही है"
+      ],
+      "correctIndex": 0,
+      "explanation": "शिवालिक के गिरिपाद में स्थित भाबर क्षेत्र में बड़े कंकड़-पत्थरों के पारगम्य जमाव के कारण छोटी नदियाँ भूमिगत हो जाती हैं और नीचे महीन मिट्टी वाले तराई क्षेत्र में पुनः सतह पर आ जाती हैं।",
+      "questionType": "assertion_reason",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Given below are two statements, one labelled Assertion (A) and the other Reason (R):\nAssertion (A): Rivers in the Bhabar region of Uttarakhand often disappear underground and re-emerge in the Terai region.\nReason (R): The Bhabar belt consists of highly porous deposits of pebbles, boulders, and coarse gravel.\nSelect the correct answer:",
+        "options_en": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "(A) is true, but (R) is false",
+          "(A) is false, but (R) is true"
+        ],
+        "explanation_en": "Because the Bhabar piedmont zone is composed of highly permeable pebbles and gravel, streams percolate underground and resurface in the finer-grained Terai zone."
+      }
+    },
+    {
+      "uuid": "c307ff6c-9b1c-45c4-9e55-c5cf1e384b18",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "काली नदी (शारदा) उत्तराखण्ड के किस स्थान से राज्य की सीमा छोड़कर मैदान में प्रवेश करती है?",
+      "options": [
+        "जौलजीबी",
+        "पंचेश्वर",
+        "कालागढ़",
+        "टनकपुर (बर्मदेव)"
+      ],
+      "correctIndex": 3,
+      "explanation": "काली नदी टनकपुर (बर्मदेव) के पास पहाड़ों से उतरकर शारदा नाम से मैदानी भाग में प्रवेश करती है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "At which place does the Kali River (Sharda) leave the hills of Uttarakhand and enter the plains?",
+        "options_en": [
+          "Jauljibi",
+          "Pancheshwar",
+          "Kalagarh",
+          "Tanakpur (Barmdev)"
+        ],
+        "explanation_en": "The Kali River descends into the plains near Tanakpur (Barmdev) and flows onward as the Sharda River."
+      }
+    },
+    {
+      "uuid": "ce09ce2c-fcb4-4fc2-8c0d-9aa04d1141a9",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "9 मार्च 2026 को उत्तराखण्ड विधानसभा में प्रस्तुत वित्तीय वर्ष 2026–27 के राज्य बजट का कुल आकार लगभग कितना है?",
+      "options": [
+        "₹1,11,703 करोड़",
+        "₹1,01,175 करोड़",
+        "₹89,230 करोड़",
+        "₹1,24,500 करोड़"
+      ],
+      "correctIndex": 0,
+      "explanation": "मुख्यमंत्री पुष्कर सिंह धामी द्वारा 9 मार्च 2026 को प्रस्तुत उत्तराखण्ड बजट 2026–27 का कुल परिव्यय लगभग ₹1,11,703.21 करोड़ (₹1.11 लाख करोड़ से अधिक) है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What is the approximate total outlay of the Uttarakhand State Budget for FY 2026–27 presented in the State Assembly on 9 March 2026?",
+        "options_en": [
+          "₹1,11,703 crore",
+          "₹1,01,175 crore",
+          "₹89,230 crore",
+          "₹1,24,500 crore"
+        ],
+        "explanation_en": "Presented on 9 March 2026 by CM Pushkar Singh Dhami, the Uttarakhand Budget 2026–27 has a total outlay of approximately ₹1,11,703.21 crore."
+      }
+    },
+    {
+      "uuid": "6b747166-2137-472f-89a2-e144539a85c6",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड बजट 2026–27 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह बजट 'GYAN' मॉडल (गरीब, युवा, अन्नदाता, नारी) के चार स्तंभों पर आधारित है।\n2. वर्ष 2026–27 में उत्तराखण्ड का सकल राज्य घरेलू उत्पाद (GSDP) चालू कीमतों पर ₹4,27,716 करोड़ अनुमानित है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तराखण्ड बजट 2026–27 में GYAN मॉडल (गरीब, युवा, अन्नदाता, नारी) को केंद्र में रखा गया है तथा 2026–27 के लिए चालू कीमतों पर GSDP ₹4,27,716 करोड़ (12% वृद्धि) अनुमानित है।",
+      "questionType": "statement",
+      "subCategory": "उत्तराखण्ड की अर्थव्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding the Uttarakhand Budget 2026–27:\n1. The budget is anchored on the four pillars of the 'GYAN' model (Gareeb, Yuva, Annadata, Nari).\n2. Uttarakhand's GSDP at current prices for 2026–27 is projected at ₹4,27,716 crore.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "The Uttarakhand Budget 2026–27 follows the GYAN model and projects current-price GSDP at ₹4,27,716 crore (12% growth over 2025–26)."
+      }
+    },
+    {
+      "uuid": "0d65d5f0-7f51-47a2-8bb5-2865c0af6a68",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "जनगणना 2011 के अनुसार उत्तराखण्ड का जनसंख्या घनत्व तथा लिंगानुपात क्रमशः कितना है?",
+      "options": [
+        "159 व्यक्ति/वर्ग किमी तथा 962",
+        "189 व्यक्ति/वर्ग किमी तथा 963",
+        "210 व्यक्ति/वर्ग किमी तथा 943",
+        "189 व्यक्ति/वर्ग किमी तथा 940"
+      ],
+      "correctIndex": 1,
+      "explanation": "जनगणना 2011 के अनुसार उत्तराखण्ड का जनसंख्या घनत्व 189 व्यक्ति प्रति वर्ग किमी तथा लिंगानुपात 963 महिलाएँ प्रति 1000 पुरुष है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की जनगणना 2011",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "According to Census 2011, what are the population density and sex ratio of Uttarakhand respectively?",
+        "options_en": [
+          "159 persons/sq km and 962",
+          "189 persons/sq km and 963",
+          "210 persons/sq km and 943",
+          "189 persons/sq km and 940"
+        ],
+        "explanation_en": "As per Census 2011, Uttarakhand's population density is 189 persons per sq km and its sex ratio is 963 females per 1,000 males."
+      }
+    },
+    {
+      "uuid": "a1626627-cda6-43c4-9140-857d93285c49",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "जनगणना 2011 के अनुसार उत्तराखण्ड के किन दो जनपदों में दशकीय जनसंख्या वृद्धि दर (2001–2011) ऋणात्मक रही?",
+      "options": [
+        "टिहरी गढ़वाल और चमोली",
+        "पिथौरागढ़ और चम्पावत",
+        "बागेश्वर और रुद्रप्रयाग",
+        "पौड़ी गढ़वाल और अल्मोड़ा"
+      ],
+      "correctIndex": 3,
+      "explanation": "2001–2011 के दौरान पौड़ी गढ़वाल (-1.41%) तथा अल्मोड़ा (-1.28%) में पलायन के कारण ऋणात्मक जनसंख्या वृद्धि दर दर्ज की गई।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की जनगणना 2011",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "According to Census 2011, which two districts of Uttarakhand recorded negative decadal population growth (2001–2011)?",
+        "options_en": [
+          "Tehri Garhwal and Chamoli",
+          "Pithoragarh and Champawat",
+          "Bageshwar and Rudraprayag",
+          "Pauri Garhwal and Almora"
+        ],
+        "explanation_en": "Pauri Garhwal (-1.41%) and Almora (-1.28%) recorded negative decadal population growth during 2001–2011 primarily due to out-migration."
+      }
+    },
+    {
+      "uuid": "6acaf933-f8be-444b-8d7d-15df2e8bcccf",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड विधानसभा में अनुसूचित जाति (SC) एवं अनुसूचित जनजाति (ST) के लिए क्रमशः कितनी सीटें आरक्षित हैं?",
+      "options": [
+        "13 और 2",
+        "12 और 3",
+        "14 और 1",
+        "11 और 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "उत्तराखण्ड की 70 सदस्यीय विधानसभा में कुल 15 सीटें आरक्षित हैं—13 अनुसूचित जाति (SC) के लिए तथा 2 अनुसूचित जनजाति (ST: चकराता व नानकमत्ता) के लिए।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की राजव्यवस्था",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "How many seats are reserved for Scheduled Castes (SC) and Scheduled Tribes (ST) respectively in the Uttarakhand Legislative Assembly?",
+        "options_en": [
+          "13 and 2",
+          "12 and 3",
+          "14 and 1",
+          "11 and 4"
+        ],
+        "explanation_en": "Out of 70 assembly seats in Uttarakhand, 13 are reserved for SC and 2 for ST (Chakrata and Nanakmatta)."
+      }
+    },
+    {
+      "uuid": "79f9dcc0-76f1-4272-bb34-9fbdd50852b2",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड राज्य में पंचायती राज संस्थाओं में महिलाओं के लिए आरक्षण को 33% से बढ़ाकर 50% किस वर्ष किया गया था?",
+      "options": [
+        "2005",
+        "2008",
+        "2011",
+        "2016"
+      ],
+      "correctIndex": 1,
+      "explanation": "मार्च 2008 में उत्तराखण्ड सरकार (भुवन चन्द्र खण्डूड़ी सरकार) ने पंचायती राज संस्थाओं में महिलाओं का आरक्षण 33% से बढ़ाकर 50% किया था।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which year was reservation for women in Panchayati Raj institutions in Uttarakhand increased from 33% to 50%?",
+        "options_en": [
+          "2005",
+          "2008",
+          "2011",
+          "2016"
+        ],
+        "explanation_en": "In March 2008, the Uttarakhand government raised women's reservation in Panchayati Raj bodies from 33% to 50%."
+      }
+    },
+    {
+      "uuid": "aaff3153-d734-4c9f-91cb-65a412d12100",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (उत्तराखण्ड के मेले/उत्सव) को सूची-II (जनपद) से सुमेलित कीजिए:\nसूची-I:\nA. जौलजीबी मेला\nB. बग्वाल (देवीधुरा) मेला\nC. नंदा देवी राजजात\nD. गेंदी मेला\nसूची-II:\n1. पौड़ी गढ़वाल\n2. चमोली\n3. चम्पावत\n4. पिथौरागढ़\nकूट (A-B-C-D):",
+      "options": [
+        "1-3-2-4",
+        "3-4-2-1",
+        "4-2-3-1",
+        "4-3-2-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "जौलजीबी मेला पिथौरागढ़ (काली-गोरी संगम), देवीधुरा बग्वाल मेला चम्पावत, नंदा देवी राजजात चमोली (नौटी से होमकुंड) तथा गेंदी मेला पौड़ी गढ़वाल में आयोजित होता है।",
+      "questionType": "match_following",
+      "subCategory": "उत्तराखण्ड की कला एवं संस्कृति",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Fairs/Festivals of Uttarakhand) with List-II (District):\nList-I:\nA. Jauljibi Fair\nB. Bagwal (Devidhura) Fair\nC. Nanda Devi Raj Jat\nD. Gendi Fair\nList-II:\n1. Pauri Garhwal\n2. Chamoli\n3. Champawat\n4. Pithoragarh\nCode (A-B-C-D):",
+        "options_en": [
+          "1-3-2-4",
+          "3-4-2-1",
+          "4-2-3-1",
+          "4-3-2-1"
+        ],
+        "explanation_en": "Jauljibi Fair is held in Pithoragarh, Devidhura Bagwal in Champawat, Nanda Devi Raj Jat in Chamoli, and Gendi Fair in Pauri Garhwal."
+      }
+    },
+    {
+      "uuid": "fc2f23d2-7520-4fc3-bed2-531275a24744",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा लोकनृत्य-क्षेत्र युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "छपेली नृत्य — केवल तराई क्षेत्र",
+        "थड़िया नृत्य — गढ़वाल",
+        "हारुल नृत्य — जौनसार-बावर",
+        "छोलिया नृत्य — कुमाऊँ"
+      ],
+      "correctIndex": 0,
+      "explanation": "छपेली नृत्य कुमाऊँ और गढ़वाल के पर्वतीय क्षेत्रों का अत्यंत लोकप्रिय युगल लोकनृत्य है, न कि केवल तराई क्षेत्र का।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की कला एवं संस्कृति",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following folk dance and region pairs is NOT correctly matched?",
+        "options_en": [
+          "Chhapeli Dance — Terai region only",
+          "Thadiya Dance — Garhwal",
+          "Harul Dance — Jaunsar-Bawar",
+          "Chholiya Dance — Kumaon"
+        ],
+        "explanation_en": "Chhapeli is a famous couple folk dance of the hill regions of Kumaon and Garhwal, not restricted to the Terai."
+      }
+    },
+    {
+      "uuid": "2ee0e952-de3d-4ae3-aa40-c479db174fe0",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड की किस जनजाति में 'बजहर' नामक प्रमुख त्योहार मनाया जाता है और जो राज्य की सर्वाधिक जनसंख्या वाली अनुसूचित जनजाति है?",
+      "options": [
+        "जौनसारी",
+        "थारू",
+        "भोटिया",
+        "बोक्सा"
+      ],
+      "correctIndex": 1,
+      "explanation": "थारू उत्तराखण्ड (तथा कुमाऊँ) की सर्वाधिक जनसंख्या वाली अनुसूचित जनजाति है, जो मुख्यतः ऊधमसिंह नगर में निवास करती है और वैशाख/ज्येष्ठ माह में 'बजहर' त्योहार मनाती है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की जनजातियाँ",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Scheduled Tribe of Uttarakhand celebrates the 'Bajhar' festival and has the largest tribal population in the state?",
+        "options_en": [
+          "Jaunsari",
+          "Tharu",
+          "Bhotia",
+          "Buksa"
+        ],
+        "explanation_en": "The Tharu tribe is the most populous Scheduled Tribe in Uttarakhand, mainly inhabiting Udham Singh Nagar, and celebrates the Bajhar festival."
+      }
+    },
+    {
+      "uuid": "f2e3e4c6-8ebe-4f53-af20-b0da726e2a7e",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "चमोली जनपद के सलूड़-डुंग्रा गाँव में होने वाले 'रम्माण' उत्सव को यूनेस्को द्वारा विश्व की अमूर्त सांस्कृतिक धरोहर कब घोषित किया गया था?",
+      "options": [
+        "2 अक्टूबर 2007",
+        "26 जनवरी 2014",
+        "15 अगस्त 2011",
+        "2 अक्टूबर 2009"
+      ],
+      "correctIndex": 3,
+      "explanation": "चमोली के जोशीमठ (ज्योतिर्मठ) विकासखण्ड के सलूड़-डुंग्रा गाँव के पारंपरिक मुखौटा उत्सव 'रम्माण' को यूनेस्को ने 2 अक्टूबर 2009 को अमूर्त सांस्कृतिक धरोहर सूची में शामिल किया।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की कला एवं संस्कृति",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "When was the 'Ramman' festival of Saloor-Dungra village in Chamoli inscribed on UNESCO's Intangible Cultural Heritage list?",
+        "options_en": [
+          "2 October 2007",
+          "26 January 2014",
+          "15 August 2011",
+          "2 October 2009"
+        ],
+        "explanation_en": "UNESCO inscribed the traditional masked Ramman festival of Saloor-Dungra village in Chamoli onto the Intangible Cultural Heritage list on 2 October 2009."
+      }
+    },
+    {
+      "uuid": "f69dcd67-3aa5-4bb2-96a2-f3650518eebe",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड में 'नेहरू पर्वतारोहण संस्थान (NIM)' की स्थापना 14 नवम्बर 1965 को किस जनपद में की गई थी?",
+      "options": [
+        "उत्तरकाशी",
+        "देहरादून",
+        "चमोली",
+        "नैनीताल"
+      ],
+      "correctIndex": 0,
+      "explanation": "नेहरू पर्वतारोहण संस्थान (NIM) की स्थापना 14 नवम्बर 1965 को उत्तरकाशी में की गई थी; इसके प्रथम प्राचार्य ब्रिगेडियर ज्ञान सिंह थे।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड के संस्थान एवं व्यक्तित्व",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which district of Uttarakhand was the Nehru Institute of Mountaineering (NIM) established on 14 November 1965?",
+        "options_en": [
+          "Uttarkashi",
+          "Dehradun",
+          "Chamoli",
+          "Nainital"
+        ],
+        "explanation_en": "The Nehru Institute of Mountaineering (NIM) was established at Uttarkashi on 14 November 1965, with Brigadier Gyan Singh as its first Principal."
+      }
+    },
+    {
+      "uuid": "89b2f0ac-34fc-452b-bd40-160c87a1b7dc",
+      "subject_id": "uttarakhand_gk",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "उत्तराखण्ड की सबसे बड़ी जलविद्युत परियोजना 'टिहरी बाँध परियोजना' किन दो नदियों के संगम पर निर्मित है?",
+      "options": [
+        "अलकनंदा और भागीरथी",
+        "भागीरथी और भिलंगना",
+        "यमुना और टोंस",
+        "काली और गोरी"
+      ],
+      "correctIndex": 1,
+      "explanation": "260.5 मीटर ऊँचा टिहरी बाँध (स्वामी रामतीर्थ सागर) भागीरथी और भिलंगना नदियों के संगम (गणेश प्रयाग) पर स्थित है, जिसकी कुल क्षमता 2400 मेगावाट है।",
+      "questionType": "mcq",
+      "subCategory": "उत्तराखण्ड की अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Uttarakhand's largest hydroelectric project, the Tehri Dam Project, is built at the confluence of which two rivers?",
+        "options_en": [
+          "Alaknanda and Bhagirathi",
+          "Bhagirathi and Bhilangna",
+          "Yamuna and Tons",
+          "Kali and Gori"
+        ],
+        "explanation_en": "The 260.5-metre-high Tehri Dam is constructed at the confluence of the Bhagirathi and Bhilangna rivers (Ganesh Prayag)."
+      }
+    },
+    {
+      "uuid": "48e0b8bd-39d0-428d-8191-93f522205163",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (हड़प्पा स्थल) को सूची-II (संबंधित नदी) से सुमेलित कीजिए:\nसूची-I:\nA. हड़प्पा\nB. मोहनजोदड़ो\nC. लोथल\nD. कालीबंगा\nसूची-II:\n1. भोगवा\n2. घग्गर\n3. रावी\n4. सिंधु\nकूट (A-B-C-D):",
+      "options": [
+        "1-2-3-4",
+        "4-3-1-2",
+        "3-4-2-1",
+        "3-4-1-2"
+      ],
+      "correctIndex": 3,
+      "explanation": "हड़प्पा रावी नदी, मोहनजोदड़ो सिंधु नदी, लोथल भोगवा नदी तथा कालीबंगा घग्गर नदी के तट पर स्थित था।",
+      "questionType": "match_following",
+      "subCategory": "प्राचीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Harappan Site) with List-II (River):\nList-I:\nA. Harappa\nB. Mohenjo-daro\nC. Lothal\nD. Kalibangan\nList-II:\n1. Bhogava\n2. Ghaggar\n3. Ravi\n4. Indus\nCode (A-B-C-D):",
+        "options_en": [
+          "1-2-3-4",
+          "4-3-1-2",
+          "3-4-2-1",
+          "3-4-1-2"
+        ],
+        "explanation_en": "Harappa lay on the Ravi, Mohenjo-daro on the Indus, Lothal on the Bhogava, and Kalibangan on the Ghaggar river."
+      }
+    },
+    {
+      "uuid": "0e426aba-6adb-44e3-a7ec-50549770e7fa",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सम्राट अशोक के किस शिलालेख में कलिंग युद्ध की विभीषिका तथा धम्म विजय का वर्णन मिलता है?",
+      "options": [
+        "तेरहवाँ शिलालेख",
+        "ग्यारहवाँ शिलालेख",
+        "सातवाँ शिलालेख",
+        "चौदहवाँ शिलालेख"
+      ],
+      "correctIndex": 0,
+      "explanation": "अशोक के 13वें बृहत् शिलालेख में उसके राज्याभिषेक के आठवें वर्ष (261 ई.पू.) हुए कलिंग युद्ध तथा धम्म विजय का विस्तृत उल्लेख है।",
+      "questionType": "mcq",
+      "subCategory": "प्राचीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Major Rock Edict of Emperor Ashoka describes the horrors of the Kalinga War and his victory through Dhamma?",
+        "options_en": [
+          "Thirteenth Rock Edict",
+          "Eleventh Rock Edict",
+          "Seventh Rock Edict",
+          "Fourteenth Rock Edict"
+        ],
+        "explanation_en": "Ashoka's Major Rock Edict XIII vividly describes the Kalinga War (261 BCE) and his subsequent shift toward Dhamma Vijaya."
+      }
+    },
+    {
+      "uuid": "74691c16-9e7e-42e5-aecb-e5772e94c5a4",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सी रचना गुप्तकालीन विद्वान कालिदास द्वारा रचित नहीं है?",
+      "options": [
+        "मालविकाग्निमित्रम्",
+        "मुद्राराक्षस",
+        "विक्रमोर्वशीयम्",
+        "ऋतुसंहार"
+      ],
+      "correctIndex": 1,
+      "explanation": "'मुद्राराक्षस' की रचना विशाखदत्त ने की थी, जिसमें चन्द्रगुप्त मौर्य और चाणक्य की कूटनीति का वर्णन है। शेष तीनों कालिदास की कृतियाँ हैं।",
+      "questionType": "mcq",
+      "subCategory": "प्राचीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following literary works was NOT authored by the Gupta-era scholar Kalidasa?",
+        "options_en": [
+          "Malavikagnimitram",
+          "Mudrarakshasa",
+          "Vikramorvashiyam",
+          "Ritusamhara"
+        ],
+        "explanation_en": "Mudrarakshasa was written by Vishakhadatta, whereas Malavikagnimitram, Vikramorvashiyam, and Ritusamhara were written by Kalidasa."
+      }
+    },
+    {
+      "uuid": "3d8e4f45-4115-4e35-a722-03e138995c7f",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "बौद्ध संगीतियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रथम बौद्ध संगीति का आयोजन राजगृह में अजातशत्रु के शासनकाल में हुआ था।\n2. चतुर्थ बौद्ध संगीति का आयोजन कश्मीर के कुण्डलवन में कनिष्क के शासनकाल में हुआ था।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रथम बौद्ध संगीति (483 ई.पू.) राजगृह में अजातशत्रु के समय महाकस्सप की अध्यक्षता में तथा चतुर्थ संगीति कुण्डलवन (कश्मीर) में कनिष्क के समय वसुमित्र की अध्यक्षता में हुई।",
+      "questionType": "statement",
+      "subCategory": "प्राचीन भारतीय इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding Buddhist Councils:\n1. The First Buddhist Council was held at Rajagriha during the reign of Ajatashatru.\n2. The Fourth Buddhist Council was held at Kundalvana in Kashmir during the reign of Kanishka.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "The First Buddhist Council took place at Rajagriha under Ajatashatru, and the Fourth was convened at Kundalvana in Kashmir under Kanishka."
+      }
+    },
+    {
+      "uuid": "630064c2-599b-42e0-9c18-a36ffd3d8f16",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "दिल्ली सल्तनत के किस सुल्तान ने 'दीवान-ए-कोही' नामक कृषि विभाग की स्थापना की थी?",
+      "options": [
+        "अलाउद्दीन खिलजी",
+        "बलबन",
+        "फिरोजशाह तुगलक",
+        "मुहम्मद बिन तुगलक"
+      ],
+      "correctIndex": 3,
+      "explanation": "मुहम्मद बिन तुगलक ने कृषि सुधार एवं दोआब क्षेत्र में खेती के विस्तार हेतु 'दीवान-ए-अमीर-ए-कोही' विभाग स्थापित किया था।",
+      "questionType": "mcq",
+      "subCategory": "मध्यकालीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Sultan of the Delhi Sultanate established the agriculture department named 'Diwan-i-Kohi'?",
+        "options_en": [
+          "Alauddin Khalji",
+          "Balban",
+          "Firoz Shah Tughlaq",
+          "Muhammad bin Tughlaq"
+        ],
+        "explanation_en": "Muhammad bin Tughlaq created the Diwan-i-Amir-i-Kohi to promote agricultural development and bring barren land under cultivation."
+      }
+    },
+    {
+      "uuid": "a9139a5d-9752-43e2-900f-3adc3134b124",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "विजयनगर साम्राज्य के शासक कृष्णदेव राय ने तेलुगु भाषा में किस प्रसिद्ध राजनीतिक ग्रंथ की रचना की थी?",
+      "options": [
+        "आमुक्तमाल्यद",
+        "मनुचरितम्",
+        "जाम्बवती कल्याणम्",
+        "पांडुरंग माहात्म्य"
+      ],
+      "correctIndex": 0,
+      "explanation": "तुलुव वंश के महान शासक कृष्णदेव राय ने तेलुगु में 'आमुक्तमाल्यद' तथा संस्कृत में 'जाम्बवती कल्याणम्' की रचना की थी।",
+      "questionType": "mcq",
+      "subCategory": "मध्यकालीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which renowned political treatise in Telugu was authored by Vijayanagara ruler Krishnadevaraya?",
+        "options_en": [
+          "Amuktamalyada",
+          "Manucharitam",
+          "Jambavati Kalyanam",
+          "Panduranga Mahatmyam"
+        ],
+        "explanation_en": "Krishnadevaraya composed 'Amuktamalyada' in Telugu on statecraft and devotion, while 'Jambavati Kalyanam' was written in Sanskrit."
+      }
+    },
+    {
+      "uuid": "c5d59e06-4cb0-423c-9548-914887d7ec65",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "मुगल काल के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "दहसाला प्रणाली — अकबर (टोडरमल)",
+        "तुजुक-ए-बाबरी — फारसी भाषा",
+        "जिंदा पीर — औरंगजेब",
+        "जंजीर-ए-अदली — जहाँगीर"
+      ],
+      "correctIndex": 1,
+      "explanation": "बाबर ने अपनी आत्मकथा 'तुजुक-ए-बाबरी' (बाबरनामा) मूलतः चगताई तुर्की भाषा में लिखी थी, जिसका फारसी अनुवाद बाद में अब्दुर्रहीम खानखाना ने किया।",
+      "questionType": "mcq",
+      "subCategory": "मध्यकालीन भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the context of the Mughal period, which of the following pairs is NOT correctly matched?",
+        "options_en": [
+          "Dahsala System — Akbar (Todar Mal)",
+          "Tuzuk-i-Baburi — Persian language",
+          "Zinda Pir — Aurangzeb",
+          "Zanjir-i-Adl — Jahangir"
+        ],
+        "explanation_en": "Babur wrote his autobiography Tuzuk-i-Baburi originally in Chagatai Turkic; it was later translated into Persian by Abdur Rahim Khan-i-Khanan."
+      }
+    },
+    {
+      "uuid": "eb549909-aa24-4f80-80af-79e1bafc1818",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "मराठा प्रशासन में छत्रपति शिवाजी के 'अष्टप्रधान' में विदेश मंत्री को क्या कहा जाता था?",
+      "options": [
+        "अमात्य",
+        "वाकियानवीस",
+        "सुमंत",
+        "पंडितराव"
+      ],
+      "correctIndex": 2,
+      "explanation": "शिवाजी के अष्टप्रधान में 'सुमंत' (दबीर) विदेश मंत्री होता था, जबकि 'अमात्य' वित्त मंत्री और 'वाकियानवीस' गृह एवं गुप्तचर विभाग संभालता था।",
+      "questionType": "mcq",
+      "subCategory": "मध्यकालीन भारतीय इतिहास",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "In Chhatrapati Shivaji's 'Ashtapradhan' council, who served as the Foreign Minister?",
+        "options_en": [
+          "Amatya",
+          "Waqianavis",
+          "Sumant",
+          "Panditrao"
+        ],
+        "explanation_en": "In Shivaji's Ashtapradhan, the Sumant (Dabir) handled foreign affairs, while the Amatya oversaw finance."
+      }
+    },
+    {
+      "uuid": "3209495f-49bc-4c18-804c-ca8572b6b2bd",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "1873 ई. में महाराष्ट्र में 'सत्यशोधक समाज' की स्थापना किसके द्वारा की गई थी?",
+      "options": [
+        "महादेव गोविंद रानाडे",
+        "बाल गंगाधर तिलक",
+        "गोपाल कृष्ण गोखले",
+        "ज्योतिबा फुले"
+      ],
+      "correctIndex": 3,
+      "explanation": "ज्योतिबा फुले ने 24 सितम्बर 1873 को पुणे में सत्यशोधक समाज की स्थापना की तथा 'गुलामगिरी' नामक प्रसिद्ध पुस्तक लिखी।",
+      "questionType": "mcq",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Who founded the 'Satyashodhak Samaj' in Maharashtra in 1873?",
+        "options_en": [
+          "Mahadev Govind Ranade",
+          "Bal Gangadhar Tilak",
+          "Gopal Krishna Gokhale",
+          "Jyotiba Phule"
+        ],
+        "explanation_en": "Jyotiba Phule established the Satyashodhak Samaj in Pune on 24 September 1873 and authored the famous work 'Gulamgiri'."
+      }
+    },
+    {
+      "uuid": "25b23da6-4f51-422e-a26e-29bf2ebe7254",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (गवर्नर जनरल / वायसराय) को सूची-II (प्रमुख घटना) से सुमेलित कीजिए:\nसूची-I:\nA. लॉर्ड कार्नवालिस\nB. लॉर्ड विलियम बेंटिंक\nC. लॉर्ड डलहौजी\nD. लॉर्ड रिपन\nसूची-II:\n1. स्थानीय स्वशासन का जनक\n2. व्यपगत का सिद्धांत (Doctrine of Lapse)\n3. सती प्रथा का उन्मूलन\n4. स्थायी बंदोबस्त (1793)\nकूट (A-B-C-D):",
+      "options": [
+        "4-3-2-1",
+        "3-4-2-1",
+        "4-2-3-1",
+        "1-3-2-4"
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्नवालिस ने 1793 में स्थायी बंदोबस्त, बेंटिंक ने 1829 में सती प्रथा उन्मूलन, डलहौजी ने व्यपगत का सिद्धांत तथा रिपन ने 1882 में स्थानीय स्वशासन प्रारंभ किया।",
+      "questionType": "match_following",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Match List-I (Governor-General / Viceroy) with List-II (Major Event):\nList-I:\nA. Lord Cornwallis\nB. Lord William Bentinck\nC. Lord Dalhousie\nD. Lord Ripon\nList-II:\n1. Father of Local Self-Government\n2. Doctrine of Lapse\n3. Abolition of Sati\n4. Permanent Settlement (1793)\nCode (A-B-C-D):",
+        "options_en": [
+          "4-3-2-1",
+          "3-4-2-1",
+          "4-2-3-1",
+          "1-3-2-4"
+        ],
+        "explanation_en": "Cornwallis introduced Permanent Settlement (1793), Bentinck abolished Sati (1829), Dalhousie applied Doctrine of Lapse, and Ripon pioneered local self-government (1882)."
+      }
+    },
+    {
+      "uuid": "ff1a20e5-f59d-4e5e-b53c-4ff266d14c70",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारतीय राष्ट्रीय कांग्रेस के किस अधिवेशन में पहली बार 'पूर्ण स्वराज' का प्रस्ताव पारित किया गया था?",
+      "options": [
+        "कलकत्ता अधिवेशन (1928)",
+        "लाहौर अधिवेशन (1929)",
+        "कराची अधिवेशन (1931)",
+        "लखनऊ अधिवेशन (1916)"
+      ],
+      "correctIndex": 1,
+      "explanation": "दिसम्बर 1929 के लाहौर अधिवेशन (अध्यक्ष: पं. जवाहरलाल नेहरू) में पूर्ण स्वराज का प्रस्ताव पारित कर 26 जनवरी 1930 को प्रथम स्वाधीनता दिवस मनाने का निर्णय लिया गया।",
+      "questionType": "mcq",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which session of the Indian National Congress was the 'Purna Swaraj' resolution passed for the first time?",
+        "options_en": [
+          "Calcutta Session (1928)",
+          "Lahore Session (1929)",
+          "Karachi Session (1931)",
+          "Lucknow Session (1916)"
+        ],
+        "explanation_en": "At the Lahore Session in December 1929, presided over by Jawaharlal Nehru, the Congress passed the Purna Swaraj resolution."
+      }
+    },
+    {
+      "uuid": "d2cb2b0f-eff4-46ec-8e04-160cdddc23c4",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत सरकार अधिनियम 1935 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसके द्वारा प्रांतों में द्वैध शासन (Dyarchy) को समाप्त कर प्रांतीय स्वायत्तता प्रारंभ की गई।\n2. इस अधिनियम के अंतर्गत एक संघीय न्यायालय (Federal Court) की स्थापना का प्रावधान किया गया।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "भारत सरकार अधिनियम 1935 ने प्रांतों में द्वैध शासन समाप्त कर केंद्र में द्वैध शासन तथा दिल्ली में संघीय न्यायालय (1937) की स्थापना का प्रावधान किया।",
+      "questionType": "statement",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding the Government of India Act, 1935:\n1. It abolished dyarchy in the provinces and introduced provincial autonomy.\n2. It provided for the establishment of a Federal Court.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "The Government of India Act, 1935 ended provincial dyarchy in favour of provincial autonomy and provided for establishing the Federal Court (set up in 1937)."
+      }
+    },
+    {
+      "uuid": "fcef2dac-2be6-44c2-9bcc-2de9b31b35b8",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "महात्मा गाँधी ने वर्ष 1932 में किस समझौते के अंतर्गत दलित वर्गों के लिए पृथक निर्वाचन के स्थान पर संयुक्त निर्वाचन में आरक्षित सीटों को स्वीकार किया?",
+      "options": [
+        "गाँधी-इरविन समझौता",
+        "लखनऊ पैक्ट",
+        "पूना पैक्ट",
+        "शिमला समझौता"
+      ],
+      "correctIndex": 2,
+      "explanation": "24 सितम्बर 1932 को यरवदा जेल में महात्मा गाँधी और डॉ. बी. आर. अम्बेडकर के मध्य हुए पूना पैक्ट में प्रांतीय विधानमण्डलों में दलित वर्गों की आरक्षित सीटें 71 से बढ़ाकर 147 (या 148) की गईं।",
+      "questionType": "mcq",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Under which 1932 agreement did Mahatma Gandhi and Dr. B. R. Ambedkar agree to reserved seats in joint electorates instead of separate electorates for Depressed Classes?",
+        "options_en": [
+          "Gandhi-Irwin Pact",
+          "Lucknow Pact",
+          "Poona Pact",
+          "Shimla Agreement"
+        ],
+        "explanation_en": "Signed on 24 September 1932 at Yerwada Jail, the Poona Pact replaced separate electorates with increased reserved seats within joint electorates."
+      }
+    },
+    {
+      "uuid": "f466a1cb-6ea2-418f-9442-a32cfe7b8a70",
+      "subject_id": "history",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "वर्ष 1946 में भारत आए 'कैबिनेट मिशन' का सदस्य निम्नलिखित में से कौन नहीं था?",
+      "options": [
+        "लॉर्ड पैथिक लॉरेंस",
+        "सर स्टैफोर्ड क्रिप्स",
+        "ए. वी. अलेक्जेंडर",
+        "लॉर्ड माउंटबेटन"
+      ],
+      "correctIndex": 3,
+      "explanation": "कैबिनेट मिशन (मार्च 1946) में तीन सदस्य थे—लॉर्ड पैथिक लॉरेंस (अध्यक्ष), सर स्टैफोर्ड क्रिप्स तथा ए. वी. अलेक्जेंडर। लॉर्ड माउंटबेटन 1947 में वायसराय बनकर आए थे।",
+      "questionType": "mcq",
+      "subCategory": "आधुनिक भारतीय इतिहास",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Who among the following was NOT a member of the Cabinet Mission that arrived in India in 1946?",
+        "options_en": [
+          "Lord Pethick-Lawrence",
+          "Sir Stafford Cripps",
+          "A. V. Alexander",
+          "Lord Mountbatten"
+        ],
+        "explanation_en": "The Cabinet Mission of 1946 comprised Lord Pethick-Lawrence, Sir Stafford Cripps, and A. V. Alexander; Lord Mountbatten arrived later in 1947 as Viceroy."
+      }
+    },
+    {
+      "uuid": "f43234a4-a049-4e66-9242-3a94440793cc",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत सर्वोच्च न्यायालय को मूल अधिकारों के प्रवर्तन हेतु पाँच प्रकार की रिट जारी करने की शक्ति प्राप्त है?",
+      "options": [
+        "अनुच्छेद 32",
+        "अनुच्छेद 13",
+        "अनुच्छेद 136",
+        "अनुच्छेद 226"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 32 (संवैधानिक उपचारों का अधिकार) के अंतर्गत सर्वोच्च न्यायालय तथा अनुच्छेद 226 के अंतर्गत उच्च न्यायालय बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, उत्प्रेषण एवं अधिकार पृच्छा रिट जारी करते हैं।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Under which Article of the Indian Constitution is the Supreme Court empowered to issue five types of writs for enforcing Fundamental Rights?",
+        "options_en": [
+          "Article 32",
+          "Article 13",
+          "Article 136",
+          "Article 226"
+        ],
+        "explanation_en": "Article 32 empowers the Supreme Court to issue writs for enforcing Fundamental Rights, while Article 226 grants writ jurisdiction to High Courts."
+      }
+    },
+    {
+      "uuid": "2f7a70b9-814b-404f-b904-99ba73a9f4e2",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (संविधान का अनुच्छेद) को सूची-II (विषय) से सुमेलित कीजिए:\nसूची-I:\nA. अनुच्छेद 40\nB. अनुच्छेद 44\nC. अनुच्छेद 50\nD. अनुच्छेद 51\nसूची-II:\n1. अंतर्राष्ट्रीय शांति व सुरक्षा की अभिवृद्धि\n2. कार्यपालिका से न्यायपालिका का पृथक्करण\n3. समान नागरिक संहिता (UCC)\n4. ग्राम पंचायतों का संगठन\nकूट (A-B-C-D):",
+      "options": [
+        "3-4-2-1",
+        "4-3-2-1",
+        "4-2-3-1",
+        "2-3-4-1"
+      ],
+      "correctIndex": 1,
+      "explanation": "अनुच्छेद 40 ग्राम पंचायतों का संगठन, अनुच्छेद 44 समान नागरिक संहिता, अनुच्छेद 50 कार्यपालिका से न्यायपालिका का पृथक्करण तथा अनुच्छेद 51 अंतर्राष्ट्रीय शांति से संबंधित है।",
+      "questionType": "match_following",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Constitutional Article) with List-II (Subject):\nList-I:\nA. Article 40\nB. Article 44\nC. Article 50\nD. Article 51\nList-II:\n1. Promotion of international peace and security\n2. Separation of judiciary from executive\n3. Uniform Civil Code (UCC)\n4. Organization of village panchayats\nCode (A-B-C-D):",
+        "options_en": [
+          "3-4-2-1",
+          "4-3-2-1",
+          "4-2-3-1",
+          "2-3-4-1"
+        ],
+        "explanation_en": "Article 40 deals with village panchayats, Article 44 with Uniform Civil Code, Article 50 with separation of judiciary from executive, and Article 51 with international peace."
+      }
+    },
+    {
+      "uuid": "4f64ce9a-3f77-4ad7-8b25-ef6365af9300",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा संवैधानिक संशोधन युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "42वाँ संशोधन (1976) — मूल कर्तव्यों का समावेश",
+        "61वाँ संशोधन (1989) — मतदान की आयु 21 से 18 वर्ष",
+        "86वाँ संशोधन (2002) — वस्तु एवं सेवा कर (GST)",
+        "73वाँ संशोधन (1992) — पंचायती राज को संवैधानिक दर्जा"
+      ],
+      "correctIndex": 2,
+      "explanation": "86वाँ संवैधानिक संशोधन (2002) शिक्षा के अधिकार (अनुच्छेद 21A) से संबंधित है, जबकि वस्तु एवं सेवा कर (GST) 101वें संवैधानिक संशोधन (2016) द्वारा लागू किया गया।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following Constitutional Amendment pairs is NOT correctly matched?",
+        "options_en": [
+          "42nd Amendment (1976) — Addition of Fundamental Duties",
+          "61st Amendment (1989) — Voting age reduced from 21 to 18",
+          "86th Amendment (2002) — Goods and Services Tax (GST)",
+          "73rd Amendment (1992) — Constitutional status to Panchayati Raj"
+        ],
+        "explanation_en": "The 86th Amendment (2002) introduced the Right to Education (Article 21A), whereas GST was introduced by the 101st Constitutional Amendment Act (2016)."
+      }
+    },
+    {
+      "uuid": "c8c0b164-88c1-4385-aac7-386c235a35bd",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "धन विधेयक (अनुच्छेद 110) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. धन विधेयक केवल लोकसभा में राष्ट्रपति की पूर्व सिफारिश से प्रस्तुत किया जा सकता है।\n2. राज्यसभा धन विधेयक को अधिकतम 14 दिनों तक रोक सकती है, किंतु उसमें संशोधन या उसे अस्वीकार नहीं कर सकती।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "अनुच्छेद 109–110 के अनुसार धन विधेयक राष्ट्रपति की पूर्व अनुमति से केवल लोकसभा में पेश होता है और राज्यसभा को इसे 14 दिनों के भीतर लौटाना अनिवार्य होता है।",
+      "questionType": "statement",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding a Money Bill (Article 110):\n1. A Money Bill can be introduced only in the Lok Sabha with the prior recommendation of the President.\n2. The Rajya Sabha can detain a Money Bill for a maximum of 14 days, but cannot amend or reject it.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Under Articles 109–110, a Money Bill requires prior presidential recommendation, originates only in Lok Sabha, and cannot be rejected or amended by Rajya Sabha."
+      }
+    },
+    {
+      "uuid": "0d755333-c8e9-4d33-9038-2c82e706ddee",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत के राष्ट्रपति पर महाभियोग की प्रक्रिया का उल्लेख संविधान के किस अनुच्छेद में किया गया है?",
+      "options": [
+        "अनुच्छेद 52",
+        "अनुच्छेद 56",
+        "अनुच्छेद 72",
+        "अनुच्छेद 61"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुच्छेद 61 के अंतर्गत 'संविधान के अतिक्रमण' के आधार पर संसद के किसी भी सदन में राष्ट्रपति के विरुद्ध महाभियोग की अर्ध-न्यायिक प्रक्रिया प्रारंभ की जा सकती है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Article of the Indian Constitution lays down the procedure for the impeachment of the President of India?",
+        "options_en": [
+          "Article 52",
+          "Article 56",
+          "Article 72",
+          "Article 61"
+        ],
+        "explanation_en": "Article 61 prescribes the quasi-judicial procedure for impeaching the President on the ground of violation of the Constitution."
+      }
+    },
+    {
+      "uuid": "504ea59a-25b0-4966-9dcc-2ec60e5fbe17",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति किस अनुच्छेद के अंतर्गत राष्ट्रपति द्वारा की जाती है?",
+      "options": [
+        "अनुच्छेद 148",
+        "अनुच्छेद 76",
+        "अनुच्छेद 280",
+        "अनुच्छेद 315"
+      ],
+      "correctIndex": 0,
+      "explanation": "संविधान के अनुच्छेद 148 के तहत भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) की नियुक्ति राष्ट्रपति द्वारा 6 वर्ष या 65 वर्ष की आयु (जो पहले हो) तक के लिए की जाती है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Under which Article is the Comptroller and Auditor General (CAG) of India appointed by the President?",
+        "options_en": [
+          "Article 148",
+          "Article 76",
+          "Article 280",
+          "Article 315"
+        ],
+        "explanation_en": "Article 148 provides for the appointment of the CAG by the President for a term of 6 years or up to the age of 65 years, whichever is earlier."
+      }
+    },
+    {
+      "uuid": "cda0384f-a0c0-4d06-8c3c-2c689b4ae0e7",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "नीचे दो कथन दिए गए हैं:\nकथन (A): राज्यसभा एक स्थायी सदन है जिसका कभी विघटन नहीं होता।\nकारण (R): राज्यसभा के एक-तिहाई सदस्य प्रत्येक दूसरे वर्ष सेवानिवृत्त हो जाते हैं।\nसही उत्तर का चयन कीजिए:",
+      "options": [
+        "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है, किंतु (R) गलत है",
+        "(A) गलत है, किंतु (R) सही है"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 83(1) के अनुसार राज्यसभा स्थायी सदन है; इसके सदस्यों का कार्यकाल 6 वर्ष होता है और एक-तिहाई सदस्य प्रति दो वर्ष में सेवानिवृत्त होते हैं।",
+      "questionType": "assertion_reason",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Given below are two statements:\nAssertion (A): The Rajya Sabha is a permanent House that is never subject to dissolution.\nReason (R): One-third of its members retire every second year.\nSelect the correct answer:",
+        "options_en": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "(A) is true, but (R) is false",
+          "(A) is false, but (R) is true"
+        ],
+        "explanation_en": "Under Article 83(1), Rajya Sabha is a continuing chamber because one-third of its members retire every two years after a six-year term."
+      }
+    },
+    {
+      "uuid": "0138ec02-cd84-4fa0-b3e3-60539f0f2984",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारतीय संविधान की किस अनुसूची में दल-बदल विरोधी कानून (Anti-Defection Law) का प्रावधान किया गया है?",
+      "options": [
+        "आठवीं अनुसूची",
+        "दसवीं अनुसूची",
+        "नौवीं अनुसूची",
+        "ग्यारहवीं अनुसूची"
+      ],
+      "correctIndex": 1,
+      "explanation": "52वें संवैधानिक संशोधन अधिनियम, 1985 द्वारा संविधान में दसवीं अनुसूची जोड़ी गई, जिसमें संसद एवं राज्य विधानमण्डलों के सदस्यों की दल-बदल के आधार पर अयोग्यता का प्रावधान है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which Schedule of the Indian Constitution contains provisions relating to the Anti-Defection Law?",
+        "options_en": [
+          "Eighth Schedule",
+          "Tenth Schedule",
+          "Ninth Schedule",
+          "Eleventh Schedule"
+        ],
+        "explanation_en": "Inserted by the 52nd Constitutional Amendment Act of 1985, the Tenth Schedule lays down disqualification rules on grounds of defection."
+      }
+    },
+    {
+      "uuid": "5d6f5382-6618-4288-9339-7654850d7ff8",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "वित्त आयोग (अनुच्छेद 280) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही नहीं है?",
+      "options": [
+        "यह एक अर्ध-न्यायिक एवं संवैधानिक निकाय है",
+        "इसका गठन राष्ट्रपति द्वारा प्रत्येक पाँचवें वर्ष किया जाता है",
+        "इसकी सिफारिशें भारत सरकार के लिए विधिक रूप से बाध्यकारी होती हैं",
+        "इसमें एक अध्यक्ष तथा चार अन्य सदस्य होते हैं"
+      ],
+      "correctIndex": 2,
+      "explanation": "वित्त आयोग की सिफारिशें केवल सलाहकारी प्रकृति की होती हैं; वे भारत सरकार पर विधिक रूप से बाध्यकारी नहीं होतीं।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following statements regarding the Finance Commission (Article 280) is NOT correct?",
+        "options_en": [
+          "It is a quasi-judicial and constitutional body",
+          "It is constituted by the President every fifth year",
+          "Its recommendations are legally binding on the Government of India",
+          "It consists of a Chairman and four other members"
+        ],
+        "explanation_en": "The recommendations of the Finance Commission are advisory in nature and are not legally binding on the Union Government."
+      }
+    },
+    {
+      "uuid": "293d0f67-18ef-4d85-971d-17f3c57699e0",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारतीय संविधान में 'समवर्ती सूची' (Concurrent List) तथा 'संयुक्त बैठक' का प्रावधान किस देश के संविधान से लिया गया है?",
+      "options": [
+        "कनाडा",
+        "संयुक्त राज्य अमेरिका",
+        "आयरलैंड",
+        "ऑस्ट्रेलिया"
+      ],
+      "correctIndex": 3,
+      "explanation": "समवर्ती सूची, संसद के दोनों सदनों की संयुक्त बैठक (अनुच्छेद 108) तथा व्यापार-वाणिज्य की स्वतंत्रता ऑस्ट्रेलिया के संविधान से ली गई है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "From which country's constitution have the provisions of the 'Concurrent List' and 'Joint Sitting of Parliament' been borrowed in the Indian Constitution?",
+        "options_en": [
+          "Canada",
+          "United States of America",
+          "Ireland",
+          "Australia"
+        ],
+        "explanation_en": "The Concurrent List and the Joint Sitting of both Houses of Parliament (Article 108) were adopted from the Constitution of Australia."
+      }
+    },
+    {
+      "uuid": "0686b761-c787-487f-8466-d4312b47374a",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+      "options": [
+        "लोकसभा अध्यक्ष",
+        "भारत का उपराष्ट्रपति",
+        "भारत का राष्ट्रपति",
+        "प्रधानमंत्री"
+      ],
+      "correctIndex": 0,
+      "explanation": "अनुच्छेद 118(4) के अनुसार संसद के दोनों सदनों की संयुक्त बैठक (जो राष्ट्रपति द्वारा आहूत होती है) की अध्यक्षता लोकसभा अध्यक्ष करता है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Who presides over the Joint Sitting of both Houses of Parliament?",
+        "options_en": [
+          "Speaker of the Lok Sabha",
+          "Vice-President of India",
+          "President of India",
+          "Prime Minister"
+        ],
+        "explanation_en": "Under Article 118(4), although the President summons a Joint Sitting, the Speaker of the Lok Sabha presides over it."
+      }
+    },
+    {
+      "uuid": "e3d8a85e-41c4-4112-aa31-23fe8670f6b3",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "राष्ट्रीय आपातकाल (अनुच्छेद 352) के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 44वें संशोधन (1978) द्वारा 'आंतरिक अशांति' शब्द के स्थान पर 'सशस्त्र विद्रोह' शब्द जोड़ा गया।\n2. राष्ट्रीय आपातकाल के दौरान भी अनुच्छेद 20 और 21 द्वारा प्रदत्त मूल अधिकार निलंबित नहीं किए जा सकते।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "44वें संवैधानिक संशोधन अधिनियम, 1978 द्वारा 'सशस्त्र विद्रोह' शब्द जोड़ा गया तथा अनुच्छेद 359 के अंतर्गत स्पष्ट किया गया कि अनुच्छेद 20 और 21 कभी निलंबित नहीं हो सकते।",
+      "questionType": "statement",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding National Emergency (Article 352):\n1. The 44th Amendment (1978) replaced the term 'internal disturbance' with 'armed rebellion'.\n2. Fundamental Rights under Articles 20 and 21 cannot be suspended even during a National Emergency.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Both provisions were enacted by the 44th Constitutional Amendment Act, 1978 to safeguard democratic and personal liberties."
+      }
+    },
+    {
+      "uuid": "030705ac-742b-4143-9aee-aaaf23cfd9a1",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत में त्रिस्तरीय पंचायती राज व्यवस्था की सिफारिश सर्वप्रथम किस समिति ने की थी?",
+      "options": [
+        "अशोक मेहता समिति",
+        "बलवंत राय मेहता समिति",
+        "एल. एम. सिंघवी समिति",
+        "जी. वी. के. राव समिति"
+      ],
+      "correctIndex": 1,
+      "explanation": "बलवंत राय मेहता समिति (1957) ने ग्राम, खण्ड एवं जिला स्तर पर त्रिस्तरीय पंचायती राज व्यवस्था की अनुशंसा की थी, जिसे सर्वप्रथम 2 अक्टूबर 1959 को राजस्थान के नागौर में लागू किया गया।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which committee first recommended the three-tier Panchayati Raj system in India?",
+        "options_en": [
+          "Ashok Mehta Committee",
+          "Balwant Rai Mehta Committee",
+          "L. M. Singhvi Committee",
+          "G. V. K. Rao Committee"
+        ],
+        "explanation_en": "The Balwant Rai Mehta Committee (1957) recommended the three-tier Panchayati Raj structure, first inaugurated in Nagaur, Rajasthan on 2 October 1959."
+      }
+    },
+    {
+      "uuid": "8445d73f-5703-4d72-9b96-3eaef37d3945",
+      "subject_id": "polity",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "किस ऐतिहासिक वाद में सर्वोच्च न्यायालय ने 'संविधान के मूल ढाँचे' (Basic Structure) का सिद्धांत प्रतिपादित किया?",
+      "options": [
+        "गोलकनाथ वाद (1967)",
+        "मिनर्वा मिल्स वाद (1980)",
+        "केशवानंद भारती वाद (1973)",
+        "एस. आर. बोम्मई वाद (1994)"
+      ],
+      "correctIndex": 2,
+      "explanation": "24 अप्रैल 1973 को केशवानंद भारती बनाम केरल राज्य वाद में 13 न्यायाधीशों की पीठ ने 7:6 के बहुमत से संविधान के मूल ढाँचे का सिद्धांत दिया।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय संविधान एवं राजव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which landmark case did the Supreme Court propound the 'Basic Structure Doctrine' of the Indian Constitution?",
+        "options_en": [
+          "Golaknath Case (1967)",
+          "Minerva Mills Case (1980)",
+          "Kesavananda Bharati Case (1973)",
+          "S. R. Bommai Case (1994)"
+        ],
+        "explanation_en": "In Kesavananda Bharati v. State of Kerala (24 April 1973), a 13-judge bench ruled by a 7:6 majority that Parliament cannot alter the Constitution's basic structure."
+      }
+    },
+    {
+      "uuid": "b969b43e-7f8f-4ee1-8b2a-442b4ae8ccf2",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कर्क रेखा (23°30' उत्तरी अक्षांश) भारत के निम्नलिखित में से किस राज्य से होकर नहीं गुजरती है?",
+      "options": [
+        "मध्य प्रदेश",
+        "छत्तीसगढ़",
+        "मिजोरम",
+        "ओडिशा"
+      ],
+      "correctIndex": 3,
+      "explanation": "कर्क रेखा भारत के 8 राज्यों—गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखण्ड, पश्चिम बंगाल, त्रिपुरा और मिजोरम से गुजरती है; यह ओडिशा से नहीं गुजरती।",
+      "questionType": "mcq",
+      "subCategory": "भारत का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Through which of the following Indian states does the Tropic of Cancer (23°30' N) NOT pass?",
+        "options_en": [
+          "Madhya Pradesh",
+          "Chhattisgarh",
+          "Mizoram",
+          "Odisha"
+        ],
+        "explanation_en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram—not Odisha."
+      }
+    },
+    {
+      "uuid": "0fd5e862-18d8-4f2d-a2d0-92d233ada7d3",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (प्रमुख दर्रा) को सूची-II (राज्य/केंद्र शासित प्रदेश) से सुमेलित कीजिए:\nसूची-I:\nA. जोजिला दर्रा\nB. शिपकी ला दर्रा\nC. नाथू ला दर्रा\nD. बोमडिला दर्रा\nसूची-II:\n1. अरुणाचल प्रदेश\n2. सिक्किम\n3. हिमाचल प्रदेश\n4. लद्दाख\nकूट (A-B-C-D):",
+      "options": [
+        "4-3-2-1",
+        "3-4-2-1",
+        "4-2-3-1",
+        "2-3-4-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "जोजिला लद्दाख (श्रीनगर-लेह मार्ग), शिपकी ला हिमाचल प्रदेश (सतलुज प्रवेश), नाथू ला सिक्किम तथा बोमडिला अरुणाचल प्रदेश में स्थित है।",
+      "questionType": "match_following",
+      "subCategory": "भारत का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Mountain Pass) with List-II (State/UT):\nList-I:\nA. Zoji La\nB. Shipki La\nC. Nathu La\nD. Bomdi La\nList-II:\n1. Arunachal Pradesh\n2. Sikkim\n3. Himachal Pradesh\n4. Ladakh\nCode (A-B-C-D):",
+        "options_en": [
+          "4-3-2-1",
+          "3-4-2-1",
+          "4-2-3-1",
+          "2-3-4-1"
+        ],
+        "explanation_en": "Zoji La is in Ladakh, Shipki La in Himachal Pradesh, Nathu La in Sikkim, and Bomdi La in Arunachal Pradesh."
+      }
+    },
+    {
+      "uuid": "67e29962-410d-4e42-9715-c34fd668ec31",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सी प्रायद्वीपीय नदी पश्चिम की ओर प्रवाहित होकर अरब सागर में गिरती है और एश्चुअरी (ज्वारनदमुख) बनाती है?",
+      "options": [
+        "गोदावरी",
+        "नर्मदा",
+        "कृष्णा",
+        "महानदी"
+      ],
+      "correctIndex": 1,
+      "explanation": "नर्मदा तथा ताप्ती भ्रंश घाटी से होकर पश्चिम दिशा में बहती हैं और डेल्टा के स्थान पर ज्वारनदमुख (एश्चुअरी) बनाती हुई अरब सागर में गिरती हैं।",
+      "questionType": "mcq",
+      "subCategory": "भारत का भूगोल",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Which of the following peninsular rivers flows westward into the Arabian Sea and forms an estuary?",
+        "options_en": [
+          "Godavari",
+          "Narmada",
+          "Krishna",
+          "Mahanadi"
+        ],
+        "explanation_en": "The Narmada and Tapi rivers flow westward through rift valleys and form estuaries rather than deltas upon entering the Arabian Sea."
+      }
+    },
+    {
+      "uuid": "5dcdf8d6-15e2-451a-bd30-14381b92d4d0",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत में 'रेगुर मृदा' (स्वतः जुताई वाली मृदा) किस फसल की खेती के लिए सर्वाधिक उपयुक्त मानी जाती है?",
+      "options": [
+        "जूट",
+        "चाय",
+        "कपास",
+        "केसर"
+      ],
+      "correctIndex": 2,
+      "explanation": "दक्कन के पठार में बेसाल्ट लावा के अपक्षय से बनी काली (रेगुर) मिट्टी में नमी धारण करने की उच्च क्षमता होती है, जो कपास की खेती के लिए सर्वोत्तम है।",
+      "questionType": "mcq",
+      "subCategory": "भारत का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "For which crop is 'Regur soil' (self-ploughing black soil) considered most suitable in India?",
+        "options_en": [
+          "Jute",
+          "Tea",
+          "Cotton",
+          "Saffron"
+        ],
+        "explanation_en": "Formed from weathered Deccan basalt lava, black Regur soil retains moisture exceptionally well and is ideal for cotton cultivation."
+      }
+    },
+    {
+      "uuid": "fa451287-b91b-4a37-b071-fa3b6da9bd3a",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सी एक ठण्डी महासागरीय धारा है?",
+      "options": [
+        "गल्फ स्ट्रीम",
+        "क्यूरोशियो धारा",
+        "ब्राजील धारा",
+        "हम्बोल्ट (पेरू) धारा"
+      ],
+      "correctIndex": 3,
+      "explanation": "हम्बोल्ट (पेरू) धारा दक्षिणी प्रशांत महासागर में दक्षिण अमेरिका के पश्चिमी तट के सहारे बहने वाली ठण्डी जलधारा है। अन्य तीनों गर्म जलधाराएँ हैं।",
+      "questionType": "mcq",
+      "subCategory": "विश्व का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following is a cold ocean current?",
+        "options_en": [
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Brazil Current",
+          "Humboldt (Peru) Current"
+        ],
+        "explanation_en": "The Humboldt (Peru) Current is a cold current flowing northward along South America's west coast; the other three are warm currents."
+      }
+    },
+    {
+      "uuid": "e0694e56-588b-4151-93f5-b8ea00759edd",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "वायुमण्डल की किस परत में ओजोन गैस की सर्वाधिक सांद्रता पाई जाती है तथा जेट विमानों की उड़ान के लिए आदर्श दशाएँ होती हैं?",
+      "options": [
+        "समतापमण्डल",
+        "क्षोभमण्डल",
+        "मध्यमण्डल",
+        "आयनमण्डल"
+      ],
+      "correctIndex": 0,
+      "explanation": "समतापमण्डल (Stratosphere) में लगभग 15–35 किमी की ऊँचाई पर ओजोन परत स्थित है और मौसमी घटनाओं के अभाव के कारण यह जेट विमानों के लिए अनुकूल है।",
+      "questionType": "mcq",
+      "subCategory": "विश्व का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which atmospheric layer is the highest concentration of ozone found, offering ideal flying conditions for jet aircraft?",
+        "options_en": [
+          "Stratosphere",
+          "Troposphere",
+          "Mesosphere",
+          "Ionosphere"
+        ],
+        "explanation_en": "The Stratosphere houses the ozone layer (roughly 15–35 km altitude) and lacks weather turbulence, making it ideal for jet flights."
+      }
+    },
+    {
+      "uuid": "b55853c8-af38-445a-9c0b-db550c62ba31",
+      "subject_id": "geography",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा घास का मैदान-देश युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "पम्पास — अर्जेंटीना",
+        "प्रेयरी — ब्राजील",
+        "डाउन्स — ऑस्ट्रेलिया",
+        "वेल्ड — दक्षिण अफ्रीका"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रेयरी शीतोष्ण घास के मैदान उत्तरी अमेरिका (संयुक्त राज्य अमेरिका एवं कनाडा) में पाए जाते हैं, जबकि ब्राजील में उष्णकटिबंधीय 'कम्पोस' घास के मैदान मिलते हैं।",
+      "questionType": "mcq",
+      "subCategory": "विश्व का भूगोल",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following grassland and country pairs is NOT correctly matched?",
+        "options_en": [
+          "Pampas — Argentina",
+          "Prairies — Brazil",
+          "Downs — Australia",
+          "Veld — South Africa"
+        ],
+        "explanation_en": "Prairies are temperate grasslands of North America (USA and Canada), whereas Brazil has tropical Campos grasslands."
+      }
+    },
+    {
+      "uuid": "d72ce038-f720-4ed5-8877-7281c677000e",
+      "subject_id": "environment",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "ओजोन परत के क्षरण को रोकने के लिए वर्ष 1987 में कौन-सा अंतर्राष्ट्रीय समझौता हस्ताक्षरित हुआ था?",
+      "options": [
+        "क्योटो प्रोटोकॉल",
+        "कार्टाजेना प्रोटोकॉल",
+        "मॉन्ट्रियल प्रोटोकॉल",
+        "नागोया प्रोटोकॉल"
+      ],
+      "correctIndex": 2,
+      "explanation": "16 सितम्बर 1987 को हस्ताक्षरित मॉन्ट्रियल प्रोटोकॉल क्लोरोफ्लोरोकार्बन (CFC) जैसे ओजोन-क्षयकारी पदार्थों को चरणबद्ध रूप से समाप्त करने से संबंधित है।",
+      "questionType": "mcq",
+      "subCategory": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Which international agreement was signed in 1987 to prevent the depletion of the ozone layer?",
+        "options_en": [
+          "Kyoto Protocol",
+          "Cartagena Protocol",
+          "Montreal Protocol",
+          "Nagoya Protocol"
+        ],
+        "explanation_en": "Signed on 16 September 1987, the Montreal Protocol aims to phase out ozone-depleting substances such as chlorofluorocarbons (CFCs)."
+      }
+    },
+    {
+      "uuid": "dac173b3-6d17-40c0-906d-ed2fd5d23b4d",
+      "subject_id": "environment",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "जैव विविधता एवं संरक्षण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. राष्ट्रीय उद्यान एवं वन्यजीव अभयारण्य 'स्व-स्थाने' (In-situ) संरक्षण के उदाहरण हैं।\n2. बीज बैंक एवं वनस्पति उद्यान 'बाह्य-स्थाने' (Ex-situ) संरक्षण के उदाहरण हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्राकृतिक आवास में संरक्षण (राष्ट्रीय उद्यान, बायोस्फीयर रिजर्व) In-situ कहलाता है, जबकि प्राकृतिक आवास से बाहर (बीज बैंक, चिड़ियाघर, वनस्पति उद्यान) Ex-situ संरक्षण कहलाता है।",
+      "questionType": "statement",
+      "subCategory": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding biodiversity conservation:\n1. National parks and wildlife sanctuaries are examples of in-situ conservation.\n2. Seed banks and botanical gardens are examples of ex-situ conservation.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Conserving species in their natural habitats (national parks, sanctuaries) is in-situ conservation, while seed banks and botanical gardens represent ex-situ conservation."
+      }
+    },
+    {
+      "uuid": "e6ea639d-c43b-44d0-91e8-01ce7dc9e80d",
+      "subject_id": "environment",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "खाद्य श्रृंखला में ऊर्जा प्रवाह का 'दस प्रतिशत नियम' (10% Law) किस पारिस्थितिकीविद् ने प्रतिपादित किया था?",
+      "options": [
+        "ए. जी. टांसले",
+        "चार्ल्स एल्टन",
+        "अर्नेस्ट हेकेल",
+        "रेमण्ड लिण्डेमान"
+      ],
+      "correctIndex": 3,
+      "explanation": "रेमण्ड लिण्डेमान (1942) के अनुसार एक पोषण स्तर से अगले पोषण स्तर में केवल लगभग 10% ऊर्जा ही स्थानांतरित होती है, शेष ऊर्जा ऊष्मा के रूप में व्यय हो जाती है।",
+      "questionType": "mcq",
+      "subCategory": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which ecologist proposed the 'Ten Percent Law' of energy transfer in a food chain?",
+        "options_en": [
+          "A. G. Tansley",
+          "Charles Elton",
+          "Ernst Haeckel",
+          "Raymond Lindeman"
+        ],
+        "explanation_en": "Raymond Lindeman (1942) formulated the 10% Law, stating that only about 10% of energy passes from one trophic level to the next."
+      }
+    },
+    {
+      "uuid": "0a83f45b-bc74-4be0-8b7d-2b78928c8c3e",
+      "subject_id": "environment",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत में 'प्रोजेक्ट टाइगर' की शुरुआत 1 अप्रैल 1973 को किस राष्ट्रीय उद्यान से की गई थी?",
+      "options": [
+        "जिम कॉर्बेट राष्ट्रीय उद्यान",
+        "काजीरंगा राष्ट्रीय उद्यान",
+        "कान्हा राष्ट्रीय उद्यान",
+        "सुंदरबन राष्ट्रीय उद्यान"
+      ],
+      "correctIndex": 0,
+      "explanation": "बाघों के संरक्षण हेतु प्रोजेक्ट टाइगर की शुरुआत 1 अप्रैल 1973 को उत्तराखण्ड के जिम कॉर्बेट राष्ट्रीय उद्यान से की गई थी।",
+      "questionType": "mcq",
+      "subCategory": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "From which National Park was 'Project Tiger' launched in India on 1 April 1973?",
+        "options_en": [
+          "Jim Corbett National Park",
+          "Kaziranga National Park",
+          "Kanha National Park",
+          "Sundarbans National Park"
+        ],
+        "explanation_en": "Project Tiger was formally launched on 1 April 1973 from Jim Corbett National Park in Uttarakhand."
+      }
+    },
+    {
+      "uuid": "24d0ee13-c6c4-4ee8-8d13-a6d58ff42fc8",
+      "subject_id": "environment",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "नीचे दो कथन दिए गए हैं:\nकथन (A): लाइकेन (शैवाक) को वायु प्रदूषण विशेषकर सल्फर डाइऑक्साइड (SO₂) का प्राकृतिक जैव-सूचक माना जाता है।\nकारण (R): लाइकेन उच्च सल्फर डाइऑक्साइड सांद्रता वाले प्रदूषित क्षेत्रों में तेजी से वृद्धि करते हैं।\nसही उत्तर का चयन कीजिए:",
+      "options": [
+        "(A) और (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या है",
+        "(A) और (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं है",
+        "(A) सही है, किंतु (R) गलत है",
+        "(A) गलत है, किंतु (R) सही है"
+      ],
+      "correctIndex": 2,
+      "explanation": "लाइकेन सल्फर डाइऑक्साइड के प्रति अत्यंत संवेदनशील होते हैं और प्रदूषित क्षेत्रों में नष्ट हो जाते हैं (वृद्धि नहीं करते)। अतः (A) सही है, किंतु (R) गलत है।",
+      "questionType": "assertion_reason",
+      "subCategory": "पर्यावरण एवं पारिस्थितिकी",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Given below are two statements:\nAssertion (A): Lichens are regarded as natural bio-indicators of air pollution, especially sulphur dioxide (SO₂).\nReason (R): Lichens grow rapidly in areas with high sulphur dioxide concentration.\nSelect the correct answer:",
+        "options_en": [
+          "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+          "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+          "(A) is true, but (R) is false",
+          "(A) is false, but (R) is true"
+        ],
+        "explanation_en": "Lichens are highly sensitive to sulphur dioxide and die out in polluted zones rather than thriving there; hence (A) is true but (R) is false."
+      }
+    },
+    {
+      "uuid": "d6439fb6-fee2-443f-a664-f62e52d61557",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 (बजट अनुमान) में भारत का राजकोषीय घाटा (Fiscal Deficit) सकल घरेलू उत्पाद (GDP) के कितने प्रतिशत लक्षित किया गया है?",
+      "options": [
+        "4.1%",
+        "4.3%",
+        "4.5%",
+        "4.8%"
+      ],
+      "correctIndex": 1,
+      "explanation": "1 फरवरी 2026 को प्रस्तुत केंद्रीय बजट 2026–27 में राजकोषीय घाटा GDP का 4.3% तथा राजस्व घाटा GDP का 1.5% लक्षित किया गया है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the Union Budget 2026–27 (Budget Estimates), what percentage of GDP is targeted for India's Fiscal Deficit?",
+        "options_en": [
+          "4.1%",
+          "4.3%",
+          "4.5%",
+          "4.8%"
+        ],
+        "explanation_en": "In the Union Budget 2026–27 presented on 1 February 2026, the fiscal deficit is targeted at 4.3% of GDP and the revenue deficit at 1.5% of GDP."
+      }
+    },
+    {
+      "uuid": "7b17fbae-0a0a-4917-bb79-5624d4302b47",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. सार्वजनिक पूँजीगत व्यय (Public Capex) को ₹11.2 लाख करोड़ से बढ़ाकर ₹12.2 लाख करोड़ प्रस्तावित किया गया है।\n2. सूक्ष्म, लघु और मध्यम उद्यमों के लिए ₹10,000 करोड़ के समर्पित 'SME ग्रोथ फंड' की घोषणा की गई है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "केंद्रीय बजट 2026–27 में सार्वजनिक पूँजीगत व्यय ₹12.2 लाख करोड़ तथा चैंपियन SMEs को प्रोत्साहित करने हेतु ₹10,000 करोड़ का SME ग्रोथ फंड प्रस्तावित किया गया है।",
+      "questionType": "statement",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding the Union Budget 2026–27:\n1. Public capital expenditure is proposed to be increased from ₹11.2 lakh crore to ₹12.2 lakh crore.\n2. A dedicated ₹10,000 crore 'SME Growth Fund' has been announced to create Champion SMEs.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Union Budget 2026–27 raises public capex to ₹12.2 lakh crore and introduces a ₹10,000 crore SME Growth Fund."
+      }
+    },
+    {
+      "uuid": "b7d9c8f7-559c-4479-bf93-dc7122fb692a",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारतीय रिज़र्व बैंक (RBI) द्वारा मुद्रास्फीति को नियंत्रित करने के लिए निम्नलिखित में से कौन-सा मात्रात्मक (Quantitative) उपकरण प्रयोग किया जाता है?",
+      "options": [
+        "नैतिक अनुनय (Moral Suasion)",
+        "साख की राशनिंग",
+        "रेपो दर (Repo Rate) में वृद्धि",
+        "प्रत्यक्ष कार्यवाही"
+      ],
+      "correctIndex": 2,
+      "explanation": "रेपो दर, बैंक दर, CRR और SLR मात्रात्मक (सामान्य) मौद्रिक उपकरण हैं; रेपो दर बढ़ाने से ऋण महँगा होता है और मुद्रास्फीति नियंत्रित होती है। शेष तीनों गुणात्मक उपकरण हैं।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following is a quantitative monetary policy tool used by the Reserve Bank of India (RBI) to control inflation?",
+        "options_en": [
+          "Moral Suasion",
+          "Rationing of Credit",
+          "Increase in Repo Rate",
+          "Direct Action"
+        ],
+        "explanation_en": "Repo Rate, Bank Rate, CRR, and SLR are quantitative tools of the RBI; raising the Repo Rate curbs liquidity and controls inflation."
+      }
+    },
+    {
+      "uuid": "93b04ef2-06df-47c1-8c83-f4a2f63bed36",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत में 'हरित क्रांति' की शुरुआत किस योजना काल में हुई थी और इसका सर्वाधिक लाभ किस फसल को मिला?",
+      "options": [
+        "द्वितीय पंचवर्षीय योजना; कपास",
+        "पाँचवीं पंचवर्षीय योजना; तिलहन",
+        "चौथी पंचवर्षीय योजना; दलहन",
+        "योजना अवकाश (1966–69); गेहूँ"
+      ],
+      "correctIndex": 3,
+      "explanation": "भारत में हरित क्रांति का प्रारंभ 1966–67 (योजना अवकाश काल) में एम. एस. स्वामीनाथन के प्रयासों से हुआ था और इसका सर्वाधिक उत्पादन लाभ गेहूँ को मिला।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "During which plan period did the Green Revolution begin in India, and which crop benefited the most from it?",
+        "options_en": [
+          "Second Five-Year Plan; Cotton",
+          "Fifth Five-Year Plan; Oilseeds",
+          "Fourth Five-Year Plan; Pulses",
+          "Plan Holiday (1966–69); Wheat"
+        ],
+        "explanation_en": "India's Green Revolution began during the Plan Holiday (1966–67) under M. S. Swaminathan's leadership, with wheat recording the highest yield gains."
+      }
+    },
+    {
+      "uuid": "52bec8b0-e85b-4b1c-aabe-b013d76daf9e",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा कर भारत में एक 'प्रत्यक्ष कर' (Direct Tax) नहीं है?",
+      "options": [
+        "वस्तु एवं सेवा कर (GST)",
+        "निगम कर (Corporate Tax)",
+        "प्रतिभूति लेनदेन कर (STT)",
+        "आयकर (Income Tax)"
+      ],
+      "correctIndex": 0,
+      "explanation": "वस्तु एवं सेवा कर (GST) एक अप्रत्यक्ष (Indirect) एवं गंतव्य-आधारित कर है, जबकि आयकर, निगम कर और प्रतिभूति लेनदेन कर प्रत्यक्ष कर हैं।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following taxes is NOT a Direct Tax in India?",
+        "options_en": [
+          "Goods and Services Tax (GST)",
+          "Corporate Tax",
+          "Securities Transaction Tax (STT)",
+          "Income Tax"
+        ],
+        "explanation_en": "Goods and Services Tax (GST) is a destination-based indirect tax, whereas Income Tax, Corporate Tax, and STT are direct taxes."
+      }
+    },
+    {
+      "uuid": "51342d89-a5f0-44d0-83a4-345b820b7458",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "अर्थशास्त्र में 'गिनी गुणांक' (Gini Coefficient) तथा 'लॉरेंज वक्र' (Lorenz Curve) का उपयोग किसके मापन के लिए किया जाता है?",
+      "options": [
+        "मुद्रास्फीति की दर",
+        "आय एवं संपत्ति की असमानता",
+        "बेरोजगारी और मुद्रास्फीति का संबंध",
+        "विदेशी मुद्रा भंडार की पर्याप्तता"
+      ],
+      "correctIndex": 1,
+      "explanation": "लॉरेंज वक्र और गिनी गुणांक (मान 0 से 1 के बीच) किसी अर्थव्यवस्था में आय या संपत्ति के वितरण की असमानता को मापते हैं।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In economics, what are the 'Gini Coefficient' and the 'Lorenz Curve' used to measure?",
+        "options_en": [
+          "Rate of inflation",
+          "Income and wealth inequality",
+          "Relationship between unemployment and inflation",
+          "Adequacy of foreign exchange reserves"
+        ],
+        "explanation_en": "Both the Lorenz Curve and the Gini Coefficient (ranging from 0 to 1) measure the degree of income or wealth inequality in an economy."
+      }
+    },
+    {
+      "uuid": "4553a085-8c63-4423-b4f4-174fd07d6ddf",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "भारत में कृषि उपज के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश किस संस्था द्वारा की जाती है?",
+      "options": [
+        "नाबार्ड (NABARD)",
+        "भारतीय खाद्य निगम (FCI)",
+        "कृषि लागत एवं मूल्य आयोग (CACP)",
+        "नीति आयोग"
+      ],
+      "correctIndex": 2,
+      "explanation": "कृषि लागत एवं मूल्य आयोग (CACP) की सिफारिशों के आधार पर आर्थिक मामलों की मंत्रिमण्डलीय समिति (CCEA) न्यूनतम समर्थन मूल्य (MSP) की घोषणा करती है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which body recommends the Minimum Support Price (MSP) for agricultural crops in India?",
+        "options_en": [
+          "NABARD",
+          "Food Corporation of India (FCI)",
+          "Commission for Agricultural Costs and Prices (CACP)",
+          "NITI Aayog"
+        ],
+        "explanation_en": "The Commission for Agricultural Costs and Prices (CACP) recommends MSPs, which are finally approved by the Cabinet Committee on Economic Affairs (CCEA)."
+      }
+    },
+    {
+      "uuid": "8e1adc7a-1080-4f60-a305-f4ae557abfc8",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (संस्था) को सूची-II (स्थापना वर्ष) से सुमेलित कीजिए:\nसूची-I:\nA. भारतीय रिज़र्व बैंक (RBI)\nB. नाबार्ड (NABARD)\nC. सेबी (SEBI) को वैधानिक दर्जा\nD. नीति आयोग (NITI Aayog)\nसूची-II:\n1. 2015\n2. 1992\n3. 1982\n4. 1935\nकूट (A-B-C-D):",
+      "options": [
+        "1-2-3-4",
+        "3-4-2-1",
+        "4-2-3-1",
+        "4-3-2-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "RBI की स्थापना 1 अप्रैल 1935, नाबार्ड की 12 जुलाई 1982, सेबी को वैधानिक दर्जा 1992 (स्थापना 1988) तथा नीति आयोग की स्थापना 1 जनवरी 2015 को हुई थी।",
+      "questionType": "match_following",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Institution) with List-II (Year of Establishment / Statutory Status):\nList-I:\nA. Reserve Bank of India (RBI)\nB. NABARD\nC. Statutory status to SEBI\nD. NITI Aayog\nList-II:\n1. 2015\n2. 1992\n3. 1982\n4. 1935\nCode (A-B-C-D):",
+        "options_en": [
+          "1-2-3-4",
+          "3-4-2-1",
+          "4-2-3-1",
+          "4-3-2-1"
+        ],
+        "explanation_en": "RBI was founded in 1935, NABARD in 1982, SEBI received statutory status in 1992, and NITI Aayog was established on 1 January 2015."
+      }
+    },
+    {
+      "uuid": "afc3024f-2e0c-4b8c-8732-29cba1d9a0ce",
+      "subject_id": "economics",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "जब किसी अर्थव्यवस्था में आर्थिक मंदी (उच्च बेरोजगारी) के साथ-साथ उच्च मुद्रास्फीति भी विद्यमान हो, तो उस स्थिति को क्या कहते हैं?",
+      "options": [
+        "मुद्रास्फीतिजनित मंदी (Stagflation)",
+        "अपस्फीति (Deflation)",
+        "अति-मुद्रास्फीति (Hyperinflation)",
+        "अवस्फीति (Disinflation)"
+      ],
+      "correctIndex": 0,
+      "explanation": "स्टैगफ्लेशन (Stagflation) वह असामान्य आर्थिक स्थिति है जिसमें धीमी आर्थिक वृद्धि एवं उच्च बेरोजगारी के साथ उच्च मुद्रास्फीति एक साथ पाई जाती है।",
+      "questionType": "mcq",
+      "subCategory": "भारतीय अर्थव्यवस्था",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "What is the economic condition called when slow economic growth and high unemployment coexist with high inflation?",
+        "options_en": [
+          "Stagflation",
+          "Deflation",
+          "Hyperinflation",
+          "Disinflation"
+        ],
+        "explanation_en": "Stagflation combines economic stagnation (high unemployment) with persistently high inflation."
+      }
+    },
+    {
+      "uuid": "c519c63f-a33a-482c-9e1c-5df7dc8ba7d6",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "प्रकाश तंतु (Optical Fibre) किस भौतिक सिद्धांत पर कार्य करता है?",
+      "options": [
+        "प्रकाश का विवर्तन",
+        "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+        "प्रकाश का व्यतिकरण",
+        "प्रकाश का ध्रुवण"
+      ],
+      "correctIndex": 1,
+      "explanation": "ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (Total Internal Reflection) के सिद्धांत पर कार्य करता है, जिससे प्रकाश संकेत बिना ऊर्जा हानि के लंबी दूरी तक संचरित होते हैं।",
+      "questionType": "mcq",
+      "subCategory": "भौतिक विज्ञान",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "On which physical principle does an optical fibre operate?",
+        "options_en": [
+          "Diffraction of light",
+          "Total Internal Reflection",
+          "Interference of light",
+          "Polarization of light"
+        ],
+        "explanation_en": "Optical fibres transmit light signals over long distances with minimal loss using the principle of Total Internal Reflection."
+      }
+    },
+    {
+      "uuid": "8a0d7f4f-56ac-424e-bf22-d495ecac97be",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (भौतिक राशि) को सूची-II (SI मात्रक) से सुमेलित कीजिए:\nसूची-I:\nA. विद्युत आवेश\nB. विद्युत प्रतिरोध\nC. चुम्बकीय फ्लक्स\nD. लेंस की क्षमता\nसूची-II:\n1. डायोप्टर\n2. वेबर\n3. ओम\n4. कूलॉम्ब\nकूट (A-B-C-D):",
+      "options": [
+        "4-2-3-1",
+        "3-4-2-1",
+        "4-3-2-1",
+        "2-3-4-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "विद्युत आवेश का SI मात्रक कूलॉम्ब, प्रतिरोध का ओम, चुम्बकीय फ्लक्स का वेबर तथा लेंस की क्षमता का मात्रक डायोप्टर है।",
+      "questionType": "match_following",
+      "subCategory": "भौतिक विज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Physical Quantity) with List-II (SI Unit):\nList-I:\nA. Electric Charge\nB. Electrical Resistance\nC. Magnetic Flux\nD. Power of a Lens\nList-II:\n1. Dioptre\n2. Weber\n3. Ohm\n4. Coulomb\nCode (A-B-C-D):",
+        "options_en": [
+          "4-2-3-1",
+          "3-4-2-1",
+          "4-3-2-1",
+          "2-3-4-1"
+        ],
+        "explanation_en": "Electric charge is measured in Coulombs, resistance in Ohms, magnetic flux in Webers, and lens power in Dioptres."
+      }
+    },
+    {
+      "uuid": "272934c4-1b0c-480b-9c87-f60dec2b7704",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा रासायनिक नाम-सामान्य नाम युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "धोने का सोडा — सोडियम कार्बोनेट डेकाहाइड्रेट (Na₂CO₃·10H₂O)",
+        "खाने का सोडा — सोडियम बाइकार्बोनेट (NaHCO₃)",
+        "विरंजक चूर्ण — कैल्शियम हाइपोक्लोराइट (CaOCl₂)",
+        "प्लास्टर ऑफ पेरिस — कैल्शियम सल्फेट डाइहाइड्रेट (CaSO₄·2H₂O)"
+      ],
+      "correctIndex": 3,
+      "explanation": "प्लास्टर ऑफ पेरिस कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO₄·½H₂O) होता है, जबकि कैल्शियम सल्फेट डाइहाइड्रेट (CaSO₄·2H₂O) जिप्सम का रासायनिक सूत्र है।",
+      "questionType": "mcq",
+      "subCategory": "रसायन विज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following common name and chemical name pairs is NOT correctly matched?",
+        "options_en": [
+          "Washing Soda — Sodium carbonate decahydrate (Na₂CO₃·10H₂O)",
+          "Baking Soda — Sodium bicarbonate (NaHCO₃)",
+          "Bleaching Powder — Calcium hypochlorite (CaOCl₂)",
+          "Plaster of Paris — Calcium sulphate dihydrate (CaSO₄·2H₂O)"
+        ],
+        "explanation_en": "Plaster of Paris is calcium sulphate hemihydrate (CaSO₄·½H₂O); calcium sulphate dihydrate (CaSO₄·2H₂O) is gypsum."
+      }
+    },
+    {
+      "uuid": "cd8daae5-ff06-4bac-9841-2a398598d133",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "अग्निशामक यंत्रों में मुख्यतः किस गैस का उपयोग आग बुझाने के लिए किया जाता है?",
+      "options": [
+        "कार्बन डाइऑक्साइड",
+        "नाइट्रोजन डाइऑक्साइड",
+        "सल्फर डाइऑक्साइड",
+        "कार्बन मोनोऑक्साइड"
+      ],
+      "correctIndex": 0,
+      "explanation": "कार्बन डाइऑक्साइड (CO₂) वायु से भारी तथा अज्वलनशील होती है; यह आग के चारों ओर आवरण बनाकर ऑक्सीजन की आपूर्ति काट देती है।",
+      "questionType": "mcq",
+      "subCategory": "रसायन विज्ञान",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Which gas is primarily used in fire extinguishers to put out fires?",
+        "options_en": [
+          "Carbon dioxide",
+          "Nitrogen dioxide",
+          "Sulphur dioxide",
+          "Carbon monoxide"
+        ],
+        "explanation_en": "Carbon dioxide (CO₂) is heavier than air and non-combustible, forming a blanket that cuts off the oxygen supply to the fire."
+      }
+    },
+    {
+      "uuid": "f0f01895-e387-4339-9e86-42ee7a8744df",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "सूची-I (विटामिन) को सूची-II (कमी से होने वाला रोग) से सुमेलित कीजिए:\nसूची-I:\nA. विटामिन B₁ (थायमीन)\nB. विटामिन C (एस्कॉर्बिक अम्ल)\nC. विटामिन D (कैल्सीफेरॉल)\nD. विटामिन K (फाइलोक्विनोन)\nसूची-II:\n1. रक्त का थक्का न जमना\n2. रिकेट्स (सूखा रोग)\n3. स्कर्वी\n4. बेरी-बेरी\nकूट (A-B-C-D):",
+      "options": [
+        "3-4-2-1",
+        "4-3-2-1",
+        "4-2-3-1",
+        "1-2-3-4"
+      ],
+      "correctIndex": 1,
+      "explanation": "विटामिन B₁ की कमी से बेरी-बेरी, विटामिन C से स्कर्वी, विटामिन D से रिकेट्स तथा विटामिन K की कमी से रक्त का थक्का जमने में देरी होती है।",
+      "questionType": "match_following",
+      "subCategory": "जीव विज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Match List-I (Vitamin) with List-II (Deficiency Disease):\nList-I:\nA. Vitamin B₁ (Thiamine)\nB. Vitamin C (Ascorbic acid)\nC. Vitamin D (Calciferol)\nD. Vitamin K (Phylloquinone)\nList-II:\n1. Delayed blood clotting\n2. Rickets\n3. Scurvy\n4. Beriberi\nCode (A-B-C-D):",
+        "options_en": [
+          "3-4-2-1",
+          "4-3-2-1",
+          "4-2-3-1",
+          "1-2-3-4"
+        ],
+        "explanation_en": "Deficiencies of Vitamins B₁, C, D, and K cause beriberi, scurvy, rickets, and impaired blood clotting respectively."
+      }
+    },
+    {
+      "uuid": "512cb118-247a-4a9d-a6ef-bd89b2c833d2",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "मानव शरीर में 'माइटोकॉण्ड्रिया' को कोशिका का ऊर्जा घर (Powerhouse) क्यों कहा जाता है?",
+      "options": [
+        "यह प्रोटीन का संश्लेषण करता है",
+        "यह कोशिका विभाजन को नियंत्रित करता है",
+        "यह कोशिकीय श्वसन द्वारा ATP के रूप में ऊर्जा उत्पन्न करता है",
+        "यह अपशिष्ट पदार्थों का पाचन करता है"
+      ],
+      "correctIndex": 2,
+      "explanation": "माइटोकॉण्ड्रिया ऑक्सी श्वसन के माध्यम से भोजन का ऑक्सीकरण कर एडेनोसिन ट्राइफॉस्फेट (ATP) के रूप में जैविक ऊर्जा का निर्माण करता है।",
+      "questionType": "mcq",
+      "subCategory": "जीव विज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Why are mitochondria called the 'powerhouse of the cell' in the human body?",
+        "options_en": [
+          "They synthesize proteins",
+          "They control cell division",
+          "They generate energy in the form of ATP through cellular respiration",
+          "They digest cellular waste"
+        ],
+        "explanation_en": "Mitochondria carry out aerobic respiration to produce adenosine triphosphate (ATP), the energy currency of the cell."
+      }
+    },
+    {
+      "uuid": "1f1f50f0-a02f-4ce6-94b9-3925725fa31b",
+      "subject_id": "science",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "मानव शरीर में इंसुलिन हार्मोन का स्रावण अग्न्याशय (Pancreas) की किन कोशिकाओं द्वारा होता है?",
+      "options": [
+        "अल्फा (α) कोशिकाएँ",
+        "कुफ्फर कोशिकाएँ",
+        "डेल्टा (δ) कोशिकाएँ",
+        "बीटा (β) कोशिकाएँ"
+      ],
+      "correctIndex": 3,
+      "explanation": "अग्न्याशय की लैंगरहैंस द्वीपिकाओं की बीटा (β) कोशिकाएँ इंसुलिन का स्रावण करती हैं, जो रक्त में ग्लूकोज के स्तर को नियंत्रित करता है।",
+      "questionType": "mcq",
+      "subCategory": "जीव विज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which cells of the pancreas secrete the hormone insulin in the human body?",
+        "options_en": [
+          "Alpha (α) cells",
+          "Kupffer cells",
+          "Delta (δ) cells",
+          "Beta (β) cells"
+        ],
+        "explanation_en": "Beta (β) cells in the Islets of Langerhans of the pancreas secrete insulin, which regulates blood glucose levels."
+      }
+    },
+    {
+      "uuid": "033b87ec-1acb-402a-af63-2f7fb8731b9f",
+      "subject_id": "computer",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कम्प्यूटर नेटवर्क में 'HTTPS' प्रोटोकॉल में 'S' का पूर्ण रूप क्या होता है?",
+      "options": [
+        "Secure",
+        "System",
+        "Standard",
+        "Server"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTTPS का पूर्ण रूप 'Hypertext Transfer Protocol Secure' है, जो TLS/SSL एन्क्रिप्शन द्वारा वेब संचार को सुरक्षित बनाता है।",
+      "questionType": "mcq",
+      "subCategory": "कम्प्यूटर ज्ञान",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "In computer networking, what does the letter 'S' stand for in the 'HTTPS' protocol?",
+        "options_en": [
+          "Secure",
+          "System",
+          "Standard",
+          "Server"
+        ],
+        "explanation_en": "HTTPS stands for Hypertext Transfer Protocol Secure, using TLS/SSL encryption to secure data transfer over the web."
+      }
+    },
+    {
+      "uuid": "25d8ded9-da59-49ff-9461-a272ec43c301",
+      "subject_id": "computer",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कम्प्यूटर की मेमोरी पदानुक्रम (Memory Hierarchy) में निम्नलिखित में से किस मेमोरी की एक्सेस गति सर्वाधिक होती है?",
+      "options": [
+        "रैम (RAM)",
+        "सीपीयू रजिस्टर (CPU Register)",
+        "हार्ड डिस्क ड्राइव (HDD)",
+        "सॉलिड स्टेट ड्राइव (SSD)"
+      ],
+      "correctIndex": 1,
+      "explanation": "CPU के भीतर स्थित रजिस्टर सबसे तेज मेमोरी होती है, उसके बाद क्रमशः कैश मेमोरी (L1/L2/L3), मुख्य मेमोरी (RAM) तथा सेकेंडरी स्टोरेज (SSD/HDD) आते हैं।",
+      "questionType": "mcq",
+      "subCategory": "कम्प्यूटर ज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the computer memory hierarchy, which of the following has the fastest access speed?",
+        "options_en": [
+          "RAM",
+          "CPU Register",
+          "Hard Disk Drive (HDD)",
+          "Solid State Drive (SSD)"
+        ],
+        "explanation_en": "CPU registers located inside the processor are the fastest memory, followed by cache, main memory (RAM), and secondary storage."
+      }
+    },
+    {
+      "uuid": "d993a5c3-6d79-4965-a9ae-e83344c87d17",
+      "subject_id": "computer",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से कौन-सा एक 'ओपन-सोर्स ऑपरेटिंग सिस्टम' है?",
+      "options": [
+        "विंडोज 11 (Windows 11)",
+        "मैकओएस (macOS)",
+        "लिनक्स (Linux)",
+        "आईओएस (iOS)"
+      ],
+      "correctIndex": 2,
+      "explanation": "लिनक्स (Linux) एक ओपन-सोर्स ऑपरेटिंग सिस्टम कर्नेल है जिसका स्रोत कोड सार्वजनिक रूप से उपलब्ध है, जबकि विंडोज, मैकओएस और आईओएस मालिकाना (Proprietary) सॉफ्टवेयर हैं।",
+      "questionType": "mcq",
+      "subCategory": "कम्प्यूटर ज्ञान",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which of the following is an open-source operating system?",
+        "options_en": [
+          "Windows 11",
+          "macOS",
+          "Linux",
+          "iOS"
+        ],
+        "explanation_en": "Linux is an open-source operating system kernel whose source code is freely accessible, unlike proprietary OS platforms like Windows, macOS, and iOS."
+      }
+    },
+    {
+      "uuid": "ba306830-8967-4924-9ffa-d31c5a41bc45",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "फरवरी 2026 में प्रस्तुत केंद्रीय बजट 2026–27 में भारत को वैश्विक बायोफार्मा विनिर्माण केंद्र बनाने हेतु 5 वर्षों के लिए ₹10,000 करोड़ के परिव्यय से कौन-सी पहल घोषित की गई?",
+      "options": [
+        "राष्ट्रीय औषधि सुरक्षा मिशन",
+        "आयुष भारत मिशन 2.0",
+        "फार्मा उज्ज्वला योजना",
+        "बायोफार्मा शक्ति (Biopharma SHAKTI)"
+      ],
+      "correctIndex": 3,
+      "explanation": "केंद्रीय बजट 2026–27 में 5 वर्षों के लिए ₹10,000 करोड़ के परिव्यय के साथ 'बायोफार्मा शक्ति' (Strategy for Healthcare Advancement through Knowledge, Technology and Innovation) की घोषणा की गई।",
+      "questionType": "mcq",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In the Union Budget 2026–27 presented in February 2026, which initiative was announced with an outlay of ₹10,000 crore over 5 years to develop India as a global biopharma manufacturing hub?",
+        "options_en": [
+          "National Medicine Security Mission",
+          "Ayush Bharat Mission 2.0",
+          "Pharma Ujjwala Yojana",
+          "Biopharma SHAKTI"
+        ],
+        "explanation_en": "Union Budget 2026–27 announced Biopharma SHAKTI with a ₹10,000 crore five-year outlay, alongside 3 new NIPERs and over 1,000 clinical trial sites."
+      }
+    },
+    {
+      "uuid": "d9e11aab-0478-482d-a809-ff6ba60897a2",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 में घोषित समर्पित 'रेयर अर्थ कॉरिडोर' (Rare Earth Corridors) निम्नलिखित में से किस राज्य में स्थापित नहीं किया जाएगा?",
+      "options": [
+        "राजस्थान",
+        "केरल",
+        "तमिलनाडु",
+        "ओडिशा"
+      ],
+      "correctIndex": 0,
+      "explanation": "केंद्रीय बजट 2026–27 में खनिज समृद्ध चार तटीय राज्यों—ओडिशा, केरल, आंध्र प्रदेश तथा तमिलनाडु में समर्पित रेयर अर्थ कॉरिडोर स्थापित करने की घोषणा की गई है; राजस्थान इसमें शामिल नहीं है।",
+      "questionType": "mcq",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In which of the following states will the dedicated 'Rare Earth Corridors' announced in Union Budget 2026–27 NOT be established?",
+        "options_en": [
+          "Rajasthan",
+          "Kerala",
+          "Tamil Nadu",
+          "Odisha"
+        ],
+        "explanation_en": "Union Budget 2026–27 announced dedicated Rare Earth Corridors in four mineral-rich states: Odisha, Kerala, Andhra Pradesh, and Tamil Nadu—not Rajasthan."
+      }
+    },
+    {
+      "uuid": "a7915561-466a-4b0d-ad45-45aa83d75c7c",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 में खादी, हथकरघा और हस्तशिल्प को वैश्विक बाजार से जोड़ने तथा सुदृढ़ करने हेतु किस नई पहल की घोषणा की गई है?",
+      "options": [
+        "दीनदयाल हस्तकला मिशन",
+        "महात्मा गाँधी ग्राम स्वराज पहल",
+        "स्वदेशी शिल्प समृद्धि योजना",
+        "राष्ट्रीय बुनकर उन्नति अभियान"
+      ],
+      "correctIndex": 1,
+      "explanation": "फरवरी 2026 के केंद्रीय बजट में खादी, हथकरघा एवं हस्तशिल्प के कौशल विकास, ब्रांडिंग और वैश्विक विपणन हेतु 'महात्मा गाँधी ग्राम स्वराज' पहल की घोषणा की गई।",
+      "questionType": "mcq",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which new initiative was announced in the Union Budget 2026–27 to strengthen khadi, handloom, and handicrafts with global market linkage?",
+        "options_en": [
+          "Deendayal Hastkala Mission",
+          "Mahatma Gandhi Gram Swaraj Initiative",
+          "Swadeshi Shilp Samriddhi Yojana",
+          "National Weaver Unnati Abhiyan"
+        ],
+        "explanation_en": "The Mahatma Gandhi Gram Swaraj initiative was announced in Union Budget 2026–27 to support branding, skilling, and global market access for khadi, handloom, and handicrafts."
+      }
+    },
+    {
+      "uuid": "a7e6faed-da06-4db8-b3c9-67ff9181166e",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 में प्रस्तावित नया समर्पित माल ढुलाई गलियारा (Dedicated Freight Corridor) किन दो स्थानों को आपस में जोड़ेगा?",
+      "options": [
+        "अहमदाबाद से हल्दिया",
+        "मुंबई से विशाखापत्तनम",
+        "सूरत से डानकुनी",
+        "लुधियाना से चेन्नई"
+      ],
+      "correctIndex": 2,
+      "explanation": "केंद्रीय बजट 2026–27 में पश्चिम से पूर्व तक निर्बाध माल परिवहन हेतु सूरत (गुजरात) को डानकुनी (पश्चिम बंगाल) से जोड़ने वाला समर्पित फ्रेट कॉरिडोर प्रस्तावित किया गया है।",
+      "questionType": "mcq",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which two places will be connected by the new Dedicated Freight Corridor proposed in the Union Budget 2026–27?",
+        "options_en": [
+          "Ahmedabad to Haldia",
+          "Mumbai to Visakhapatnam",
+          "Surat to Dankuni",
+          "Ludhiana to Chennai"
+        ],
+        "explanation_en": "Union Budget 2026–27 proposed a Dedicated Freight Corridor connecting Surat (Gujarat) to Dankuni (West Bengal)."
+      }
+    },
+    {
+      "uuid": "d00fdd26-d419-4851-a058-7295a63fd51d",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "केंद्रीय बजट 2026–27 (फरवरी 2026) के तकनीकी एवं स्वास्थ्य प्रावधानों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उपकरण व सामग्री निर्माण तथा पूर्ण-स्टैक भारतीय आईपी के लिए 'इंडिया सेमीकंडक्टर मिशन (ISM) 2.0' की घोषणा की गई है।\n2. इलेक्ट्रॉनिक्स कंपोनेंट मैन्युफैक्चरिंग स्कीम का परिव्यय बढ़ाकर ₹40,000 करोड़ किया गया है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "केंद्रीय बजट 2026–27 में इंडिया सेमीकंडक्टर मिशन (ISM) 2.0 लॉन्च करने तथा इलेक्ट्रॉनिक्स कंपोनेंट मैन्युफैक्चरिंग स्कीम का परिव्यय ₹22,919 करोड़ से बढ़ाकर ₹40,000 करोड़ करने का प्रावधान है।",
+      "questionType": "statement",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Consider the following statements regarding technology provisions in the Union Budget 2026–27 (February 2026):\n1. India Semiconductor Mission (ISM) 2.0 has been announced for equipment, materials, and full-stack Indian IP.\n2. The outlay for the Electronics Components Manufacturing Scheme has been increased to ₹40,000 crore.\nWhich of the statements given above is/are correct?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Union Budget 2026–27 announced ISM 2.0 and raised the Electronics Components Manufacturing Scheme outlay to ₹40,000 crore."
+      }
+    },
+    {
+      "uuid": "4b1e1722-3b18-4ba4-8313-a83ad06e7891",
+      "subject_id": "current_affairs",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "फरवरी 2026 में प्रस्तुत केंद्रीय बजट 2026–27 में देश में कितने नए अखिल भारतीय आयुर्वेद संस्थान (All India Institutes of Ayurveda) स्थापित करने की घोषणा की गई है?",
+      "options": [
+        "दो",
+        "सात",
+        "पाँच",
+        "तीन"
+      ],
+      "correctIndex": 3,
+      "explanation": "केंद्रीय बजट 2026–27 में पारंपरिक चिकित्सा एवं आयुर्वेद शिक्षा को बढ़ावा देने के लिए तीन नए अखिल भारतीय आयुर्वेद संस्थान (AIIA) स्थापित करने की घोषणा की गई है।",
+      "questionType": "mcq",
+      "subCategory": "समसामयिकी 2026",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "How many new All India Institutes of Ayurveda were announced to be established in the Union Budget 2026–27 presented in February 2026?",
+        "options_en": [
+          "Two",
+          "Seven",
+          "Five",
+          "Three"
+        ],
+        "explanation_en": "Union Budget 2026–27 announced the establishment of three new All India Institutes of Ayurveda alongside five regional medical tourism hubs."
+      }
+    },
+    {
+      "uuid": "8c6b1856-c9e6-49f8-a5b2-17e9b66459c1",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित संख्या श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर कौन-सी संख्या आएगी?\n5, 11, 23, 47, 95, ?",
+      "options": [
+        "191",
+        "190",
+        "189",
+        "193"
+      ],
+      "correctIndex": 0,
+      "explanation": "यहाँ प्रत्येक पद पिछले पद के दोगुने में 1 जोड़ने पर प्राप्त होता है: 5×2+1=11, 11×2+1=23, 23×2+1=47, 47×2+1=95, अतः 95×2+1 = 191।",
+      "questionType": "mcq",
+      "subCategory": "संख्या श्रृंखला",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Which number will replace the question mark (?) in the following number series?\n5, 11, 23, 47, 95, ?",
+        "options_en": [
+          "191",
+          "190",
+          "189",
+          "193"
+        ],
+        "explanation_en": "Each term follows the pattern (previous term × 2) + 1: 95 × 2 + 1 = 191."
+      }
+    },
+    {
+      "uuid": "b248444b-7a49-4ac1-8271-57108970baff",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित श्रृंखला में गलत पद ज्ञात कीजिए:\n3, 7, 16, 35, 73, 153",
+      "options": [
+        "16",
+        "73",
+        "35",
+        "153"
+      ],
+      "correctIndex": 1,
+      "explanation": "पैटर्न है ×2+1, ×2+2, ×2+3, ×2+4, ×2+5: 3×2+1=7, 7×2+2=16, 16×2+3=35, 35×2+4=74 (न कि 73), तथा 74×2+5=153। अतः 73 गलत पद है।",
+      "questionType": "mcq",
+      "subCategory": "संख्या श्रृंखला",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Find the wrong term in the following series:\n3, 7, 16, 35, 73, 153",
+        "options_en": [
+          "16",
+          "73",
+          "35",
+          "153"
+        ],
+        "explanation_en": "The rule is ×2+1, ×2+2, ×2+3, ×2+4, ×2+5. After 35, the term should be 35×2+4 = 74 (not 73), and then 74×2+5 = 153."
+      }
+    },
+    {
+      "uuid": "76eee4d5-72ce-460e-bdc5-59dc0a8fb29c",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि किसी सांकेतिक भाषा में 'PAHAR' को 'QCKEW' लिखा जाता है, तो उसी भाषा में 'GANGA' को क्या लिखा जाएगा?",
+      "options": [
+        "HCPLF",
+        "HBQKF",
+        "HCQKF",
+        "HDQKF"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रत्येक अक्षर में क्रमशः +1, +2, +3, +4, +5 जोड़ा गया है: P+1=Q, A+2=C, H+3=K, A+4=E, R+5=W। इसी प्रकार G+1=H, A+2=C, N+3=Q, G+4=K, A+5=F ⇒ HCQKF।",
+      "questionType": "mcq",
+      "subCategory": "कोडिंग-डिकोडिंग",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If in a certain code language 'PAHAR' is written as 'QCKEW', how will 'GANGA' be written in that code?",
+        "options_en": [
+          "HCPLF",
+          "HBQKF",
+          "HCQKF",
+          "HDQKF"
+        ],
+        "explanation_en": "Each letter shifts forward by +1, +2, +3, +4, +5 respectively: G+1=H, A+2=C, N+3=Q, G+4=K, A+5=F, giving HCQKF."
+      }
+    },
+    {
+      "uuid": "79a409ae-3e63-4517-9a96-f4179fb3c2c7",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि किसी कूट भाषा में CAT = 24 और DOG = 26 है, तो TIGER का मान क्या होगा?",
+      "options": [
+        "57",
+        "63",
+        "61",
+        "59"
+      ],
+      "correctIndex": 3,
+      "explanation": "अंग्रेजी वर्णमाला के स्थानीय मानों का योग: CAT = 3+1+20 = 24, DOG = 4+15+7 = 26, इसी प्रकार TIGER = 20+9+7+5+18 = 59।",
+      "questionType": "mcq",
+      "subCategory": "कोडिंग-डिकोडिंग",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If in a certain code language CAT = 24 and DOG = 26, what will be the value of TIGER?",
+        "options_en": [
+          "57",
+          "63",
+          "61",
+          "59"
+        ],
+        "explanation_en": "Summing alphabetical positions: T(20) + I(9) + G(7) + E(5) + R(18) = 59."
+      }
+    },
+    {
+      "uuid": "e175565b-bc55-4d5a-9972-b87667108c30",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक तस्वीर की ओर इशारा करते हुए राहुल ने कहा, 'यह मेरे दादा के इकलौते पुत्र की पुत्री है।' तस्वीर में दिख रही लड़की का राहुल से क्या संबंध है?",
+      "options": [
+        "बहन",
+        "चचेरी बहन",
+        "भतीजी",
+        "माता"
+      ],
+      "correctIndex": 0,
+      "explanation": "राहुल के दादा के इकलौते पुत्र राहुल के पिता हैं। राहुल के पिता की पुत्री राहुल की बहन होगी।",
+      "questionType": "mcq",
+      "subCategory": "रक्त संबंध",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Pointing to a photograph, Rahul said, 'She is the daughter of the only son of my grandfather.' How is the girl in the photograph related to Rahul?",
+        "options_en": [
+          "Sister",
+          "Cousin",
+          "Niece",
+          "Mother"
+        ],
+        "explanation_en": "The only son of Rahul's grandfather is Rahul's father, so his daughter is Rahul's sister."
+      }
+    },
+    {
+      "uuid": "1ecdd377-6e71-4d98-bdd8-9912bdcec4f5",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "A, B का भाई है। C, A की माता है। D, C का पिता है। E, B का पुत्र है। A का E से क्या संबंध है?",
+      "options": [
+        "पिता",
+        "चाचा / मामा",
+        "दादा",
+        "भाई"
+      ],
+      "correctIndex": 1,
+      "explanation": "A, B का भाई है और E, B का पुत्र है। अतः A, E के पिता या माता का भाई अर्थात् चाचा या मामा (Uncle) होगा।",
+      "questionType": "mcq",
+      "subCategory": "रक्त संबंध",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "A is the brother of B. C is the mother of A. D is the father of C. E is the son of B. How is A related to E?",
+        "options_en": [
+          "Father",
+          "Uncle",
+          "Grandfather",
+          "Brother"
+        ],
+        "explanation_en": "Since A is the brother of B and E is B's son, A is E's uncle."
+      }
+    },
+    {
+      "uuid": "a8ecbb49-4e65-4bf1-84cd-db17769d022f",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "रोहित अपने घर से उत्तर की ओर 8 किमी चलता है, फिर दाएँ मुड़कर 6 किमी चलता है। अब वह अपने प्रारंभिक बिंदु से कितनी दूरी पर और किस दिशा में है?",
+      "options": [
+        "10 किमी, उत्तर-पश्चिम",
+        "14 किमी, उत्तर-पूर्व",
+        "10 किमी, उत्तर-पूर्व",
+        "12 किमी, पूर्व"
+      ],
+      "correctIndex": 2,
+      "explanation": "पाइथागोरस प्रमेय से दूरी = √(8² + 6²) = √(64 + 36) = √100 = 10 किमी, तथा दिशा उत्तर-पूर्व होगी।",
+      "questionType": "mcq",
+      "subCategory": "दिशा परीक्षण",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Rohit walks 8 km north from his house, then turns right and walks 6 km. How far and in which direction is he now from his starting point?",
+        "options_en": [
+          "10 km, North-West",
+          "14 km, North-East",
+          "10 km, North-East",
+          "12 km, East"
+        ],
+        "explanation_en": "By the Pythagoras theorem, distance = √(8² + 6²) = √100 = 10 km, in the North-East direction."
+      }
+    },
+    {
+      "uuid": "d598c04b-1d85-4717-aa20-d88a84099a15",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि दक्षिण-पूर्व को उत्तर कहा जाए, उत्तर-पूर्व को पश्चिम कहा जाए और आगे भी यही क्रम जारी रहे, तो पश्चिम को क्या कहा जाएगा?",
+      "options": [
+        "दक्षिण",
+        "दक्षिण-पश्चिम",
+        "उत्तर-पूर्व",
+        "दक्षिण-पूर्व"
+      ],
+      "correctIndex": 3,
+      "explanation": "प्रत्येक दिशा को वामावर्त (Anti-clockwise) 135° घुमाया गया है (दक्षिण-पूर्व → उत्तर = 135° वामावर्त)। इसी प्रकार पश्चिम से 135° वामावर्त जाने पर दक्षिण-पूर्व प्राप्त होता है।",
+      "questionType": "mcq",
+      "subCategory": "दिशा परीक्षण",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If South-East becomes North, North-East becomes West, and so on, what will West become?",
+        "options_en": [
+          "South",
+          "South-West",
+          "North-East",
+          "South-East"
+        ],
+        "explanation_en": "Each direction shifts 135° anti-clockwise (South-East to North is 135° anti-clockwise). Rotating West by 135° anti-clockwise gives South-East."
+      }
+    },
+    {
+      "uuid": "15d1841e-6b07-4471-8076-c986685def81",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कथन:\nसभी नदियाँ पर्वत हैं।\nकुछ पर्वत झीलें हैं।\nनिष्कर्ष:\n1. कुछ झीलें पर्वत हैं।\n2. सभी झीलें नदियाँ हैं।\nकौन-सा/से निष्कर्ष तार्किक रूप से अनुसरण करता/करते हैं?",
+      "options": [
+        "केवल निष्कर्ष 1",
+        "केवल निष्कर्ष 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "'कुछ पर्वत झीलें हैं' से सीधा निष्कर्ष निकलता है कि 'कुछ झीलें पर्वत हैं' (निष्कर्ष 1 सही)। झीलों और नदियों के बीच कोई निश्चित संबंध नहीं दिया गया है, अतः निष्कर्ष 2 गलत है।",
+      "questionType": "statement",
+      "subCategory": "न्याय निगमन (Syllogism)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "Statements:\nAll rivers are mountains.\nSome mountains are lakes.\nConclusions:\n1. Some lakes are mountains.\n2. All lakes are rivers.\nWhich conclusion(s) logically follow(s)?",
+        "options_en": [
+          "Only conclusion 1 follows",
+          "Only conclusion 2 follows",
+          "Both 1 and 2 follow",
+          "Neither 1 nor 2 follows"
+        ],
+        "explanation_en": "'Some mountains are lakes' directly implies 'Some lakes are mountains' (Conclusion 1). No definite link exists between lakes and rivers, so Conclusion 2 does not follow."
+      }
+    },
+    {
+      "uuid": "5fcfee89-6758-4e52-a962-d2df89789a08",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "विद्यार्थियों की एक पंक्ति में अमित बाएँ से 14वें स्थान पर और दाएँ से 19वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+      "options": [
+        "32",
+        "31",
+        "33",
+        "34"
+      ],
+      "correctIndex": 0,
+      "explanation": "कुल विद्यार्थी = बाएँ से स्थान + दाएँ से स्थान − 1 = 14 + 19 − 1 = 32।",
+      "questionType": "mcq",
+      "subCategory": "क्रम व्यवस्था (Ranking)",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "In a row of students, Amit is 14th from the left and 19th from the right. How many students are there in the row?",
+        "options_en": [
+          "32",
+          "31",
+          "33",
+          "34"
+        ],
+        "explanation_en": "Total students = Left rank + Right rank − 1 = 14 + 19 − 1 = 32."
+      }
+    },
+    {
+      "uuid": "26b46f7d-243c-4abd-b67a-ba9fa793aa48",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "पाँच मित्र P, Q, R, S और T एक पंक्ति में उत्तर की ओर मुख करके बैठे हैं। S, T और Q के बीच में है। Q, R के ठीक बाएँ है। P, T के ठीक बाएँ है। पंक्ति के ठीक बीच में कौन बैठा है?",
+      "options": [
+        "Q",
+        "S",
+        "T",
+        "R"
+      ],
+      "correctIndex": 1,
+      "explanation": "दी गई शर्तों के अनुसार बाएँ से दाएँ क्रम होगा: P, T, S, Q, R। अतः ठीक बीच (तीसरे स्थान) में S बैठा है।",
+      "questionType": "mcq",
+      "subCategory": "बैठक व्यवस्था",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Five friends P, Q, R, S, and T are sitting in a row facing North. S is between T and Q. Q is immediately to the left of R. P is immediately to the left of T. Who is sitting exactly in the middle?",
+        "options_en": [
+          "Q",
+          "S",
+          "T",
+          "R"
+        ],
+        "explanation_en": "From left to right, the seating order is P, T, S, Q, R. Hence S is exactly in the middle."
+      }
+    },
+    {
+      "uuid": "b517eec7-0b8d-44cd-90c0-6091a720250b",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि 15 अगस्त 2026 को शनिवार है, तो 15 अगस्त 2027 को सप्ताह का कौन-सा दिन होगा?",
+      "options": [
+        "शनिवार",
+        "सोमवार",
+        "रविवार",
+        "मंगलवार"
+      ],
+      "correctIndex": 2,
+      "explanation": "वर्ष 2027 एक सामान्य वर्ष (365 दिन = 52 सप्ताह + 1 विषम दिन) है और फरवरी 2027 में 28 दिन हैं। अतः शनिवार + 1 दिन = रविवार होगा।",
+      "questionType": "mcq",
+      "subCategory": "कैलेंडर",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If 15 August 2026 is a Saturday, what day of the week will 15 August 2027 be?",
+        "options_en": [
+          "Saturday",
+          "Monday",
+          "Sunday",
+          "Tuesday"
+        ],
+        "explanation_en": "2027 is an ordinary year (1 odd day between 15 Aug 2026 and 15 Aug 2027), so Saturday + 1 day = Sunday."
+      }
+    },
+    {
+      "uuid": "b87b228b-7e33-4031-880a-5b26ce6d94c1",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "घड़ी में 3 बजकर 30 मिनट पर घंटे और मिनट की सुइयों के बीच न्यूनतम कोण कितना होगा?",
+      "options": [
+        "60°",
+        "90°",
+        "80°",
+        "75°"
+      ],
+      "correctIndex": 3,
+      "explanation": "सूत्र: कोण = |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°।",
+      "questionType": "mcq",
+      "subCategory": "घड़ी (Clock)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30?",
+        "options_en": [
+          "60°",
+          "90°",
+          "80°",
+          "75°"
+        ],
+        "explanation_en": "Using the formula |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°."
+      }
+    },
+    {
+      "uuid": "20207c06-7a4d-4e81-94b9-08cd56efb16f",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "दिए गए विकल्पों में से संबंधित संख्या चुनिए:\n12 : 148 :: 15 : ?",
+      "options": [
+        "229",
+        "225",
+        "231",
+        "221"
+      ],
+      "correctIndex": 0,
+      "explanation": "संबंध है n : (n² + 4)। 12² + 4 = 144 + 4 = 148। इसी प्रकार 15² + 4 = 225 + 4 = 229।",
+      "questionType": "mcq",
+      "subCategory": "सादृश्यता (Analogy)",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Select the related number from the given alternatives:\n12 : 148 :: 15 : ?",
+        "options_en": [
+          "229",
+          "225",
+          "231",
+          "221"
+        ],
+        "explanation_en": "The pattern is n : n² + 4. Since 12² + 4 = 148, we get 15² + 4 = 225 + 4 = 229."
+      }
+    },
+    {
+      "uuid": "41a493dc-75f8-4399-876e-e355545119c4",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित में से विषम संख्या-युग्म (जो अन्य तीन से भिन्न है) चुनिए:",
+      "options": [
+        "4 — 64",
+        "7 — 341",
+        "6 — 216",
+        "5 — 125"
+      ],
+      "correctIndex": 1,
+      "explanation": "4³ = 64, 5³ = 125, 6³ = 216, जबकि 7³ = 343 होता है (न कि 341)। अतः 7 — 341 विषम है।",
+      "questionType": "mcq",
+      "subCategory": "वर्गीकरण (Odd One Out)",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Select the odd number-pair that is different from the other three:",
+        "options_en": [
+          "4 — 64",
+          "7 — 341",
+          "6 — 216",
+          "5 — 125"
+        ],
+        "explanation_en": "4³ = 64, 5³ = 125, and 6³ = 216, whereas 7³ = 343 (not 341)."
+      }
+    },
+    {
+      "uuid": "0d84a8be-f771-4d00-9ff2-edc03c7798ac",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित अक्षर श्रृंखला में अगला पद क्या होगा?\nAZ, CX, FU, JQ, ?",
+      "options": [
+        "PL",
+        "OM",
+        "OL",
+        "NL"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रथम अक्षर में क्रमशः +2, +3, +4, +5 बढ़ रहा है: A(1)+2=C(3)+3=F(6)+4=J(10)+5=O(15)। द्वितीय अक्षर प्रथम का विपरीत अक्षर है (O का विपरीत L)। अतः OL सही है।",
+      "questionType": "mcq",
+      "subCategory": "अक्षर श्रृंखला",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What will be the next term in the following letter series?\nAZ, CX, FU, JQ, ?",
+        "options_en": [
+          "PL",
+          "OM",
+          "OL",
+          "NL"
+        ],
+        "explanation_en": "First letters increase by +2, +3, +4, +5 (A→C→F→J→O), and each second letter is the alphabetical opposite of the first (opposite of O is L), giving OL."
+      }
+    },
+    {
+      "uuid": "8d534191-7462-41fd-871e-c282c066cc60",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि '+' का अर्थ '×', '−' का अर्थ '÷', '×' का अर्थ '−' और '÷' का अर्थ '+' है, तो 16 ÷ 4 × 10 − 5 + 2 का मान क्या होगा?",
+      "options": [
+        "12",
+        "20",
+        "18",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "चिह्न बदलने पर: 16 + 4 − 10 ÷ 5 × 2 = 16 + 4 − 2 × 2 = 20 − 4 = 16।",
+      "questionType": "mcq",
+      "subCategory": "गणितीय संक्रियाएँ",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If '+' means '×', '−' means '÷', '×' means '−', and '÷' means '+', what is the value of 16 ÷ 4 × 10 − 5 + 2?",
+        "options_en": [
+          "12",
+          "20",
+          "18",
+          "16"
+        ],
+        "explanation_en": "Replacing symbols: 16 + 4 − 10 ÷ 5 × 2 = 16 + 4 − 2 × 2 = 20 − 4 = 16."
+      }
+    },
+    {
+      "uuid": "073c7a7e-dee5-41cf-af0b-3d1cae723181",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "दी गई संख्या सारणी में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?\nपंक्ति 1: 4, 7, 32\nपंक्ति 2: 6, 5, 36\nपंक्ति 3: 8, 9, ?",
+      "options": [
+        "80",
+        "72",
+        "81",
+        "88"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रत्येक पंक्ति का नियम है: (पहली संख्या × दूसरी संख्या) + पहली संख्या। पंक्ति 1: 4×7+4 = 32; पंक्ति 2: 6×5+6 = 36; पंक्ति 3: 8×9+8 = 80।",
+      "questionType": "mcq",
+      "subCategory": "लुप्त संख्या (Missing Number)",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Find the missing number (?) in the given number matrix:\nRow 1: 4, 7, 32\nRow 2: 6, 5, 36\nRow 3: 8, 9, ?",
+        "options_en": [
+          "80",
+          "72",
+          "81",
+          "88"
+        ],
+        "explanation_en": "Each row follows (First × Second) + First: 4×7+4 = 32, 6×5+6 = 36, so 8×9+8 = 80."
+      }
+    },
+    {
+      "uuid": "44c606d8-894a-4094-a537-c00854a8dc95",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक मानक पासे (Standard Dice) में यदि ऊपरी फलक पर अंक 2 दिखाई दे रहा है, तो इसके ठीक विपरीत (निचले) फलक पर कौन-सा अंक होगा?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "एक मानक पासे के विपरीत फलकों के अंकों का योग सदैव 7 होता है। अतः 2 के विपरीत फलक पर 7 − 2 = 5 होगा।",
+      "questionType": "mcq",
+      "subCategory": "पासा (Dice)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In a standard dice, if the number 2 is on the top face, which number will be on the opposite (bottom) face?",
+        "options_en": [
+          "3",
+          "5",
+          "4",
+          "6"
+        ],
+        "explanation_en": "In a standard dice, opposite faces always sum to 7. Therefore, the face opposite 2 is 7 − 2 = 5."
+      }
+    },
+    {
+      "uuid": "d43a25df-771e-4778-b3e5-99b07266d98f",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "60 विद्यार्थियों की एक कक्षा में 35 विद्यार्थी हिंदी पसंद करते हैं, 30 विद्यार्थी अंग्रेजी पसंद करते हैं तथा 10 विद्यार्थी दोनों विषय पसंद करते हैं। कितने विद्यार्थी दोनों में से कोई भी विषय पसंद नहीं करते?",
+      "options": [
+        "15",
+        "10",
+        "5",
+        "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "कम से कम एक विषय पसंद करने वाले विद्यार्थी = 35 + 30 − 10 = 55। अतः कोई भी विषय पसंद न करने वाले विद्यार्थी = 60 − 55 = 5।",
+      "questionType": "mcq",
+      "subCategory": "वेन आरेख",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "In a class of 60 students, 35 like Hindi, 30 like English, and 10 like both subjects. How many students like neither of the two subjects?",
+        "options_en": [
+          "15",
+          "10",
+          "5",
+          "20"
+        ],
+        "explanation_en": "Students liking at least one subject = 35 + 30 − 10 = 55. Students liking neither = 60 − 55 = 5."
+      }
+    },
+    {
+      "uuid": "c7db9e13-6722-4fd9-ab52-ae5cfb38515c",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कथन: 'यदि आप समय पर पहुँचना चाहते हैं, तो पहाड़ी मार्ग पर रात की यात्रा के बजाय सुबह की बस लें।' — एक यात्रा सलाह।\nपूर्वधारणाएँ:\n1. सुबह की बस पहाड़ी मार्ग पर अपेक्षाकृत अधिक सुरक्षित व समयनिष्ठ होती है।\n2. रात में पहाड़ी मार्ग पर कोई बस नहीं चलती।\nकौन-सी पूर्वधारणा(एँ) निहित है/हैं?",
+      "options": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "सुबह की बस लेने की सलाह से यह निहित है कि वह समय पर पहुँचने हेतु बेहतर है (पूर्वधारणा 1)। 'रात की यात्रा के बजाय' का अर्थ है कि रात में यात्रा का विकल्प मौजूद है, अतः पूर्वधारणा 2 निहित नहीं है।",
+      "questionType": "statement",
+      "subCategory": "कथन एवं पूर्वधारणा",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "Statement: 'If you want to reach on time, take the morning bus instead of travelling at night on the hill route.' — A travel advisory.\nAssumptions:\n1. The morning bus is more reliable for reaching on time on the hill route.\n2. No buses operate on the hill route at night.\nWhich assumption(s) is/are implicit?",
+        "options_en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "explanation_en": "Advising the morning bus implies it is more punctual (Assumption 1), while saying 'instead of travelling at night' implies night travel exists, contradicting Assumption 2."
+      }
+    },
+    {
+      "uuid": "86204534-905d-4b72-8bc1-bec4619134a8",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक 4 सेमी भुजा वाले ठोस घन की सभी सतहों को लाल रंग से रंगा जाता है और फिर इसे 1 सेमी भुजा वाले छोटे घनों में काटा जाता है। ऐसे कितने छोटे घन होंगे जिनकी कोई भी सतह रंगी नहीं है?",
+      "options": [
+        "4",
+        "16",
+        "12",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "यहाँ n = 4/1 = 4। बिना रंगी सतह वाले घनों की संख्या = (n − 2)³ = (4 − 2)³ = 2³ = 8।",
+      "questionType": "mcq",
+      "subCategory": "घन एवं घनाभ",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "A solid cube of side 4 cm is painted red on all faces and then cut into smaller cubes of side 1 cm each. How many smaller cubes have NO face painted?",
+        "options_en": [
+          "4",
+          "16",
+          "12",
+          "8"
+        ],
+        "explanation_en": "Here n = 4/1 = 4. The number of unpainted inner cubes = (n − 2)³ = (4 − 2)³ = 8."
+      }
+    },
+    {
+      "uuid": "5bee7147-3091-42ce-a01c-3f74905dbc88",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित शब्दों को अंग्रेजी शब्दकोश के क्रम में व्यवस्थित करने पर तीसरे स्थान पर कौन-सा शब्द आएगा?\n1. Mountain  2. Monsoon  3. Monument  4. Morning",
+      "options": [
+        "Morning",
+        "Monsoon",
+        "Monument",
+        "Mountain"
+      ],
+      "correctIndex": 0,
+      "explanation": "शब्दकोश क्रम: 1. Monsoon, 2. Monument, 3. Morning, 4. Mountain। अतः तीसरे स्थान पर 'Morning' आएगा।",
+      "questionType": "mcq",
+      "subCategory": "शब्दकोश क्रम",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "If the following words are arranged in English dictionary order, which word will appear third?\n1. Mountain  2. Monsoon  3. Monument  4. Morning",
+        "options_en": [
+          "Morning",
+          "Monsoon",
+          "Monument",
+          "Mountain"
+        ],
+        "explanation_en": "In alphabetical order: 1. Monsoon, 2. Monument, 3. Morning, 4. Mountain. Thus, 'Morning' is third."
+      }
+    },
+    {
+      "uuid": "855455a6-d114-4f5d-acfa-e86e298ab9dd",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "निम्नलिखित को तार्किक आरोही (छोटे से बड़े) क्रम में व्यवस्थित कीजिए:\n1. जनपद  2. ग्राम  3. राज्य  4. विकासखण्ड  5. देश",
+      "options": [
+        "2, 1, 4, 3, 5",
+        "2, 4, 1, 3, 5",
+        "4, 2, 1, 3, 5",
+        "2, 4, 3, 1, 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "प्रशासनिक इकाइयों का आरोही क्रम है: ग्राम (2) → विकासखण्ड (4) → जनपद (1) → राज्य (3) → देश (5)।",
+      "questionType": "mcq",
+      "subCategory": "तार्किक क्रम",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Arrange the following in logical ascending order (smallest to largest):\n1. District  2. Village  3. State  4. Block  5. Country",
+        "options_en": [
+          "2, 1, 4, 3, 5",
+          "2, 4, 1, 3, 5",
+          "4, 2, 1, 3, 5",
+          "2, 4, 3, 1, 5"
+        ],
+        "explanation_en": "The ascending administrative hierarchy is Village (2) → Block (4) → District (1) → State (3) → Country (5)."
+      }
+    },
+    {
+      "uuid": "e50e9139-aae4-474f-9038-317b4b21e56e",
+      "subject_id": "reasoning",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक कमरे में 10 व्यक्ति हैं और प्रत्येक व्यक्ति प्रत्येक अन्य व्यक्ति से ठीक एक बार हाथ मिलाता है। कुल कितनी बार हाथ मिलाए गए?",
+      "options": [
+        "40",
+        "50",
+        "45",
+        "90"
+      ],
+      "correctIndex": 2,
+      "explanation": "कुल हाथ मिलाने की संख्या = n(n − 1) / 2 = (10 × 9) / 2 = 45।",
+      "questionType": "mcq",
+      "subCategory": "पहेली (Puzzle)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "There are 10 people in a room and every person shakes hands with every other person exactly once. What is the total number of handshakes?",
+        "options_en": [
+          "40",
+          "50",
+          "45",
+          "90"
+        ],
+        "explanation_en": "Total handshakes = n(n − 1)/2 = (10 × 9)/2 = 45."
+      }
+    },
+    {
+      "uuid": "181e2152-d49c-4364-ac08-5d82da9793e7",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "दो संख्याओं का म.स.प. (HCF) 12 और ल.स.प. (LCM) 336 है। यदि एक संख्या 84 है, तो दूसरी संख्या क्या होगी?",
+      "options": [
+        "36",
+        "72",
+        "56",
+        "48"
+      ],
+      "correctIndex": 3,
+      "explanation": "सूत्र: पहली संख्या × दूसरी संख्या = HCF × LCM। अतः दूसरी संख्या = (12 × 336) / 84 = 48।",
+      "questionType": "mcq",
+      "subCategory": "संख्या पद्धति",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "The HCF and LCM of two numbers are 12 and 336 respectively. If one of the numbers is 84, what is the other number?",
+        "options_en": [
+          "36",
+          "72",
+          "56",
+          "48"
+        ],
+        "explanation_en": "Using First × Second = HCF × LCM: Second number = (12 × 336) / 84 = 48."
+      }
+    },
+    {
+      "uuid": "c1743974-f4e6-4fe7-98e3-8d4efd97eb21",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "(247)³⁵ में इकाई का अंक (Unit Digit) क्या होगा?",
+      "options": [
+        "3",
+        "1",
+        "7",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "7 की घातों के इकाई अंक की चक्रवृद्धि 4 होती है (7, 9, 3, 1)। 35 को 4 से भाग देने पर शेषफल 3 आता है। अतः 7³ = 343 का इकाई अंक 3 होगा।",
+      "questionType": "mcq",
+      "subCategory": "संख्या पद्धति",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What is the unit digit of (247)³⁵?",
+        "options_en": [
+          "3",
+          "1",
+          "7",
+          "9"
+        ],
+        "explanation_en": "The unit digits of powers of 7 repeat in a cycle of 4 (7, 9, 3, 1). Since 35 ÷ 4 leaves remainder 3, the unit digit matches 7³ = 343, which is 3."
+      }
+    },
+    {
+      "uuid": "886efb24-9ff9-4301-aabd-49ec5d56020f",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि चीनी के मूल्य में 25% की वृद्धि हो जाती है, तो एक परिवार को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि कुल खर्च अपरिवर्तित रहे?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correctIndex": 1,
+      "explanation": "खपत में आवश्यक कमी = [R / (100 + R)] × 100 = (25 / 125) × 100 = 20%।",
+      "questionType": "mcq",
+      "subCategory": "प्रतिशत",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that total expenditure remains unchanged?",
+        "options_en": [
+          "15%",
+          "20%",
+          "25%",
+          "30%"
+        ],
+        "explanation_en": "Required reduction = [25 / (100 + 25)] × 100 = (25 / 125) × 100 = 20%."
+      }
+    },
+    {
+      "uuid": "d559a510-4e35-4555-8595-ad73d22c259e",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक परीक्षा में उत्तीर्ण होने के लिए 40% अंक आवश्यक हैं। एक छात्र 185 अंक प्राप्त करता है और 15 अंकों से अनुत्तीर्ण हो जाता है। परीक्षा का अधिकतम पूर्णांक कितना था?",
+      "options": [
+        "400",
+        "450",
+        "500",
+        "600"
+      ],
+      "correctIndex": 2,
+      "explanation": "उत्तीर्णांक = 185 + 15 = 200। चूँकि 40% = 200, अतः 100% (पूर्णांक) = (200 / 40) × 100 = 500।",
+      "questionType": "mcq",
+      "subCategory": "प्रतिशत",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "A student needs 40% marks to pass an examination. If a student scores 185 marks and fails by 15 marks, what were the maximum marks?",
+        "options_en": [
+          "400",
+          "450",
+          "500",
+          "600"
+        ],
+        "explanation_en": "Passing marks = 185 + 15 = 200. Since 40% equals 200, maximum marks = (200 / 40) × 100 = 500."
+      }
+    },
+    {
+      "uuid": "bce90740-f2df-4bcf-906b-fb9d4b9c5d2b",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक वस्तु को ₹920 में बेचने पर 15% का लाभ होता है। 25% का लाभ अर्जित करने के लिए उसे कितने रुपये में बेचना होगा?",
+      "options": [
+        "₹980",
+        "₹1,050",
+        "₹1,020",
+        "₹1,000"
+      ],
+      "correctIndex": 3,
+      "explanation": "क्रय मूल्य = (920 × 100) / 115 = ₹800। 25% लाभ पर विक्रय मूल्य = 800 × 125 / 100 = ₹1,000।",
+      "questionType": "mcq",
+      "subCategory": "लाभ एवं हानि",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "By selling an article for ₹920, a shopkeeper earns a profit of 15%. At what price should it be sold to earn a 25% profit?",
+        "options_en": [
+          "₹980",
+          "₹1,050",
+          "₹1,020",
+          "₹1,000"
+        ],
+        "explanation_en": "Cost Price = (920 × 100) / 115 = ₹800. Selling Price for 25% profit = 800 × 1.25 = ₹1,000."
+      }
+    },
+    {
+      "uuid": "7a283ff5-0517-48f0-8d23-a065dbf3e857",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि 15 वस्तुओं का क्रय मूल्य 12 वस्तुओं के विक्रय मूल्य के बराबर है, तो लाभ प्रतिशत ज्ञात कीजिए।",
+      "options": [
+        "25%",
+        "20%",
+        "30%",
+        "33.33%"
+      ],
+      "correctIndex": 0,
+      "explanation": "15 × CP = 12 × SP ⇒ SP / CP = 15 / 12 = 5 / 4। लाभ प्रतिशत = [(5 − 4) / 4] × 100 = 25%।",
+      "questionType": "mcq",
+      "subCategory": "लाभ एवं हानि",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit percentage.",
+        "options_en": [
+          "25%",
+          "20%",
+          "30%",
+          "33.33%"
+        ],
+        "explanation_en": "15 × CP = 12 × SP ⇒ SP/CP = 5/4. Profit percentage = [(5 − 4) / 4] × 100 = 25%."
+      }
+    },
+    {
+      "uuid": "af57c226-73be-4c24-94fd-ffaa64e89901",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "₹8,000 की धनराशि पर 10% वार्षिक ब्याज दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच कितना अंतर होगा?",
+      "options": [
+        "₹60",
+        "₹80",
+        "₹100",
+        "₹120"
+      ],
+      "correctIndex": 1,
+      "explanation": "2 वर्षों के लिए CI − SI = P × (R / 100)² = 8000 × (10 / 100)² = 8000 × (1 / 100) = ₹80।",
+      "questionType": "mcq",
+      "subCategory": "साधारण एवं चक्रवृद्धि ब्याज",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What is the difference between compound interest and simple interest on ₹8,000 at 10% per annum for 2 years?",
+        "options_en": [
+          "₹60",
+          "₹80",
+          "₹100",
+          "₹120"
+        ],
+        "explanation_en": "For 2 years, CI − SI = P × (R/100)² = 8000 × (10/100)² = ₹80."
+      }
+    },
+    {
+      "uuid": "7f368f26-9a6c-4553-a76c-29968bcc2f3e",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "कोई धनराशि साधारण ब्याज की किस वार्षिक दर से 8 वर्षों में स्वयं की दोगुनी हो जाएगी?",
+      "options": [
+        "10%",
+        "12%",
+        "12.5%",
+        "15%"
+      ],
+      "correctIndex": 2,
+      "explanation": "दोगुनी होने पर ब्याज = मूलधन (P)। अतः दर R = (100 × P) / (P × 8) = 100 / 8 = 12.5% वार्षिक।",
+      "questionType": "mcq",
+      "subCategory": "साधारण एवं चक्रवृद्धि ब्याज",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "At what annual rate of simple interest will a sum of money double itself in 8 years?",
+        "options_en": [
+          "10%",
+          "12%",
+          "12.5%",
+          "15%"
+        ],
+        "explanation_en": "To double, simple interest equals principal P. Thus Rate = 100 / 8 = 12.5% per annum."
+      }
+    },
+    {
+      "uuid": "9d47fa20-b8ba-4d0d-9759-a9ce4bec5e18",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि A : B = 3 : 4 तथा B : C = 8 : 9 है, तो A : C का अनुपात क्या होगा?",
+      "options": [
+        "1 : 2",
+        "3 : 4",
+        "4 : 9",
+        "2 : 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "A / C = (A / B) × (B / C) = (3 / 4) × (8 / 9) = 24 / 36 = 2 / 3। अतः A : C = 2 : 3।",
+      "questionType": "mcq",
+      "subCategory": "अनुपात एवं समानुपात",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If A : B = 3 : 4 and B : C = 8 : 9, what is the ratio A : C?",
+        "options_en": [
+          "1 : 2",
+          "3 : 4",
+          "4 : 9",
+          "2 : 3"
+        ],
+        "explanation_en": "A/C = (A/B) × (B/C) = (3/4) × (8/9) = 24/36 = 2/3, so A : C = 2 : 3."
+      }
+    },
+    {
+      "uuid": "a2b0c342-0fe8-44c1-a497-9f02e3912b7d",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "60 लीटर दूध और पानी के मिश्रण में दूध तथा पानी का अनुपात 2 : 1 है। इसमें कितना पानी और मिलाया जाए ताकि यह अनुपात 1 : 2 हो जाए?",
+      "options": [
+        "60 लीटर",
+        "50 लीटर",
+        "40 लीटर",
+        "80 लीटर"
+      ],
+      "correctIndex": 0,
+      "explanation": "प्रारंभ में दूध = 40 लीटर और पानी = 20 लीटर। दूध 40 लीटर ही रहेगा; 1 : 2 अनुपात के लिए कुल पानी = 80 लीटर चाहिए। अतः मिलाया जाने वाला पानी = 80 − 20 = 60 लीटर।",
+      "questionType": "mcq",
+      "subCategory": "मिश्रण एवं पृथ्थीकरण",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "In a 60-litre mixture of milk and water, the ratio of milk to water is 2 : 1. How much water must be added to make the ratio 1 : 2?",
+        "options_en": [
+          "60 litres",
+          "50 litres",
+          "40 litres",
+          "80 litres"
+        ],
+        "explanation_en": "Initially milk = 40 L and water = 20 L. To make milk : water = 1 : 2 with 40 L milk, water must be 80 L; hence 80 − 20 = 60 litres of water must be added."
+      }
+    },
+    {
+      "uuid": "7b4d9055-0db9-47e0-a20c-fba1b28d777f",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "5 संख्याओं का औसत 27 है। यदि एक संख्या हटा दी जाए, तो शेष 4 संख्याओं का औसत 25 हो जाता है। हटाई गई संख्या क्या है?",
+      "options": [
+        "30",
+        "35",
+        "32",
+        "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 संख्याओं का योग = 5 × 27 = 135; शेष 4 संख्याओं का योग = 4 × 25 = 100। हटाई गई संख्या = 135 − 100 = 35।",
+      "questionType": "mcq",
+      "subCategory": "औसत (Average)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "The average of 5 numbers is 27. If one number is excluded, the average of the remaining 4 numbers becomes 25. What is the excluded number?",
+        "options_en": [
+          "30",
+          "35",
+          "32",
+          "37"
+        ],
+        "explanation_en": "Sum of 5 numbers = 135; sum of remaining 4 = 100. Excluded number = 135 − 100 = 35."
+      }
+    },
+    {
+      "uuid": "356f6571-e9c2-4c0c-aefb-effaf51e2b93",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "पिता और पुत्र की वर्तमान आयु का अनुपात 5 : 2 है। 6 वर्ष बाद उनकी आयु का अनुपात 7 : 4 हो जाएगा। पुत्र की वर्तमान आयु क्या है?",
+      "options": [
+        "10 वर्ष",
+        "8 वर्ष",
+        "6 वर्ष",
+        "12 वर्ष"
+      ],
+      "correctIndex": 2,
+      "explanation": "माना आयु 5x और 2x है। (5x + 6) / (2x + 6) = 7 / 4 ⇒ 20x + 24 = 14x + 42 ⇒ 6x = 18 ⇒ x = 3। पुत्र की वर्तमान आयु = 2 × 3 = 6 वर्ष।",
+      "questionType": "mcq",
+      "subCategory": "आयु संबंधी प्रश्न",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "The ratio of the present ages of a father and his son is 5 : 2. After 6 years, the ratio will become 7 : 4. What is the son's present age?",
+        "options_en": [
+          "10 years",
+          "8 years",
+          "6 years",
+          "12 years"
+        ],
+        "explanation_en": "Let ages be 5x and 2x. (5x + 6)/(2x + 6) = 7/4 ⇒ 6x = 18 ⇒ x = 3. Son's present age = 2x = 6 years."
+      }
+    },
+    {
+      "uuid": "6f30b103-03d8-4976-a5bd-448f5062382f",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "A किसी कार्य को 12 दिनों में तथा B उसी कार्य को 18 दिनों में पूरा कर सकता है। यदि दोनों मिलकर कार्य करें, तो कार्य कितने दिनों में पूरा होगा?",
+      "options": [
+        "6.8 दिन",
+        "8.0 दिन",
+        "7.5 दिन",
+        "7.2 दिन"
+      ],
+      "correctIndex": 3,
+      "explanation": "कुल कार्य = LCM(12, 18) = 36 इकाई। A की क्षमता = 3, B की = 2। दोनों का 1 दिन का कार्य = 5 इकाई। कुल समय = 36 / 5 = 7.2 दिन।",
+      "questionType": "mcq",
+      "subCategory": "समय और कार्य",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "A can complete a piece of work in 12 days and B can complete the same work in 18 days. Working together, in how many days will they finish it?",
+        "options_en": [
+          "6.8 days",
+          "8.0 days",
+          "7.5 days",
+          "7.2 days"
+        ],
+        "explanation_en": "Total work = LCM(12, 18) = 36 units. Combined rate = 3 + 2 = 5 units/day. Time = 36 / 5 = 7.2 days."
+      }
+    },
+    {
+      "uuid": "af77e545-595a-4e98-ad81-2250d3802b16",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक नल किसी टंकी को 6 घंटे में भर सकता है, जबकि दूसरा नल भरी टंकी को 10 घंटे में खाली कर सकता है। यदि दोनों नल एक साथ खोल दिए जाएँ, तो खाली टंकी कितने घंटे में भरेगी?",
+      "options": [
+        "15 घंटे",
+        "12 घंटे",
+        "16 घंटे",
+        "18 घंटे"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 घंटे में भरा भाग = 1/6 − 1/10 = (5 − 3) / 30 = 2 / 30 = 1/15। अतः टंकी 15 घंटे में भर जाएगी।",
+      "questionType": "mcq",
+      "subCategory": "नल एवं टंकी",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "A pipe can fill a tank in 6 hours, while another pipe can empty the full tank in 10 hours. If both pipes are opened together, in how many hours will the empty tank be filled?",
+        "options_en": [
+          "15 hours",
+          "12 hours",
+          "16 hours",
+          "18 hours"
+        ],
+        "explanation_en": "Net filling rate per hour = 1/6 − 1/10 = 2/30 = 1/15 of the tank. Thus, the tank fills in 15 hours."
+      }
+    },
+    {
+      "uuid": "b289e182-eab7-48e7-ad04-70b72d95b2e1",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "180 मीटर लंबी एक रेलगाड़ी 54 किमी/घंटा की चाल से चल रही है। वह 120 मीटर लंबे एक प्लेटफॉर्म को कितने सेकंड में पार करेगी?",
+      "options": [
+        "15 सेकंड",
+        "20 सेकंड",
+        "18 सेकंड",
+        "24 सेकंड"
+      ],
+      "correctIndex": 1,
+      "explanation": "चाल = 54 × (5 / 18) = 15 मीटर/सेकंड। कुल दूरी = 180 + 120 = 300 मीटर। समय = 300 / 15 = 20 सेकंड।",
+      "questionType": "mcq",
+      "subCategory": "समय, चाल एवं दूरी",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "A 180-metre-long train is running at a speed of 54 km/h. In how many seconds will it cross a 120-metre-long platform?",
+        "options_en": [
+          "15 seconds",
+          "20 seconds",
+          "18 seconds",
+          "24 seconds"
+        ],
+        "explanation_en": "Speed = 54 × (5/18) = 15 m/s. Total distance = 180 + 120 = 300 m. Time = 300 / 15 = 20 seconds."
+      }
+    },
+    {
+      "uuid": "e7e1ef19-508b-4d15-b1ed-400465a1b0fc",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक कार देहरादून से हरिद्वार 40 किमी/घंटा की चाल से जाती है और 60 किमी/घंटा की चाल से वापस आती है। पूरी यात्रा की औसत चाल क्या है?",
+      "options": [
+        "52 किमी/घंटा",
+        "50 किमी/घंटा",
+        "48 किमी/घंटा",
+        "45 किमी/घंटा"
+      ],
+      "correctIndex": 2,
+      "explanation": "समान दूरी के लिए औसत चाल = 2xy / (x + y) = (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 किमी/घंटा।",
+      "questionType": "mcq",
+      "subCategory": "समय, चाल एवं दूरी",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "A car travels from Dehradun to Haridwar at 40 km/h and returns at 60 km/h. What is the average speed for the entire journey?",
+        "options_en": [
+          "52 km/h",
+          "50 km/h",
+          "48 km/h",
+          "45 km/h"
+        ],
+        "explanation_en": "For equal distances, average speed = 2xy / (x + y) = (2 × 40 × 60) / 100 = 48 km/h."
+      }
+    },
+    {
+      "uuid": "c683577b-fdc8-48f0-8965-2c5593b8e466",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक नाव धारा की दिशा में 36 किमी की दूरी 3 घंटे में तथा धारा के विपरीत 24 किमी की दूरी 4 घंटे में तय करती है। शांत जल में नाव की चाल क्या है?",
+      "options": [
+        "8 किमी/घंटा",
+        "11 किमी/घंटा",
+        "10 किमी/घंटा",
+        "9 किमी/घंटा"
+      ],
+      "correctIndex": 3,
+      "explanation": "अनुप्रवाह चाल = 36/3 = 12 किमी/घंटा; ऊर्ध्वप्रवाह चाल = 24/4 = 6 किमी/घंटा। शांत जल में नाव की चाल = (12 + 6) / 2 = 9 किमी/घंटा।",
+      "questionType": "mcq",
+      "subCategory": "नाव एवं धारा",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "A boat covers 36 km downstream in 3 hours and 24 km upstream in 4 hours. What is the speed of the boat in still water?",
+        "options_en": [
+          "8 km/h",
+          "11 km/h",
+          "10 km/h",
+          "9 km/h"
+        ],
+        "explanation_en": "Downstream speed = 36/3 = 12 km/h; upstream speed = 24/4 = 6 km/h. Speed in still water = (12 + 6)/2 = 9 km/h."
+      }
+    },
+    {
+      "uuid": "ac7d756e-eae5-426c-b03a-4ce94fdf1678",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक आयत की लंबाई 20% बढ़ा दी जाए और चौड़ाई 10% घटा दी जाए, तो इसके क्षेत्रफल पर क्या प्रभाव पड़ेगा?",
+      "options": [
+        "8% वृद्धि",
+        "10% वृद्धि",
+        "8% कमी",
+        "12% वृद्धि"
+      ],
+      "correctIndex": 0,
+      "explanation": "शुद्ध प्रतिशत परिवर्तन = x + y + (xy / 100) = 20 − 10 − (200 / 100) = 10 − 2 = +8% (8% वृद्धि)।",
+      "questionType": "mcq",
+      "subCategory": "क्षेत्रमिति (Mensuration 2D)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If the length of a rectangle is increased by 20% and its breadth is decreased by 10%, what is the net effect on its area?",
+        "options_en": [
+          "8% increase",
+          "10% increase",
+          "8% decrease",
+          "12% increase"
+        ],
+        "explanation_en": "Net change = +20 − 10 + (20 × −10)/100 = 10 − 2 = +8% (8% increase)."
+      }
+    },
+    {
+      "uuid": "103b5d95-2f72-4b92-a544-15c0707a4127",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक वृत्त की परिधि 88 सेमी है। उस वृत्त का क्षेत्रफल कितना होगा? (π = 22/7 लें)",
+      "options": [
+        "516 वर्ग सेमी",
+        "616 वर्ग सेमी",
+        "624 वर्ग सेमी",
+        "716 वर्ग सेमी"
+      ],
+      "correctIndex": 1,
+      "explanation": "2πr = 88 ⇒ 2 × (22/7) × r = 88 ⇒ r = 14 सेमी। क्षेत्रफल = πr² = (22/7) × 14 × 14 = 616 वर्ग सेमी।",
+      "questionType": "mcq",
+      "subCategory": "क्षेत्रमिति (Mensuration 2D)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "The circumference of a circle is 88 cm. What is the area of the circle? (Take π = 22/7)",
+        "options_en": [
+          "516 sq cm",
+          "616 sq cm",
+          "624 sq cm",
+          "716 sq cm"
+        ],
+        "explanation_en": "2πr = 88 gives r = 14 cm. Area = πr² = (22/7) × 14 × 14 = 616 sq cm."
+      }
+    },
+    {
+      "uuid": "594904c2-0591-4786-b016-dd4c49189d1e",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक लंब वृत्तीय बेलन (Cylinder) की त्रिज्या 7 सेमी और ऊँचाई 10 सेमी है। इसका आयतन कितना होगा? (π = 22/7 लें)",
+      "options": [
+        "1,440 घन सेमी",
+        "1,640 घन सेमी",
+        "1,540 घन सेमी",
+        "1,740 घन सेमी"
+      ],
+      "correctIndex": 2,
+      "explanation": "बेलन का आयतन = πr²h = (22/7) × 7 × 7 × 10 = 22 × 70 = 1,540 घन सेमी।",
+      "questionType": "mcq",
+      "subCategory": "क्षेत्रमिति (Mensuration 3D)",
+      "difficulty": "hard",
+      "extra_data": {
+        "question_en": "A right circular cylinder has a radius of 7 cm and a height of 10 cm. What is its volume? (Take π = 22/7)",
+        "options_en": [
+          "1,440 cu cm",
+          "1,640 cu cm",
+          "1,540 cu cm",
+          "1,740 cu cm"
+        ],
+        "explanation_en": "Volume of cylinder = πr²h = (22/7) × 7² × 10 = 1,540 cu cm."
+      }
+    },
+    {
+      "uuid": "ca4d42a5-5951-48ae-8f75-af57559b5fd6",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि x + (1/x) = 5 है, तो x² + (1/x²) का मान क्या होगा?",
+      "options": [
+        "21",
+        "27",
+        "25",
+        "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "दोनों पक्षों का वर्ग करने पर: x² + (1/x²) + 2 = 25 ⇒ x² + (1/x²) = 25 − 2 = 23।",
+      "questionType": "mcq",
+      "subCategory": "बीजगणित (Algebra)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If x + (1/x) = 5, what is the value of x² + (1/x²)?",
+        "options_en": [
+          "21",
+          "27",
+          "25",
+          "23"
+        ],
+        "explanation_en": "Squaring both sides: x² + (1/x²) + 2 = 25, so x² + (1/x²) = 23."
+      }
+    },
+    {
+      "uuid": "21b726c1-232a-4857-97a1-473c096ca517",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "किसी त्रिभुज के तीन कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़े कोण का मान कितना होगा?",
+      "options": [
+        "80°",
+        "75°",
+        "60°",
+        "90°"
+      ],
+      "correctIndex": 0,
+      "explanation": "2x + 3x + 4x = 180° ⇒ 9x = 180° ⇒ x = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।",
+      "questionType": "mcq",
+      "subCategory": "ज्यामिति (Geometry)",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "The three angles of a triangle are in the ratio 2 : 3 : 4. What is the measure of the largest angle?",
+        "options_en": [
+          "80°",
+          "75°",
+          "60°",
+          "90°"
+        ],
+        "explanation_en": "2x + 3x + 4x = 180° ⇒ x = 20°. The largest angle = 4 × 20° = 80°."
+      }
+    },
+    {
+      "uuid": "03eb4652-3bfa-439f-922a-fa0cc9ced95b",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "यदि sin θ = 3/5 (जहाँ θ एक न्यून कोण है), तो tan θ का मान क्या होगा?",
+      "options": [
+        "4/3",
+        "3/4",
+        "4/5",
+        "5/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "लंब = 3, कर्ण = 5 ⇒ आधार = √(5² − 3²) = √16 = 4। अतः tan θ = लंब / आधार = 3/4।",
+      "questionType": "mcq",
+      "subCategory": "त्रिकोणमिति (Trigonometry)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "If sin θ = 3/5 (where θ is an acute angle), what is the value of tan θ?",
+        "options_en": [
+          "4/3",
+          "3/4",
+          "4/5",
+          "5/4"
+        ],
+        "explanation_en": "Perpendicular = 3, Hypotenuse = 5 ⇒ Base = √(25 − 9) = 4. Hence tan θ = 3/4."
+      }
+    },
+    {
+      "uuid": "95580a04-13f0-4bc0-acfb-08193ebef9ab",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "आँकड़ों 14, 9, 21, 12, 18, 15, 11 की माध्यिका (Median) ज्ञात कीजिए।",
+      "options": [
+        "12",
+        "15",
+        "14",
+        "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "आरोही क्रम में सजाने पर: 9, 11, 12, 14, 15, 18, 21। कुल 7 पद हैं, अतः चौथा (मध्य) पद 14 माध्यिका है।",
+      "questionType": "mcq",
+      "subCategory": "सांख्यिकी (Statistics)",
+      "difficulty": "easy",
+      "extra_data": {
+        "question_en": "Find the median of the data set: 14, 9, 21, 12, 18, 15, 11.",
+        "options_en": [
+          "12",
+          "15",
+          "14",
+          "18"
+        ],
+        "explanation_en": "Arranging in ascending order: 9, 11, 12, 14, 15, 18, 21. The middle (4th) value is 14."
+      }
+    },
+    {
+      "uuid": "ad7c6047-3c49-456b-8074-f0cc141e7d73",
+      "subject_id": "math",
+      "post_id": "ukpsc_lower_pcs",
+      "exam_id": "ukpsc_lower_pcs",
+      "question": "एक निष्पक्ष पासे को एक बार उछालने पर एक अभाज्य संख्या (Prime Number) आने की प्रायिकता क्या होगी?",
+      "options": [
+        "1/6",
+        "1/3",
+        "2/3",
+        "1/2"
+      ],
+      "correctIndex": 3,
+      "explanation": "कुल संभावित परिणाम = {1, 2, 3, 4, 5, 6} (6)। अभाज्य संख्याएँ = {2, 3, 5} (3)। प्रायिकता = 3/6 = 1/2।",
+      "questionType": "mcq",
+      "subCategory": "प्रायिकता (Probability)",
+      "difficulty": "medium",
+      "extra_data": {
+        "question_en": "What is the probability of getting a prime number when a fair dice is rolled once?",
+        "options_en": [
+          "1/6",
+          "1/3",
+          "2/3",
+          "1/2"
+        ],
+        "explanation_en": "Out of 6 outcomes {1, 2, 3, 4, 5, 6}, there are 3 prime numbers {2, 3, 5}. Probability = 3/6 = 1/2."
+      }
+    }
+  ]
+}
