@@ -36,9 +36,9 @@ jobs:
         run: |
           git config user.name "Devbhoomi Auto-Pilot"
           git config user.email "autopilot@devbhoomiguru.local"
-          git add v2/mocks_index.json v2/bank_manifest.json ukpsc_real_pyq_papers.json master_config.json
+          git add v2/mocks_index.json v2/bank_manifest.json ukpsc_real_pyq_papers.json master_config.json content_manifest.json questions_pack.sqlite.gz *_questions.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(autopilot): rebuild v2 indexes, master_config & legacy bridge [skip ci]"
+            git commit -m "chore(autopilot): rebuild v2 indexes, sqlite pack, master_config & legacy bridge [skip ci]"
             git push
           fi
 
@@ -51,8 +51,8 @@ jobs:
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/content_manifest.json"
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/questions_pack.sqlite.gz"
           curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/pro_mocks_manifest.json"
-          for f in *_questions.json; do
-            curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/${f}" >/dev/null
+          for f in *_questions.json v2/subjects/*.json v2/mocks/*/*.json; do
+            curl -sS "https://purge.jsdelivr.net/gh/sherawali/uk-exam-questions-pro@main/${f}" >/dev/null || true
           done
 
       # The rebuilt indexes are committed with [skip ci], so deploy-cloudflare.yml
