@@ -4292,15 +4292,15 @@
     {
       "subject_id": "reasoning",
       "uuid": "060c283d-ec8f-5443-8594-bbbfe07f456a",
-      "question": "निम्न में से विषम संख्या पहचानें: 2, 3, 5, 7, 9, 11",
+      "question": "निम्न शृंखला में से असंगत (भिन्न) संख्या पहचानें: 3, 5, 7, 9, 11, 13",
       "options": [
         "9",
         "11",
         "7",
-        "2"
+        "13"
       ],
       "correctIndex": 0,
-      "explanation": "9 एकमात्र भाज्य संख्या है (3×3), बाकी सभी अभाज्य हैं।",
+      "explanation": "9 एकमात्र भाज्य संख्या है (3×3), जबकि 3, 5, 7, 11 और 13 सभी अभाज्य संख्याएँ हैं।",
       "subCategory": "Odd One Out",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -4312,14 +4312,14 @@
       ],
       "extra_data": {
         "exam": "UKPSC EO / Tax Inspector Exam 2026",
-        "question_en": "Identify the odd numbers among the following: 2, 3, 5, 7, 9, 11",
+        "question_en": "Identify the odd one out from the following series: 3, 5, 7, 9, 11, 13",
         "options_en": [
           "9",
           "11",
           "7",
-          "2"
+          "13"
         ],
-        "explanation_en": "9 is the only composite number (3×3), all the rest are prime."
+        "explanation_en": "9 is the only composite number (3 x 3), whereas 3, 5, 7, 11, and 13 are all prime numbers."
       }
     },
     {
