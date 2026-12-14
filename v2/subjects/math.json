@@ -1980,7 +1980,7 @@
         "50"
       ],
       "correctIndex": 0,
-      "explanation": "25 + 15 = 40",
+      "explanation": "25 में 15 जोड़ने पर 40 प्राप्त होता है, इसलिए सही उत्तर 40 है।",
       "subCategory": "जोड़",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -1989,7 +1989,17 @@
         "UK-EXAM-PRO",
         "Math"
       ],
-      "topic": "गणित — विविध अभ्यास"
+      "topic": "गणित — विविध अभ्यास",
+      "extra_data": {
+        "question_en": "What is 25 + 15?",
+        "options_en": [
+          "40",
+          "35",
+          "45",
+          "50"
+        ],
+        "explanation_en": "Adding 15 to 25 gives 40, so the correct answer is 40."
+      }
     },
     {
       "question": "12 × 8 = ?",
@@ -2000,7 +2010,7 @@
         "92"
       ],
       "correctIndex": 0,
-      "explanation": "12 × 8 = 96",
+      "explanation": "12 को 8 से गुणा करने पर 96 प्राप्त होता है, इसलिए सही उत्तर 96 है।",
       "subCategory": "गुणा",
       "difficulty": "easy",
       "questionType": "mcq",
@@ -2009,7 +2019,17 @@
         "UK-EXAM-PRO",
         "Math"
       ],
-      "topic": "गणित — विविध अभ्यास"
+      "topic": "गणित — विविध अभ्यास",
+      "extra_data": {
+        "question_en": "What is 12 x 8?",
+        "options_en": [
+          "96",
+          "84",
+          "88",
+          "92"
+        ],
+        "explanation_en": "Multiplying 12 by 8 gives 96, so the correct answer is 96."
+      }
     },
     {
       "question": "यदि x + 5 = 12, तो x = ?",

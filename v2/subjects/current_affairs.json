@@ -28162,7 +28162,7 @@
       "options": [
         "आज कैप्चर किया गया एन्क्रिप्टेड डेटा (रक्षा, स्वास्थ्य, आधार) भविष्य के क्वांटम कंप्यूटर से डिक्रिप्ट हो सकता है, इसलिए अभी PQC पर जाना जरूरी",
         "आज कैप्चर किया गया एन्क्रिप्टेड डेटा (अंतरिक्ष, स्वास्थ्य, आधार) भविष्य के क्वांटम कंप्यूटर से डिक्रिप्ट हो सकता है, इसलिए अभी PQC पर जाना जरूरी",
-        "आज कैप्चर किया गया एन्क्रिप्टेड डेटा (स्वास्थ्य, स्वास्थ्य, आधार) भविष्य के क्वांटम कंप्यूटर से डिक्रिप्ट हो सकता है, इसलिए अभी PQC पर जाना जरूरी",
+        "आज कैप्चर किया गया एन्क्रिप्टेड डेटा (शिक्षा, स्वास्थ्य, आधार) भविष्य के क्वांटम कंप्यूटर से डिक्रिप्ट हो सकता है, इसलिए अभी PQC पर जाना जरूरी",
         "आज कैप्चर किया गया एन्क्रिप्टेड डेटा (कृषि, स्वास्थ्य, आधार) भविष्य के क्वांटम कंप्यूटर से डिक्रिप्ट हो सकता है, इसलिए अभी PQC पर जाना जरूरी"
       ],
       "correctIndex": 0,
@@ -28179,9 +28179,9 @@
         "question_en": "Why is 'harvest now, decrypt later' serious in defence?",
         "options_en": [
           "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now",
-          "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative A)",
-          "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative B)",
-          "Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now (alternative C)"
+          "Encrypted data captured today (space, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now",
+          "Encrypted data captured today (education, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now",
+          "Encrypted data captured today (agriculture, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now"
         ],
         "explanation_en": "Long-lived secrets (defence comms, health, Aadhaar) can be intercepted today and decrypted 10-15 years later by powerful quantum; hence DST's 2029/2033 targets. The correct answer is: Encrypted data captured today (defence, health, Aadhaar) can be decrypted later by future quantum computers, so PQC migration is urgent now.",
         "raw_topic": "राष्ट्रीय व अंतर्राष्ट्रीय समसामयिकी (2025-26)"
@@ -38899,11 +38899,11 @@
       "question": "भारत के प्रथम मानवयुक्त अंतरिक्ष मिशन 'गगनयान' (Gaganyaan Mission) हेतु चुने गए 4 भारतीय अंतरिक्ष यात्री (IAF टेस्ट पायलट) कौन हैं?",
       "options": [
         "के. सिवन, एस. सोमनाथ",
-        "कोई नहीं",
         "राकेश शर्मा, सतीश धवन",
-        "ग्रुप कैप्टन प्रशांत बालकृष्णन नायर, अजीत कृष्णन, अंगद प्रताप और विंग कमांडर शुभांशु शुक्ला"
+        "ग्रुप कैप्टन प्रशांत बालकृष्णन नायर, अजीत कृष्णन, अंगद प्रताप और विंग कमांडर शुभांशु शुक्ला",
+        "कोई नहीं"
       ],
-      "correctIndex": 3,
+      "correctIndex": 2,
       "explanation": "फरवरी 2024 में विक्रम साराभाई स्पेस सेंटर में प्रधानमंत्री मोदी ने इन 4 अंतरिक्ष यात्रियों (एस्ट्रोनॉट्स) के नामों की घोषणा की और 'एस्ट्रोनॉट विंग्स' प्रदान किए। सही उत्तर ग्रुप कैप्टन प्रशांत बालकृष्णन नायर, अजीत कृष्णन, अंगद प्रताप और विंग कमांडर शुभांशु शुक्ला है।",
       "subCategory": "राष्ट्रीय व अंतर्राष्ट्रीय समसामयिकी (2025-26)",
       "questionType": "mcq",
@@ -38917,9 +38917,9 @@
         "question_en": "Who are the 4 Indian astronauts (IAF test pilots) selected for India's first manned space mission 'Gaganyaan Mission'?",
         "options_en": [
           "Of. Sivan, S. Somnath",
-          "nobody",
           "Rakesh Sharma, Satish Dhawan",
-          "Group Captain Prashant Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Wing Commander Shubhanshu Shukla."
+          "Group Captain Prashant Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Wing Commander Shubhanshu Shukla.",
+          "nobody"
         ],
         "explanation_en": "Prime Minister Modi announced the names of these 4 astronauts and conferred 'Astronaut Wings' at the Vikram Sarabhai Space Center in February 2024. The correct answer is: Group Captain Prashant Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Wing Commander Shubhanshu Shukla..",
         "raw_topic": "राष्ट्रीय व अंतर्राष्ट्रीय समसामयिकी (2025-26)"
