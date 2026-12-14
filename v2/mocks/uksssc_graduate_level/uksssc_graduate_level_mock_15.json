@@ -1172,10 +1172,10 @@
       "extra_data": {
         "question_en": "Find the values of x and y in the series: U4, R8, O16, x, I64, F128, y",
         "options_en": [
-          "L32, C256",
           "G32, E256",
+          "M32, B345",
           "K24, D345",
-          "M32, B345"
+          "L32, C256"
         ],
         "explanation_en": "The letters move three places back each time (U, R, O, L, I, F, C) and the numbers double (4, 8, 16, 32, 64, 128, 256); hence x = L32 and y = C256."
       },
