@@ -143,6 +143,8 @@ def validate_and_build_mocks():
             "new_badge": paper.get("new_badge") or paper.get("newBadge"),
             "added_at": paper.get("added_at") or paper.get("created_at"),
             "commission": paper.get("commission") or ("ukpsc" if "ukpsc" in mid else "uksssc"),
+            "exam_tag_hi": paper.get("exam_tag_hi") or paper.get("examTagHi"),
+            "exam_tag_en": paper.get("exam_tag_en") or paper.get("examTagEn"),
             "is_archived": is_archived,
             "file_path": rel_path,
             "sha256": sha,
