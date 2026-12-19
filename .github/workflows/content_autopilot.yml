@@ -32,6 +32,9 @@ jobs:
       - name: Run Auto-Pilot QA & Build v2 Indexes + Legacy Bridge
         run: python scripts/autopilot_build.py
 
+      - name: Enforce Zero-Duplicate & Pack Integrity Gate
+        run: python scripts/audit_question_content.py
+
       - name: Commit updated indexes if changed
         run: |
           git config user.name "Devbhoomi Auto-Pilot"

@@ -40,6 +40,21 @@ ROOT_MIRRORS = {
     "uttarakhand_gk": "uttarakhand_questions.json",
 }
 ARTIFACT = re.compile(r"\[\[\s*\d+\s*\]\]")
+NORM_PUNCT = re.compile(r"[।,.;:?!'\"()\[\]{}\-–—]")
+NORM_SPACE = re.compile(r"[\s\u200b-\u200d\ufeff]+")
+
+
+def normalize_text(value: str) -> str:
+    text = NORM_SPACE.sub(" ", str(value or "").lower())
+    return NORM_PUNCT.sub("", text).strip()
+
+
+def is_boilerplate_explanation(norm_expl: str) -> bool:
+    return (
+        len(norm_expl) < 25
+        or "आधिकारिक परीक्षा पाठ्यक्रम व मानक संदर्भों पर आधारित" in norm_expl
+        or "सही उत्तर है।" in norm_expl
+    )
 
 
 def read_json(path: Path):
@@ -66,6 +81,7 @@ def main() -> int:
     pr_mode = "--pr" in sys.argv[1:]
     structural_errors: list[str] = []
     hygiene_errors: list[str] = []
+    duplicate_errors: list[str] = []
     total_subject_questions = 0
     total_paper_questions = 0
     source_breakdown: dict[str, int] = {}
@@ -78,6 +94,8 @@ def main() -> int:
         source_breakdown[path.stem] = len(questions)
         total_subject_questions += len(questions)
         subject_question_records.extend((path.stem, q) for q in questions)
+        seen_norm_q: dict[str, str] = {}
+        seen_clone_key: dict[str, str] = {}
         for index, q in enumerate(questions, start=1):
             uid = str(q.get("uuid") or "").strip()
             label = f"{path.relative_to(ROOT)} Q{index} ({uid or 'no-uuid'})"
@@ -108,6 +126,34 @@ def main() -> int:
                 structural_errors.append(f"{label}: options_en length does not match options")
             if any(ARTIFACT.search(text) for text in text_values(q)):
                 hygiene_errors.append(f"{label}: leaked [[n]] source-reference marker")
+
+            # Anti-duplicate gate: exact normalized question text + template-clone fingerprint
+            norm_q = normalize_text(q.get("question") or "")
+            if len(norm_q) >= 15:
+                prev_uid = seen_norm_q.get(norm_q)
+                if prev_uid:
+                    duplicate_errors.append(f"{label}: duplicate question text of {prev_uid}")
+                else:
+                    seen_norm_q[norm_q] = uid or f"Q{index}"
+
+            norm_expl = normalize_text(q.get("explanation") or "")
+            if (
+                path.stem not in {"math", "reasoning"}
+                and not is_boilerplate_explanation(norm_expl)
+                and isinstance(options, list)
+                and isinstance(correct, int)
+                and 0 <= correct < len(options)
+            ):
+                norm_det = normalize_text(q.get("detailedExplanation") or "")
+                norm_ans = normalize_text(options[correct])
+                clone_key = f"{norm_expl}||{norm_det}||{norm_ans}"
+                clone_hits = seen_clone_key.setdefault(clone_key, [])
+                clone_hits.append(uid or f"Q{index}")
+                # Block ANY clone in uttarakhand_gk, and any 3+ template cluster elsewhere
+                if (path.stem == "uttarakhand_gk" and len(clone_hits) >= 2) or len(clone_hits) >= 3:
+                    duplicate_errors.append(
+                        f"{label}: template-clone duplicate ({len(clone_hits)}x same explanation+answer) of {clone_hits[0]}"
+                    )
 
     legacy = read_json(PAPERS)
     for paper in legacy.get("papers", []):
@@ -255,6 +301,7 @@ def main() -> int:
         "encrypted_pro_mock_files_not_content_audited": encrypted_files,
         "encrypted_pro_mock_questions_not_content_audited": encrypted_questions,
         "structural_errors": len(structural_errors),
+        "duplicate_errors": len(duplicate_errors),
         "source_reference_artifacts": len(hygiene_errors),
         "root_v2_mirror_mismatches": len(mirror_mismatches),
         "master_config_count_mismatches": len(manifest_mismatches),
@@ -264,6 +311,7 @@ def main() -> int:
     }
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     for heading, errors in (("STRUCTURAL ERRORS", structural_errors),
+                            ("DUPLICATE / CLONE ERRORS", duplicate_errors),
                             ("CONTENT HYGIENE ERRORS", hygiene_errors),
                             ("ROOT/V2 MIRROR MISMATCHES", mirror_mismatches),
                             ("MASTER CONFIG COUNT MISMATCHES", manifest_mismatches),
@@ -272,7 +320,7 @@ def main() -> int:
             print(f"\n{heading} ({len(errors)}):", file=sys.stderr)
             for error in errors[:100]:
                 print(f"- {error}", file=sys.stderr)
-    return 1 if (structural_errors or hygiene_errors or (not pr_mode and (mirror_mismatches
+    return 1 if (structural_errors or hygiene_errors or duplicate_errors or (not pr_mode and (mirror_mismatches
                  or manifest_mismatches or pack_errors))) else 0
 
 
