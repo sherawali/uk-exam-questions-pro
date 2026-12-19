@@ -40,20 +40,20 @@ ROOT_MIRRORS = {
     "uttarakhand_gk": "uttarakhand_questions.json",
 }
 ARTIFACT = re.compile(r"\[\[\s*\d+\s*\]\]")
-NORM_PUNCT = re.compile(r"[।,.;:?!'\"()\[\]{}\-–—]")
+NORM_PUNCT = re.compile(r"(?<!\d)[.,\-–—]|[.,\-–—](?!\d)|[।;:?!'\"()\[\]{}]")
 NORM_SPACE = re.compile(r"[\s\u200b-\u200d\ufeff]+")
 
 
 def normalize_text(value: str) -> str:
     text = NORM_SPACE.sub(" ", str(value or "").lower())
-    return NORM_PUNCT.sub("", text).strip()
+    return NORM_SPACE.sub(" ", NORM_PUNCT.sub(" ", text)).strip()
 
 
 def is_boilerplate_explanation(norm_expl: str) -> bool:
     return (
         len(norm_expl) < 25
         or "आधिकारिक परीक्षा पाठ्यक्रम व मानक संदर्भों पर आधारित" in norm_expl
-        or "सही उत्तर है।" in norm_expl
+        or norm_expl in {"सही उत्तर है", "सही उत्तर"}
     )
 
 
@@ -252,7 +252,11 @@ def main() -> int:
                 except (TypeError, json.JSONDecodeError):
                     pack_errors.append(f"{label}: invalid options_json in SQLite question pack")
                     continue
-                expected_answer = q["options"][q["correctIndex"]]
+                options = q.get("options")
+                correct = q.get("correctIndex")
+                if not isinstance(options, list) or not isinstance(correct, int) or isinstance(correct, bool) or not 0 <= correct < len(options):
+                    continue
+                expected_answer = options[correct]
                 for field, expected, actual in (
                     ("question_text", q["question"], row[0]),
                     ("options", q["options"], packed_options),
@@ -266,8 +270,13 @@ def main() -> int:
 
     mirror_mismatches = []
     for subject_id, root_name in ROOT_MIRRORS.items():
-        v2 = read_json(SUBJECTS / f"{subject_id}.json")
-        root = read_json(ROOT / root_name)
+        v2_path = SUBJECTS / f"{subject_id}.json"
+        root_path = ROOT / root_name
+        if not v2_path.exists() or not root_path.exists():
+            mirror_mismatches.append(f"Missing mirror pair: {root_name} / v2/subjects/{subject_id}.json")
+            continue
+        v2 = read_json(v2_path)
+        root = read_json(root_path)
         v2_questions = v2 if isinstance(v2, list) else v2.get("questions", [])
         root_questions = root if isinstance(root, list) else root.get("questions", [])
         if v2_questions != root_questions:
@@ -277,7 +286,7 @@ def main() -> int:
     if MASTER_CONFIG.exists():
         configured_counts = (read_json(MASTER_CONFIG).get("manifest", {}).get("files", {}))
         for subject_id, root_name in ROOT_MIRRORS.items():
-            actual_count = source_breakdown[subject_id]
+            actual_count = source_breakdown.get(subject_id)
             configured_count = configured_counts.get(root_name)
             if configured_count != actual_count:
                 manifest_mismatches.append(
