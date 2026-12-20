@@ -127,14 +127,21 @@ def main() -> int:
             if any(ARTIFACT.search(text) for text in text_values(q)):
                 hygiene_errors.append(f"{label}: leaked [[n]] source-reference marker")
 
-            # Anti-duplicate gate: exact normalized question text + template-clone fingerprint
+            # Anti-duplicate gate: exact normalized question text + answer (so distinct
+            # "which is an OS?" stems with different answers don't falsely collide)
             norm_q = normalize_text(q.get("question") or "")
             if len(norm_q) >= 15:
-                prev_uid = seen_norm_q.get(norm_q)
+                norm_ans_for_q = (
+                    normalize_text(options[correct])
+                    if isinstance(options, list) and isinstance(correct, int) and not isinstance(correct, bool) and 0 <= correct < len(options)
+                    else ""
+                )
+                q_key = f"{norm_q}||{norm_ans_for_q}"
+                prev_uid = seen_norm_q.get(q_key)
                 if prev_uid:
-                    duplicate_errors.append(f"{label}: duplicate question text of {prev_uid}")
+                    duplicate_errors.append(f"{label}: duplicate question text+answer of {prev_uid}")
                 else:
-                    seen_norm_q[norm_q] = uid or f"Q{index}"
+                    seen_norm_q[q_key] = uid or f"Q{index}"
 
             norm_expl = normalize_text(q.get("explanation") or "")
             if (
