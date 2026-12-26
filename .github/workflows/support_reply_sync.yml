@@ -1,0 +1,49 @@
+name: Support Chat 2-Way Sync (GitHub → Student)
+
+on:
+  issue_comment:
+    types: [created]
+  issues:
+    types: [closed]
+
+jobs:
+  sync_reply:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync admin comment or close event to Supabase
+        env:
+          BRIDGE_SECRET: ${{ secrets.SUPPORT_BRIDGE_SECRET }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          if [ -z "$BRIDGE_SECRET" ]; then
+            echo "SUPPORT_BRIDGE_SECRET not configured."
+            exit 0
+          fi
+
+          if [ "$EVENT_NAME" = "issues" ]; then
+            PAYLOAD=$(jq -n \
+              --arg secret "$BRIDGE_SECRET" \
+              --argjson num "$ISSUE_NUMBER" \
+              '{p_bridge_secret: $secret, p_issue_number: $num, p_event_type: "closed"}')
+          else
+            # Ignore echo comments posted automatically by the student chat bridge
+            if echo "$COMMENT_BODY" | grep -q "Student (Private Support Chat)"; then
+              echo "Skipping student echo comment."
+              exit 0
+            fi
+            PAYLOAD=$(jq -n \
+              --arg secret "$BRIDGE_SECRET" \
+              --argjson num "$ISSUE_NUMBER" \
+              --arg body "$COMMENT_BODY" \
+              '{p_bridge_secret: $secret, p_issue_number: $num, p_event_type: "comment", p_body: $body}')
+          fi
+
+          curl -sS -f -X POST \
+            "https://lpvxncbtjzzaqlxdztqd.supabase.co/rest/v1/rpc/sync_github_admin_event" \
+            -H "apikey: sb_publishable_92Rp8meorRS0MpVDrU-Veg_mH9s3a2k" \
+            -H "Authorization: Bearer sb_publishable_92Rp8meorRS0MpVDrU-Veg_mH9s3a2k" \
+            -H "Content-Type: application/json" \
+            -d "$PAYLOAD"
+          echo ""
