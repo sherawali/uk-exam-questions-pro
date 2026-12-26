@@ -1,0 +1,21 @@
+name: Supabase Smart Keep-Alive (5-Day Check)
+
+on:
+  schedule:
+    # Runs every 5 days at 03:00 UTC (08:30 AM IST)
+    - cron: '0 3 */5 * *'
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Smart keep-alive check (zero secrets, zero user data)
+        run: |
+          RESULT=$(curl -sS -f -X POST \
+            "https://lpvxncbtjzzaqlxdztqd.supabase.co/rest/v1/rpc/support_keepalive_check" \
+            -H "apikey: sb_publishable_92Rp8meorRS0MpVDrU-Veg_mH9s3a2k" \
+            -H "Authorization: Bearer sb_publishable_92Rp8meorRS0MpVDrU-Veg_mH9s3a2k" \
+            -H "Content-Type: application/json" \
+            -d '{}')
+          echo "Supabase keep-alive status: $RESULT"
