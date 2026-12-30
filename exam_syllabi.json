@@ -4,8 +4,8 @@
     "advt_no": "Advt. 87/UKSSSC/2026",
     "title_hi": "UKSSSC स्नातक स्तरीय भर्ती 2026",
     "title_en": "UKSSSC Graduate Level Exam 2026",
-    "posts_hi": "ASWO (सहायक समाज कल्याण अधिकारी), छात्रावास अधीक्षक (Hostel Superintendent), पर्यवेक्षक (Supervisor), VDO, पटवारी / लेखपाल, ARO",
-    "posts_en": "ASWO (Assistant Social Welfare Officer), Hostel Superintendent, Supervisor, VDO, Patwari / Lekhpal, ARO",
+    "posts_hi": "पटवारी / लेखपाल (राजस्व उप-निरीक्षक), VDO (ग्राम पंचायत विकास अधिकारी), पर्यवेक्षक (Supervisor), ASWO (सहायक समाज कल्याण अधिकारी), ARO एवं कार्यालय सहायक ग्रेड-III",
+    "posts_en": "Patwari / Lekhpal (Revenue Sub-Inspector), VDO (GPDO), Supervisor, ASWO (Assistant Social Welfare Officer), ARO & Office Assistant Grade-III",
     "total_vacancies": 293,
     "total_marks": 100,
     "duration_minutes": 120,
@@ -15,68 +15,76 @@
     "official_portal": "sssc.uk.gov.in",
     "sections": [
       {
-        "title_hi": "सामान्य हिंदी (General Hindi)",
-        "title_en": "General Hindi",
+        "title_hi": "खण्ड-1: सामान्य हिन्दी (General Hindi)",
+        "title_en": "Section 1: General Hindi",
         "marks": 20,
         "topics_hi": [
-          "भाषा एवं देवनागरी लिपि का विकास, उत्तराखण्ड की बोलियाँ (कुमाऊँनी, गढ़वाली, जौनसारी)",
-          "वर्णमाला, वर्तनी शुद्धि, संधि, समास, उपसर्ग एवं प्रत्यय",
-          "तत्सम-तद्भव, देशज-विदेशज, पर्यायवाची, विलोम, एकार्थी व अनेकार्थी शब्द",
-          "संज्ञा, सर्वनाम, विशेषण, क्रिया, लिंग, वचन, कारक एवं काल",
-          "मुहावरे एवं लोकोक्तियाँ, वाक्य शुद्धि, पत्र-लेखन एवं विज्ञप्ति",
-          "प्रमुख हिंदी साहित्यकार, कवि एवं उनकी प्रसिद्ध रचनाएँ"
+          "भाषा एवं हिन्दी भाषा: विकास, कार्यालयीय भाषा, बोलियाँ (कुमाऊँनी, गढ़वाली, जौनसारी)",
+          "लिपि एवं वर्णमाला: देवनागरी लिपि का विकास, गुण-दोष, स्वर एवं व्यंजन",
+          "हिन्दी वर्तनी (शुद्ध-अशुद्ध), विराम चिन्ह एवं हिन्दी अंक",
+          "शब्द भंडार: संधि, समास, उपसर्ग, प्रत्यय, तत्सम-तद्भव, देशज-विदेशज",
+          "पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द एवं श्रुतिसम भिन्नार्थक युग्म शब्द",
+          "व्याकरणिक कोटियाँ: संज्ञा, सर्वनाम, विशेषण, क्रिया, लिंग, वचन, कारक, काल",
+          "वाक्य शुद्धि, वाक्य रचना व रूपांतरण, लोकोक्तियाँ एवं मुहावरे",
+          "पत्राचार: कार्यालयीय पत्र, टिप्पण, प्रारूपण, परिपत्र एवं विज्ञप्ति",
+          "हिन्दी साहित्य: प्रमुख कवि, गद्य लेखक एवं उनकी प्रमुख रचनाएँ"
         ],
         "topics_en": [
-          "Hindi language, Devanagari script & Uttarakhand dialects",
-          "Alphabet, spelling correction, Sandhi, Samas, Prefix & Suffix",
-          "Tatsam-Tadbhav, synonyms, antonyms & one-word substitutions",
-          "Parts of speech, gender, number, case & tense",
-          "Idioms, proverbs, sentence correction & official letter writing",
-          "Major Hindi writers, poets & notable works"
+          "Language & Hindi: evolution, official language & Uttarakhand dialects (Kumaoni, Garhwali, Jaunsari)",
+          "Script & Alphabet: Devanagari script evolution, vowels & consonants",
+          "Hindi spelling correction, punctuation marks & Hindi numerals",
+          "Word formation: Sandhi, Samas, prefix, suffix, Tatsam-Tadbhav & loan words",
+          "Synonyms, antonyms, one-word substitutions & homonyms",
+          "Grammar: noun, pronoun, adjective, verb, gender, number, case & tense",
+          "Sentence correction, structure, idioms & proverbs",
+          "Official correspondence: letters, noting, drafting, circulars & notifications",
+          "Hindi literature: major poets, prose writers & notable works"
         ]
       },
       {
-        "title_hi": "सामान्य ज्ञान / GS + Reasoning + कंप्यूटर",
-        "title_en": "General Studies, Reasoning & Computer",
+        "title_hi": "खण्ड-2: सामान्य जागरूकता एवं सामान्य अध्ययन (GS)",
+        "title_en": "Section 2: General Studies, Reasoning & Computer",
         "marks": 40,
         "topics_hi": [
+          "सामान्य मानसिक योग्यता एवं तर्कशक्ति (Verbal & Non-Verbal Reasoning): श्रृंखला, कोडिंग-डिकोडिंग, दिशा, रक्त संबंध एवं बैठक व्यवस्था",
           "भारत का इतिहास एवं भारतीय राष्ट्रीय स्वतंत्रता आंदोलन",
           "भारत व विश्व का भौतिक, सामाजिक एवं आर्थिक भूगोल",
-          "भारतीय संविधान, पंचायती राज व्यवस्था, RTI एवं प्रमुख संस्थाएँ",
-          "भारतीय अर्थव्यवस्था, योजनाएँ, कृषि एवं समसामयिक आंकड़े",
-          "तर्कशक्ति (Reasoning): कोडिंग-डिकोडिंग, श्रृंखला, रक्त संबंध, दिशा एवं बैठक व्यवस्था",
-          "दैनिक विज्ञान एवं कंप्यूटर बेसिक्स (MS Office, Internet, Cyber Security)",
-          "राष्ट्रीय, अंतर्राष्ट्रीय एवं राज्य स्तरीय करंट अफेयर्स"
+          "भारतीय राजव्यवस्था एवं संविधान: मौलिक अधिकार, संसद, न्यायपालिका, पंचायती राज एवं RTI",
+          "भारतीय अर्थव्यवस्था: योजनाएँ, कृषि, प्रमुख आर्थिक संकेतक एवं नीतियाँ",
+          "दैनिक विज्ञान एवं कंप्यूटर के मूलभूत सिद्धांत (MS Office, Internet, Cyber Security)",
+          "राष्ट्रीय एवं अंतर्राष्ट्रीय समसामयिक घटनाक्रम (Current Affairs)"
         ],
         "topics_en": [
-          "Indian History & National Freedom Movement",
+          "Reasoning & Mental Ability (Verbal & Non-Verbal): series, coding-decoding, direction, blood relations & seating",
+          "Indian History & Indian National Freedom Movement",
           "Physical, social & economic Geography of India & World",
-          "Indian Constitution, Panchayati Raj, RTI & key institutions",
-          "Indian Economy, planning, agriculture & key indicators",
-          "Reasoning: coding-decoding, series, blood relations & directions",
-          "Everyday Science & Computer basics (MS Office, Internet, Cyber Security)",
-          "National, international & state Current Affairs"
+          "Indian Polity & Constitution: rights, Parliament, judiciary, Panchayati Raj & RTI",
+          "Indian Economy: planning, agriculture & key economic indicators",
+          "Everyday Science & Computer fundamentals (MS Office, Internet, Cyber Security)",
+          "National & international Current Affairs"
         ]
       },
       {
-        "title_hi": "उत्तराखण्ड सामान्य ज्ञान (UK GK)",
-        "title_en": "Uttarakhand General Knowledge",
+        "title_hi": "खण्ड-3: उत्तराखण्ड सामान्य ज्ञान एवं करेंट अफेयर्स",
+        "title_en": "Section 3: Uttarakhand GK & State Current Affairs",
         "marks": 40,
         "topics_hi": [
-          "इतिहास: कत्यूरी, चंद, पंवार, गोरखा, ब्रिटिश शासन एवं राज्य आंदोलन",
-          "भूगोल: पर्वत, दर्रे, नदियाँ, ताल, ग्लेशियर, जलवायु, मिट्टी एवं वन संसाधन",
-          "संस्कृति: मेले, त्योहार, लोकनृत्य, लोकगीत, वाद्य यंत्र एवं प्रमुख जनजातियाँ",
-          "अर्थव्यवस्था: कृषि, बागवानी, पर्यटन, जलविद्युत परियोजनाएँ एवं प्रमुख योजनाएँ",
-          "पर्यावरण: राष्ट्रीय उद्यान, वन्यजीव विहार, चिपको आंदोलन एवं आपदा प्रबंधन",
-          "राज्य प्रशासन, जिलेवार मुख्य तथ्य एवं प्रसिद्ध व्यक्तित्व / पुरस्कार"
+          "इतिहास: प्रागैतिहासिक काल, कत्यूरी, चंद, पंवार, गोरखा, ब्रिटिश शासन एवं राज्य आंदोलन",
+          "भूगोल: पर्वत, दर्रे, नदियाँ, हिमनद (ग्लेशियर), झीलें, जलवायु, वन, मृदा, खनिज एवं आपदा प्रबंधन",
+          "संस्कृति एवं समाज: बोलियाँ, जनजातियाँ (थारू, बुक्सा, जौनसारी, भोटिया, राजी), मेले, त्योहार, लोकनृत्य, लोकगीत, वाद्य यंत्र एवं आभूषण/वेशभूषा",
+          "अर्थव्यवस्था एवं संसाधन: कृषि, बागवानी, पर्यटन, उद्योग, जल संसाधन एवं सिंचाई",
+          "भू-राजस्व व्यवस्था: ऐतिहासिक भूमि बंदोबस्त (ब्रिटिश काल सहित)",
+          "राजव्यवस्था व प्रशासन: राज्य प्रशासनिक ढाँचा, पंचायती राज, प्रमुख योजनाएँ एवं जनगणना/सांख्यिकी",
+          "उत्तराखण्ड करेंट अफेयर्स, प्रमुख व्यक्तित्व, पुरस्कार एवं खेलकूद"
         ],
         "topics_en": [
-          "History: Katyuri, Chand, Panwar, Gorkha, British rule & statehood movement",
-          "Geography: peaks, passes, rivers, lakes, glaciers, climate & forests",
-          "Culture: fairs, festivals, folk dances/songs & major tribes",
-          "Economy: agriculture, tourism, hydropower & state welfare schemes",
-          "Environment: national parks, sanctuaries, Chipko movement & disaster management",
-          "State administration, district facts & famous personalities/awards"
+          "History: Katyuri, Chand, Panwar, Gorkha, British rule & Uttarakhand statehood movement",
+          "Geography: peaks, passes, rivers, glaciers, lakes, climate, forests, soil, minerals & disaster management",
+          "Culture & society: dialects, tribes (Tharu, Buksa, Jaunsari, Bhotia, Raji), fairs, festivals, folk arts & attire",
+          "Economy & resources: agriculture, horticulture, tourism, industries & water resources",
+          "Land revenue system: historical land settlements including British era",
+          "State polity & administration: governance, Panchayati Raj, welfare schemes & census data",
+          "Uttarakhand Current Affairs, personalities, awards & sports"
         ]
       }
     ]
@@ -97,25 +105,25 @@
     "official_portal": "sssc.uk.gov.in / psc.uk.gov.in",
     "sections": [
       {
-        "title_hi": "सामान्य हिंदी",
+        "title_hi": "सामान्य हिन्दी",
         "title_en": "General Hindi",
         "marks": 20,
         "topics_hi": [
-          "व्याकरण, वर्तनी, संधि, समास, पर्यायवाची, विलोम, मुहावरे एवं साहित्य परिचय"
+          "भाषा व देवनागरी लिपि, वर्तनी, संधि, समास, शब्द भंडार, वाक्य शुद्धि, मुहावरे-लोकोक्तियाँ, पत्राचार व साहित्य परिचय"
         ],
         "topics_en": [
-          "Grammar, spelling, Sandhi, Samas, vocabulary, idioms & literature basics"
+          "Language & Devanagari script, spelling, Sandhi, Samas, vocabulary, idioms, official letters & literature basics"
         ]
       },
       {
-        "title_hi": "सामान्य अध्ययन व तर्कशक्ति",
-        "title_en": "General Studies & Reasoning",
+        "title_hi": "सामान्य अध्ययन, तर्कशक्ति व कंप्यूटर",
+        "title_en": "General Studies, Reasoning & Computer",
         "marks": 40,
         "topics_hi": [
-          "इतिहास, भूगोल, संविधान, अर्थव्यवस्था, विज्ञान, कंप्यूटर, रीजनिंग एवं करंट अफेयर्स"
+          "इतिहास, भूगोल, संविधान, अर्थव्यवस्था, विज्ञान, कंप्यूटर बेसिक्स, रीजनिंग एवं करंट अफेयर्स"
         ],
         "topics_en": [
-          "History, Geography, Polity, Economy, Science, Computer, Reasoning & Current Affairs"
+          "History, Geography, Polity, Economy, Science, Computer basics, Reasoning & Current Affairs"
         ]
       },
       {
@@ -123,10 +131,10 @@
         "title_en": "Uttarakhand GK",
         "marks": 40,
         "topics_hi": [
-          "राज्य का इतिहास, भूगोल, संस्कृति, जनजातियाँ, योजनाएँ एवं जिलावार तथ्य"
+          "राज्य का इतिहास, भूगोल, संस्कृति, जनजातियाँ, भू-राजस्व व्यवस्था, योजनाएँ एवं उत्तराखण्ड करेंट अफेयर्स"
         ],
         "topics_en": [
-          "State history, geography, culture, tribes, schemes & district-wise facts"
+          "State history, geography, culture, tribes, land revenue, schemes & Uttarakhand Current Affairs"
         ]
       }
     ]
